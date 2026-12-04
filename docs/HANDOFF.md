@@ -18,7 +18,7 @@ High School Complementary Courses (Alberta senior high option courses) was built
 `source/parts/*.js` are concatenated into `source/data.js`. Lesson sources are in `source/src/`.
 
 ## Still to do by the owner
-- Vercel → highschool-complementary → Environment Variables: add ANTHROPIC_API_KEY. GRADER_SECRET is already set.
+- Vercel → highschool-complementary → Environment Variables: ANTHROPIC_API_KEY and GRADER_SECRET are set. If `/api/health` shows `"accepted":false`, the key has been revoked or mistyped: paste a new one and redeploy.
 - Supabase → Authentication → URL Configuration: add https://highcomplementary.millardmiddleschoolmaths.live/** to Redirect URLs.
 
 ## Lessons 2 and 3 of each outcome (in progress, started 16 Nov 2026)
