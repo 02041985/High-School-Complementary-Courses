@@ -1,0 +1,456 @@
+=== ART20.A1 1
+hook: A figure drawn in thirty seconds can feel more alive than one drawn in three hours. Gesture captures movement; proportion makes it believable. Today you combine both.
+sc: I can capture a pose with a quick gesture line | I can measure body proportions using head units | I can refine a gesture into a proportional figure drawing
+v: gesture drawing :: A quick drawing that captures the movement and energy of a pose.
+v: line of action :: The main curve that runs through a figure's pose.
+v: proportion :: The size relationships between parts of the body.
+v: head unit :: Using the height of the head to measure the rest of the body.
+v: contrapposto :: A pose with weight on one leg, so the hips and shoulders tilt in opposite directions.
+v: foreshortening :: Drawing a form shorter because it points toward or away from the viewer.
+ts: Moving Figures || Studio practice || How do gesture and proportion work together in figure drawing?
+tx: Warm-up, 30-second gestures (10 minutes): classmates take turns holding action poses (reaching, twisting, leaning). Draw only the line of action and the big shapes of the torso and limbs. ¶ Proportion guide: an adult figure is about 7.5 heads tall. The hips are near the halfway point; the elbows line up with the waist; the fingertips reach mid-thigh; the knees are about 2 heads above the feet. Teen figures are often closer to 7 heads. ¶ Measuring by sight: hold your pencil at arm's length, lock your elbow, measure the head with your thumb and count how many heads fit into the figure. ¶ Long pose (20 minutes): draw a 5-minute gesture, check proportions with head units, then refine contours and add light value. ¶ Contrapposto: notice how the hips and shoulders tilt in opposite directions when weight shifts to one leg.
+src: Original activity written for this lesson; proportion guidelines are standard figure-drawing conventions.
+st: Draw a series of 30-second gestures | Learn head-unit proportions | Measure a model by sight | Refine a gesture into a proportional drawing | Compare early and late drawings
+org: Pose | Line of action | Head count | Proportion fix
+an: Which gestures captured the most energy, and why? | How did measuring change your drawing? | What happens to proportion in a contrapposto pose? | How can you keep the energy of the gesture while refining?
+pr: Submit three gesture drawings and one refined figure drawing with head-unit marks visible down the side.
+ex: Line of action || A model reaches up with one arm. Where is the line of action? || Follow the spine to the reaching arm || A long curve from the supporting foot through the spine to the hand || Why start here?
+ex: Head units || The head measures 3 cm; the figure is 21 cm tall. How many heads? || 21 ÷ 3 || 7 heads || Is that realistic for a teen?
+ex: Halfway || Where is the halfway point of a standing adult? || Proportion guide || Near the hips || How does this help placement?
+ex: Contrapposto || Weight on the left leg. What tilts? || Hips and shoulders oppose || The left hip rises and the left shoulder drops || Why does this look natural?
+p: B || What is gesture drawing? || A quick drawing that captures movement and energy.
+p: B || What is a line of action? || The main curve through a figure's pose.
+p: B || What is a head unit? || Using the head's height to measure the body.
+p: B || About how many heads tall is an adult figure? || About 7.5.
+p: B || Where is the halfway point of an adult figure? || Near the hips.
+p: I || The head is 2.5 cm and the figure is 18 cm. How many heads? || 7.2 heads.
+p: I || Where do the elbows usually line up? || With the waist.
+p: I || Where do the fingertips reach on a standing figure? || About mid-thigh.
+p: I || What is contrapposto? || Weight on one leg, with hips and shoulders tilting opposite ways.
+p: I || How do you measure by sight? || Hold a pencil at arm's length with a locked elbow and compare sizes.
+p: I || Why draw quick gestures first? || To capture energy before details.
+p: C || Why might a reclining figure not measure 7.5 heads tall on paper? || Foreshortening changes apparent lengths.
+p: C || How can you keep a refined drawing from looking stiff? || Keep the line of action and overlapping, flowing contours.
+p: C || Explain why measuring with a locked elbow matters. || It keeps the pencil the same distance from your eye, so comparisons are consistent.
+p: C || Why do proportion guides vary between people? || Bodies differ; guides are averages, not rules.
+mis: Starting with details like fingers and faces | Thinking proportions are the same for every body | Letting the drawing go stiff while refining
+et: Draw a 30-second gesture with a clear line of action. | Explain how you used head units in your long pose.
+mc: B || Gesture drawing captures || movement and energy | fine details only | colour | lettering
+mc: B || The line of action is || the main curve through a pose | the horizon | a frame | a shadow
+mc: B || A head unit measures || the body using the head's height | the paper | the room | colour
+mc: B || An adult figure is about || 7.5 heads tall | 3 heads tall | 12 heads tall | 5 heads tall
+mc: B || The halfway point of a standing adult is near || the hips | the chin | the knees | the chest
+mc: B || Contrapposto means || weight on one leg | arms crossed | sitting | lying down
+mc: I || A 3 cm head and a 21 cm figure is || 7 heads | 6 heads | 8 heads | 3 heads
+mc: I || The elbows usually line up with || the waist | the knees | the chin | the ankles
+mc: I || Fingertips usually reach || mid-thigh | the knees | the hips | the ankles
+mc: I || Measure by sight with || a locked elbow | a bent arm | a ruler on the model | your eyes closed
+mc: C || A reclining figure may look shorter because of || foreshortening | contrapposto | value | gesture
+mc: C || Proportion guides are || averages, not fixed rules | exact for everyone | only for children | never used
+sa: B || What is gesture drawing? || A quick drawing that captures movement and energy.
+sa: B || About how many heads tall is an adult figure? || About 7.5.
+sa: B || What is a line of action? || The main curve through a figure's pose.
+sa: I || The head is 4 cm and the figure is 30 cm. How many heads? || 7.5.
+sa: I || What is contrapposto? || A pose with weight on one leg so hips and shoulders tilt opposite ways.
+sa: I || Why start with quick gestures? || To capture energy before details.
+sa: C || How does foreshortening affect proportion? || Parts pointing toward or away from you look shorter.
+sa: C || How can you keep energy while refining a figure? || Keep the line of action and flowing contours.
+=== ART20.A1 2
+hook: A single figure is a study. Place figures in a room, a street or a landscape and you have a story. Combining figures and space is where drawing becomes picture-making.
+sc: I can place figures convincingly in space using perspective | I can scale figures using the horizon line | I can compose a drawing with figures and setting that tells a story
+v: horizon line :: The line at the viewer's eye level where the sky meets the ground.
+v: vanishing point :: The point on the horizon where parallel lines appear to meet.
+v: one-point perspective :: A system with one vanishing point for lines going into the distance.
+v: overlapping :: Placing one object in front of another to show depth.
+v: scale :: How big something appears compared with other things.
+v: composition :: The arrangement of elements in an artwork.
+ts: Figures in Space || Studio practice || How do I combine figures and space in a convincing drawing?
+tx: Placing figures in perspective: ¶ 1) Draw a horizon line at the viewer's eye level. ¶ 2) In a scene where the viewer and figures are standing on flat ground, the heads of standing adults line up near the horizon line, wherever they are in the scene. Figures further away are smaller, but their heads still sit near the horizon. ¶ 3) To scale figures in depth, draw lines from the head and feet of one figure to a vanishing point; any figure between those lines is the same real height. ¶ 4) Use overlapping, size change and placement higher on the page to show distance. ¶ Exercise 1 (10 minutes): a one-point perspective corridor with three figures at different depths. ¶ Exercise 2 (25 minutes): a scene that tells a story: a market, a bus stop, a school hallway. Plan thumbnails first: where is the focal point? How do the figures lead the eye?
+src: Original activity written for this lesson; perspective methods are standard drawing conventions.
+st: Draw a horizon line and vanishing point | Place figures with heads near the horizon | Scale figures with lines to the vanishing point | Plan thumbnail compositions | Draw a story scene with figures and setting
+org: Thumbnail | Focal point | Depth cues used | Story
+an: Why do standing figures' heads line up near the horizon? | Which depth cues made your scene most convincing? | Where is your focal point, and how do the figures lead to it? | What story does your scene tell?
+pr: Submit a finished scene with at least three figures in perspective, plus your thumbnails and a short note on your focal point and story.
+ex: Heads on the horizon || Viewer standing; figures standing on flat ground. Where are their heads? || Eye level || Near the horizon line || What if the viewer sits down?
+ex: Scale || How do you draw a second figure of the same height further back? || Lines to the vanishing point || Draw lines from the first figure's head and feet to the vanishing point and fit the new figure between them || Why does it work?
+ex: Overlap || How does overlapping show depth? || Front blocks back || The figure in front is closer || Name another depth cue.
+ex: Focal point || How can figures lead the eye? || Gaze and gesture || Have figures look or point toward the focal point || What else directs attention?
+p: B || What is the horizon line? || The line at the viewer's eye level.
+p: B || What is a vanishing point? || Where parallel lines appear to meet on the horizon.
+p: B || What is overlapping? || Placing one object in front of another to show depth.
+p: B || What is scale? || How big something appears compared with others.
+p: B || What is composition? || The arrangement of elements in an artwork.
+p: I || Where do standing figures' heads go when the viewer is standing? || Near the horizon line.
+p: I || Name three depth cues. || Overlapping, size change and placement higher on the page.
+p: I || How do you scale figures at different depths? || Use lines from one figure's head and feet to the vanishing point.
+p: I || What is one-point perspective? || A system with one vanishing point.
+p: I || Why make thumbnails first? || To plan the composition quickly.
+p: I || How can figures lead the viewer's eye? || Through gaze, gesture and direction.
+p: C || If the viewer is sitting, where do standing figures' heads go? || Above the horizon line.
+p: C || Why do distant figures appear higher on the page? || They're closer to the horizon.
+p: C || How could a low horizon line change the mood of a scene? || Figures loom large and feel powerful or dramatic.
+p: C || How can a scene tell a story without words? || Through poses, relationships, setting and focal point.
+mis: Drawing distant figures with heads far below the horizon | Making all figures the same size regardless of depth | Placing figures without planning a focal point
+et: Explain where standing figures' heads go in your scene. | Name two depth cues you used.
+mc: B || The horizon line is at || the viewer's eye level | the top of the page | the bottom always | the vanishing point only
+mc: B || A vanishing point is || where parallel lines meet | a shadow | a figure | a colour
+mc: B || Overlapping shows || depth | colour | texture | lettering
+mc: B || Scale is || relative size | colour | line weight | texture
+mc: B || Composition is || the arrangement of elements | the paper size | the pencil grade | the title
+mc: B || One-point perspective has || one vanishing point | two vanishing points | none | three
+mc: I || Standing figures' heads (standing viewer) go || near the horizon | at the bottom | at the top | anywhere
+mc: I || A depth cue is || size change | bright colour only | signature | frame
+mc: I || Scale figures in depth using || lines to the vanishing point | a ruler only | guessing | tracing
+mc: I || Thumbnails help you || plan composition | finish details | erase | sign the work
+mc: C || With a sitting viewer, standing figures' heads go || above the horizon | below the horizon | on the horizon | at the bottom
+mc: C || A low horizon makes figures feel || large and dramatic | tiny | flat | invisible
+sa: B || What is a horizon line? || The line at the viewer's eye level.
+sa: B || What is overlapping? || Placing one object in front of another to show depth.
+sa: B || What is a vanishing point? || The point where parallel lines appear to meet on the horizon.
+sa: I || Where do standing figures' heads go for a standing viewer? || Near the horizon line.
+sa: I || Name two depth cues. || Overlapping and size change.
+sa: I || How can figures lead the viewer's eye? || By looking or pointing toward the focal point.
+sa: C || How does a low horizon line affect a scene? || Figures appear larger and more dramatic.
+sa: C || Explain how to draw a same-height figure further back. || Draw lines from the first figure's head and feet to the vanishing point and fit the new figure between them.
+=== ART20.B1 1
+hook: Walk around a sculpture and it changes with every step. Unlike a drawing, a sculpture has no single view. Today you think in three dimensions.
+sc: I can use additive or subtractive methods to build a sculpture | I can consider form from every viewpoint | I can use materials and tools safely
+v: sculpture :: A three-dimensional artwork.
+v: additive :: Building a form by adding material, such as modelling clay or assembling.
+v: subtractive :: Creating a form by removing material, such as carving.
+v: armature :: An internal support structure for a sculpture.
+v: in the round :: Sculpture meant to be viewed from all sides.
+v: relief :: Sculpture that projects from a flat background.
+ts: Think in 3D || Studio project || How do I build a sculpture that works from every side?
+tx: Choose a method: ¶ • Additive: clay or plasticine over a wire or foil armature; cardboard assemblage; wire sculpture. ¶ • Subtractive: carving soap, foam or plaster blocks. ¶ Steps: ¶ 1) Sketch your idea from at least three views (front, side, top). ¶ 2) Build the big forms first; check from all sides by turning the work often. ¶ 3) Refine surfaces and details; consider texture and how light falls across forms. ¶ 4) Decide on a base and how it will be displayed. ¶ Theme options: transformation, balance, a natural form enlarged, or a figure in motion. ¶ Safety: carve away from your body; keep fingers behind the blade; use cutting mats; ventilate when using glue; wash hands after clay or plaster.
+src: Original activity written for this lesson.
+st: Choose a method and theme | Sketch three views | Build the main forms | Turn and check from all sides | Refine texture and plan display
+org: View | What works | What to change
+an: How did your sculpture change as you turned it? | Why build big forms before details? | How does light affect your surfaces? | What did your material allow and limit?
+pr: Present your sculpture with three-view sketches and a short statement on your method, theme and how you considered every viewpoint.
+ex: Method || You want a flowing figure in motion. Which method suits it? || Additive || Clay over a wire armature lets you shape movement || Why an armature?
+ex: Subtractive || You're carving soap. How do you plan? || Draw on all faces || Sketch the outline on each side of the block before carving || Why carve slowly?
+ex: In the round || A sculpture looks great from the front but flat from the side. Fix? || Turn and build depth || Add depth and interest to side and back views || How often should you turn it?
+ex: Safety || How do you carve safely? || Direction and grip || Carve away from your body with fingers behind the blade || What else keeps you safe?
+p: B || What is a sculpture? || A three-dimensional artwork.
+p: B || What is an additive method? || Building by adding material.
+p: B || What is a subtractive method? || Creating form by removing material.
+p: B || What is an armature? || An internal support for a sculpture.
+p: B || What does in the round mean? || Viewed from all sides.
+p: I || Give an example of additive sculpture. || Clay modelling (also assemblage).
+p: I || Give an example of subtractive sculpture. || Carving soap or stone.
+p: I || What is a relief? || Sculpture projecting from a flat background.
+p: I || Why turn your sculpture often? || To check it works from every view.
+p: I || Name one carving safety rule. || Carve away from your body.
+p: I || Why sketch three views? || To plan the form in three dimensions.
+p: C || Why is it hard to fix mistakes in subtractive work? || Material that is removed can't easily be added back.
+p: C || How does light affect a sculpture's surfaces? || Light and shadow reveal form and texture.
+p: C || How can a base change a sculpture's meaning? || It can lift, isolate or ground the work.
+p: C || Compare sculpture in the round and relief. || In the round is viewed from all sides; relief is attached to a background.
+mis: Designing only for the front view | Adding details before the main forms | Ignoring safety with blades and glue
+et: Name your method and why you chose it. | Describe one change you made after viewing from another side.
+mc: B || A sculpture is || three-dimensional | flat | a print | a photograph
+mc: B || Additive methods || add material | remove material | print | photograph
+mc: B || Subtractive methods || remove material | add material | paint | collage
+mc: B || An armature is || an internal support | a base | a tool | a colour
+mc: B || In the round means || viewed from all sides | viewed from the front only | flat | hanging
+mc: B || A relief projects from || a flat background | nothing | a pedestal only | water
+mc: I || Clay modelling is || additive | subtractive | printmaking | digital
+mc: I || Carving soap is || subtractive | additive | assemblage | relief only
+mc: I || Turn your sculpture often to || check every view | dry it | paint it | sign it
+mc: I || Carve || away from your body | toward your body | without looking | with wet hands
+mc: C || Subtractive mistakes are hard to fix because || removed material can't easily return | it's soft | it's heavy | it's coloured
+mc: C || Light reveals || form and texture | only colour | nothing | the title
+sa: B || What is an armature? || An internal support structure for a sculpture.
+sa: B || What is subtractive sculpture? || Creating form by removing material.
+sa: B || What does in the round mean? || Meant to be viewed from all sides.
+sa: I || Give one example of additive sculpture. || Modelling clay over an armature.
+sa: I || Why sketch from three views? || To plan the form in three dimensions.
+sa: I || Name a carving safety rule. || Carve away from your body.
+sa: C || Why are mistakes harder to fix in carving? || Removed material can't easily be added back.
+sa: C || How can a base affect a sculpture? || It can lift, isolate or ground the work and change its meaning.
+=== ART20.B1 2
+hook: A tablet, a stylus and layers you can hide, move or undo: digital art gives artists new freedoms, but the same design principles still decide whether an image works.
+sc: I can use layers, selection and brush tools in a digital art program | I can apply design principles in a digital composition | I can save and export work in suitable formats
+v: layer :: A separate level in a digital image that can be edited on its own.
+v: resolution :: The amount of detail in a digital image, often measured in pixels.
+v: raster :: An image made of pixels.
+v: vector :: An image made of mathematical paths that can scale without losing quality.
+v: opacity :: How see-through a layer or brush is.
+v: export :: Saving a copy of the work in a format for sharing or printing.
+ts: Digital Studio || Studio project || How do I create a strong digital artwork?
+tx: Tools (any school-approved program: for example Krita, Procreate, Photoshop or Canva for layouts): ¶ • Layers: put sketch, line art, flat colours, shading and background on separate layers. ¶ • Brushes: adjust size, opacity and hardness. ¶ • Selection and masks: colour inside areas without spilling. ¶ • Undo and history: experiment freely. ¶ Project: create a digital illustration or poster on a theme (my community, a future city, an emotion). Steps: thumbnails → rough sketch layer → refined line art → flat colours → light and shadow → background → final adjustments. ¶ Design check: focal point, contrast, colour harmony, balance, repetition. ¶ File basics: work at high resolution (for example 3000 × 2000 pixels or more for print); save the layered file; export a flattened copy (PNG for sharp images, JPEG for photos and sharing). Raster images lose quality when enlarged; vector graphics scale cleanly. ¶ Ethics: use your own photos and references or properly licensed ones; if you use AI tools, follow school rules and disclose it.
+src: Original activity written for this lesson.
+st: Learn layers, brushes and selections | Plan with thumbnails | Build the artwork in layers | Apply design principles | Save the layered file and export a copy
+org: Layer | Contents | Opacity | Notes
+an: How did layers change the way you worked? | Which design principle made the biggest difference? | Why save a layered file as well as an export? | What are the benefits and limits of digital art compared with traditional media?
+pr: Submit your exported artwork and a screenshot of your layers panel, with a short reflection on your process and one design decision.
+ex: Layers || Why put line art on its own layer? || Edit separately || You can colour underneath without changing the lines || What else gets its own layer?
+ex: Resolution || A poster will print at A3. Why work at high resolution? || Print detail || Low resolution looks blurry or pixelated when printed || What size will you use?
+ex: Raster vs vector || A logo must print on a sticker and a billboard. Which type? || Scale cleanly || Vector || Why not raster?
+ex: Export || PNG or JPEG for a crisp illustration with flat colours? || Sharp edges || PNG || When would JPEG suit?
+p: B || What is a layer? || A separate level of a digital image.
+p: B || What is resolution? || The amount of detail, often in pixels.
+p: B || What is a raster image? || An image made of pixels.
+p: B || What is a vector image? || An image made of paths that scale cleanly.
+p: B || What is opacity? || How see-through a layer or brush is.
+p: I || Why use separate layers for shading? || So shading can be edited without changing colours.
+p: I || Why save the layered file? || To keep editing later.
+p: I || Which format suits a sharp illustration? || PNG.
+p: I || Which format suits photographs for sharing? || JPEG.
+p: I || What happens when a small raster image is enlarged? || It becomes blurry or pixelated.
+p: I || What does a selection or mask do? || Limits changes to one area.
+p: C || How do design principles apply in digital art? || The same principles, such as contrast and balance, decide whether the image works.
+p: C || Why disclose AI use in digital art? || Honesty and following school rules.
+p: C || Why work at high resolution even for screen? || It allows cropping and printing later.
+p: C || Compare digital and traditional media. || Digital offers undo and layers; traditional offers physical texture and unique originals.
+mis: Working on one layer for everything | Working at low resolution then trying to print large | Thinking digital tools replace design skills
+et: Describe how you organized your layers. | Name the export format you chose and why.
+mc: B || A layer is || a separate level of an image | a brush | a colour | a file type
+mc: B || Resolution describes || detail in pixels | colour | file name | layer order
+mc: B || Raster images are made of || pixels | paths | layers only | words
+mc: B || Vector images || scale cleanly | blur when enlarged | are photos | have no shapes
+mc: B || Opacity is || how see-through something is | its size | its colour | its name
+mc: B || Export means || save a copy for sharing | delete | undo | add a layer
+mc: I || Line art on its own layer lets you || colour underneath separately | delete everything | print faster | add vectors
+mc: I || A sharp flat-colour illustration should be exported as || PNG | JPEG | TXT | MP3
+mc: I || A small raster image enlarged becomes || pixelated | sharper | vector | layered
+mc: I || A mask or selection || limits changes to an area | deletes layers | changes resolution | exports
+mc: C || A logo for many sizes should be || vector | low-res raster | JPEG | GIF only
+mc: C || Disclose AI use because of || honesty and school rules | speed | file size | colour
+sa: B || What is a layer? || A separate level in a digital image that can be edited on its own.
+sa: B || What is resolution? || The amount of detail in a digital image, measured in pixels.
+sa: B || What is a vector image? || An image made of paths that scale without losing quality.
+sa: I || Why save a layered file? || So you can keep editing later.
+sa: I || Which format suits a photo for sharing online? || JPEG.
+sa: I || Why put shading on its own layer? || To edit shading without changing colours.
+sa: C || Why is vector better for a logo? || It scales cleanly to any size.
+sa: C || How do design principles apply to digital art? || The same principles decide whether the image is effective.
+=== ART20.C1 1
+hook: In the early 1900s, Picasso broke a guitar into flat planes, and German Expressionists painted faces green to show fear. Two movements, two revolutions: one about how we see, one about how we feel.
+sc: I can describe key features of Cubism and Expressionism | I can analyze an artwork from each movement | I can compare their goals and methods
+v: Cubism :: An early 20th-century movement that showed subjects from several viewpoints at once using geometric planes.
+v: Analytic Cubism :: An early phase of Cubism using fragmented forms and limited colours.
+v: Synthetic Cubism :: A later phase using flatter shapes, brighter colours and collage.
+v: Expressionism :: A movement that distorted form and colour to express emotion.
+v: distortion :: Changing natural shapes or colours for effect.
+v: collage :: Art made by gluing materials such as paper onto a surface.
+ts: Seeing vs Feeling || Art history analysis || How did Cubism and Expressionism change art?
+tx: Cubism (about 1907–1920s): developed by Pablo Picasso and Georges Braque in Paris. Instead of one fixed viewpoint, Cubists showed several viewpoints at once, breaking objects into geometric planes. Analytic Cubism (around 1909–1912) used muted browns and greys; Synthetic Cubism (from around 1912) introduced collage, newspaper and brighter colours. ¶ Expressionism (early 20th century, especially in Germany): artists such as Ernst Ludwig Kirchner and the groups Die Brücke and Der Blaue Reiter (including Wassily Kandinsky and Franz Marc) used bold, unnatural colours and distorted forms to express inner feelings. Edvard Munch's The Scream (1893) is often seen as an important forerunner. ¶ Analysis frame for each artwork: Describe (what you see), Analyze (how elements and principles are used), Interpret (meaning, feelings), Judge (is it effective, and why?). ¶ Activity: analyze one Cubist work (for example a Picasso or Braque still life) and one Expressionist work (for example Kirchner's street scenes or Marc's animals) using projected images, then complete a comparison chart.
+src: Original activity written for this lesson; dates and artists from standard art-history sources.
+st: Learn the key features of each movement | Analyze a Cubist work | Analyze an Expressionist work | Compare goals and methods | Discuss influence on later art
+org: Feature | Cubism | Expressionism
+an: How does Cubism change our sense of viewpoint? | Why might Expressionists choose unnatural colours? | What historical events might have shaped these movements? | Which movement speaks to you more, and why?
+pr: Write a comparison (about 300 words) of one Cubist and one Expressionist artwork using describe, analyze, interpret and judge.
+ex: Viewpoints || How does a Cubist show a guitar? || Several views at once || The front, side and top appear together as flat planes || Why might artists want this?
+ex: Colour || Why might Franz Marc paint a horse blue? || Expression, not realism || Colour expresses feelings or spiritual ideas rather than nature || What might blue mean?
+ex: Phases || How does Synthetic Cubism differ from Analytic? || Colour and collage || Brighter colours, flatter shapes and collage materials || Why add newspaper?
+ex: Compare || One-sentence comparison of goals? || Seeing vs feeling || Cubism rethinks how we see; Expressionism shows how we feel || Can a work do both?
+p: B || What is Cubism? || A movement showing several viewpoints using geometric planes.
+p: B || Who developed Cubism? || Pablo Picasso and Georges Braque.
+p: B || What is Expressionism? || A movement using distortion and colour to express emotion.
+p: B || What is collage? || Art made by gluing materials onto a surface.
+p: B || What is distortion? || Changing natural shapes or colours for effect.
+p: I || What colours did Analytic Cubism mostly use? || Muted browns and greys.
+p: I || What did Synthetic Cubism add? || Collage and brighter colours.
+p: I || Name an Expressionist group. || Die Brücke (also Der Blaue Reiter).
+p: I || Which painting is often seen as a forerunner of Expressionism? || Edvard Munch's The Scream.
+p: I || Name the four analysis steps. || Describe, analyze, interpret, judge.
+p: I || Where did Cubism develop? || Paris.
+p: C || Compare the goals of Cubism and Expressionism. || Cubism explores perception and form; Expressionism expresses emotion.
+p: C || How might world events have influenced Expressionism? || Anxiety about modern life and war encouraged emotional, intense art.
+p: C || How did Cubism influence later art? || It encouraged abstraction and new ways of representing space.
+p: C || Why is "judge" the last analysis step? || Judgement should be based on careful description and analysis.
+mis: Thinking Cubism is just "art made of cubes" | Thinking Expressionist colour is random | Judging an artwork before describing and analyzing it
+et: Name one feature of Cubism and one of Expressionism. | Explain the difference in their goals.
+mc: B || Cubism showed || several viewpoints at once | one viewpoint only | photographs | only portraits
+mc: B || Cubism was developed by || Picasso and Braque | Monet and Renoir | Da Vinci | Warhol
+mc: B || Expressionism focused on || emotion | perfect realism | mathematics | landscapes only
+mc: B || Collage means || gluing materials onto a surface | carving | casting | weaving
+mc: B || Distortion means || changing shapes or colours for effect | copying exactly | erasing | framing
+mc: B || The first analysis step is || describe | judge | interpret | analyze
+mc: I || Analytic Cubism used mostly || muted browns and greys | bright neon | pure white | rainbow colours
+mc: I || Synthetic Cubism added || collage | photography | sculpture only | film
+mc: I || Die Brücke was || an Expressionist group | a Cubist group | an Impressionist café | a museum
+mc: I || A forerunner of Expressionism is || The Scream | The Mona Lisa | Sunflowers | Water Lilies
+mc: C || Cubism's goal was mainly to explore || how we see form and space | emotion only | photography | fashion
+mc: C || Expressionists chose unnatural colours to || express feelings | save paint | copy nature | follow rules
+sa: B || What is Cubism? || A movement showing several viewpoints at once with geometric planes.
+sa: B || What is Expressionism? || A movement that distorted form and colour to express emotion.
+sa: B || Who developed Cubism? || Picasso and Braque.
+sa: I || How did Synthetic Cubism differ from Analytic Cubism? || Brighter colours, flatter shapes and collage.
+sa: I || Name an Expressionist group. || Der Blaue Reiter (or Die Brücke).
+sa: I || Name the four steps of art analysis. || Describe, analyze, interpret, judge.
+sa: C || Compare the goals of Cubism and Expressionism. || Cubism explored seeing and form; Expressionism expressed feeling.
+sa: C || Why might an Expressionist paint a face green? || To express emotion such as fear or illness rather than realism.
+=== ART20.C1 2
+hook: Picasso borrowed from African masks; today's artists borrow from Picasso. Learning from a movement isn't copying; it's using its ideas to say something new.
+sc: I can identify the key ideas of a movement I want to use | I can create an original work inspired by those ideas | I can explain how my work connects to and differs from the movement
+v: influence :: An idea or style that shapes another artist's work.
+v: appropriation :: Using existing images or styles in a new work, which raises questions about permission and respect.
+v: homage :: A work that honours another artist or style.
+v: original :: New and created by the artist.
+v: artist statement :: A short text explaining an artwork's ideas and process.
+v: transformation :: Changing a source enough to create new meaning.
+ts: Inspired, Not Copied || Studio project || How do I create a work inspired by an art movement?
+tx: Choose a movement: Cubism, Expressionism, Impressionism, Surrealism, Pop Art or another your teacher approves. ¶ Steps: ¶ 1) Research: list 3–4 key ideas or techniques (for example, Cubism: multiple viewpoints, geometric planes, collage). ¶ 2) Choose your own subject from your life (your room, a family object, your neighbourhood, a feeling). ¶ 3) Thumbnail three ideas applying the movement's ideas to your subject. ¶ 4) Create the work in a suitable medium. ¶ 5) Write a short artist statement: which ideas you used, how you transformed them and what your work says. ¶ Inspiration vs copying: copying an existing artwork is a study, not original work. An inspired work uses the movement's ideas with your own subject, composition and meaning. Be careful with cultural images: Cubism's borrowing from African art is now discussed critically; consider whose culture you draw from and show respect.
+src: Original activity written for this lesson.
+st: Choose a movement and list its key ideas | Choose a personal subject | Thumbnail three ideas | Create the work | Write an artist statement
+org: Movement idea | How I used it | How I changed it
+an: Which movement idea was most useful for your subject? | How is your work different from the movement's famous works? | When does inspiration become copying? | Why is respect important when borrowing from other cultures?
+pr: Submit your artwork, thumbnails and an artist statement (about 150 words) explaining the movement's influence and your transformation of it.
+ex: Key ideas || List key ideas of Pop Art. || Research || Bold colours, everyday and commercial images, repetition, flat graphic style || Which suits your subject?
+ex: Personal subject || Apply Cubism to "my school bag". || Multiple viewpoints || Show the bag's front, side and inside at once as overlapping planes || What colours?
+ex: Copy or inspired? || Repainting Munch's The Scream with your face. Copy or inspired? || Composition borrowed || Closer to homage or parody; to be more original, change the composition and setting || How?
+ex: Statement || Write a statement sentence. || Influence + transformation || "Inspired by Cubism, I showed my grandmother's kitchen from several viewpoints to capture many memories at once." || What else should you add?
+p: B || What is influence in art? || An idea or style that shapes another artist's work.
+p: B || What is an homage? || A work that honours another artist or style.
+p: B || What is an artist statement? || A short text explaining an artwork's ideas and process.
+p: B || What does original mean? || New and created by the artist.
+p: B || What is appropriation? || Using existing images or styles in a new work.
+p: I || List two key ideas of Surrealism. || Dream imagery and unexpected combinations.
+p: I || List two key ideas of Impressionism. || Light and colour effects, and visible brushstrokes.
+p: I || Why choose a personal subject? || It makes the work original and meaningful.
+p: I || What should an artist statement include? || Influences, process and meaning.
+p: I || What is transformation? || Changing a source enough to create new meaning.
+p: I || Why thumbnail three ideas? || To explore options before committing.
+p: C || When does inspiration become copying? || When composition and subject are borrowed with little change.
+p: C || Why is Cubism's borrowing from African art discussed critically? || It used other cultures' art without credit or understanding.
+p: C || How can you show respect when drawing on another culture? || Research, credit sources and avoid stereotypes.
+p: C || How could you combine two movements in one work? || Answers vary, for example Pop Art colours with Cubist planes.
+mis: Thinking copying a famous painting is original work | Thinking any borrowing is wrong | Ignoring cultural respect when using others' imagery
+et: Name the movement and two ideas you used. | Explain one way your work differs from the movement's famous works.
+mc: B || Influence is || an idea that shapes another's work | copying exactly | a frame | a colour
+mc: B || An homage || honours another artist | insults them | is a forgery | is a print
+mc: B || An artist statement explains || ideas and process | the price | the frame | the gallery
+mc: B || Original means || new and created by the artist | copied | traced | printed
+mc: B || Appropriation uses || existing images or styles | only new ideas | no images | photographs only
+mc: B || A Surrealist idea is || dream imagery | geometric planes only | street signs | perfect realism
+mc: I || An Impressionist idea is || capturing light with visible brushstrokes | collage | geometric planes | neon lights
+mc: I || A personal subject makes work || original and meaningful | copied | less personal | historic
+mc: I || Transformation means || changing a source to create new meaning | copying exactly | deleting | framing
+mc: I || Thumbnails help you || explore options | finish the work | sign it | sell it
+mc: C || Inspiration becomes copying when || composition and subject are borrowed with little change | you change the subject | you use a new medium | you write a statement
+mc: C || Respect when borrowing from cultures includes || research and credit | ignoring sources | stereotypes | secrecy
+sa: B || What is an homage? || A work that honours another artist or style.
+sa: B || What is an artist statement? || A short text explaining an artwork's ideas and process.
+sa: B || What is influence? || An idea or style that shapes another artist's work.
+sa: I || List two key ideas of Pop Art. || Bold colour and everyday commercial imagery.
+sa: I || Why choose a personal subject? || To make the work original and meaningful.
+sa: I || What is transformation? || Changing a source enough to create new meaning.
+sa: C || When does inspiration become copying? || When the original composition and subject are reused with little change.
+sa: C || How can artists borrow respectfully from other cultures? || Research, credit sources and avoid stereotypes.
+=== ART20.D1 1
+hook: One painting says something; a series of paintings builds an argument. Artists like Monet painted haystacks again and again to explore light. Planning a series lets you dig deep into an idea.
+sc: I can develop a personal theme for a series | I can plan variations that explore the theme | I can create a planning document with research and thumbnails
+v: series :: A group of related artworks exploring one theme.
+v: theme :: The big idea an artist explores.
+v: variation :: A change between works in a series, such as medium, scale, colour or viewpoint.
+v: visual research :: Collecting images, sketches and references to develop ideas.
+v: concept map :: A diagram linking ideas around a central theme.
+v: cohesion :: The quality that makes works in a series feel connected.
+ts: Plan a Series || Planning workshop || How do I plan a series of works around a personal theme?
+tx: Examples of series: Claude Monet's haystacks and water lilies (light and time); Frida Kahlo's self-portraits (identity); Lawren Harris's northern landscapes (spirit and place). ¶ Steps: ¶ 1) Concept map: write a possible theme in the centre (for example home, change, belonging, the desert, technology, family) and branch out with memories, places, objects, feelings and questions. ¶ 2) Narrow to one theme you care about and can explore visually. ¶ 3) Visual research: collect photos (your own), sketches, artist examples and colour swatches. ¶ 4) Plan 3–5 works. Decide what stays the same (cohesion: subject, palette, format or medium) and what changes (variation: viewpoint, time of day, scale, medium, emotion). ¶ 5) Thumbnails and a timeline. ¶ Planning document: theme statement, concept map, research page, thumbnails for each work, materials list, timeline.
+src: Original activity written for this lesson; artist examples from standard art-history sources.
+st: Look at artists' series | Make a concept map | Choose a theme | Collect visual research | Plan cohesion, variation and thumbnails
+org: Work | Subject | Medium | What stays the same | What changes
+an: Why did you choose this theme? | What will make your series feel connected? | How will each work add something new? | Which artist's series inspires you, and why?
+pr: Submit a planning document with a theme statement, concept map, research page, thumbnails for 3–5 works and a timeline.
+ex: Theme || Narrow "nature" into a personal theme. || Make it specific || "The plants on my family's balcony through the seasons" || Why is narrower better?
+ex: Cohesion || How can a series stay connected? || Choose constants || Same subject and colour palette across all works || What else could stay the same?
+ex: Variation || How can works differ? || Change one thing || Change viewpoint, time of day or medium || How much change is enough?
+ex: Monet || What did Monet's haystacks explore? || Light and time || How light and seasons change the same subject || What could you repeat?
+p: B || What is a series? || A group of related artworks exploring one theme.
+p: B || What is a theme? || The big idea an artist explores.
+p: B || What is variation? || A change between works in a series.
+p: B || What is cohesion? || What makes works in a series feel connected.
+p: B || What is a concept map? || A diagram linking ideas around a theme.
+p: I || What did Monet's haystack series explore? || Light and time.
+p: I || What did Frida Kahlo's self-portraits explore? || Identity.
+p: I || Name two ways to create cohesion. || Same subject and same palette.
+p: I || Name two ways to create variation. || Different viewpoints and media.
+p: I || What is visual research? || Collecting images and sketches to develop ideas.
+p: I || Why narrow a broad theme? || So it's personal and can be explored in depth.
+p: C || Why might too much variation weaken a series? || The works may stop feeling connected.
+p: C || Why might too little variation weaken a series? || The works may feel repetitive.
+p: C || Write a theme statement for a series about home. || Sample: "My series explores how my home changes through a single day."
+p: C || How does a timeline help a series? || It spreads work over time so all pieces are finished.
+mis: Choosing a theme too broad to explore | Making every work identical | Planning without visual research
+et: Write your theme in one sentence. | Name one constant and one variation in your series.
+mc: B || A series is || related works on one theme | one artwork | random works | a gallery
+mc: B || A theme is || the big idea explored | the frame | the price | the medium only
+mc: B || Variation is || a change between works | the theme | the signature | the frame
+mc: B || Cohesion makes works feel || connected | random | unfinished | identical always
+mc: B || A concept map || links ideas around a theme | is a painting | is a frame | is a museum
+mc: B || Visual research includes || photos and sketches | only reading | only writing | nothing
+mc: I || Monet's haystacks explored || light and time | identity | war | music
+mc: I || Kahlo's self-portraits explored || identity | haystacks | cities | machines
+mc: I || A way to create cohesion is || the same palette | random colours | different subjects | no plan
+mc: I || A way to create variation is || changing viewpoint | identical copies | the same everything | no change
+mc: C || Too much variation can make a series || feel disconnected | stronger always | identical | shorter
+mc: C || A timeline helps || finish all pieces | choose colours | frame works | sell works
+sa: B || What is a series? || A group of related artworks exploring one theme.
+sa: B || What is cohesion? || The quality that makes works in a series feel connected.
+sa: B || What is variation? || A change between works, such as viewpoint or medium.
+sa: I || What did Monet explore in his haystacks? || Light and time.
+sa: I || Name two ways to keep a series cohesive. || The same subject and the same palette.
+sa: I || Why narrow a broad theme? || To make it personal and explore it in depth.
+sa: C || What happens if a series has too little variation? || It becomes repetitive.
+sa: C || Write a theme statement for a series. || Answers vary, for example "My series explores change in my neighbourhood."
+=== ART20.D1 2
+hook: Your plan is ready. Now the real work begins: making the pieces, letting each one teach you something for the next, and reflecting honestly on what the series became.
+sc: I can create a cohesive series of 3 works | I can adjust my plan as the series develops | I can reflect on my series using criteria
+v: process journal :: A record of ideas, experiments and decisions while making art.
+v: critique :: A structured discussion that evaluates artwork.
+v: criteria :: Standards used to judge work.
+v: revision :: Changing work to improve it.
+v: reflection :: Thinking about what you did, learned and would change.
+v: presentation :: How artworks are displayed together.
+ts: Make and Reflect || Studio and critique || How do I create and reflect on a series of works?
+tx: Making the series: ¶ • Work on pieces in order, but let each one inform the next. Record decisions in your process journal (what worked, what you changed, why). ¶ • Check cohesion as you go: lay the works side by side. ¶ • Revise when needed: it's normal for the plan to change. ¶ Critique (a 20-minute group session): ¶ 1) The artist states the theme in one sentence. ¶ 2) Viewers describe what they see across the series. ¶ 3) Viewers discuss cohesion and variation, and how well the theme is communicated. ¶ 4) The artist asks one question about their work. ¶ Reflection criteria: theme communicated; cohesion; meaningful variation; technical skill; growth across the series; presentation. ¶ Presentation: decide the order and spacing of works; how titles or labels will appear.
+src: Original activity written for this lesson.
+st: Create the works and keep a process journal | Check cohesion side by side | Revise as needed | Take part in a critique | Reflect using criteria
+org: Criterion | Evidence in my series | Rating (1–4) | Next step
+an: How did your plan change while making the series? | What did the critique reveal? | Which work is strongest, and why? | What did you learn about your theme?
+pr: Present your series of 3 works with titles, your process journal and a written reflection (about 300 words) using the criteria.
+ex: Journal entry || What should a journal entry include? || Decisions and reasons || "Work 2: switched to watercolour for softer evening light; kept the same balcony view for cohesion." || Why record reasons?
+ex: Side by side || Work 3 feels disconnected. Fix? || Check constants || Bring back the shared palette or subject || What else could you change?
+ex: Critique question || Write a useful question for viewers. || Specific || "Does the change in colour from work 1 to 3 show time passing?" || Why specific?
+ex: Order || How do you decide display order? || Story or progression || Arrange works to show a progression, such as morning to night || What spacing works?
+p: B || What is a process journal? || A record of ideas, experiments and decisions.
+p: B || What is a critique? || A structured discussion that evaluates artwork.
+p: B || What are criteria? || Standards used to judge work.
+p: B || What is revision? || Changing work to improve it.
+p: B || What is reflection? || Thinking about what you did, learned and would change.
+p: I || Why lay works side by side while working? || To check cohesion.
+p: I || What should the artist say first in a critique? || The theme in one sentence.
+p: I || Name two reflection criteria. || Cohesion and technical skill.
+p: I || Is it okay for the plan to change? || Yes, revision is normal.
+p: I || What is presentation? || How works are displayed together.
+p: I || Why ask viewers a specific question? || To get useful feedback.
+p: C || How can each work in a series teach you something for the next? || You learn from what worked and what didn't.
+p: C || How should you respond to critique you disagree with? || Consider it, test it and explain your choices.
+p: C || Why does display order matter? || It shapes how viewers read the series.
+p: C || How can you show growth across a series? || Compare early and later works and explain changes.
+mis: Thinking the plan must be followed exactly | Treating critique as personal criticism | Displaying works without thinking about order
+et: Name the strongest work in your series and why. | Describe one change you made during the process.
+mc: B || A process journal records || ideas and decisions | prices | gallery names | weather
+mc: B || A critique is || a structured evaluation | an insult | a sale | a frame
+mc: B || Criteria are || standards for judging | colours | tools | titles
+mc: B || Revision means || changing work to improve it | finishing quickly | copying | deleting
+mc: B || Reflection means || thinking about what you learned | ignoring work | signing work | selling work
+mc: B || Presentation is || how works are displayed | the paint brand | the theme | the critique
+mc: I || Lay works side by side to check || cohesion | price | weight | signatures
+mc: I || In a critique, the artist first states || the theme | the price | the materials only | nothing
+mc: I || A reflection criterion is || technical skill | the frame colour | the room size | the date
+mc: I || Changing the plan during making is || normal | forbidden | failure | cheating
+mc: C || When you disagree with critique, || consider it and explain your choices | ignore it | argue loudly | quit
+mc: C || Display order matters because || it shapes how viewers read the series | it doesn't | it changes the price | it changes colours
+sa: B || What is a process journal? || A record of ideas, experiments and decisions while making art.
+sa: B || What is a critique? || A structured discussion that evaluates artwork.
+sa: B || What is reflection? || Thinking about what you did, learned and would change.
+sa: I || Why check works side by side? || To make sure the series is cohesive.
+sa: I || Name two reflection criteria. || Cohesion and technical skill.
+sa: I || What should the artist state at the start of a critique? || The theme in one sentence.
+sa: C || How should you respond to critique you disagree with? || Consider it, test it and explain your choices.
+sa: C || Why does display order matter? || It shapes how viewers understand the series.

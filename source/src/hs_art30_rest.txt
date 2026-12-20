@@ -1,0 +1,456 @@
+=== ART30.A1 1
+hook: Charcoal with ink washes, collage under graphite, coffee stains under pastel: mixed-media drawing breaks the rules of "one material at a time" and opens new ways to make marks and meaning.
+sc: I can combine drawing materials in purposeful ways | I can experiment and record results | I can choose mixed-media techniques that support my idea
+v: mixed media :: Artwork that combines two or more materials.
+v: ground :: The surface prepared for drawing or painting.
+v: wash :: A thin, watery layer of ink or paint.
+v: resist :: A material, such as wax, that repels water-based media.
+v: layering :: Building an image in successive layers of material.
+v: mark-making :: The different lines, dots and textures an artist creates.
+ts: Mix It Up || Experimental studio || How can I combine materials to create expressive drawings?
+tx: Test sheet (20 minutes): divide a sheet into 9 squares and try combinations: ¶ 1) Ink wash, then graphite on top. ¶ 2) Wax resist (white crayon), then watercolour wash. ¶ 3) Charcoal, then eraser drawing, then fixative and pastel. ¶ 4) Collage of tissue or newsprint, then pen drawing. ¶ 5) Coffee or tea stain ground, then white charcoal. ¶ 6) Gesso texture, then dry brush. ¶ 7) Oil pastel with turpentine-free blender. ¶ 8) Stencil with sponge, then line drawing. ¶ 9) Your own combination. ¶ Record each: materials, order, effect, possible use. ¶ Then create a mixed-media drawing (A3) on a subject from your independent practice, using at least three materials purposefully. ¶ Safety: use fixative only in ventilated areas or outdoors; avoid solvents; wash brushes properly.
+src: Original activity written for this lesson.
+st: Make a 9-square test sheet | Record materials, order and effects | Choose techniques that suit your idea | Create a mixed-media drawing | Reflect on purposeful material choices
+org: Square | Materials and order | Effect | How I might use it
+an: Which combination surprised you most? | Why does the order of materials matter? | How did your material choices support your idea? | When does mixed media become too busy?
+pr: Submit your test sheet with notes and one A3 mixed-media drawing with a short statement on why you combined those materials.
+ex: Resist || What happens with wax under watercolour? || Wax repels water || The wax lines stay white while the wash fills around them || How could you use this?
+ex: Order || Graphite then ink wash, or ink wash then graphite? || Graphite can smear in water || Wash first, then graphite on top when dry || Why wait for it to dry?
+ex: Ground || Why stain paper with tea first? || Mid-tone ground || A warm mid-tone lets you add both darks and white highlights || Which subjects suit it?
+ex: Purpose || Choose materials for a drawing about a crumbling old building. || Match texture to idea || Gesso texture, charcoal, collage of old paper || Why do these fit?
+p: B || What is mixed media? || Artwork combining two or more materials.
+p: B || What is a ground? || The prepared surface for drawing.
+p: B || What is a wash? || A thin, watery layer of ink or paint.
+p: B || What is a resist? || A material that repels water-based media.
+p: B || What is mark-making? || The variety of lines, dots and textures an artist creates.
+p: I || Why apply a wash before graphite? || Water can smear graphite.
+p: I || Name a resist material. || Wax crayon (also masking fluid).
+p: I || Why use a toned ground? || To add both darks and highlights.
+p: I || Why record each experiment? || To remember results for later use.
+p: I || Name one safety rule for fixative. || Use it in a ventilated area.
+p: I || What is layering? || Building an image in successive layers.
+p: C || When might mixed media become too busy? || When materials compete instead of supporting the idea.
+p: C || How can material choice add meaning? || Materials can echo the subject, such as old paper for memory.
+p: C || Why test combinations before a final work? || To avoid surprises and choose purposefully.
+p: C || Plan a mixed-media approach for a drawing about rain. || Sample: wax resist for drops, ink washes, graphite details.
+mis: Adding materials without purpose | Ignoring the order of layers | Skipping tests and ruining the final piece
+et: Name your three materials and why you chose them. | Describe one test result you used in your final work.
+mc: B || Mixed media combines || two or more materials | one material only | sculpture only | photos only
+mc: B || A ground is || the prepared surface | the subject | the frame | the title
+mc: B || A wash is || a thin watery layer | a thick paste | an eraser | a stencil
+mc: B || A resist || repels water-based media | absorbs everything | is a brush | is paper
+mc: B || Wax crayon under watercolour || stays light | disappears | turns black | dissolves
+mc: B || Mark-making means || varied lines and textures | signing | framing | scanning
+mc: I || Apply a wash before graphite because || water smears graphite | graphite is wet | ink is dry | it's faster
+mc: I || A toned ground lets you || add darks and highlights | only add darks | avoid drawing | skip tests
+mc: I || Record experiments to || remember results | waste time | sell them | hide them
+mc: I || Fixative should be used || in a ventilated area | in a closed room | on skin | near food
+mc: C || Mixed media becomes too busy when || materials compete with the idea | there is a plan | colours match | layers dry
+mc: C || Material choices can add || meaning | weight only | nothing | price
+sa: B || What is mixed media? || Artwork that combines two or more materials.
+sa: B || What is a resist? || A material, such as wax, that repels water-based media.
+sa: B || What is a wash? || A thin, watery layer of ink or paint.
+sa: I || Why put a wash down before graphite? || Water could smear the graphite.
+sa: I || Why use a toned ground? || So you can add both darks and highlights.
+sa: I || Name one safety rule for mixed media. || Use fixative only with good ventilation.
+sa: C || How can materials add meaning? || They can echo the subject, like torn paper for decay.
+sa: C || When does mixed media become too busy? || When the materials compete instead of supporting the idea.
+=== ART30.A1 2
+hook: Lay your September drawings beside your December drawings. What changed? Assessing growth across a series is how artists, and art schools, see development.
+sc: I can compare early and recent drawings using criteria | I can identify specific evidence of growth | I can set goals for further development
+v: growth :: Improvement in skill, ideas or confidence over time.
+v: self-assessment :: Judging your own work against criteria.
+v: rubric :: A scoring guide with criteria and levels.
+v: evidence :: Specific features in artwork that support a judgement.
+v: technical skill :: Control of materials and methods.
+v: conceptual development :: Growth in ideas, meaning and originality.
+ts: Then and Now || Self-assessment workshop || How do I assess growth in my drawing series?
+tx: Gather: at least six drawings from across the term in date order, including sketchbook pages. ¶ Rubric (levels 1–4) for each criterion: ¶ • Observation and proportion ¶ • Value and form (range of tones, convincing light) ¶ • Line and mark-making ¶ • Composition ¶ • Use of media (including mixed media) ¶ • Ideas and personal voice ¶ Steps: ¶ 1) Score the earliest and the most recent drawing on each criterion. ¶ 2) For each change, write specific evidence ("In September my shadows had 3 tones; now I use 7 and blend edges"). ¶ 3) Peer check: a partner scores the same two drawings and you compare. ¶ 4) Identify your strongest growth and one area still developing. ¶ 5) Set two SMART goals for the next term. ¶ Growth can be technical (skills) and conceptual (ideas). Both count.
+src: Original activity written for this lesson.
+st: Gather drawings in date order | Score early and recent work with a rubric | Write specific evidence of change | Compare with a peer's scores | Set two goals
+org: Criterion | Early score | Recent score | Evidence of change
+an: Where did you grow most? | Did your peer agree with your scores? | What is the difference between technical and conceptual growth? | What will you focus on next?
+pr: Write a growth reflection (about 300 words) with rubric scores, specific evidence for two areas of growth, one area still developing and two SMART goals.
+ex: Evidence || Turn "My shading is better" into evidence. || Specific || "My early still life used 3 tones; my latest uses 7 with smooth gradations." || Why is this better?
+ex: Conceptual || What is an example of conceptual growth? || Ideas || Moving from copying photos to drawing personal themes with symbolism || How would you show it?
+ex: Peer check || Your score is 4, your partner's is 2. What do you do? || Discuss evidence || Compare reasons and look again at the work || Who decides?
+ex: SMART goal || Write a SMART drawing goal. || Specific and timed || "By March, complete 10 hand studies to improve proportion." || How will you measure it?
+p: B || What is growth in art? || Improvement over time in skill, ideas or confidence.
+p: B || What is self-assessment? || Judging your own work against criteria.
+p: B || What is a rubric? || A scoring guide with criteria and levels.
+p: B || What is evidence in self-assessment? || Specific features in artwork that support a judgement.
+p: B || What is technical skill? || Control of materials and methods.
+p: I || What is conceptual development? || Growth in ideas, meaning and originality.
+p: I || Why arrange drawings in date order? || To see change over time.
+p: I || Why compare with a peer? || To check your judgement against another view.
+p: I || Rewrite "My lines are better" as evidence. || "My contour lines now vary in weight to show depth."
+p: I || What is a SMART goal? || Specific, measurable, achievable, relevant and time-bound.
+p: I || Name two rubric criteria. || Value and composition.
+p: C || Why do both technical and conceptual growth matter? || Strong art needs skill and meaningful ideas.
+p: C || How should you handle a peer score that differs from yours? || Discuss evidence and look again.
+p: C || Write a SMART goal for composition. || Sample: "By April, make 8 thumbnail studies before each major drawing."
+p: C || Why can a "worse-looking" experiment show growth? || It shows risk-taking and new learning.
+mis: Using vague statements instead of evidence | Counting only technical skill as growth | Thinking experiments that failed show no growth
+et: Give one specific piece of evidence of growth. | Write one SMART goal.
+mc: B || Growth means || improvement over time | staying the same | finishing fast | copying
+mc: B || Self-assessment is || judging your own work | grading others only | a gallery | a medium
+mc: B || A rubric has || criteria and levels | colours | frames | prices
+mc: B || Evidence is || specific features supporting a judgement | an opinion only | a title | a signature
+mc: B || Technical skill is || control of materials | the theme | the price | the size
+mc: B || Conceptual development is || growth in ideas | erasing | framing | cropping
+mc: I || Arrange drawings by date to || see change over time | sort colours | hide work | save space
+mc: I || A peer check helps || test your judgement | copy work | change grades | skip reflection
+mc: I || "My contour lines now vary in weight" is || evidence | vague | a goal | a rubric
+mc: I || A SMART goal is || specific and time-bound | vague | impossible | secret
+mc: C || A risky experiment can show || growth and new learning | no growth | failure only | copying
+mc: C || Both technical and conceptual growth matter because || strong art needs skill and ideas | only skill matters | only ideas matter | neither matters
+sa: B || What is a rubric? || A scoring guide with criteria and levels.
+sa: B || What is self-assessment? || Judging your own work against criteria.
+sa: B || What is conceptual development? || Growth in ideas, meaning and originality.
+sa: I || Turn "My shading improved" into specific evidence. || "I now use 7 tones and blend edges instead of 3 flat tones."
+sa: I || Why compare your scores with a peer's? || To check your judgement against another view.
+sa: I || Write one SMART goal for drawing. || "By May, complete 12 figure studies to improve proportion."
+sa: C || Why can an unsuccessful experiment show growth? || It shows risk-taking and new skills.
+sa: C || Why do both technical and conceptual growth matter? || Good art needs strong skills and meaningful ideas.
+=== ART30.B1 1
+hook: Mastering a medium means more than knowing how it works. It means controlling it so well that it serves your ideas. This lesson is about choosing one medium and going deep.
+sc: I can choose an advanced medium that suits my concept | I can practise advanced techniques through focused studies | I can document my development of technique
+v: medium :: The material or method used to make art, such as oil paint, printmaking or digital painting.
+v: technique :: A specific method of using a medium.
+v: study :: A practice piece focused on one skill or problem.
+v: glazing :: Applying thin transparent layers of paint over dry layers.
+v: impasto :: Applying paint thickly so brush or knife marks show.
+v: reduction print :: A printmaking method where one block is carved and printed in stages for multiple colours.
+ts: Go Deep || Technique studio || How do I choose and master an advanced medium?
+tx: Medium options and advanced techniques: ¶ • Acrylic or oil painting: glazing, impasto, scumbling, colour mixing for skin tones. ¶ • Printmaking: reduction linocut, multi-block registration, monoprint. ¶ • Digital painting: custom brushes, blending modes, lighting layers. ¶ • Ceramics: wheel throwing, slab building, glazing. ¶ • Photography: manual exposure (aperture, shutter, ISO), lighting, editing. ¶ • Textile art: embroidery, dyeing, appliqué. ¶ Choosing: Which medium best expresses your concept? What do you want to get better at? What resources and time do you have? ¶ Practice plan: three focused studies, each solving one technical problem (for example: glazing a shadow; registering two colours; controlling depth of field). Document each with photos and notes: goal, method, result, next step. ¶ Safety: follow medium-specific rules (ventilation for oil mediums; cutting away from hands in linocut; kiln rules in ceramics).
+src: Original activity written for this lesson.
+st: Review medium options | Choose a medium that suits your concept | Plan three focused studies | Complete and document each study | Reflect on technical progress
+org: Study | Technical goal | Method | Result | Next step
+an: Why did you choose this medium? | Which technical problem was hardest? | How did your studies improve your control? | How does the medium connect to your concept?
+pr: Submit three technique studies with documentation and a short paragraph explaining how the medium will serve your concept.
+ex: Choosing || A concept about memory fading. Which medium? || Match qualities || Glazed painting or faded photo transfers suit soft, layered effects || Why?
+ex: Glazing || How do you glaze a shadow in acrylic? || Thin transparent layers || Mix a transparent darker colour with medium and apply thin layers over dry paint || Why wait to dry?
+ex: Reduction print || How does a reduction linocut make three colours? || Carve, print, carve, print || Print the lightest colour, carve away, print the next, and so on || Why is it irreversible?
+ex: Photography || How do you blur the background? || Depth of field || Use a wide aperture (low f-number) and focus on the subject || What else affects it?
+p: B || What is a medium? || The material or method used to make art.
+p: B || What is a technique? || A specific method of using a medium.
+p: B || What is a study? || A practice piece focused on one skill.
+p: B || What is glazing? || Thin transparent layers over dry paint.
+p: B || What is impasto? || Thick paint with visible marks.
+p: I || What is a reduction print? || One block carved and printed in stages.
+p: I || Why do three focused studies? || To build control before the final work.
+p: I || What camera setting blurs the background? || A wide aperture (low f-number).
+p: I || Name one safety rule for linocut. || Cut away from your hands.
+p: I || Why document studies? || To track progress and decisions.
+p: I || How should you choose a medium? || By how well it expresses your concept.
+p: C || Why is a reduction print irreversible? || Carved areas can't be restored.
+p: C || How can impasto support a concept? || Thick texture can express energy or roughness.
+p: C || Why might a digital medium suit a concept about technology? || The medium echoes the theme.
+p: C || What should you do if a study fails? || Analyze why and adjust the next study.
+mis: Choosing a medium only because it seems impressive | Skipping studies and going straight to the final piece | Ignoring medium-specific safety
+et: Name your medium and one technique you practised. | Explain how the medium suits your concept.
+mc: B || A medium is || the material or method | the theme | the frame | the price
+mc: B || A study is || a focused practice piece | the final work | a frame | a critique
+mc: B || Glazing uses || thin transparent layers | thick paste | collage | clay
+mc: B || Impasto is || thick paint with visible marks | thin washes | printing | carving
+mc: B || A technique is || a specific method | a subject | a gallery | a title
+mc: B || Documenting studies tracks || progress | price | colour only | nothing
+mc: I || A reduction print uses || one block in stages | many blocks always | a camera | clay
+mc: I || A blurred background needs || a wide aperture | a tiny aperture | more light only | flash
+mc: I || In linocut, cut || away from your hands | toward your hands | without looking | with wet hands
+mc: I || Choose a medium by || how it expresses your concept | its price only | its colour | your friend's choice
+mc: C || A reduction print is irreversible because || carved areas can't be restored | ink dries | paper tears | it's digital
+mc: C || If a study fails, || analyze and adjust | quit | ignore it | repeat it exactly
+sa: B || What is a study? || A practice piece focused on one skill or problem.
+sa: B || What is glazing? || Applying thin transparent layers over dry paint.
+sa: B || What is impasto? || Applying paint thickly so marks show.
+sa: I || How does a reduction linocut make several colours? || The same block is carved and printed in stages.
+sa: I || What setting blurs a photo's background? || A wide aperture (low f-number).
+sa: I || Why do focused studies before a final work? || To build technical control.
+sa: C || How can a medium support a concept? || Its qualities echo the idea, like thick texture for energy.
+sa: C || What should you do after a failed study? || Work out why and adjust the next one.
+=== ART30.B1 2
+hook: You've mastered the technique. Now make the work that matters: a piece where every decision, from scale to surface, serves your concept.
+sc: I can develop a concept into a resolved artwork | I can make deliberate choices about scale, composition and materials | I can explain how form and content work together
+v: concept :: The central idea or meaning of an artwork.
+v: form :: The visual elements and materials of an artwork.
+v: content :: What the artwork is about.
+v: resolved :: Complete, with all parts working together.
+v: symbolism :: Using images or objects to represent ideas.
+v: scale :: The size of the work and of things within it.
+ts: Realize the Concept || Major studio project || How do I realize a concept-driven work?
+tx: Development steps: ¶ 1) Concept statement: one or two sentences on what the work is about and why it matters to you. ¶ 2) Decisions: ¶ • Scale: intimate (small, close viewing) or monumental (large, physical impact)? ¶ • Composition: what is the focal point? How does the eye move? ¶ • Materials and techniques: from your studies. ¶ • Symbolism: which images or objects carry meaning? ¶ • Colour and light: what mood? ¶ 3) Maquette or final sketch. ¶ 4) Production, with mid-point check-ins: is form supporting content? ¶ 5) Resolution: does every part contribute? Remove what distracts. ¶ Example: concept: "My grandfather's hands told the story of his work." Form: large charcoal drawing of hands, lit from one side; textured paper; small symbols of tools in the background; earthy palette.
+src: Original activity written for this lesson.
+st: Write a concept statement | Make deliberate decisions about form | Create a final sketch or maquette | Produce with mid-point check-ins | Resolve and evaluate
+org: Decision | My choice | How it supports the concept
+an: How does your scale affect the viewer? | Which symbol carries the most meaning? | Where does form support content best? | What did you remove to resolve the work?
+pr: Submit your resolved artwork with a concept statement and a paragraph explaining how form and content work together.
+ex: Concept statement || Write one about home. || What and why || "My work shows how the smell of cooking makes a new apartment feel like home." || Is it specific?
+ex: Scale || Why draw the hands large? || Impact || Large scale makes the hands feel powerful and important || What would small scale do?
+ex: Symbolism || How can objects add meaning? || Represent ideas || Faded tools in the background suggest years of work || What else could you use?
+ex: Resolution || A background pattern distracts from the hands. Fix? || Remove or simplify || Simplify it so the focal point stays clear || How do you decide what stays?
+p: B || What is a concept? || The central idea of an artwork.
+p: B || What is form? || The visual elements and materials.
+p: B || What is content? || What the artwork is about.
+p: B || What does resolved mean? || Complete, with all parts working together.
+p: B || What is symbolism? || Using images or objects to represent ideas.
+p: I || What does large scale often do? || Creates physical impact.
+p: I || What does small scale often do? || Invites close, intimate viewing.
+p: I || Why do mid-point check-ins? || To make sure form supports content.
+p: I || What is a maquette? || A small model or study of a planned work.
+p: I || Why remove distracting elements? || To keep the focus on the concept.
+p: I || How can colour support a concept? || It creates mood.
+p: C || Explain how form and content work together. || Visual choices make the meaning stronger and clearer.
+p: C || Why might an artist choose an unexpected material? || It can surprise viewers and add meaning.
+p: C || How do you know a work is resolved? || Every part supports the concept and nothing distracts.
+p: C || Write a form decision for a concept about anxiety. || Sample: tight, crowded composition with sharp marks and harsh contrast.
+mis: Thinking concept and form are separate | Adding symbols without clear meaning | Continuing to add detail instead of resolving
+et: Write your concept statement. | Explain one form decision that supports it.
+mc: B || A concept is || the central idea | the frame | the medium | the price
+mc: B || Form refers to || visual elements and materials | the idea only | the title | the artist's name
+mc: B || Content is || what the work is about | the paint | the frame | the size
+mc: B || Resolved means || all parts work together | unfinished | random | framed
+mc: B || Symbolism uses || images to represent ideas | only words | numbers | measurements
+mc: B || A maquette is || a small study or model | a frame | a critique | a gallery
+mc: I || Large scale often creates || physical impact | intimacy | nothing | confusion
+mc: I || Small scale invites || close viewing | distant viewing | no viewing | crowds
+mc: I || Mid-point check-ins ensure || form supports content | the work is fast | colours match | it is sold
+mc: I || Remove distracting elements to || keep focus | add detail | confuse | fill space
+mc: C || Form and content work together when || visual choices strengthen meaning | they are unrelated | form is ignored | content is hidden
+mc: C || A work is resolved when || every part supports the concept | it is large | it is colourful | it is framed
+sa: B || What is a concept? || The central idea or meaning of an artwork.
+sa: B || What is form? || The visual elements and materials of an artwork.
+sa: B || What does resolved mean? || Complete, with all parts working together.
+sa: I || What effect can large scale have? || It creates physical impact and importance.
+sa: I || Why do mid-point check-ins? || To check that form supports content.
+sa: I || Why remove distracting elements? || To keep the focus on the concept.
+sa: C || Explain how form and content work together. || Visual choices strengthen and clarify the meaning.
+sa: C || How do you know your work is resolved? || Every part contributes and nothing distracts.
+=== ART30.C1 1
+hook: Indigenous artists in Canada are reshaping contemporary art, from Kent Monkman's large history paintings to Christi Belcourt's beadwork-inspired canvases. Their work connects past, present and future.
+sc: I can describe the work of contemporary Indigenous artists in Canada | I can analyze themes such as identity, land and resilience | I can discuss the art respectfully and accurately
+v: contemporary art :: Art made by living artists, generally in recent decades.
+v: Indigenous :: First Nations, Métis and Inuit peoples in Canada.
+v: sovereignty :: The right of a people to govern themselves, including expressing their culture.
+v: resilience :: The ability to recover and stay strong through challenges.
+v: Woodland style :: A painting style founded by Anishinaabe artist Norval Morrisseau, using bold outlines and bright colours.
+v: cultural appropriation :: Taking elements of another culture without permission, understanding or credit.
+ts: Voices of the Land || Art analysis and research || How do contemporary Indigenous artists in Canada express identity, land and resilience?
+tx: Artists to study (choose two): ¶ • Norval Morrisseau (Anishinaabe, 1931–2007): founded the Woodland style; bold outlines and vivid colours depicting spiritual stories. ¶ • Daphne Odjig (Odawa-Potawatomi, 1919–2016): painter and founder of the Professional Native Indian Artists Inc. group. ¶ • Kent Monkman (Cree): large paintings that reimagine European-style history painting from an Indigenous perspective, often with his alter ego Miss Chief Eagle Testickle. ¶ • Christi Belcourt (Métis): paintings inspired by Métis floral beadwork, about the relationship between people and land. ¶ • Kenojuak Ashevak (Inuk, 1927–2013): printmaker from Kinngait (Cape Dorset); The Enchanted Owl (1960). ¶ • Alex Janvier (Dene Suline and Saulteaux, Alberta): abstract, flowing paintings; his work has dealt with residential school experiences. ¶ Analysis: Describe, analyze, interpret and judge, with research into the artist's own words and context. ¶ Respect: use artists' Nation names; learn from their words; don't copy sacred or culturally specific designs into your own work.
+src: Original activity written for this lesson; artist information from public gallery and museum sources.
+st: Learn about six artists | Choose two to research | Read artists' statements or interviews | Analyze one work by each | Discuss respectful engagement
+org: Artist | Nation | Work | Themes | Techniques | Context
+an: What themes appear across these artists? | How does Kent Monkman challenge traditional history painting? | How does Christi Belcourt connect art and land? | Why is it important to learn from artists' own words?
+pr: Write an analysis (about 300 words) of one work by a contemporary Indigenous artist, using the artist's context and statements.
+ex: Woodland style || Describe the Woodland style. || Visual features || Bold black outlines, bright colours and spiritual imagery || Who founded it?
+ex: Monkman || How does Monkman use history painting? || Reimagines it || He uses the grand European style to tell stories from Indigenous perspectives || Why choose that style?
+ex: Belcourt || What inspires Belcourt's paintings? || Métis beadwork || Floral beadwork patterns, expressing relationships between people and land || What might the plants symbolize?
+ex: Respect || Can you copy Woodland imagery into your project? || Cultural respect || Avoid copying culturally specific designs; learn from them instead || How else can you respond?
+p: B || What is contemporary art? || Art by living artists in recent decades.
+p: B || Who founded the Woodland style? || Norval Morrisseau.
+p: B || Which artist made The Enchanted Owl? || Kenojuak Ashevak.
+p: B || What does Indigenous mean in Canada? || First Nations, Métis and Inuit peoples.
+p: B || What is resilience? || The ability to recover and stay strong.
+p: I || What inspires Christi Belcourt's work? || Métis floral beadwork.
+p: I || How does Kent Monkman use history painting? || To tell stories from Indigenous perspectives.
+p: I || Which Alberta artist is known for flowing abstract paintings? || Alex Janvier.
+p: I || What is cultural appropriation? || Taking cultural elements without permission, understanding or credit.
+p: I || Why use artists' Nation names? || It's accurate and respectful.
+p: I || Where was Kenojuak Ashevak from? || Kinngait (Cape Dorset).
+p: C || What themes appear across these artists' work? || Identity, land, spirituality and resilience.
+p: C || Why is learning from artists' own words important? || It avoids misinterpreting or speaking for them.
+p: C || How can art address difficult histories? || It can tell stories, show resilience and prompt reflection.
+p: C || How can you respond respectfully to an artist's work in your own art? || Explore your own themes inspired by their ideas without copying cultural designs.
+mis: Treating Indigenous art as only historical | Grouping all Indigenous artists as one style | Copying culturally specific designs into your own work
+et: Name two contemporary Indigenous artists and their Nations. | Describe one theme in their work.
+mc: B || The Woodland style was founded by || Norval Morrisseau | Pablo Picasso | Claude Monet | Andy Warhol
+mc: B || The Enchanted Owl was made by || Kenojuak Ashevak | Kent Monkman | Daphne Odjig | Alex Janvier
+mc: B || In Canada, Indigenous peoples are || First Nations, Métis and Inuit | one nation only | immigrants | Europeans
+mc: B || Contemporary art is made by || living artists in recent decades | ancient artists only | machines | no one
+mc: B || Resilience means || staying strong through challenges | giving up | copying | ignoring
+mc: B || Christi Belcourt's work is inspired by || Métis beadwork | Cubism | Pop Art | photography
+mc: I || Kent Monkman reimagines || European history painting | Japanese prints | Greek statues | comics only
+mc: I || Alex Janvier is known for || flowing abstract paintings | photography | ceramics | film
+mc: I || Cultural appropriation means || taking cultural elements without permission or understanding | learning respectfully | crediting sources | visiting museums
+mc: I || Using artists' Nation names is || accurate and respectful | unnecessary | rude | incorrect
+mc: C || A common theme across these artists is || land and identity | space travel | fashion | machines
+mc: C || Learning from artists' own words helps || avoid misinterpretation | speed up | skip research | copy designs
+sa: B || Who founded the Woodland style? || Norval Morrisseau.
+sa: B || Who made The Enchanted Owl? || Kenojuak Ashevak.
+sa: B || What is contemporary art? || Art made by living artists in recent decades.
+sa: I || What inspires Christi Belcourt's paintings? || Métis floral beadwork and the relationship with land.
+sa: I || How does Kent Monkman use history painting? || To retell history from Indigenous perspectives.
+sa: I || What is cultural appropriation? || Taking cultural elements without permission, understanding or credit.
+sa: C || Name a theme common to these artists. || Identity, land or resilience.
+sa: C || How can you respond respectfully to Indigenous art in your own work? || Explore your own themes without copying culturally specific designs.
+=== ART30.C1 2
+hook: Critics don't just say "I like it." They describe precisely, analyze carefully, interpret with evidence and judge with reasons. A critical essay shows you can think like a critic.
+sc: I can structure a critical essay about an artwork | I can support interpretations with visual evidence and research | I can make and justify a reasoned judgement
+v: critical essay :: A structured piece of writing that analyzes and evaluates an artwork.
+v: thesis :: The main argument of the essay.
+v: formal analysis :: Analysis of the visual elements and principles.
+v: contextual analysis :: Analysis of the artwork's historical, cultural and personal background.
+v: interpretation :: An explanation of meaning supported by evidence.
+v: judgement :: An evaluation of the artwork's success, with reasons.
+ts: Think Like a Critic || Writing workshop || How do I write a critical essay about an artwork?
+tx: Structure (about 800 words): ¶ 1) Introduction: artist, title, date, medium, size and location; a thesis that states your interpretation and judgement ("Through vivid colour and a crowded composition, Monkman's painting reclaims a historic moment, making it a powerful work of resistance"). ¶ 2) Description: what is seen, precisely and objectively. ¶ 3) Formal analysis: how elements and principles create effects. ¶ 4) Contextual analysis: the artist's background, the time and place, and the artist's own statements. ¶ 5) Interpretation: what the work means, supported by visual and contextual evidence. ¶ 6) Judgement: how successful is it, and why? Consider other views. ¶ 7) Conclusion. ¶ Use precise vocabulary and cite sources (gallery websites, interviews, books). Quote the artist where possible. ¶ Activity: Choose a contemporary artwork (from last lesson or another approved work), draft an outline, then write the essay, peer-review with a checklist and revise.
+src: Original activity written for this lesson.
+st: Choose an artwork | Write a thesis | Outline the seven sections | Draft with evidence and citations | Peer-review and revise
+org: Section | Key points | Evidence
+an: What makes a strong thesis? | How is formal analysis different from contextual analysis? | How did you support your interpretation? | How did you handle different views in your judgement?
+pr: Submit a critical essay (about 800 words) with a clear thesis, formal and contextual analysis, interpretation, judgement and citations.
+ex: Thesis || Write a thesis for Kenojuak Ashevak's The Enchanted Owl. || Interpretation + judgement || "With bold, radiating feathers and strong contrast, The Enchanted Owl turns a familiar Arctic bird into a striking symbol of vitality." || Is it arguable?
+ex: Description vs interpretation || "The owl looks proud." Description or interpretation? || Meaning or observation? || Interpretation || Write a description instead.
+ex: Formal analysis || Analyze the feathers. || Elements and principles || Repeated radiating shapes create rhythm and draw the eye outward || What effect does this have?
+ex: Judgement || How do you support a judgement? || Reasons and evidence || Link the work's success to its effects, context and how well it achieves its aims || How do you handle disagreement?
+p: B || What is a critical essay? || A structured analysis and evaluation of an artwork.
+p: B || What is a thesis? || The essay's main argument.
+p: B || What is formal analysis? || Analysis of elements and principles.
+p: B || What is contextual analysis? || Analysis of historical, cultural and personal background.
+p: B || What is a judgement in criticism? || An evaluation with reasons.
+p: I || What belongs in the introduction? || Artwork details and a thesis.
+p: I || Rewrite "It looks sad" as description. || "The figure's head is lowered and the colours are dark blues and greys."
+p: I || Why quote the artist? || It supports interpretation with their own intentions.
+p: I || What should a judgement consider? || The work's effects, aims and other views.
+p: I || Why cite sources? || To support claims and credit research.
+p: I || What is interpretation? || An explanation of meaning supported by evidence.
+p: C || Why separate description from interpretation? || Readers can see the evidence before your conclusions.
+p: C || How can contextual analysis change an interpretation? || Knowing the artist's background can reveal new meanings.
+p: C || How should you handle a view that disagrees with yours? || Acknowledge it and explain why your view is stronger.
+p: C || Why is "I like it" not a judgement? || It gives no reasons or evidence.
+mis: Mixing description and interpretation | Making judgements without reasons | Writing biography instead of analysis
+et: Write your thesis. | Give one piece of visual evidence for your interpretation.
+mc: B || A critical essay || analyzes and evaluates art | lists prices | is a poem | is a biography only
+mc: B || A thesis is || the main argument | a footnote | a title | a quote
+mc: B || Formal analysis examines || elements and principles | the artist's age | price | gallery hours
+mc: B || Contextual analysis examines || background and history | brushes only | frames | lighting only
+mc: B || A judgement is || an evaluation with reasons | a description | a date | a size
+mc: B || Interpretation is || meaning supported by evidence | a measurement | a list | a price
+mc: I || The introduction includes || artwork details and a thesis | the conclusion | sources only | a judgement only
+mc: I || "The figure's head is lowered" is || description | interpretation | judgement | thesis
+mc: I || Quoting the artist supports || interpretation | price | size | colour only
+mc: I || Citing sources || supports claims | is optional always | weakens essays | is copying
+mc: C || Separate description from interpretation so || readers see evidence first | it's shorter | it hides ideas | it's required by law
+mc: C || "I like it" is not a judgement because || it lacks reasons | it's too long | it's formal | it's a thesis
+sa: B || What is a thesis? || The main argument of the essay.
+sa: B || What is formal analysis? || Analysis of the visual elements and principles.
+sa: B || What is contextual analysis? || Analysis of the artwork's background and context.
+sa: I || Rewrite "The painting is angry" as description. || "The painting uses jagged red strokes and harsh contrast."
+sa: I || Why quote the artist? || To support your interpretation with their intentions.
+sa: I || What should a judgement include? || Reasons and evidence.
+sa: C || How can context change an interpretation? || Background knowledge can reveal new meanings.
+sa: C || How should you handle an opposing view? || Acknowledge it and explain why your view is stronger.
+=== ART30.D1 1
+hook: Every artwork in a gallery has a few lines beside it, and every portfolio needs a statement. Writing clearly about your own work helps viewers, admissions officers and you understand what you make.
+sc: I can write an artist statement that explains my ideas and process | I can write labels for individual works | I can adapt my writing for different audiences
+v: artist statement :: A short text explaining an artist's ideas, process and influences.
+v: wall label :: A short text displayed beside an artwork with its title, medium, date and sometimes a description.
+v: audience :: The people who will read or view the work.
+v: voice :: The personal style and tone of writing.
+v: jargon :: Specialized words that may confuse a general reader.
+v: portfolio :: A curated collection of an artist's best work.
+ts: Words for Your Work || Writing workshop || How do I write artist statements and labels?
+tx: Artist statement (150–250 words), answering: ¶ • What do you make? (media and subjects) ¶ • Why? (themes, questions, personal connection) ¶ • How? (process and materials, and why you chose them) ¶ • Influences (artists, places, experiences) ¶ Tips: write in first person and present tense; be specific; avoid vague phrases ("I just like art") and heavy jargon; let your voice show; keep it honest. ¶ Wall label format: ¶ Title, Year ¶ Medium (for example, "Charcoal and coffee stain on paper") ¶ Dimensions (height × width, cm) ¶ Optional 40–60 words: what to notice and why it matters. ¶ Audiences: a gallery visitor (accessible); a post-secondary admissions reviewer (specific about skills and development); a younger student (simple, engaging). ¶ Activity: draft a statement, peer-review it (specific? honest? clear?), revise, then write labels for three works.
+src: Original activity written for this lesson.
+st: Read sample statements | Answer the what, why, how and influences questions | Draft a statement | Peer-review and revise | Write three wall labels
+org: Question | My answer | Evidence or example
+an: What makes a statement engaging? | How did you avoid vague or jargon-heavy language? | How would you change your statement for an admissions reviewer? | What should a viewer notice in each label?
+pr: Submit a revised artist statement and wall labels for three works.
+ex: Vague to specific || Rewrite "I like to express myself." || Specific || "I draw the hands of my family members to explore how work and care leave marks over time." || Why is it stronger?
+ex: Label || Write a label for a charcoal drawing. || Format || "Grandfather's Hands, 2026. Charcoal on toned paper, 56 × 76 cm." || What could you add?
+ex: Jargon || "My praxis interrogates liminality." Problem? || Jargon || Many readers won't understand; say "I explore in-between moments." || Who is the audience?
+ex: Audience || How would you change a statement for an admissions reviewer? || Skills and growth || Mention techniques mastered and how your ideas developed || What stays the same?
+p: B || What is an artist statement? || A short text explaining an artist's ideas and process.
+p: B || What is a wall label? || A short text beside an artwork with its details.
+p: B || What is audience? || The people who will read or view the work.
+p: B || What is jargon? || Specialized words that may confuse readers.
+p: B || What is a portfolio? || A curated collection of best work.
+p: I || What four questions should a statement answer? || What, why, how and influences.
+p: I || What tense and person should a statement use? || First person, present tense.
+p: I || What does a wall label include? || Title, year, medium and dimensions.
+p: I || Rewrite "I just like art." || Name what you make and why it matters to you.
+p: I || How are dimensions usually written? || Height × width in centimetres.
+p: I || Why peer-review a statement? || To check it's specific, honest and clear.
+p: C || How would a statement for younger students differ? || Simpler words and an engaging tone.
+p: C || Why should a statement be honest? || Viewers trust it and it reflects your real process.
+p: C || What should an optional label description focus on? || What to notice and why it matters.
+p: C || Write a statement opening for a series about the desert. || Sample: "I paint the desert at dawn to capture how quickly light changes the land."
+mis: Writing vague or generic statements | Using jargon to sound impressive | Forgetting basic label information
+et: Write the first sentence of your artist statement. | Write one complete wall label.
+mc: B || An artist statement explains || ideas and process | the price | the gallery hours | the frame
+mc: B || A wall label includes || title, medium and dimensions | the artist's address | a price list only | a poem
+mc: B || Audience means || who reads or views the work | the title | the medium | the size
+mc: B || Jargon is || specialized words that may confuse | plain language | a medium | a frame
+mc: B || A portfolio is || a curated collection of best work | every sketch | a single drawing | a gallery
+mc: B || Statements are usually written in || first person, present tense | third person past tense | future tense | questions only
+mc: I || A statement answers what, why, how and || influences | prices | dates only | sizes only
+mc: I || Dimensions are written as || height × width | width × weight | colour × size | name × date
+mc: I || "I just like art" is || too vague | specific | jargon | a label
+mc: I || Peer review checks if a statement is || specific, honest and clear | long | complicated | secret
+mc: C || For younger students, a statement should be || simple and engaging | full of jargon | very long | formal only
+mc: C || A label description should focus on || what to notice and why it matters | the price | the artist's address | the frame
+sa: B || What is an artist statement? || A short text explaining an artist's ideas, process and influences.
+sa: B || What is a wall label? || Text beside an artwork with its title, year, medium and dimensions.
+sa: B || What is jargon? || Specialized words that may confuse general readers.
+sa: I || What four questions should a statement answer? || What, why, how and influences.
+sa: I || Write a wall label for a painting. || Answers vary; include title, year, medium and dimensions.
+sa: I || Why avoid vague phrases? || They don't tell viewers anything meaningful.
+sa: C || How would you adapt a statement for an admissions reviewer? || Emphasize skills, development and ideas.
+sa: C || Why must an artist statement be honest? || So viewers can trust it and it reflects your real work.
+=== ART30.D1 2
+hook: An exhibition is an artwork in itself. Choosing what to show, in what order, at what height and with what lighting shapes how viewers experience every piece.
+sc: I can select and sequence works for an exhibition | I can plan layout, hanging and lighting | I can install and evaluate an exhibition
+v: curate :: To select and organize artworks for an exhibition.
+v: sequence :: The order in which viewers encounter works.
+v: sightline :: What a viewer sees from a particular position.
+v: eye level :: The height at which work is centred, often about 145–150 cm from the floor.
+v: installation :: Setting up and arranging an exhibition.
+v: floor plan :: A diagram showing where works will be placed.
+ts: Curate the Show || Exhibition planning and installation || How do I plan and install an exhibition?
+tx: Planning: ¶ 1) Select: choose works that show your theme and strongest skills; quality over quantity. ¶ 2) Sequence: decide a path through the show: a story, a progression or contrasts. Place a strong "anchor" work where viewers enter or at the end of a sightline. ¶ 3) Floor plan: draw the space to scale, marking walls, doors, lighting and each work. ¶ 4) Hanging: centre works at about 145–150 cm from the floor (a common gallery standard); keep consistent spacing; align centres or tops. ¶ 5) Lighting: avoid glare on glass; light evenly; consider mood. ¶ 6) Labels and statement: place consistently. ¶ 7) Accessibility: clear pathways; labels readable at a comfortable height and size. ¶ Installation day: measure twice, use a level, handle work with clean hands, protect corners, and check safety (secure hanging, no trip hazards). ¶ Evaluation: Watch visitors. Where did they pause? Did the sequence work? What would you change?
+src: Original activity written for this lesson; hanging height reflects a common gallery convention.
+st: Select works | Plan the sequence and an anchor work | Draw a floor plan | Plan hanging, lighting and labels | Install and evaluate
+org: Work | Wall position | Height | Lighting | Reason for placement
+an: How did you decide the order of works? | Where did you place your anchor work, and why? | What did visitors' behaviour tell you? | What would you change in the installation?
+pr: Submit your floor plan, a photo record of the installed exhibition and a short evaluation of how the layout shaped the viewer's experience.
+ex: Height || Where should the centre of a painting hang? || Common gallery standard || About 145–150 cm from the floor || Why use a standard?
+ex: Anchor || Where should your strongest work go? || Sightlines || Facing the entrance or at the end of a clear sightline || Why there?
+ex: Spacing || How do you space works evenly? || Measure || Keep equal gaps between frames and align centres || What tool helps?
+ex: Glare || A spotlight reflects off a framed drawing's glass. Fix? || Angle the light || Adjust the light angle or use non-reflective glazing || How else could you fix it?
+p: B || What does curate mean? || To select and organize artworks for an exhibition.
+p: B || What is a sequence in an exhibition? || The order viewers see works.
+p: B || What is a sightline? || What a viewer sees from one position.
+p: B || What is a floor plan? || A diagram showing where works go.
+p: B || What is installation? || Setting up an exhibition.
+p: I || About what height is a work centred in many galleries? || About 145–150 cm.
+p: I || What is an anchor work? || A strong work placed to draw viewers in.
+p: I || Why keep consistent spacing? || It looks organized and lets each work breathe.
+p: I || Name an accessibility consideration. || Clear pathways (also readable labels).
+p: I || Why measure twice? || To avoid mistakes when hanging.
+p: I || How can you avoid glare? || Adjust light angles.
+p: C || Why choose quality over quantity? || Fewer strong works make a clearer show.
+p: C || How can sequence tell a story? || Order works to show progression or contrast.
+p: C || How can you evaluate an exhibition? || Watch where visitors pause and ask for feedback.
+p: C || Why might you break the standard hanging height? || For a deliberate effect, such as very large or small work.
+mis: Hanging work too high | Showing every piece instead of the strongest | Ignoring lighting and glare
+et: Explain where you placed your anchor work and why. | Name one hanging standard you used.
+mc: B || Curate means || select and organize works | paint | sell | frame only
+mc: B || A sequence is || the order viewers see works | a frame | a light | a label
+mc: B || A sightline is || what a viewer sees from a position | a frame line | a crack | a label
+mc: B || A floor plan shows || where works go | prices | artists' names | colours only
+mc: B || Installation means || setting up an exhibition | painting | selling | critiquing
+mc: B || An anchor work || draws viewers in | is hidden | is the smallest | is unfinished
+mc: I || Many galleries centre works at about || 145–150 cm | 50 cm | 250 cm | 300 cm
+mc: I || Consistent spacing makes a show || look organized | messy | smaller | darker
+mc: I || An accessibility consideration is || clear pathways | narrow aisles | tiny labels | high labels
+mc: I || To avoid glare, || adjust light angles | add more glass | turn off all lights | hang higher
+mc: C || Quality over quantity means || fewer, stronger works | every sketch | random choices | no labels
+mc: C || To evaluate an exhibition, || watch where visitors pause | count frames | ignore visitors | measure walls only
+sa: B || What does curate mean? || To select and organize artworks for an exhibition.
+sa: B || What is a floor plan? || A diagram showing where works will be placed.
+sa: B || What is a sightline? || What a viewer sees from a particular position.
+sa: I || About what height should a work's centre be hung? || About 145–150 cm from the floor.
+sa: I || Where should an anchor work go? || Facing the entrance or at the end of a sightline.
+sa: I || Name one accessibility consideration. || Readable labels at a comfortable height.
+sa: C || How can sequence shape a viewer's experience? || The order can tell a story or show progression.
+sa: C || How would you evaluate your exhibition? || Watch where visitors pause and gather feedback.
