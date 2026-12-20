@@ -1,0 +1,456 @@
+=== DR20.A1 1
+hook: "To be, or not to be" can sound like a question, a threat, a sob or a whisper. The words don't change; the voice does. Today you explore how voice unlocks a text.
+sc: I can use pace, pitch, pause and volume to shape meaning | I can mark a text for vocal choices | I can perform a text with deliberate vocal variety
+v: pace :: The speed of speech.
+v: pause :: A deliberate silence.
+v: inflection :: The rise and fall of pitch in speech.
+v: emphasis :: Stressing a particular word for meaning.
+v: operative word :: The most important word in a line.
+v: text scoring :: Marking a script with symbols for vocal choices.
+ts: Voice the Text || Text workshop || How can voice shape the meaning of a text?
+tx: The 4 Ps of vocal variety: pace, pitch, pause, power (volume). ¶ Emphasis exercise: say "I didn't say she stole the money" seven times, stressing a different word each time. Notice how the meaning changes. ¶ Text scoring symbols: underline the operative word; / short pause; // long pause; ↗ rising inflection; ↘ falling inflection; < getting louder; > getting softer; faster or slower written above the line. ¶ Text: a short monologue extract (for example from a contemporary Canadian play or a Shakespeare speech provided by the teacher). ¶ Steps: 1) Read for meaning: what does the character want? 2) Find operative words. 3) Score the text. 4) Perform two contrasting versions (for example angry vs heartbroken). 5) Choose the version that best fits the character's objective.
+src: Original activity written for this lesson; the "I didn't say she stole the money" sentence is a well-known emphasis exercise.
+st: Learn the 4 Ps | Practise emphasis with one sentence | Find operative words | Score the text with symbols | Perform two contrasting versions
+org: Line | Operative word | Pause | Inflection | Pace
+an: How did emphasis change the meaning of the sentence? | Which vocal choice made the biggest difference? | How did your two versions differ? | Which version best serves the character's objective, and why?
+pr: Submit your scored text and perform your chosen version, explaining two vocal choices and why you made them.
+ex: Emphasis || Stress "I" in "I didn't say she stole the money". Meaning? || Who said it || Someone else said it || Stress "she" — meaning?
+ex: Operative word || Find the operative word in "I will never forgive you." || Most important || "never" || How would you stress it?
+ex: Pause || Where might a pause add tension in "I know what you did"? || Before revealing || After "know": "I know / what you did." || Why does it work?
+ex: Scoring || Mark a rising inflection on a question. || Symbol || ↗ at the end of the line || When might a question fall instead?
+p: B || What is pace? || The speed of speech.
+p: B || What is a pause? || A deliberate silence.
+p: B || What is inflection? || The rise and fall of pitch.
+p: B || What is emphasis? || Stressing a word for meaning.
+p: B || What are the 4 Ps? || Pace, pitch, pause and power.
+p: I || What is an operative word? || The most important word in a line.
+p: I || What does // mean in text scoring? || A long pause.
+p: I || What does < mean in text scoring? || Getting louder.
+p: I || Stress "money" in the emphasis sentence. Meaning? || She stole something else.
+p: I || Why perform two contrasting versions? || To explore different interpretations.
+p: I || How can pace show emotion? || Fast pace can show panic; slow pace can show sadness.
+p: C || How can a pause change the audience's experience? || It builds tension or lets a moment land.
+p: C || Why should vocal choices connect to the objective? || They become tactics to get what the character wants.
+p: C || Score "Why are you here?" for suspicion. || Sample: "Why / are you here?" with "you" stressed and a falling inflection.
+p: C || How can too much vocal variety hurt a performance? || It can sound unnatural and distract from meaning.
+mis: Thinking loud equals emotional | Stressing every word | Choosing vocal effects that don't fit the character's objective
+et: Find the operative word in a line from your text. | Explain how one pause changes meaning.
+mc: B || Pace is || speed of speech | volume | pitch | silence
+mc: B || A pause is || a deliberate silence | a shout | a song | a cue
+mc: B || Inflection is || the rise and fall of pitch | speed | volume | silence
+mc: B || Emphasis is || stressing a word | whispering | stopping | pacing
+mc: B || The 4 Ps include || pace, pitch, pause, power | props, plot, place, people | pens, paper, pause, play | pitch, plot, pose, prop
+mc: B || An operative word is || the most important word | the first word | the last word | a stage direction
+mc: I || // in scoring means || a long pause | louder | faster | a question
+mc: I || < in scoring means || getting louder | softer | faster | pause
+mc: I || Stressing "I" in "I didn't say..." means || someone else said it | she stole it | money was taken | I took it
+mc: I || Fast pace can show || panic | calm | sleep | boredom
+mc: C || A pause can || build tension | stop the play | confuse lines | remove meaning
+mc: C || Vocal choices should connect to || the objective | the lights | the costume | the audience size
+sa: B || What is inflection? || The rise and fall of pitch in speech.
+sa: B || What is an operative word? || The most important word in a line.
+sa: B || Name the 4 Ps. || Pace, pitch, pause and power.
+sa: I || How does stressing a different word change meaning? || It shifts what the speaker is focusing on or denying.
+sa: I || What does // mean in text scoring? || A long pause.
+sa: I || How can slow pace affect a line? || It can show sadness, care or seriousness.
+sa: C || Why should vocal choices connect to the objective? || They become tactics for getting what the character wants.
+sa: C || How can a pause build tension? || It makes the audience wait for what comes next.
+=== DR20.A1 2
+hook: A character says "I'm fine" while their body screams the opposite. When movement and text work together, or against each other, a performance gets layers of meaning.
+sc: I can combine movement and text to express a character | I can use gesture, stillness and space with spoken lines | I can create moments where movement contrasts with the words
+v: physical theatre :: Theatre that tells stories mainly through the body.
+v: gesture :: A movement of the body that communicates meaning.
+v: stillness :: Deliberate lack of movement for effect.
+v: subtext :: What a character thinks or feels beneath the words.
+v: tableau :: A frozen stage picture.
+v: contrast :: Movement that contradicts or complicates the words.
+ts: Body and Words || Devising workshop || How can movement and text work together on stage?
+tx: Warm-up (8 minutes): walk the space at different speeds (1–10); freeze in tableaux on cue ("argument", "celebration", "goodbye"). ¶ Exercise 1, Gesture sentence (10 minutes): choose 4 gestures that show your character's journey; link them into a sequence. Then add one line of text to each gesture. ¶ Exercise 2, Matching vs contrasting (10 minutes): perform a short text twice: first with movement that matches the words; then with movement that contrasts (saying "I'm so happy for you" while turning away and clenching fists). Discuss which reveals more subtext. ¶ Exercise 3, Stillness (5 minutes): perform a line with complete stillness; notice how it focuses attention. ¶ Devising (15 minutes): in groups of 3–4, create a 2-minute piece combining a short text, a gesture sequence, a tableau and one contrasting moment.
+src: Original activity written for this lesson.
+st: Warm up with speeds and tableaux | Build a gesture sentence | Add text to each gesture | Compare matching and contrasting movement | Devise a short piece
+org: Moment | Text | Movement | Matching or contrasting | Subtext shown
+an: When did contrasting movement reveal the most subtext? | How did stillness change the audience's focus? | How did your gesture sentence show a journey? | What did your group's piece communicate without words?
+pr: Perform your group's 2-minute piece and write a reflection on how movement and text worked together, including one contrasting moment.
+ex: Contrast || "I'm fine" said while hugging yourself tightly. What does it show? || Subtext || The character isn't fine; they're upset or scared || How could the voice help?
+ex: Stillness || Why say "Get out" with complete stillness? || Focus and control || Stillness makes the line feel controlled and threatening || Compare with shouting.
+ex: Gesture sentence || A character goes from hopeful to defeated. Four gestures? || Journey || Reaching up, looking around, shoulders dropping, sitting with head down || Where does text fit?
+ex: Tableau || What makes a strong tableau? || Levels and focus || Different levels, clear focus and frozen expressions || Why use levels?
+p: B || What is physical theatre? || Theatre that tells stories mainly through the body.
+p: B || What is a gesture? || A movement that communicates meaning.
+p: B || What is stillness? || Deliberate lack of movement.
+p: B || What is subtext? || What a character thinks beneath the words.
+p: B || What is a tableau? || A frozen stage picture.
+p: I || How does contrasting movement reveal subtext? || The body shows feelings the words hide.
+p: I || Why use stillness? || To focus attention and create tension.
+p: I || What makes a strong tableau? || Levels, clear focus and expression.
+p: I || What is a gesture sentence? || A linked sequence of gestures showing a journey.
+p: I || Give an example of contrasting movement. || Saying "I love it" while pushing a gift away.
+p: I || Why walk at different speeds in a warm-up? || To explore energy and control.
+p: C || When might matching movement be better than contrast? || When the character is sincere and open.
+p: C || How can a group tableau tell a story? || Positions and expressions show relationships and a moment in time.
+p: C || Why can too much movement weaken a line? || It distracts from the words.
+p: C || Devise a contrasting moment for "I'm not scared." || Sample: say it while stepping backward and gripping a chair.
+mis: Moving constantly without purpose | Thinking movement should always match the words | Forgetting that stillness is a choice
+et: Describe one contrasting moment from your piece. | Explain how stillness changed a line.
+mc: B || Physical theatre tells stories mainly through || the body | lighting only | props only | costumes only
+mc: B || A gesture is || a movement with meaning | a costume | a set | a cue
+mc: B || Stillness is || deliberate lack of movement | falling | running | dancing
+mc: B || Subtext is || meaning beneath the words | the script title | stage directions | lighting
+mc: B || A tableau is || a frozen stage picture | a song | a monologue | a costume
+mc: B || "I'm fine" while hugging yourself shows || subtext that they're not fine | happiness | boredom | nothing
+mc: I || Contrasting movement reveals || hidden feelings | nothing | lighting | costumes
+mc: I || Stillness can || focus attention | distract | end the play | confuse lines
+mc: I || A strong tableau uses || levels and clear focus | everyone standing flat | backs to audience | no expression
+mc: I || A gesture sentence shows || a journey | a costume | a set | a cue
+mc: C || Matching movement suits || sincere moments | hidden feelings | lies | sarcasm
+mc: C || Too much movement can || distract from the words | strengthen every line | replace text | improve focus
+sa: B || What is subtext? || What a character thinks or feels beneath the words.
+sa: B || What is a tableau? || A frozen stage picture.
+sa: B || What is stillness? || Deliberate lack of movement for effect.
+sa: I || How can contrasting movement reveal subtext? || The body shows feelings that the words hide.
+sa: I || What makes a strong tableau? || Different levels, clear focus and expression.
+sa: I || Why use stillness on a powerful line? || It focuses attention and adds intensity.
+sa: C || When is matching movement better than contrast? || When the character is sincere.
+sa: C || Why can too much movement weaken a performance? || It distracts from the text.
+=== DR20.B1 1
+hook: Konstantin Stanislavski asked actors one big question: what does your character want, and why? His system changed acting from showing emotions to living truthfully in the moment.
+sc: I can find a character's objective and super-objective | I can identify subtext in a scene | I can use the magic if to connect with a character
+v: Stanislavski system :: An approach to realistic acting developed by Konstantin Stanislavski.
+v: super-objective :: A character's overall goal across the whole play.
+v: unit :: A section of a scene with one objective.
+v: beat :: A small moment where a character's tactic or thought changes.
+v: subtext :: What a character thinks and feels beneath the words.
+v: magic if :: Asking "What would I do if I were in this situation?"
+ts: Find the Want || Scene study || How do objectives and subtext make acting truthful?
+tx: Stanislavski (1863–1938), co-founder of the Moscow Art Theatre, developed a system for realistic acting. Key tools: ¶ • Given circumstances: the facts of the play. ¶ • Super-objective: the character's goal across the play ("I want to be respected by my father"). ¶ • Units and objectives: divide the scene into units, each with an objective, written as "I want to ___." ¶ • Beats: moments where the tactic changes. ¶ • Subtext: write what the character is really thinking under each line. ¶ • Magic if: "If I were in this situation, what would I do?" ¶ Activity: Partners take a 1–2 page contemporary scene. 1) Read for given circumstances. 2) Divide into units and write an objective for each. 3) Mark beats. 4) Write subtext under five key lines. 5) Use the magic if to discuss each character's choices. 6) Read the scene again using the objectives and subtext, and notice the difference.
+src: Original activity written for this lesson; Stanislavski information from standard theatre-history sources.
+st: Learn Stanislavski's key tools | Read for given circumstances | Divide the scene into units and objectives | Mark beats and write subtext | Read again using the analysis
+org: Unit | Objective | Beats (tactic changes) | Line | Subtext
+an: How did writing subtext change your reading? | What is your character's super-objective? | Where did the biggest beat change happen? | How did the magic if help you understand the character?
+pr: Submit your scored scene with units, objectives, beats and subtext, and write a paragraph on how the analysis changed your performance.
+ex: Super-objective || A teen hides a bad report card from their parents. Super-objective? || Whole-play goal || "I want my parents to be proud of me." || How does it shape small objectives?
+ex: Subtext || Line: "Dinner smells great." Subtext? || What they really think || "Please don't ask about school." || How might it be played?
+ex: Beat || When does a beat change? || Tactic changes || When a character stops charming and starts pleading || How do you show it?
+ex: Magic if || "If my friend lied to me, what would I do?" || Personal connection || I might go quiet and avoid eye contact || How can you use this?
+p: B || Who developed the Stanislavski system? || Konstantin Stanislavski.
+p: B || What is a super-objective? || A character's overall goal across the play.
+p: B || What is a unit? || A section of a scene with one objective.
+p: B || What is a beat? || A moment where tactic or thought changes.
+p: B || What is the magic if? || Asking what you would do in the character's situation.
+p: I || Which theatre did Stanislavski co-found? || The Moscow Art Theatre.
+p: I || Write subtext for "I'm not hungry." || Sample: "I'm too upset to eat."
+p: I || How should an objective be written? || "I want to ___."
+p: I || How can you mark beats in a script? || A slash or line where the tactic changes.
+p: I || Why write subtext? || To understand what the character really means.
+p: I || What are given circumstances? || The facts of the play.
+p: C || How does the super-objective connect to unit objectives? || Unit objectives are steps toward it.
+p: C || Why did Stanislavski's system change acting? || It focused on truthful behaviour instead of showing emotions.
+p: C || How can the magic if help with an unfamiliar character? || It connects the situation to your own imagination and experience.
+p: C || How should a beat change be shown? || Through a change in voice, movement or focus.
+mis: Playing emotions instead of objectives | Ignoring subtext and playing only the words | Thinking the magic if means playing yourself
+et: Write your character's super-objective. | Write subtext for one line.
+mc: B || Stanislavski developed || a system for realistic acting | Greek theatre | musical theatre | puppetry
+mc: B || A super-objective is || the overall goal across the play | one line | a costume | a light
+mc: B || A unit is || a section with one objective | a costume | an actor | a prop
+mc: B || A beat is || a change in tactic or thought | a drum | a costume | a light
+mc: B || Subtext is || meaning beneath the words | the title | the cast list | the set
+mc: B || The magic if asks || what you would do in the situation | what the audience thinks | what time it is | where props go
+mc: I || Stanislavski co-founded || the Moscow Art Theatre | the Globe | Broadway | the Stratford Festival
+mc: I || Objectives are written as || "I want to ___" | "I am ___" | "I feel ___" | "I was ___"
+mc: I || A beat change is when || the tactic changes | the lights change | the scene ends | the curtain falls
+mc: I || Subtext for "I'm not hungry" could be || "I'm too upset to eat" | "I love food" | "Pass the salt" | "It's noon"
+mc: C || Unit objectives are || steps toward the super-objective | unrelated | the same as lines | costumes
+mc: C || Stanislavski focused on || truthful behaviour | showing emotions | big gestures only | masks
+sa: B || What is a super-objective? || A character's overall goal across the whole play.
+sa: B || What is a beat? || A moment where a character's tactic or thought changes.
+sa: B || What is the magic if? || Asking "What would I do if I were in this situation?"
+sa: I || Write subtext for "That's an interesting choice." || Sample: "I think it's a terrible idea."
+sa: I || How should you write an objective? || "I want to ___."
+sa: I || Why write subtext? || To understand and play what the character really means.
+sa: C || How do unit objectives relate to the super-objective? || They are steps toward it.
+sa: C || How did Stanislavski change acting? || He focused on truthful behaviour rather than showing emotion.
+=== DR20.B1 2
+hook: The best actors seem not to act at all. They listen, want, react and live in the moment. Today you take your scene analysis and perform truthfully.
+sc: I can play objectives and tactics truthfully in a scene | I can listen and respond in the moment | I can use emotional and sensory memory safely
+v: truthful acting :: Behaving believably as the character in imaginary circumstances.
+v: emotion memory :: Using a remembered feeling to connect with a character (to be used carefully).
+v: sense memory :: Recalling a sensory experience, such as the feel of cold rain, to make a moment real.
+v: concentration of attention :: Focusing fully on the stage world.
+v: playing the action :: Pursuing an objective rather than showing an emotion.
+v: in the moment :: Responding to what happens now rather than to plans.
+ts: Live It || Scene performance || How do I perform a scene truthfully?
+tx: Principles: ¶ • Play actions, not emotions: instead of "being sad," pursue "I want her to stay." Emotion follows action. ¶ • Listen: let your partner's line change you. ¶ • Concentration of attention: focus on your partner and the stage world, not the audience. ¶ • Sense memory: recall specific sensations (the weight of a bag, the heat of tea) to make imaginary objects real. ¶ • Emotion memory: Stanislavski explored recalling feelings; many teachers now advise using imagination and the given circumstances instead of painful personal memories. Never use memories that are too raw. ¶ Rehearsal: 1) Run the scene focusing only on objectives. 2) Run it again changing tactics at every beat. 3) Run it a third time focusing only on listening to your partner. 4) Perform. ¶ Feedback: the audience notes truthful moments ("I believed it when...") and moments that felt "acted."
+src: Original activity written for this lesson; summary of Stanislavski's principles, with current advice on emotional safety.
+st: Learn the principles of truthful acting | Run the scene for objectives | Run it again for tactics | Run it for listening | Perform and get feedback
+org: Run | Focus | What changed | Truthful moment
+an: How did playing actions instead of emotions change your performance? | When did you truly listen? | How did sense memory help with props or setting? | Why should actors be careful with emotion memory?
+pr: Perform your scene and write a reflection identifying two truthful moments, one "acted" moment and what you'll change.
+ex: Action not emotion || Rewrite "Be angry" as an action. || Playable verb || "I want to make him admit he lied." || Why is it easier to play?
+ex: Sense memory || How can you make an imaginary cup of hot tea real? || Recall sensations || Remember the heat on your hands, the steam on your face || What changes in your body?
+ex: Listening || Your partner changes how they say a line. What do you do? || React || Respond to the new delivery honestly || Why not stick to your plan?
+ex: Safety || A scene is about grief. Should you use your own painful memory? || Emotional safety || Use imagination and given circumstances instead || Why?
+p: B || What is truthful acting? || Behaving believably as the character.
+p: B || What is sense memory? || Recalling sensory experiences to make a moment real.
+p: B || What does playing the action mean? || Pursuing an objective instead of showing emotion.
+p: B || What does in the moment mean? || Responding to what's happening now.
+p: B || What is concentration of attention? || Focusing fully on the stage world.
+p: I || Rewrite "Be sad" as an action. || "I want him to stay."
+p: I || Why focus on your partner, not the audience? || It keeps you in the stage world.
+p: I || How can sense memory help with props? || It makes imaginary objects feel real.
+p: I || Why run the scene three times with different focuses? || To strengthen objectives, tactics and listening.
+p: I || What is emotion memory? || Using a remembered feeling to connect with a role.
+p: I || Why be careful with emotion memory? || Raw personal memories can be distressing.
+p: C || Why does emotion follow action? || Pursuing a goal under pressure creates real feelings.
+p: C || What makes a moment feel "acted"? || Showing emotion without a real objective or reaction.
+p: C || How can imagination replace painful memories? || By fully believing the given circumstances.
+p: C || How can listening surprise you in performance? || A partner's new choice creates a real reaction.
+mis: Trying to "feel" emotions directly | Planning reactions instead of listening | Using raw personal trauma to access emotion
+et: Name one action you played. | Describe a moment when listening changed your response.
+mc: B || Truthful acting is || behaving believably | shouting | posing | reading
+mc: B || Sense memory recalls || sensory experiences | lines | blocking | costumes
+mc: B || Playing the action means || pursuing an objective | showing emotion | dancing | singing
+mc: B || In the moment means || responding to now | following a plan | ignoring partners | rushing
+mc: B || Concentration of attention focuses on || the stage world | the audience | your phone | the exits
+mc: B || "I want him to stay" is || a playable action | an emotion | a prop | a light
+mc: I || Focus on your partner to || stay in the stage world | impress the audience | skip lines | rest
+mc: I || Sense memory helps make || imaginary objects real | lines shorter | lights brighter | sets bigger
+mc: I || Running the scene with different focuses builds || objectives, tactics and listening | costumes | ticket sales | sets
+mc: I || Be careful with emotion memory because || raw memories can be distressing | it's illegal | it's boring | it's fake
+mc: C || Emotion follows action because || pursuing goals creates real feelings | emotions are random | it's a rule | it's faster
+mc: C || A moment feels acted when || emotion is shown without real objective | the actor listens | the objective is clear | it's truthful
+sa: B || What is truthful acting? || Behaving believably as the character in imaginary circumstances.
+sa: B || What is sense memory? || Recalling a sensory experience to make a moment real.
+sa: B || What does playing the action mean? || Pursuing an objective rather than showing an emotion.
+sa: I || Rewrite "Be nervous" as an action. || "I want to convince her I'm ready."
+sa: I || Why focus on your partner rather than the audience? || To stay in the world of the scene.
+sa: I || Why use imagination instead of painful memories? || To stay emotionally safe.
+sa: C || Why does emotion follow action? || Pursuing a goal creates real feelings.
+sa: C || How can listening change a performance? || Responding to a partner's real choices creates truthful moments.
+=== DR20.C1 1
+hook: The director sees the whole stage picture that actors can't. Directing means shaping actors' movement and creating images that tell the story clearly.
+sc: I can plan blocking that tells the story | I can rehearse actors using a clear process | I can use stage pictures to show relationships
+v: director :: The person who shapes the overall vision and staging of a production.
+v: stage picture :: The visual arrangement of actors at a moment.
+v: focus :: Where the audience's attention is drawn.
+v: composition :: The arrangement of actors, levels and space.
+v: rehearsal plan :: A schedule of what will be worked on and when.
+v: concept :: The director's central idea for the production.
+ts: Shape the Scene || Directing workshop || How do I block and rehearse actors as a director?
+tx: Director's toolkit: ¶ • Focus: draw attention through position (downstage, centre), level (standing over sitting), isolation (one actor apart), contrast (one still among movement), and actors' gaze. ¶ • Relationships: distance shows closeness or tension; levels show status. ¶ • Composition: triangles, diagonals and varied levels create dynamic pictures; avoid straight lines across the stage. ¶ Process: ¶ 1) Concept: one sentence on what the scene is about. ¶ 2) Pre-block: sketch ground plans and key stage pictures before rehearsal. ¶ 3) Rehearsal plan: table work → blocking → working → run. ¶ 4) Rehearse: walk actors through moves, explaining motivations; adjust when something doesn't work. ¶ Activity: Each student directs two actors in a 1-page scene for 20 minutes, using a pre-blocked plan, then shows the scene. The audience identifies the focus in three key moments.
+src: Original activity written for this lesson.
+st: Learn ways to create focus | Write a one-sentence concept | Pre-block key stage pictures | Rehearse actors using a plan | Show the scene and evaluate focus
+org: Moment | Stage picture | Focus created by | Relationship shown
+an: Where was the audience's focus at key moments? | How did levels show status? | What did you change during rehearsal, and why? | How did your concept guide your choices?
+pr: Submit your concept, pre-blocking sketches and rehearsal plan, and write a reflection on three directing choices.
+ex: Focus || How do you make one actor the focus? || Position, level, isolation || Place them downstage centre, standing, while others sit upstage || Name another method.
+ex: Status || A boss and an employee. Show status with levels. || Higher = more status || The boss stands; the employee sits || How could you reverse it later?
+ex: Triangle || Three actors in a straight line. Fix? || Composition || Arrange them in a triangle at different depths and levels || Why is it better?
+ex: Concept || Write a concept for a scene about a family argument. || One sentence || "A family that loves each other can't say it." || How does it guide blocking?
+p: B || What does a director do? || Shapes the vision and staging of a production.
+p: B || What is a stage picture? || The visual arrangement of actors at a moment.
+p: B || What is focus? || Where the audience's attention goes.
+p: B || What is composition? || The arrangement of actors, levels and space.
+p: B || What is a concept? || The director's central idea.
+p: I || Name three ways to create focus. || Position, level and isolation.
+p: I || How can distance show relationships? || Close suggests intimacy; far suggests tension.
+p: I || Why avoid straight lines of actors? || They look flat and static.
+p: I || What is pre-blocking? || Planning blocking before rehearsal.
+p: I || How does gaze create focus? || The audience looks where actors look.
+p: I || What is a rehearsal plan? || A schedule of what to work on.
+p: C || How can contrast create focus? || One still actor among movement, or the reverse.
+p: C || Why explain motivations to actors? || So moves feel truthful.
+p: C || How should a director handle blocking that doesn't work? || Adjust it and try alternatives.
+p: C || Design a stage picture where a character feels isolated. || Sample: one actor far downstage, others grouped upstage facing away.
+mis: Thinking directing means telling actors exactly how to say lines | Lining actors up in a row | Pre-blocking so rigidly that nothing can change
+et: Write your one-sentence concept. | Describe how you created focus at one key moment.
+mc: B || A director shapes || the vision and staging | ticket prices | lighting only | costumes only
+mc: B || A stage picture is || the arrangement of actors | a painting | a set only | a poster
+mc: B || Focus is || where attention goes | the volume | the costume | the script
+mc: B || Composition is || arrangement of actors and space | music | lighting only | script
+mc: B || A concept is || the central idea | a costume | a ticket | a cue
+mc: B || Pre-blocking is || planning moves before rehearsal | the final show | a costume fitting | a warm-up
+mc: I || A way to create focus is || isolation | hiding actors | darkness everywhere | straight lines
+mc: I || Distance can show || closeness or tension | costume colour | time of day | ticket price
+mc: I || Straight lines of actors look || flat and static | dynamic | balanced | dramatic
+mc: I || The audience looks where actors || look | sit | stand | exit
+mc: C || Contrast creates focus when || one actor is still among movement | everyone moves | everyone sits | lights are off
+mc: C || When blocking doesn't work, a director should || adjust and try alternatives | insist on it | stop rehearsal | blame actors
+sa: B || What does a director do? || Shapes the overall vision and staging.
+sa: B || What is a stage picture? || The visual arrangement of actors at a moment.
+sa: B || What is focus? || Where the audience's attention is drawn.
+sa: I || Name three ways to create focus. || Position, level and isolation.
+sa: I || How can levels show status? || Higher positions suggest more power.
+sa: I || Why avoid straight lines of actors? || They look flat and static.
+sa: C || How can contrast create focus? || One actor still while others move.
+sa: C || How should a director respond when blocking doesn't work? || Adjust it and try alternatives.
+=== DR20.C1 2
+hook: "Do it with more feeling" doesn't help an actor. "Try wanting her to forgive you, and hold eye contact longer" does. Clear direction turns notes into better performances.
+sc: I can give specific, actable notes | I can use positive and respectful language with actors | I can evaluate whether my notes improved the scene
+v: actable note :: Direction an actor can do, usually based on an action or objective.
+v: result direction :: Asking for an end result, such as "be sadder", which is hard to act.
+v: action verb :: A playable verb, such as persuade, comfort or challenge.
+v: side-coaching :: Giving brief direction while actors keep performing.
+v: notes session :: A time after a run when the director gives feedback.
+v: collaboration :: Working together with shared respect.
+ts: Direct Clearly || Directing workshop || How do I give clear direction to actors?
+tx: Notes that work: ¶ • Actable: use objectives and action verbs ("Try to persuade him") rather than results ("Be more convincing"). ¶ • Specific: refer to the line or moment ("On 'I told you,' take a beat before answering"). ¶ • Limited: two or three notes per actor per session. ¶ • Positive framing: start with what works; frame changes as experiments ("What if you...?"). ¶ • Ask questions: "What does your character want here?" ¶ Practical notes: blocking (positions, sightlines), timing (pauses, pace), vocal (volume, emphasis). ¶ Action verbs list: beg, charm, comfort, challenge, warn, tease, persuade, reassure, accuse, dismiss. ¶ Activity: Directors run their scene from last lesson, give notes (written first, then spoken), and run it again. Observers record whether each note changed the performance. Rotate so everyone directs.
+src: Original activity written for this lesson.
+st: Learn the qualities of actable notes | Rewrite result directions as actable notes | Run the scene and write notes | Give notes respectfully | Run again and evaluate the effect
+org: Note given | Actable or result? | Did it change the scene? | How
+an: Which note made the biggest difference? | Why are result directions hard to act? | How did actors respond to positive framing? | How many notes is too many?
+pr: Submit your written notes with a before-and-after evaluation of the scene and a reflection on your directing language.
+ex: Rewrite || Rewrite "Be angrier." || Action verb || "Try to make him feel guilty for leaving." || Why is this easier to play?
+ex: Specific || Rewrite "The pacing is off." || Line and action || "Pick up your cue after 'I'm leaving' — no pause." || What changes?
+ex: Question || How could a question help an actor? || Discovery || "What does your character want from her at this moment?" || Why ask instead of tell?
+ex: Too many notes || You have 10 notes for one actor. What do you do? || Prioritize || Give the two or three most important ones || Why?
+p: B || What is an actable note? || Direction an actor can do, based on an action or objective.
+p: B || What is result direction? || Asking for an end result, like "be sadder".
+p: B || What is an action verb? || A playable verb, like persuade or comfort.
+p: B || What is a notes session? || Time after a run for director feedback.
+p: B || What is collaboration? || Working together with shared respect.
+p: I || Rewrite "Be happier." || "Try to cheer her up."
+p: I || Why refer to specific lines in notes? || So the actor knows exactly where to change.
+p: I || How many notes per actor per session? || Two or three.
+p: I || Name three action verbs. || Persuade, warn and comfort.
+p: I || Why start with what works? || It builds confidence and trust.
+p: I || What is side-coaching? || Brief direction while actors perform.
+p: C || Why are result directions hard to act? || Actors can't play an emotion directly.
+p: C || How can asking questions help actors? || They discover choices themselves.
+p: C || How do you know a note worked? || The moment changes in the next run.
+p: C || Rewrite "That part was boring." || Sample: "In the argument, try challenging her after each line, and step closer."
+mis: Giving vague notes like "more energy" | Overloading actors with notes | Demonstrating line readings instead of giving actions
+et: Rewrite one result direction as an actable note. | Describe one note that changed the scene.
+mc: B || An actable note is || based on an action | a result | a costume | a cue
+mc: B || Result direction asks for || an end result | an action | a costume | a cue
+mc: B || Persuade is || an action verb | a result | a prop | a set
+mc: B || A notes session happens || after a run | before auditions | during intermission only | never
+mc: B || Collaboration means || working together respectfully | working alone | ignoring others | competing
+mc: B || "Be angrier" is || result direction | an actable note | an action verb | a cue
+mc: I || "Try to make him feel guilty" is || an actable note | result direction | a costume | blocking
+mc: I || Give each actor about || two or three notes | twenty notes | no notes | one hundred notes
+mc: I || Referring to specific lines helps actors || know exactly where to change | forget lines | skip scenes | improvise
+mc: I || Starting with what works || builds trust | wastes time | confuses actors | is rude
+mc: C || Result directions are hard because || actors can't play emotions directly | they are short | they are positive | they are long
+mc: C || A note worked if || the moment changes | the actor nods | it was long | it was written
+sa: B || What is an actable note? || Direction based on an action or objective that an actor can do.
+sa: B || What is result direction? || Asking for an end result, like "be sadder".
+sa: B || Name two action verbs. || Persuade and comfort.
+sa: I || Rewrite "Be more scared." || "Try to get away from him without him noticing."
+sa: I || Why limit notes per session? || Actors can only focus on a few changes at once.
+sa: I || Why use positive framing? || It builds trust and confidence.
+sa: C || Why are result directions hard to act? || Emotions can't be played directly.
+sa: C || How do you know your note worked? || The moment changes in the next run.
+=== DR20.D1 1
+hook: In 1599, Shakespeare's company built the Globe Theatre in London. With no electric lights, no microphones and audiences standing in the yard, Elizabethan actors had to grab attention with words and energy.
+sc: I can describe features of Elizabethan theatre | I can explain how the playhouse shaped performance | I can connect Elizabethan conventions to a Shakespeare scene
+v: Elizabethan theatre :: Theatre during the reign of Queen Elizabeth I of England (1558–1603).
+v: Globe Theatre :: An open-air playhouse built in 1599, used by Shakespeare's company.
+v: groundlings :: Audience members who paid a penny to stand in the yard.
+v: thrust stage :: A stage that extends into the audience on three sides.
+v: soliloquy :: A speech in which a character speaks their thoughts aloud, alone.
+v: iambic pentameter :: A line of verse with five pairs of unstressed and stressed syllables.
+ts: Wooden O || History investigation || What was Elizabethan theatre like, and how did it shape performance?
+tx: The playhouse: the Globe was a roughly circular, open-air building (Shakespeare called it "this wooden O"). The thrust stage reached into the yard where groundlings stood; wealthier audiences sat in covered galleries. Performances were in daylight, in the afternoon. ¶ Conventions: ¶ • All-male casts: boys played women's roles. ¶ • Little scenery: words set the scene ("This is the forest of Arden"). ¶ • Rich costumes were a major expense. ¶ • Direct address: soliloquies and asides spoken to the audience. ¶ • Verse: much of Shakespeare's dialogue is in iambic pentameter (da-DUM × 5: "But SOFT, what LIGHT through YONder WINdow BREAKS?"). Lower-status characters often speak in prose. ¶ • Noisy, lively audiences who ate, talked and reacted. ¶ Activity: Stations: (1) diagram the Globe and label parts; (2) clap the rhythm of five lines of iambic pentameter; (3) read a soliloquy extract (for example from Romeo and Juliet) to the audience, as in a thrust space; (4) discuss how daylight and standing audiences would change acting choices.
+src: Original activity written for this lesson; historical information from standard theatre-history sources.
+st: Learn about the Globe Theatre | Diagram the playhouse | Clap iambic pentameter | Read a soliloquy to the audience | Discuss how conditions shaped acting
+org: Feature | Elizabethan theatre | Modern theatre | Effect on acting
+an: How did a thrust stage change the actor-audience relationship? | Why did words have to set the scene? | How might groundlings have reacted to a dull performance? | Which Elizabethan convention would you bring to modern theatre?
+pr: Create a labelled diagram of the Globe and write a paragraph explaining how three conventions shaped performance.
+ex: Groundlings || Who were the groundlings? || Audience in the yard || People who paid a penny to stand near the stage || How would actors keep their attention?
+ex: Iambic pentameter || Mark the stresses in "But soft, what light through yonder window breaks?" || da-DUM × 5 || but SOFT, what LIGHT, through YON, der WIN, dow BREAKS || How many syllables?
+ex: Scenery || How did audiences know a scene was at night? || Words || Characters described it, sometimes carrying torches || Why so little scenery?
+ex: Soliloquy || How was a soliloquy performed on a thrust stage? || Direct address || The actor spoke directly to the audience around them || How does it differ from today?
+p: B || When was the Globe Theatre built? || 1599.
+p: B || Who were the groundlings? || Audience members who stood in the yard.
+p: B || What is a thrust stage? || A stage surrounded by audience on three sides.
+p: B || What is a soliloquy? || A character speaking their thoughts aloud alone.
+p: B || Who played women's roles? || Boys.
+p: I || What is iambic pentameter? || Five pairs of unstressed and stressed syllables per line.
+p: I || How many syllables in a line of iambic pentameter? || Ten.
+p: I || When did performances happen? || In the afternoon, in daylight.
+p: I || How was the scene set without scenery? || Through words and costumes.
+p: I || Who often spoke in prose? || Lower-status characters.
+p: I || What did Shakespeare call the Globe? || "This wooden O".
+p: C || How did daylight performances affect acting? || Actors could see the audience and speak directly to them.
+p: C || Why might actors use big energy for groundlings? || Noisy standing audiences needed to be engaged.
+p: C || Why might a character switch from verse to prose? || To show a change in status, mood or situation.
+p: C || Which modern theatres use thrust stages? || Answers vary, for example the Stratford Festival Theatre in Ontario.
+mis: Thinking Elizabethan theatre used realistic sets | Thinking audiences sat quietly | Thinking all Shakespeare is in verse
+et: Name three features of the Globe Theatre. | Clap one line of iambic pentameter.
+mc: B || The Globe was built in || 1599 | 1899 | 1066 | 1999
+mc: B || Groundlings || stood in the yard | sat in boxes | were actors | were musicians
+mc: B || A thrust stage has audience on || three sides | one side | no sides | above only
+mc: B || A soliloquy is || a character's thoughts spoken alone | a song | a dance | a crowd scene
+mc: B || Women's roles were played by || boys | women | puppets | masks only
+mc: B || Performances were in || afternoon daylight | midnight | electric light | winter only
+mc: I || Iambic pentameter has || ten syllables per line | five syllables | twenty syllables | no pattern
+mc: I || Scenes were set mainly by || words and costumes | realistic sets | projections | microphones
+mc: I || Lower-status characters often spoke in || prose | verse | song only | silence
+mc: I || Shakespeare called the Globe || "this wooden O" | "the castle" | "the arena" | "the hall"
+mc: C || Daylight performances allowed actors to || see and address the audience | hide | use spotlights | whisper always
+mc: C || A switch from verse to prose may show || a change in status or mood | a mistake | the end | a song
+sa: B || When was the Globe Theatre built? || 1599.
+sa: B || Who were the groundlings? || Audience members who paid a penny to stand in the yard.
+sa: B || What is a thrust stage? || A stage with audience on three sides.
+sa: I || What is iambic pentameter? || A line with five pairs of unstressed and stressed syllables.
+sa: I || How did Elizabethan plays set scenes? || Mostly through words and costumes.
+sa: I || Who played female roles? || Boys.
+sa: C || How did the Globe's design affect performance? || The thrust stage and daylight encouraged direct contact with the audience.
+sa: C || Why might Shakespeare switch from verse to prose? || To show a change in status, mood or situation.
+=== DR20.D1 2
+hook: Bowing, flourishing a cloak, speaking straight to the crowd: playing in a historical style means trading modern realism for the conventions of another time.
+sc: I can perform using conventions of a historical style | I can speak verse with attention to rhythm and meaning | I can explain how my choices reflect the style
+v: style :: A recognizable way of performing linked to a time or tradition.
+v: convention :: An accepted practice in a theatre style.
+v: aside :: A short comment to the audience that other characters don't hear.
+v: heightened language :: Poetic, rhythmic speech that is more formal than everyday talk.
+v: presentational :: Acting that openly acknowledges the audience.
+v: representational :: Acting as if the audience isn't there (realism).
+ts: Play the Period || Performance workshop || How do I perform in a historical style?
+tx: Choose a style: Elizabethan (Shakespeare), Greek (chorus and masks) or another approved by the teacher. This lesson focuses on Elizabethan style. ¶ Elizabethan performance conventions: ¶ • Presentational: share soliloquies and asides with the audience. ¶ • Verse speaking: keep the rhythm; stress operative words; breathe at the ends of lines; don't pause at every line end if the thought continues (enjambment). ¶ • Heightened physicality: open, confident posture; bows and courtly gestures; using the full thrust space. ¶ • Words create the world: point to imaginary settings; use costume pieces (a cloak, a fan, a sword) as signals. ¶ Rehearsal: in pairs or threes, rehearse a short scene (for example Romeo and Juliet's first meeting, or a comic scene from A Midsummer Night's Dream). 1) Clap the rhythm. 2) Paraphrase every line in modern English. 3) Mark asides. 4) Rehearse with presentational choices. 5) Perform on a taped thrust stage with the audience on three sides.
+src: Original activity written for this lesson; conventions from standard Shakespeare performance practice.
+st: Learn Elizabethan conventions | Clap the verse rhythm | Paraphrase the scene | Rehearse presentational choices | Perform on a thrust stage
+org: Convention | Where in our scene | How we performed it
+an: How did paraphrasing help you understand the verse? | How did speaking to the audience change your performance? | Which convention felt most unfamiliar? | How is this style different from realistic acting?
+pr: Perform a short Elizabethan-style scene and write a reflection on three conventions you used and how they shaped your performance.
+ex: Paraphrase || Paraphrase "Wherefore art thou Romeo?" || Modern meaning || "Why are you Romeo?" (why are you a Montague?) || Why is "wherefore" often misunderstood?
+ex: Aside || How do you perform an aside? || Turn to the audience || Turn out, share the line directly with the audience, then return || Why don't other characters react?
+ex: Enjambment || When should you not pause at a line end? || Thought continues || When the sentence carries on into the next line || Why?
+ex: Presentational vs representational || Which style is Elizabethan acting? || Acknowledges audience || Presentational || Name a representational style.
+p: B || What is a theatre style? || A recognizable way of performing.
+p: B || What is a convention? || An accepted practice in a style.
+p: B || What is an aside? || A comment to the audience other characters don't hear.
+p: B || What is heightened language? || Poetic, rhythmic, formal speech.
+p: B || What is presentational acting? || Acting that acknowledges the audience.
+p: I || What is representational acting? || Acting as if the audience isn't there.
+p: I || What does "wherefore" mean? || Why.
+p: I || What is enjambment? || A thought continuing past the end of a line.
+p: I || Why paraphrase verse? || To understand the meaning.
+p: I || How can costume pieces help? || They signal character and status.
+p: I || How do words set the scene? || Characters describe the place and time.
+p: C || How does presentational acting change audience connection? || The audience becomes part of the performance.
+p: C || Why breathe at line ends but not always pause? || To keep rhythm while following the thought.
+p: C || Compare Elizabethan and realistic acting styles. || Elizabethan is presentational and heightened; realism is representational and natural.
+p: C || How can modern productions use historical conventions? || To create direct connection and theatricality.
+mis: Thinking "wherefore" means "where" | Pausing at every line end in verse | Playing Shakespeare with modern realism only
+et: Name two conventions of Elizabethan performance. | Paraphrase one line from your scene.
+mc: B || A style is || a recognizable way of performing | a costume only | a ticket | a set
+mc: B || A convention is || an accepted practice | a rule of law | a prop | a light
+mc: B || An aside is heard by || the audience only | all characters | nobody | the director only
+mc: B || Heightened language is || poetic and formal | casual slang | silent | sung only
+mc: B || Presentational acting || acknowledges the audience | ignores the audience | is silent | is hidden
+mc: B || "Wherefore" means || why | where | when | who
+mc: I || Representational acting || ignores the audience | addresses the audience | uses masks | sings
+mc: I || Enjambment means || the thought continues past the line | a pause at every line | a costume | a dance
+mc: I || Paraphrasing helps || understand meaning | speak faster | skip lines | add jokes
+mc: I || In Elizabethan theatre, scenes were set by || words | projections | microphones | film
+mc: C || Presentational acting makes the audience || part of the performance | invisible | silent | absent
+mc: C || Elizabethan style compared with realism is || presentational and heightened | identical | quieter | always comic
+sa: B || What is an aside? || A short comment to the audience that other characters don't hear.
+sa: B || What does "wherefore" mean? || Why.
+sa: B || What is a convention? || An accepted practice in a theatre style.
+sa: I || What is enjambment? || When a thought continues past the end of a line.
+sa: I || What is presentational acting? || Acting that openly acknowledges the audience.
+sa: I || Why paraphrase Shakespeare? || To understand what you're saying.
+sa: C || How does Elizabethan style differ from realism? || It is presentational and heightened rather than natural and representational.
+sa: C || Why shouldn't you pause at every line end? || The thought may continue into the next line.

@@ -1,0 +1,456 @@
+=== DR10.A1 1
+hook: Close your eyes and fall back, trusting the group to catch you. Theatre is a team sport: an ensemble that trusts each other takes bigger risks and creates braver work.
+sc: I can take part in trust and focus exercises safely | I can support others in the ensemble | I can explain why trust and focus matter in theatre
+v: ensemble :: A group of performers working together as one.
+v: trust :: Confidence that others will support and protect you.
+v: focus :: Full attention on the task and your partners.
+v: spotter :: A person who keeps another safe during a physical exercise.
+v: neutral :: A relaxed, alert stance with no extra movement.
+v: side-coaching :: Instructions a leader gives during an exercise without stopping it.
+ts: Trust and Focus || Ensemble workshop || Why do trust and focus matter for an ensemble?
+tx: Safety first: agree on rules (no talking during trust exercises, spotters' hands up, stop immediately if anyone says "stop"). ¶ Exercises: ¶ 1) Neutral circle (3 minutes): stand in neutral, breathe together, make eye contact around the circle. ¶ 2) Count to 20 (5 minutes): the group counts to 20 one voice at a time with no pattern; if two people speak at once, start again. Builds listening. ¶ 3) Mirror (5 minutes): partners mirror each other's slow movements so an observer can't tell who leads. ¶ 4) Blind walk (8 minutes): one partner closes their eyes; the other guides them by the hand around the room safely. Swap. ¶ 5) Trust lean (8 minutes): in threes, the middle person leans slightly and is caught and passed gently between two spotters. Keep the lean small. ¶ 6) Debrief circle: what made you feel safe? What helped focus?
+src: Original activity written for this lesson.
+st: Agree on safety rules | Breathe and connect in a neutral circle | Count to 20 as a group | Mirror and guide partners | Debrief on trust and focus
+org: Exercise | What it built | How I helped others | What was hard
+an: Which exercise built the most trust, and why? | What made counting to 20 difficult? | How did you show you were trustworthy? | How will trust help in scene work?
+pr: Write a reflection on how you supported the ensemble today and one way you'll build trust in future rehearsals.
+ex: Count to 20 || Two people speak at once. Why does the group restart? || Listening and focus || The exercise trains listening; restarting keeps focus || What strategy helps?
+ex: Mirror || How can partners make it hard to tell who leads? || Slow, smooth movement || Move slowly, keep eye contact and share leadership || Why slow?
+ex: Spotting || What does a good spotter do? || Ready position || Hands up, knees soft, eyes on the partner, quiet || Why stay quiet?
+ex: Trust || Why does trust matter on stage? || Risk and support || Actors take creative risks when they know the ensemble supports them || Give an example.
+p: B || What is an ensemble? || A group of performers working as one.
+p: B || What is trust in theatre? || Confidence others will support you.
+p: B || What is focus? || Full attention on the task and partners.
+p: B || What does a spotter do? || Keeps another person safe.
+p: B || What is neutral stance? || Relaxed and alert with no extra movement.
+p: I || What does Count to 20 build? || Listening and group awareness.
+p: I || What does the mirror exercise build? || Focus and connection.
+p: I || Name one safety rule for trust exercises. || Stop immediately if anyone says "stop".
+p: I || How should a spotter stand? || Hands up, knees soft, eyes on the partner.
+p: I || What is side-coaching? || Instructions given during an exercise without stopping it.
+p: I || Why keep the trust lean small? || For safety.
+p: C || How does ensemble trust help creativity? || Actors take risks when they feel supported.
+p: C || What should you do if a partner feels unsafe? || Stop, check in and adjust.
+p: C || Why is focus important for an audience? || Distracted actors break the audience's belief.
+p: C || How can one person weaken an ensemble? || By not listening or joking during exercises.
+mis: Thinking trust exercises are just games | Rushing or showing off during physical exercises | Thinking only lead actors matter
+et: Name one way you supported a partner today. | Explain why trust matters in theatre.
+mc: B || An ensemble is || performers working as one | a solo actor | a costume | a stage
+mc: B || Trust means || confidence others will support you | doubting others | acting alone | rushing
+mc: B || Focus means || full attention | daydreaming | talking | rushing
+mc: B || A spotter || keeps someone safe | directs the play | sells tickets | builds sets
+mc: B || Neutral stance is || relaxed and alert | slouched | exaggerated | sitting
+mc: B || If someone says "stop", || stop immediately | keep going | laugh | speed up
+mc: I || Count to 20 builds || listening | strength | speed | singing
+mc: I || The mirror exercise builds || focus and connection | volume | costume skills | lighting
+mc: I || A good spotter has || hands up and soft knees | crossed arms | eyes closed | locked knees
+mc: I || Side-coaching is || instructions during an exercise | stopping everything | a costume | a script
+mc: C || Ensemble trust helps creativity because || actors take risks when supported | it's faster | it's quieter | it's required
+mc: C || An ensemble is weakened when someone || doesn't listen | focuses | supports | spots
+sa: B || What is an ensemble? || A group of performers working together as one.
+sa: B || What does a spotter do? || Keeps another person safe during a physical exercise.
+sa: B || What is focus? || Full attention on the task and your partners.
+sa: I || What does Count to 20 build? || Listening and group awareness.
+sa: I || Name one safety rule for trust exercises. || Stop immediately if anyone says stop.
+sa: I || What is side-coaching? || Instructions given during an exercise without stopping it.
+sa: C || How does trust help an ensemble be creative? || Actors take risks when they know others support them.
+sa: C || What should you do if a partner feels unsafe? || Stop, check in and adjust the exercise.
+=== DR10.A1 2
+hook: The audience in the back row paid for their seat too. Breath, projection and articulation make sure every word reaches them, clearly, without shouting.
+sc: I can breathe from the diaphragm to support my voice | I can project my voice without straining | I can articulate words clearly
+v: diaphragm :: The dome-shaped muscle under the lungs that helps control breathing.
+v: projection :: Making the voice carry clearly to the audience.
+v: articulation :: Forming sounds clearly with the lips, tongue and teeth.
+v: resonance :: The fullness and richness of the voice.
+v: pitch :: How high or low the voice is.
+v: tongue twister :: A phrase designed to practise articulation.
+ts: Be Heard || Voice workshop || How do breath, projection and articulation help me be heard?
+tx: Warm-up (10 minutes): ¶ • Breathing: hand on your stomach; breathe in through the nose for 4 counts so your stomach expands; out on a "sss" for 8 counts. Keep shoulders down. ¶ • Resonance: hum, feel buzzing in your lips and face; slide from hum to "mah". ¶ • Articulation: lip trills, tongue rolls, then tongue twisters: "Red leather, yellow leather"; "Unique New York"; "The lips, the teeth, the tip of the tongue." ¶ Projection practice (15 minutes): partners stand 2 m apart, then 6 m, then across the room. Say a line ("Is anybody there?") so the partner hears every word without shouting. Support with breath, open the mouth, aim the voice to the back wall. ¶ Apply (10 minutes): read a short monologue extract to the class from the back of the room. Peers give feedback: heard every word? natural? strained? ¶ Voice care: drink water; don't shout; rest your voice if it hurts.
+src: Original activity written for this lesson.
+st: Breathe from the diaphragm | Warm up resonance | Practise articulation with tongue twisters | Project at increasing distances | Perform a short extract and get feedback
+org: Skill | What I did | Feedback | Next step
+an: How did diaphragm breathing change your voice? | What's the difference between projecting and shouting? | Which sounds were hardest to articulate? | How will you care for your voice?
+pr: Perform a short extract from the back of the room and write a reflection on your breath, projection and articulation with one goal.
+ex: Diaphragm || How do you know you're breathing from the diaphragm? || Hand on stomach || Your stomach expands and shoulders stay still || Why does this help?
+ex: Projection vs shouting || What's the difference? || Support vs strain || Projection uses breath and resonance; shouting strains the throat || How does it feel?
+ex: Articulation || Which sounds does "Red leather, yellow leather" practise? || R and L sounds || Quick switching between r and l || Try it faster.
+ex: Voice care || Your throat feels sore. What do you do? || Rest || Stop, drink water and rest your voice || Why not push through?
+p: B || What is the diaphragm? || The muscle under the lungs that helps breathing.
+p: B || What is projection? || Making the voice carry clearly.
+p: B || What is articulation? || Forming sounds clearly.
+p: B || What is resonance? || The fullness of the voice.
+p: B || What is pitch? || How high or low the voice is.
+p: I || How do you breathe from the diaphragm? || Expand the stomach while keeping shoulders down.
+p: I || Why aren't shouting and projection the same? || Shouting strains the voice; projection is supported by breath.
+p: I || Name a tongue twister. || "Red leather, yellow leather."
+p: I || Why aim the voice at the back wall? || So the whole audience can hear.
+p: I || Name one way to care for your voice. || Drink water (also don't shout).
+p: I || Why warm up the voice? || To prepare muscles and prevent strain.
+p: C || How can a quiet character still be heard? || Use breath support and clear articulation at low volume.
+p: C || Why does an open mouth help articulation? || Sounds form more clearly.
+p: C || What should you do if you feel strain during projection? || Stop, reset breathing and lower effort.
+p: C || How does posture affect projection? || Upright posture allows fuller breathing.
+mis: Thinking louder always means clearer | Breathing with raised shoulders | Pushing through vocal pain
+et: Demonstrate diaphragm breathing and describe it. | Say one tongue twister clearly.
+mc: B || The diaphragm helps with || breathing | seeing | walking | hearing
+mc: B || Projection means || carrying the voice clearly | whispering | shouting | humming only
+mc: B || Articulation means || forming sounds clearly | breathing | standing | moving
+mc: B || Resonance is || fullness of the voice | volume only | speed | silence
+mc: B || Pitch is || how high or low the voice is | how loud | how fast | how long
+mc: B || A tongue twister practises || articulation | breathing only | posture | lighting
+mc: I || Diaphragm breathing expands || the stomach | the shoulders | the neck | the knees
+mc: I || Shouting differs from projecting because it || strains the voice | uses breath | is clear | is supported
+mc: I || Aim the voice at || the back wall | the floor | the ceiling | your feet
+mc: I || To care for your voice, || drink water | shout often | skip warm-ups | whisper loudly
+mc: C || A quiet character can be heard through || breath support and articulation | shouting | mumbling | turning away
+mc: C || Upright posture helps projection because it || allows fuller breathing | looks tall | is required | is comfortable only
+sa: B || What is projection? || Making the voice carry clearly to the audience.
+sa: B || What is articulation? || Forming sounds clearly with lips, tongue and teeth.
+sa: B || What is the diaphragm? || The muscle under the lungs that helps control breathing.
+sa: I || How do you know you're breathing from the diaphragm? || Your stomach expands and shoulders stay still.
+sa: I || What's the difference between projecting and shouting? || Projection is supported by breath; shouting strains the throat.
+sa: I || Name one way to care for your voice. || Drink water and avoid shouting.
+sa: C || How can a quiet line still reach the audience? || Use breath support and clear articulation.
+sa: C || What should you do if your throat hurts? || Stop, rest and drink water.
+=== DR10.B1 1
+hook: Every character wants something. A detective wants the truth; a child wants a cookie. When you know what your character wants, you know how to play every moment.
+sc: I can create a character with a clear objective | I can show the character through voice, movement and choices | I can identify obstacles that challenge the objective
+v: character :: A person an actor portrays.
+v: objective :: What a character wants in a scene.
+v: obstacle :: Something that stands in the way of the objective.
+v: tactic :: A way a character tries to get what they want.
+v: given circumstances :: The facts of the scene: who, where, when and what has happened.
+v: physicality :: How a character moves, stands and gestures.
+ts: What Do You Want? || Improvisation workshop || How do I create a character with an objective?
+tx: Building a character: ¶ 1) Given circumstances: who are you, where are you, when is it, what just happened? ¶ 2) Objective: write it as "I want ___ (from someone)." Make it active and playable: "I want my brother to lend me his phone." ¶ 3) Obstacle: what stops you? ("He's angry because I broke his headphones.") ¶ 4) Tactics: ways to get it: charm, bargain, guilt, threaten, flatter, beg. Change tactics if one fails. ¶ 5) Physicality and voice: how does this character walk, stand, sound? ¶ Exercise 1, Walk as (10 minutes): walk around the room as characters the teacher calls (a tired nurse, a nervous new student, a proud grandparent). ¶ Exercise 2, Objective improv (20 minutes): pairs get scenario cards with secret objectives (one wants to leave, the other wants them to stay). Improvise for 2 minutes; the audience guesses each objective and the tactics used.
+src: Original activity written for this lesson.
+st: Learn given circumstances, objective and obstacle | Walk as different characters | Write a playable objective | Improvise with a secret objective | Identify tactics used
+org: Given circumstances | Objective | Obstacle | Tactics | Physicality
+an: How did the objective shape your choices? | Which tactics worked best? | How did the obstacle create drama? | How did physicality reveal your character?
+pr: Write a character profile with given circumstances, a playable objective, an obstacle, three tactics and physical choices.
+ex: Playable objective || Is "I want to be happy" playable? || Active and specific? || No; better: "I want my friend to forgive me." || Why is that stronger?
+ex: Obstacle || Objective: get permission to go out. Obstacle? || Something in the way || My parent wants me to finish homework first || How does it create tension?
+ex: Tactics || Name three tactics to borrow a phone. || Ways to get it || Charm, bargain, guilt || When would you switch?
+ex: Physicality || How might a nervous new student walk? || Body choices || Small steps, hunched shoulders, eyes down || How might they speak?
+p: B || What is a character? || A person an actor portrays.
+p: B || What is an objective? || What a character wants.
+p: B || What is an obstacle? || Something in the way of the objective.
+p: B || What is a tactic? || A way a character tries to get what they want.
+p: B || What are given circumstances? || The who, where, when and what of a scene.
+p: I || Write a playable objective. || "I want my teacher to extend my deadline."
+p: I || Why must an objective be active? || So the actor can play it.
+p: I || Name three tactics. || Charm, bargain and beg.
+p: I || Why change tactics? || If one fails, the character tries another.
+p: I || What is physicality? || How a character moves and stands.
+p: I || Give an obstacle for "I want to win the race." || A rival is faster.
+p: C || How does an obstacle create drama? || It creates conflict and tension.
+p: C || Why should the audience be able to guess the objective? || It shows the actor is playing it clearly.
+p: C || How can given circumstances change a character's behaviour? || The same objective is played differently in different situations.
+p: C || Create a character with an objective, obstacle and two tactics. || Answers vary.
+mis: Choosing vague objectives like "to be happy" | Playing the same tactic all scene | Ignoring given circumstances
+et: State your character's objective and obstacle. | Name two tactics you used.
+mc: B || A character is || a person an actor portrays | a costume | a stage | a script
+mc: B || An objective is || what a character wants | a costume | a light | a prop
+mc: B || An obstacle is || something in the way | a goal | a tactic | a prop
+mc: B || A tactic is || a way to get what you want | a costume | a line | a set
+mc: B || Given circumstances include || who, where, when and what | the ticket price | the lighting only | the audience
+mc: B || Physicality is || how a character moves | the script | the lights | the music
+mc: I || A playable objective is || "I want my friend to forgive me" | "I want to be happy" | "I want stuff" | "I want nothing"
+mc: I || Charm, bargain and beg are || tactics | objectives | obstacles | props
+mc: I || Change tactics when || one fails | it works | the scene ends | always at random
+mc: I || An obstacle for "I want to win" is || a faster rival | a trophy | a crowd | a medal
+mc: C || Obstacles create || tension | silence | lighting | costumes
+mc: C || If the audience guesses the objective, || it was played clearly | it was hidden | it failed | it was random
+sa: B || What is an objective? || What a character wants in a scene.
+sa: B || What is an obstacle? || Something in the way of the objective.
+sa: B || What is a tactic? || A way a character tries to get what they want.
+sa: I || Write a playable objective. || "I want my coach to put me in the starting line-up."
+sa: I || Why change tactics during a scene? || Because the first tactic fails.
+sa: I || What are given circumstances? || The facts of who, where, when and what happened.
+sa: C || How does an obstacle create drama? || It creates conflict and tension.
+sa: C || Why must objectives be specific and active? || So the actor can play them clearly.
+=== DR10.B1 2
+hook: Creating a character is one thing; staying in character when your partner surprises you, the audience laughs or you forget a line is another. Today you sustain a character through a whole scene.
+sc: I can stay in character for an entire scene | I can listen and respond truthfully to my partner | I can recover from mistakes without breaking character
+v: sustain :: To keep something going.
+v: breaking character :: Stepping out of a role during a scene.
+v: listening :: Paying full attention to what a partner says and does.
+v: yes, and :: Accepting an idea and adding to it in improvisation.
+v: offer :: An idea or action a performer gives to a scene.
+v: recovery :: Continuing smoothly after a mistake.
+ts: Stay in It || Scene workshop || How do I sustain a character in a scene?
+tx: Principles: ¶ • Listen and react: respond to what your partner actually does, not what you planned. ¶ • Yes, and: accept offers and build on them. ¶ • Keep your objective alive: every line is a tactic toward your goal. ¶ • Stay physically in character, even when not speaking. ¶ • Recovery: if you forget a line, stay in character and say something your character would say; if someone laughs, keep going. ¶ Exercise 1, Hot seat (10 minutes): one student sits in character; classmates ask questions; the actor answers in character for 2 minutes. ¶ Exercise 2, Distraction scene (10 minutes): pairs improvise a 3-minute scene while the teacher adds "distractions" (a phone rings, a new character enters). Stay in character and use the distraction. ¶ Exercise 3, Sustained scene (15 minutes): rehearse and perform a 3–4 minute scene from your character profile. Peers note any moments where character dropped.
+src: Original activity written for this lesson.
+st: Practise listening and yes, and | Answer questions in the hot seat | Handle distractions in character | Rehearse a sustained scene | Perform and get feedback
+org: Moment | Did I stay in character? | What helped | What to improve
+an: When was it hardest to stay in character? | How did listening keep the scene alive? | How did you use the distraction? | What will you do if you forget a line on stage?
+pr: Perform a 3–4 minute scene in character and write a reflection on moments you sustained or dropped character and how you recovered.
+ex: Forgot a line || You forget your next line. What do you do? || Stay in character || Say something your character would say to keep the scene moving || How does your partner help?
+ex: Yes, and || Partner says, "You've brought the wrong cake!" Response? || Accept and build || "Yes, and the bakery's closed, so we'll have to improvise!" || Why not deny it?
+ex: Laughter || The audience laughs unexpectedly. What do you do? || Hold and continue || Pause briefly for the laugh, then continue in character || Why pause?
+ex: Listening || Why react to what your partner actually does? || Truthful acting || It keeps the scene real and spontaneous || What happens if you don't?
+p: B || What does sustain mean? || To keep something going.
+p: B || What is breaking character? || Stepping out of role during a scene.
+p: B || What is "yes, and"? || Accepting an idea and adding to it.
+p: B || What is an offer? || An idea or action given to a scene.
+p: B || What is recovery? || Continuing smoothly after a mistake.
+p: I || What should you do if you forget a line? || Stay in character and improvise something fitting.
+p: I || Why listen to your partner? || To react truthfully.
+p: I || What is the hot seat exercise? || Answering questions in character.
+p: I || How do you stay in character when not speaking? || Keep physicality and react to the scene.
+p: I || What should you do if the audience laughs? || Hold briefly, then continue.
+p: I || Why not deny an offer? || It stops the scene's momentum.
+p: C || How can a mistake become a strength in a scene? || Use it as an offer and build on it.
+p: C || Why does keeping your objective alive help sustain character? || Every moment has purpose.
+p: C || What should your partner do if you break character? || Stay in character and help you back in.
+p: C || How can you prepare to sustain character in performance? || Know your character deeply and rehearse distractions.
+mis: Thinking only speaking actors must stay in character | Stopping the scene after a mistake | Planning reactions instead of listening
+et: Describe one moment you sustained character. | Explain how you'd recover from a forgotten line.
+mc: B || Sustain means || keep going | stop | start | forget
+mc: B || Breaking character means || stepping out of role | staying in role | learning lines | warming up
+mc: B || "Yes, and" means || accept and add | refuse | stop | ignore
+mc: B || An offer is || an idea given to the scene | a costume | a ticket | a light
+mc: B || Recovery means || continuing after a mistake | stopping | leaving | apologizing to the audience
+mc: B || The hot seat asks you to || answer questions in character | sit silently | read lines | leave
+mc: I || If you forget a line, || improvise in character | stop the scene | ask the audience | laugh
+mc: I || Listening helps you || react truthfully | plan ahead only | ignore partners | speak louder
+mc: I || If the audience laughs, || hold briefly then continue | stop | break character | bow
+mc: I || Denying an offer || stops the scene's momentum | helps | is required | builds the scene
+mc: C || A mistake can become || an offer to build on | a reason to stop | a failure | a punishment
+mc: C || If your partner breaks character, || stay in character and help them back | break too | leave | stop the scene
+sa: B || What is breaking character? || Stepping out of a role during a scene.
+sa: B || What is "yes, and"? || Accepting an idea and adding to it.
+sa: B || What is recovery? || Continuing smoothly after a mistake.
+sa: I || What should you do if you forget a line? || Stay in character and say something your character would say.
+sa: I || Why should you listen to your partner? || So you react truthfully to what actually happens.
+sa: I || What should you do if the audience laughs? || Hold briefly, then continue in character.
+sa: C || How can a mistake help a scene? || It can become an offer to build on.
+sa: C || Why does keeping your objective alive help? || It gives every moment a purpose.
+=== DR10.C1 1
+hook: Where should actors stand? When should they move? Blocking turns words on a page into pictures on a stage, so the audience always knows where to look.
+sc: I can use stage areas and directions | I can block a scene so movement has a purpose | I can record blocking in a script
+v: blocking :: Planning where and when actors move on stage.
+v: upstage :: The area of the stage furthest from the audience.
+v: downstage :: The area of the stage closest to the audience.
+v: stage left :: The actor's left when facing the audience.
+v: cheating out :: Angling the body toward the audience while still relating to other actors.
+v: motivation :: The reason a character moves.
+ts: Picture the Stage || Blocking workshop || How do I block a short scene?
+tx: Stage areas (proscenium stage, from the actor's view facing the audience): nine areas: upstage right, upstage centre, upstage left; centre right, centre, centre left; downstage right, downstage centre, downstage left. ¶ Strong positions: downstage centre is often strongest; facing the audience is more open than profile or back. ¶ Blocking principles: every move has a motivation; avoid blocking (standing in front of) other actors; cheat out; use levels (standing, sitting, kneeling) and distance to show relationships; keep stage pictures balanced; cross on your own lines, usually downstage of other actors. ¶ Notation: write moves in pencil in the script margin: X = cross; DSL = downstage left; e.g. "X DSR to window." ¶ Activity: Teams of 2–3 get a 1–2 page scene. Mark the stage areas with tape. Block the scene with motivated moves, record it in pencil, then run it for another group who check sightlines.
+src: Original activity written for this lesson; stage terminology is standard theatre convention.
+st: Learn the nine stage areas | Learn blocking principles | Block a short scene with motivated moves | Record blocking notation | Run the scene and check sightlines
+org: Line | Character | Move | Motivation | Notation
+an: Why must every move have a motivation? | Which stage areas felt strongest? | How did levels show relationships? | What did the other group notice about sightlines?
+pr: Submit your script with pencil blocking notation and a short explanation of three key moves and their motivations.
+ex: Stage left || You're facing the audience. Which way is stage left? || Actor's left || Your left || Which way is it for the audience?
+ex: Motivation || Why might a character cross to the window? || Reason to move || To check if someone is arriving || What does it show about them?
+ex: Cheating out || Two actors talk face to face in profile. Fix? || Angle toward audience || Turn bodies about 45° toward the audience while keeping eye contact || Why?
+ex: Notation || Write "cross downstage right to the chair". || X + area || X DSR to chair || Why use pencil?
+p: B || What is blocking? || Planning where and when actors move.
+p: B || What is upstage? || The area furthest from the audience.
+p: B || What is downstage? || The area closest to the audience.
+p: B || Whose left is stage left? || The actor's left facing the audience.
+p: B || What is cheating out? || Angling the body toward the audience.
+p: I || How many stage areas are on a nine-area stage? || Nine.
+p: I || What does X mean in blocking notation? || Cross.
+p: I || Why record blocking in pencil? || It often changes in rehearsal.
+p: I || What is motivation for movement? || The reason a character moves.
+p: I || How can levels show relationships? || Higher can suggest power; lower can suggest weakness.
+p: I || What does DSL stand for? || Downstage left.
+p: C || Why is downstage centre often a strong position? || It's closest and most visible to the audience.
+p: C || What happens if an actor blocks another? || The audience can't see the hidden actor.
+p: C || Why cross on your own line? || The audience's attention follows the speaker.
+p: C || Block a moment where one character confronts another. || Sample: X DSC toward them, standing while they sit.
+mis: Moving without a reason | Turning your back to the audience without purpose | Confusing stage left with house left
+et: Name the stage area closest to the audience. | Explain one move and its motivation.
+mc: B || Blocking is || planning actors' movement | building sets | selling tickets | writing lines
+mc: B || Upstage is || furthest from the audience | closest to the audience | above the stage | the lobby
+mc: B || Downstage is || closest to the audience | furthest away | backstage | the roof
+mc: B || Stage left is || the actor's left facing the audience | the audience's left | backstage | centre
+mc: B || Cheating out means || angling toward the audience | hiding | lying | cheating at games
+mc: B || X in blocking means || cross | stop | exit only | sit
+mc: I || Blocking is recorded in || pencil | pen | paint | marker
+mc: I || A move needs || a motivation | a costume | music | a light
+mc: I || Higher levels can suggest || power | weakness | sleep | absence
+mc: I || DSL means || downstage left | dance stage light | deep stage line | down stairs left
+mc: C || Downstage centre is strong because it's || most visible | darkest | furthest | hidden
+mc: C || Cross on your own line because || attention follows the speaker | it's random | it's faster | it's required
+sa: B || What is blocking? || Planning where and when actors move on stage.
+sa: B || What is upstage? || The area of the stage furthest from the audience.
+sa: B || What is stage left? || The actor's left when facing the audience.
+sa: I || Why must every move have a motivation? || So movement is purposeful and believable.
+sa: I || What is cheating out? || Angling the body toward the audience while relating to others.
+sa: I || Write the notation for crossing upstage centre. || X USC.
+sa: C || Why is downstage centre a strong position? || It's closest and most visible to the audience.
+sa: C || What problem does blocking another actor cause? || The audience can't see the hidden actor.
+=== DR10.C1 2
+hook: Rehearsal is where a scene grows from shaky first read to confident performance. Good rehearsal isn't just repetition; it's focused problem-solving.
+sc: I can use a rehearsal process to improve a scene | I can respond to notes and feedback | I can present a polished scene to an audience
+v: rehearsal :: Practice to prepare a performance.
+v: run-through :: Performing the whole scene without stopping.
+v: notes :: Feedback given after a rehearsal.
+v: off book :: Knowing lines without the script.
+v: cue :: A signal, such as a line or action, that tells an actor what comes next.
+v: polish :: Refining details so a performance is smooth and confident.
+ts: Rehearse to Perform || Rehearsal and performance || How do I rehearse and present a scene?
+tx: A rehearsal process: ¶ 1) Table read: read the scene aloud; discuss given circumstances and objectives. ¶ 2) Blocking rehearsal: walk through moves from last lesson. ¶ 3) Line work: learn lines by repetition and cue lines; go off book. ¶ 4) Working rehearsal: stop and fix moments that aren't working (motivation, timing, energy). ¶ 5) Run-through: perform without stopping. ¶ 6) Notes: the director or peers give specific notes ("Louder on 'I never said that'"; "Pause before you cross"). ¶ 7) Polish: work on details: pace, pauses, reactions, transitions. ¶ 8) Performance. ¶ Line-learning tips: learn cue lines with your lines; record your partner's lines; walk while learning; learn in chunks. ¶ Audience etiquette and performer focus: wait in neutral before starting; hold at the end; bow together. ¶ Activity: Rehearse the blocked scene in timed stages, then present it to the class. The audience gives two stars and a wish.
+src: Original activity written for this lesson.
+st: Hold a table read | Rehearse blocking and learn lines | Work tricky moments | Run the scene and take notes | Polish and perform
+org: Rehearsal stage | Goal | What we fixed | Notes received
+an: Which rehearsal stage helped most? | How did notes change your performance? | What line-learning strategy worked for you? | How did performing for an audience feel compared with rehearsal?
+pr: Present your scene and write a rehearsal log describing each stage, notes received and how you used them.
+ex: Note || "Your energy drops in the middle." What do you do? || Specific fix || Find the objective in that section and raise the stakes || How will you test it?
+ex: Cue || What is your cue line? || Signal || The line just before yours || Why learn it?
+ex: Off book || Name two ways to learn lines. || Strategies || Record cue lines and learn in chunks || Which works best for you?
+ex: Run-through || Why not stop during a run-through? || Flow || It builds stamina and shows how the whole scene works || When do you stop?
+p: B || What is rehearsal? || Practice to prepare a performance.
+p: B || What is a run-through? || Performing the whole scene without stopping.
+p: B || What are notes? || Feedback after a rehearsal.
+p: B || What does off book mean? || Knowing lines without the script.
+p: B || What is a cue? || A signal for what comes next.
+p: I || What happens at a table read? || The scene is read aloud and discussed.
+p: I || Name one line-learning strategy. || Learn in chunks (also record cue lines).
+p: I || What is a working rehearsal? || Stopping to fix moments.
+p: I || Why give specific notes? || So actors know exactly what to change.
+p: I || What does polish mean? || Refining details for a smooth performance.
+p: I || What should actors do at the end of a scene? || Hold, then bow together.
+p: C || Why do working rehearsals before run-throughs? || To fix problems before practising the flow.
+p: C || How should you respond to a note you disagree with? || Try it first, then discuss.
+p: C || Why learn cue lines as well as your own? || So you know when to speak.
+p: C || How can pauses improve a scene? || They build tension and show thinking.
+mis: Only repeating the scene without fixing problems | Learning lines without cues | Treating notes as criticism
+et: Name one note you received and how you used it. | Explain the difference between a working rehearsal and a run-through.
+mc: B || Rehearsal is || practice for performance | the final show | a costume | a ticket
+mc: B || A run-through is || the whole scene without stopping | a warm-up | a script | a light cue
+mc: B || Notes are || feedback after rehearsal | lines | props | music
+mc: B || Off book means || knowing lines without a script | reading from the book | absent | backstage
+mc: B || A cue is || a signal for what comes next | a costume | a prop | a set
+mc: B || At a table read, the cast || reads aloud and discusses | performs fully | builds sets | sells tickets
+mc: I || A working rehearsal || stops to fix moments | never stops | is the performance | is a party
+mc: I || A good line-learning strategy is || learning in chunks | reading once | ignoring cues | guessing
+mc: I || Specific notes help actors || know exactly what to change | feel confused | stop acting | ignore feedback
+mc: I || Polish means || refining details | starting over | writing lines | building sets
+mc: C || Fix problems before run-throughs because || it saves time and builds accuracy | it's random | it's slower | it's required
+mc: C || If you disagree with a note, || try it first, then discuss | ignore it | argue | quit
+sa: B || What is a run-through? || Performing the whole scene without stopping.
+sa: B || What does off book mean? || Knowing your lines without the script.
+sa: B || What is a cue? || A signal, such as a line, that tells you what comes next.
+sa: I || Name one line-learning strategy. || Record your partner's cue lines and practise.
+sa: I || What happens in a working rehearsal? || You stop to fix moments that aren't working.
+sa: I || Why are specific notes useful? || Actors know exactly what to change.
+sa: C || Why learn cue lines? || So you know exactly when to speak.
+sa: C || How should you respond to a note you disagree with? || Try it first, then discuss.
+=== DR10.D1 1
+hook: The lights fade, a sound cue plays, and the audience gasps. None of it happens by magic. Lighting and sound operators make the atmosphere that actors perform in.
+sc: I can operate basic lighting controls safely | I can play sound cues on time | I can explain how lighting and sound create mood
+v: lighting cue :: A planned change in lighting at a specific moment.
+v: sound cue :: A planned sound or music at a specific moment.
+v: fade :: A gradual change in light or sound level.
+v: blackout :: Turning all stage lights off at once.
+v: lighting desk :: The control board for stage lights.
+v: wash :: Light that covers a large area evenly.
+ts: Light and Sound || Technical workshop || How do I operate basic lighting and sound for a performance?
+tx: Lighting basics: ¶ • A lighting desk controls channels (lights) with faders; levels go from 0 to 100%. ¶ • Common states: general wash (even light on the stage), special (a spotlight on one area), blackout. ¶ • Fades: set times (for example a 3-second fade up). ¶ • Colour and angle change mood: warm amber feels cosy; cool blue feels night or sadness; side light adds drama. ¶ Sound basics: ¶ • Use a playback program or app that holds cues in order (for example QLab on Mac, or a simple playlist that pauses between tracks). ¶ • Set levels before the show; use fades in and out; avoid clipping (distortion). ¶ Safety: never touch lamps (they get hot); use gloves for hot fixtures; keep cables taped down; don't climb without supervision and training; keep drinks away from desks. ¶ Activity: rotate through stations: (1) lighting desk: create three states for a scene (day, night, a tense moment) and record their levels; (2) sound: build a cue list of 4 sounds (doorbell, rain, music, phone) and practise firing them on cue lines.
+src: Original activity written for this lesson.
+st: Learn lighting desk controls | Create three lighting states | Learn sound playback and levels | Build a sound cue list | Practise firing cues on time
+org: Cue number | Type | Trigger (line or action) | Level or file | Fade time
+an: How did colour change the mood? | Why do fades often feel more natural than snaps? | Which cue was hardest to time? | What safety rules matter most in the booth?
+pr: Create a cue sheet with three lighting states and four sound cues for a short scene, with triggers and fade times.
+ex: Mood || Which colour suggests night? || Cool colours || Blue || Which suggests warmth?
+ex: Fade time || Why use a 3-second fade at the end of a scene? || Gentle ending || It eases the audience out of the moment || When would a blackout be better?
+ex: Sound level || A thunder effect distorts. Fix? || Clipping || Lower the level until it plays clearly || How do you test it?
+ex: Safety || A cable runs across a walkway. What do you do? || Trip hazard || Tape it down or reroute it || Why?
+p: B || What is a lighting cue? || A planned lighting change at a specific moment.
+p: B || What is a sound cue? || A planned sound at a specific moment.
+p: B || What is a fade? || A gradual change in light or sound level.
+p: B || What is a blackout? || Turning all stage lights off at once.
+p: B || What is a wash? || Light covering a large area evenly.
+p: I || Which colour often suggests warmth? || Amber.
+p: I || Which colour often suggests night? || Blue.
+p: I || What is clipping? || Distortion when sound is too loud.
+p: I || Why tape down cables? || To prevent trips.
+p: I || What is a special? || A light focused on one area.
+p: I || What triggers a cue? || A line or action.
+p: C || Why do fades often feel more natural than snaps? || Real light rarely changes instantly.
+p: C || How can side lighting change a scene? || It adds drama and shadows.
+p: C || Why rehearse cues with actors? || To time them to real performance pace.
+p: C || Design a lighting change for a sudden scary moment. || Sample: snap to a single cold special.
+mis: Touching hot lamps | Thinking sound cues can be played whenever | Ignoring levels until the show starts
+et: Name one lighting colour and the mood it creates. | Explain what triggers a cue.
+mc: B || A lighting cue is || a planned lighting change | a line | a costume | a prop
+mc: B || A blackout turns || all stage lights off | lights on | sound off | the curtain
+mc: B || A fade is || a gradual change | a sudden change | a costume | a prop
+mc: B || A wash || covers a large area evenly | lights one spot | is a sound | is a costume
+mc: B || The lighting desk || controls stage lights | plays music only | prints tickets | builds sets
+mc: B || Blue light often suggests || night | warmth | noon | fire
+mc: I || Amber light often suggests || warmth | night | fear | rain
+mc: I || Clipping means || distortion from too much volume | a haircut | a fade | a blackout
+mc: I || Tape cables down to || prevent trips | hide them only | make noise | add colour
+mc: I || A special is || a light focused on one area | a wash | a sound | a blackout
+mc: C || Fades feel natural because || real light rarely changes instantly | they're faster | they're louder | they're required
+mc: C || Rehearse cues with actors to || match real pace | skip rehearsal | add lines | change scripts
+sa: B || What is a blackout? || Turning all stage lights off at once.
+sa: B || What is a sound cue? || A planned sound at a specific moment.
+sa: B || What is a wash? || Light that covers a large area evenly.
+sa: I || What mood does blue light often create? || Night or sadness.
+sa: I || What is clipping? || Distortion when sound is too loud.
+sa: I || Name one booth safety rule. || Don't touch hot lamps (also tape down cables).
+sa: C || Why might a fade feel better than a snap? || Real light changes gradually.
+sa: C || Why rehearse cues with actors? || To time cues to the real pace of the performance.
+=== DR10.D1 2
+hook: The technical rehearsal is where actors, lights, sound and the stage manager come together for the first time. It's slow, it's detailed, and it's essential.
+sc: I can describe the purpose of a technical rehearsal | I can call or follow cues using standard language | I can work as part of a technical team
+v: technical rehearsal :: A rehearsal focused on lighting, sound and other technical elements.
+v: stage manager :: The person who runs rehearsals and calls cues during performances.
+v: standby :: A warning that a cue is coming soon.
+v: go :: The command to execute a cue.
+v: cue-to-cue :: A technical rehearsal that skips from one cue to the next.
+v: prompt book :: The stage manager's script with all cues and blocking.
+ts: Tech Rehearsal || Technical rehearsal simulation || How do we run a technical rehearsal?
+tx: Calling cues (standard language): ¶ • "Standby lighting cue 3." Operator replies: "Standing by." ¶ • On the trigger: "Lighting cue 3, go." The operator executes on "go". ¶ • Combined: "Standby lights 4 and sound B." "Lights 4, sound B, go." ¶ Cue-to-cue: the cast jumps between cue points (for example from the line before each cue) so the team can set and check each cue without running the whole show. ¶ Roles: stage manager (calls cues from the prompt book), lighting operator, sound operator, actors, assistant stage manager (props and scene changes), director (gives notes). ¶ Etiquette: quiet backstage; "hold" stops everything for safety; actors wait patiently while cues are fixed. ¶ Activity: Using last lesson's cue sheet and a short scene, run a cue-to-cue with a student stage manager, then a full technical run. Rotate roles. After each run, the team notes cue timing and problems.
+src: Original activity written for this lesson; cue-calling language reflects common theatre practice.
+st: Learn standard cue-calling language | Assign technical roles | Run a cue-to-cue | Run a full technical rehearsal | Note and fix problems
+org: Cue | Called on time? | Executed on time? | Problem | Fix
+an: Why do stage managers say "standby" before "go"? | Why is a cue-to-cue useful? | What went wrong, and how was it fixed? | Which role did you find most challenging?
+pr: Write a technical rehearsal report: your role, cues you called or ran, problems found and how the team solved them.
+ex: Calling || How do you call lighting cue 5? || Standby then go || "Standby lighting cue 5." ... "Lighting cue 5, go." || Why wait for "go"?
+ex: Cue-to-cue || Why skip from cue to cue? || Efficiency || To check every cue quickly without running the whole scene || What gets skipped?
+ex: Hold || An actor trips over a cable. What does the stage manager call? || Stop everything || "Hold!" || What happens next?
+ex: Combined cue || Lights 2 and sound A happen together. Call? || Combine || "Standby lights 2 and sound A." "Lights 2, sound A, go." || Why combine?
+p: B || What is a technical rehearsal? || A rehearsal focused on technical elements.
+p: B || Who calls cues during a show? || The stage manager.
+p: B || What does "standby" mean? || A cue is coming soon.
+p: B || What does "go" mean? || Execute the cue now.
+p: B || What is a prompt book? || The stage manager's script with cues and blocking.
+p: I || What is a cue-to-cue? || A rehearsal skipping from cue to cue.
+p: I || How does an operator reply to "standby"? || "Standing by."
+p: I || What does "hold" mean? || Stop everything.
+p: I || What does an assistant stage manager do? || Handles props and scene changes.
+p: I || Why must backstage be quiet? || So cues can be heard and the audience isn't distracted.
+p: I || Why do actors wait patiently in tech? || Cues take time to set and fix.
+p: C || Why do operators act only on "go", not "standby"? || So timing is controlled by the stage manager.
+p: C || How does a cue-to-cue save time? || It skips dialogue between cues.
+p: C || What should a team do after finding a timing problem? || Adjust the cue trigger or fade and test again.
+p: C || Why is the stage manager important to safety? || They can stop the show with "hold".
+mis: Executing a cue on "standby" | Thinking tech rehearsal is only for the tech crew | Talking backstage during runs
+et: Call one cue using standard language. | Explain the purpose of a cue-to-cue.
+mc: B || A tech rehearsal focuses on || lights and sound | costumes only | ticket sales | the audience
+mc: B || The stage manager || calls cues | writes the play | sells snacks | builds seats
+mc: B || "Standby" means || a cue is coming | do it now | stop | end
+mc: B || "Go" means || execute the cue | wait | stop | rewind
+mc: B || A prompt book contains || cues and blocking | tickets | costumes | music only
+mc: B || "Hold" means || stop everything | go faster | start | bow
+mc: I || A cue-to-cue skips || between cue points | every cue | the lights | the actors
+mc: I || Operators reply to standby with || "Standing by" | "Go" | "Hold" | "Done"
+mc: I || An ASM handles || props and scene changes | ticket sales | directing | writing
+mc: I || Backstage should be || quiet | noisy | dark always | empty
+mc: C || Operators act only on "go" so || the stage manager controls timing | it's random | it's faster | it's easier
+mc: C || After a timing problem, the team should || adjust and test again | ignore it | blame actors | skip the cue
+sa: B || What is a technical rehearsal? || A rehearsal focused on lighting, sound and other technical elements.
+sa: B || Who calls cues during a performance? || The stage manager.
+sa: B || What does "hold" mean in a rehearsal? || Stop everything immediately.
+sa: I || How do you call lighting cue 7? || "Standby lighting cue 7." ... "Lighting cue 7, go."
+sa: I || What is a cue-to-cue? || A rehearsal that skips from one cue to the next.
+sa: I || What does an operator say after "standby"? || "Standing by."
+sa: C || Why do operators wait for "go"? || So the stage manager controls exact timing.
+sa: C || Why is a cue-to-cue efficient? || It checks all cues without running all the dialogue.
