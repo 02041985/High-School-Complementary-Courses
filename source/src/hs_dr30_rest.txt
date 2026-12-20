@@ -1,0 +1,456 @@
+=== DR30.A1 1
+hook: A professional actor might play a whispering ghost one night and a roaring king the next. Extending your vocal range and control gives you more characters you can play.
+sc: I can extend my vocal range safely | I can control volume, pitch and tone across a range | I can apply vocal range to different characters
+v: vocal range :: The span of pitches a voice can produce comfortably.
+v: chest voice :: The lower, fuller register of the voice.
+v: head voice :: The higher, lighter register of the voice.
+v: placement :: Where the voice seems to resonate, such as the mask of the face or the chest.
+v: vocal fry :: A low, creaky sound produced at the bottom of the range.
+v: vocal health :: Habits that keep the voice strong and free from injury.
+ts: Range and Control || Advanced voice workshop || How do I extend my vocal range and control?
+tx: Warm-up (10 minutes): breath (4 in, 8 out on "sss"); sirens from low to high and back on "ng" and "oo"; lip trills across the range. ¶ Exploring registers (10 minutes): speak a line in chest voice, then in head voice, then find a blend. Notice where each feels comfortable. Avoid pushing chest voice too high. ¶ Placement (10 minutes): hum and move the buzz from chest to nose to forehead; say "Many men make music" with forward (mask) placement for clarity. ¶ Control drills (10 minutes): count 1–10 getting louder without pitch rising; then softer without losing support; say a line at five pitch levels. ¶ Application (15 minutes): choose three contrasting characters (an elderly professor, a young child, a military commander). Find a pitch, placement, pace and tone for each and perform one line as each. ¶ Vocal health: hydrate, warm up, avoid screaming, rest if hoarse, avoid prolonged vocal fry and whispering, which can strain the voice.
+src: Original activity written for this lesson.
+st: Warm up across the range | Explore chest and head voice | Practise placement | Drill volume and pitch control | Apply range to three characters
+org: Character | Pitch | Placement | Pace | Tone
+an: Where is your most comfortable range? | How did placement change clarity? | Which control drill was hardest? | How did vocal choices distinguish your three characters?
+pr: Perform one line as three contrasting characters and write a vocal plan for each, with a vocal health routine.
+ex: Volume without pitch || Why should pitch stay steady while volume rises? || Separate controls || Rising pitch with volume sounds strained and limits expression || How do you practise it?
+ex: Placement || Which placement helps clarity in a large theatre? || Forward/mask || Forward placement in the mask of the face || Why?
+ex: Character voice || How might an elderly professor sound? || Choices || Slightly lower pace, measured pauses, mid-low pitch, precise articulation || What would change for a child?
+ex: Health || You're hoarse after rehearsal. What do you do? || Rest || Rest your voice, hydrate and avoid whispering || Why avoid whispering?
+p: B || What is vocal range? || The span of pitches a voice can produce comfortably.
+p: B || What is chest voice? || The lower, fuller register.
+p: B || What is head voice? || The higher, lighter register.
+p: B || What is placement? || Where the voice resonates.
+p: B || What is vocal health? || Habits that protect the voice.
+p: I || What is a siren exercise? || Sliding from low to high pitch and back.
+p: I || Why avoid pushing chest voice too high? || It can strain the voice.
+p: I || What is mask placement? || Resonance in the front of the face.
+p: I || Why practise getting louder without raising pitch? || To control volume and pitch separately.
+p: I || Why can whispering strain the voice? || It creates tension without proper vocal fold support.
+p: I || Name two vocal choices for a character. || Pitch and pace.
+p: C || How does a wider range help an actor? || It allows more characters and emotions.
+p: C || How can placement help with projection? || Forward resonance carries further.
+p: C || Design a voice for a military commander. || Sample: low pitch, chest placement, clipped pace, strong volume.
+p: C || Why is a daily warm-up important for advanced actors? || It maintains range and prevents injury.
+mis: Thinking range means shouting high or low | Using vocal fry or whispering for long periods | Skipping warm-ups before demanding roles
+et: Demonstrate a siren and describe your comfortable range. | Explain one vocal health habit.
+mc: B || Vocal range is || the span of pitches you can produce | volume only | speed | silence
+mc: B || Chest voice is || lower and fuller | higher and lighter | a whisper | a song only
+mc: B || Head voice is || higher and lighter | lower and fuller | silent | shouting
+mc: B || Placement is || where the voice resonates | stage position | a costume | a light
+mc: B || A siren slides || low to high and back | fast to slow | loud to soft only | left to right
+mc: B || Vocal health includes || hydration | screaming | skipping warm-ups | whispering for hours
+mc: I || Pushing chest voice too high can || strain the voice | improve tone | add range safely | help clarity
+mc: I || Mask placement is || resonance in the front of the face | a costume mask | a stage area | a light
+mc: I || Getting louder without raising pitch trains || separate control | shouting | whispering | singing only
+mc: I || Long periods of whispering can || strain the voice | rest the voice | improve range | help projection
+mc: C || A wider range lets actors || play more characters | speak less | skip rehearsal | avoid warm-ups
+mc: C || Forward placement helps || projection | whispering | silence | vocal fry
+sa: B || What is vocal range? || The span of pitches a voice can produce comfortably.
+sa: B || What is head voice? || The higher, lighter register of the voice.
+sa: B || What is placement? || Where the voice seems to resonate.
+sa: I || Why avoid pushing chest voice too high? || It can strain and injure the voice.
+sa: I || What does a siren exercise do? || Warms up and explores the range from low to high.
+sa: I || Name one vocal health habit. || Drink water (also warm up and rest when hoarse).
+sa: C || How does forward placement help projection? || Resonance in the front of the face carries further and clearly.
+sa: C || Design a voice for a young child. || Sample: higher pitch, head voice, quick pace, bright tone.
+=== DR30.A1 2
+hook: A great role isn't just a voice or just a body. It's both, working together so completely that the audience forgets they're watching an actor.
+sc: I can develop a role through integrated voice and movement | I can use Laban efforts to shape physicality | I can sustain an integrated characterization in performance
+v: characterization :: The way an actor builds and presents a character.
+v: Laban efforts :: Movement qualities described by Rudolf Laban using weight, time, space and flow.
+v: centre :: The part of the body a character seems to lead from.
+v: tempo :: The speed of a character's movement and speech.
+v: integration :: Voice and body working together consistently.
+v: physical score :: A planned sequence of movement choices for a role.
+ts: Whole Character || Role development || How do voice and movement work together in a role?
+tx: Laban's eight efforts combine weight (strong/light), time (sudden/sustained) and space (direct/indirect): punch, slash, press, wring, dab, flick, glide, float. ¶ Example: a nervous character might "flick" (light, sudden, indirect); a determined one might "press" (strong, sustained, direct). ¶ Centres: a proud character leads from the chest; a curious one from the nose or head; a lazy one from the hips. ¶ Integration: the voice often matches the effort: a "punch" character speaks in short, strong bursts; a "float" character in light, drifting phrases. ¶ Activity: 1) Explore all eight efforts walking the room. 2) Choose the effort and centre for your role (from a monologue or scene you're preparing). 3) Add a matching vocal quality. 4) Create a physical score: entrance, key gesture, moment of change, exit. 5) Perform an extract; peers identify the effort and centre.
+src: Original activity written for this lesson; Laban effort categories are standard movement-training terms.
+st: Explore Laban's eight efforts | Choose an effort and centre for your role | Match a vocal quality | Create a physical score | Perform and get peer identification
+org: Element | Choice | Why it fits the character
+an: Which effort fits your character, and why? | How did the centre change your walk? | How did the voice follow the body? | Did your character's effort change at a key moment?
+pr: Perform an extract from your role and submit a characterization plan: effort, centre, tempo, vocal quality and physical score.
+ex: Effort || A bully character. Which effort? || Strong, sudden, direct || Punch || How might they speak?
+ex: Centre || A proud aristocrat leads from? || Body part || The chest || How does it change posture?
+ex: Change || A shy character gains confidence. How might effort change? || Shift || From flick or float to press or glide || How would the voice change?
+ex: Integration || A "float" character's voice? || Matching quality || Light, drifting, sustained phrases || What would clash?
+p: B || What is characterization? || How an actor builds and presents a character.
+p: B || Who developed the efforts? || Rudolf Laban.
+p: B || What is a centre? || The body part a character leads from.
+p: B || What is tempo? || The speed of movement and speech.
+p: B || What is integration? || Voice and body working together.
+p: I || Name the three effort factors used here. || Weight, time and space.
+p: I || Which effort is strong, sustained and direct? || Press.
+p: I || Which effort is light, sudden and indirect? || Flick.
+p: I || Which effort is light, sustained and direct? || Glide.
+p: I || Where might a curious character lead from? || The head or nose.
+p: I || What is a physical score? || A planned sequence of movement for a role.
+p: C || How can a change in effort show character growth? || The body shifts with the character's journey.
+p: C || Why should voice and movement match? || Mismatches can confuse the audience unless deliberate.
+p: C || Which effort is strong, sudden and indirect? || Slash.
+p: C || Design a centre and effort for a villain. || Sample: lead from the chin; wring (strong, sustained, indirect).
+mis: Choosing movement without connecting it to voice | Thinking Laban efforts are dance only | Keeping physicality identical when the character changes
+et: Name your character's effort and centre. | Explain how your voice matches the effort.
+mc: B || Characterization is || building a character | building a set | lighting | ticketing
+mc: B || Laban efforts were developed by || Rudolf Laban | Stanislavski | Shakespeare | Brecht
+mc: B || A centre is || the body part a character leads from | stage centre | the middle line | a costume
+mc: B || Tempo is || speed of movement and speech | volume | colour | costume
+mc: B || Integration means || voice and body work together | separate choices | no movement | no voice
+mc: B || A physical score is || a planned movement sequence | a music sheet | a review | a ticket
+mc: I || Effort factors here are || weight, time, space | colour, size, sound | height, width, depth | light, dark, shade
+mc: I || Press is || strong, sustained, direct | light, sudden, indirect | strong, sudden, direct | light, sustained, indirect
+mc: I || Flick is || light, sudden, indirect | strong, sustained, direct | strong, sudden, direct | light, sustained, direct
+mc: I || Punch is || strong, sudden, direct | light, sustained, direct | light, sudden, indirect | strong, sustained, indirect
+mc: C || A change in effort can show || character growth | a costume change | a lighting cue | an error
+mc: C || Slash is || strong, sudden, indirect | light, sustained, direct | strong, sustained, direct | light, sudden, direct
+sa: B || What is characterization? || The way an actor builds and presents a character.
+sa: B || What is a centre? || The body part a character seems to lead from.
+sa: B || What is integration? || Voice and body working together consistently.
+sa: I || Which effort is strong, sustained and direct? || Press.
+sa: I || Which effort is light, sustained and indirect? || Float.
+sa: I || Where might a proud character lead from? || The chest.
+sa: C || How can a change in effort show growth? || The body shifts as the character changes.
+sa: C || Why should voice match physical effort? || So the character feels consistent and believable.
+=== DR30.B1 1
+hook: Auditions often ask for two contrasting monologues: comic and dramatic, classical and contemporary. Contrast shows range, and range gets you cast.
+sc: I can select a monologue suited to me | I can prepare a monologue using text analysis | I can create clear contrast between two monologues
+v: monologue :: A long speech by one character.
+v: contrasting :: Clearly different in style, tone or period.
+v: audition piece :: A monologue prepared for an audition.
+v: classical :: From an older period, such as Shakespeare.
+v: contemporary :: Written recently, usually in the last few decades.
+v: given circumstances :: The facts of the scene that shape the monologue.
+ts: Two Sides || Monologue preparation || How do I prepare contrasting monologues?
+tx: Choosing a monologue: ¶ • Fits your age range and casting type. ¶ • 1–2 minutes long. ¶ • Has an objective directed at someone (not just a story). ¶ • Has a journey (the character changes). ¶ • Comes from a published play, so you can read the whole play. ¶ • Contrast: one comic, one dramatic; or one classical, one contemporary. ¶ Preparation steps: ¶ 1) Read the whole play. ¶ 2) Given circumstances: who, where, when, what just happened. ¶ 3) Who are you talking to? Place them (just beside the panel, not at the panel). ¶ 4) Objective and beats. ¶ 5) Score the text for pauses and operative words. ¶ 6) Physical choices: limited, purposeful movement. ¶ 7) Memorize and rehearse daily. ¶ Activity: browse a monologue collection or play scripts provided; shortlist four; choose two contrasting pieces; complete the analysis grid for each; begin memorizing.
+src: Original activity written for this lesson; advice reflects common audition practice.
+st: Learn criteria for choosing monologues | Shortlist four monologues | Choose two that contrast | Analyze each with given circumstances, objective and beats | Begin memorizing
+org: Monologue | Play | Given circumstances | Objective | Beats | Contrast
+an: Why does each monologue suit you? | How do your two pieces contrast? | Who is your character talking to, and where do you place them? | What is each character's journey?
+pr: Submit your two chosen monologues with analysis grids explaining objectives, beats and how they contrast.
+ex: Length || Is a 4-minute monologue suitable for an audition? || 1–2 minutes || No; trim it or choose another || Why do panels prefer shorter?
+ex: Contrast || A tragic Shakespeare speech pairs with? || Opposite || A contemporary comic monologue || Why?
+ex: Placement || Where do you place the imaginary listener? || Not the panel || Just beside or above the panel || Why not at them?
+ex: Objective || A monologue just tells a story. Problem? || Needs a want || Find what the character wants from the listener || How can you add one?
+p: B || What is a monologue? || A long speech by one character.
+p: B || What does contrasting mean? || Clearly different in style or tone.
+p: B || What is classical? || From an older period, such as Shakespeare.
+p: B || What is contemporary? || Written recently.
+p: B || How long should an audition monologue be? || About 1–2 minutes.
+p: I || Why read the whole play? || To understand given circumstances.
+p: I || Name two ways monologues can contrast. || Comic vs dramatic; classical vs contemporary.
+p: I || Where should you place the listener? || Beside or just above the panel.
+p: I || Why choose a monologue in your age range? || So you are believable in the role.
+p: I || What should a monologue have besides words? || An objective and a journey.
+p: I || Why avoid lots of movement? || It can distract from the text.
+p: C || Why is a monologue with a journey stronger? || It shows change and range.
+p: C || What problem might a very famous monologue cause? || Panels may compare you with famous performances.
+p: C || How do contrasting monologues help casting? || They show range.
+p: C || Plan the contrast for your two monologues. || Answers vary.
+mis: Choosing monologues that are too long | Picking only story-telling speeches without an objective | Performing directly to the panel
+et: Name your two monologues and how they contrast. | State the objective of one.
+mc: B || A monologue is || a long speech by one character | a duet | a song | a scene
+mc: B || Contrasting means || clearly different | identical | short | loud
+mc: B || Classical often means || Shakespeare | very recent | improvised | film
+mc: B || Contemporary means || written recently | ancient | Greek | medieval
+mc: B || An audition monologue is about || 1–2 minutes | 10 minutes | 10 seconds | an hour
+mc: B || Read the whole play to || understand given circumstances | save time | skip lines | avoid rehearsal
+mc: I || Place the listener || beside or above the panel | at the panel | behind you | on the floor
+mc: I || A monologue needs || an objective and journey | many props | a partner | music
+mc: I || A comic piece contrasts with || a dramatic piece | another comic piece | a song | silence
+mc: I || Too much movement can || distract | help always | replace text | add lines
+mc: C || A journey shows || change and range | nothing | length | costume
+mc: C || Contrasting monologues help casting by || showing range | being longer | being identical | saving time
+sa: B || What is a monologue? || A long speech by one character.
+sa: B || How long should an audition monologue be? || About one to two minutes.
+sa: B || What is a contemporary monologue? || One written recently.
+sa: I || Why should you read the whole play? || To understand the character's given circumstances.
+sa: I || Where should you place your imaginary listener? || Just beside or above the panel.
+sa: I || Name one way to make two monologues contrast. || One comic and one dramatic.
+sa: C || Why choose a monologue with a journey? || It shows the character changing and your range.
+sa: C || Why avoid monologues that only tell a story? || They often lack an objective to play.
+=== DR30.B1 2
+hook: You walk in, say your name, and have about three minutes to show who you are. Confidence in an audition comes from preparation and a clear routine.
+sc: I can follow professional audition etiquette | I can perform my monologues with confidence | I can respond to redirection from a panel
+v: slate :: Introducing yourself and your piece at the start of an audition.
+v: panel :: The people watching and judging an audition.
+v: redirect :: When a panel asks you to try a piece differently.
+v: callback :: A second audition for selected performers.
+v: cold read :: Reading a script you haven't rehearsed.
+v: headshot :: A professional photo of an actor's face used for auditions.
+ts: Audition Ready || Mock audition || How do I audition with confidence?
+tx: Audition routine: ¶ 1) Before: arrive early, warm up voice and body, review your pieces, breathe. ¶ 2) Enter: walk in confidently, greet the panel, hand in a résumé or headshot if requested. ¶ 3) Slate: "Hello, my name is ___. I'll be performing ___ from ___ by ___." ¶ 4) Moment before: take a breath, find your focus and the moment before the speech. ¶ 5) Perform: commit fully; if you forget a line, keep going in character or ask calmly to restart. ¶ 6) End: hold for a beat, then return to neutral and say "Thank you." ¶ 7) Redirect: listen, nod, try the new choice fully (it tests whether you can take direction). ¶ 8) Leave: thank the panel and exit confidently. ¶ Managing nerves: breathe slowly, power posture, focus on the objective, remember the panel wants you to do well. ¶ Activity: mock auditions with student panels; each actor performs one monologue, receives one redirect, and tries it again. Panel uses a rubric: preparation, commitment, contrast, response to direction.
+src: Original activity written for this lesson; etiquette reflects common audition practice.
+st: Learn the audition routine | Practise slating | Perform a monologue for a panel | Respond to a redirect | Give and receive rubric feedback
+org: Stage of audition | What I did | Panel feedback | Next step
+an: How did the routine help your nerves? | How well did you take the redirect? | What did serving on the panel teach you? | What will you change for a real audition?
+pr: Complete a mock audition with slate, monologue and redirect, then write a reflection using the panel's rubric feedback.
+ex: Slate || Write a slate. || Name and piece || "Hello, I'm Sara Ahmed. I'll be performing Juliet from Romeo and Juliet by William Shakespeare." || What else might you add?
+ex: Forgot a line || You go blank. Options? || Stay calm || Keep going in character, or calmly ask to restart || Which is better?
+ex: Redirect || "Try it as if she's already forgiven you." Response? || Commit to change || Nod, take a breath and perform with the new objective fully || Why does the panel ask?
+ex: Nerves || Name two strategies. || Calm the body || Slow breathing and focusing on the objective || What else helps?
+p: B || What is a slate? || Introducing yourself and your piece.
+p: B || What is a panel? || The people judging an audition.
+p: B || What is a redirect? || A request to try the piece differently.
+p: B || What is a callback? || A second audition.
+p: B || What is a cold read? || Reading an unrehearsed script.
+p: I || What should a slate include? || Your name, the character, the play and the playwright.
+p: I || How should you end a monologue? || Hold a beat, return to neutral and say thank you.
+p: I || Why does a panel give redirects? || To see if you can take direction.
+p: I || Name a way to manage nerves. || Slow breathing.
+p: I || What should you do before entering? || Warm up and review your pieces.
+p: I || What is a headshot? || A professional photo used for auditions.
+p: C || Why commit fully to a redirect even if you disagree? || It shows flexibility and professionalism.
+p: C || Why should you not look directly at the panel during a monologue? || It makes them feel they must act as the listener.
+p: C || How can serving on a panel help you as an actor? || You see what makes auditions strong.
+p: C || What should you do if you forget a line? || Stay in character or calmly ask to restart.
+mis: Apologizing repeatedly for mistakes | Ignoring or half-trying a redirect | Skipping the slate or rushing the moment before
+et: Deliver your slate. | Describe how you responded to a redirect.
+mc: B || A slate is || introducing yourself and your piece | a stage | a light | a costume
+mc: B || A panel is || people judging the audition | a curtain | a set | a prop
+mc: B || A redirect asks you to || try it differently | leave | stop | repeat exactly
+mc: B || A callback is || a second audition | a phone call | a curtain call | a rehearsal
+mc: B || A cold read is || an unrehearsed script reading | a cold room | a winter play | a warm-up
+mc: B || A headshot is || a professional face photo | a script | a review | a ticket
+mc: I || A slate includes || name, character, play and playwright | your address | your grades | your age only
+mc: I || End a monologue by || holding a beat and saying thank you | running out | bowing deeply | apologizing
+mc: I || Panels redirect to see if you || take direction | know the lines | own a costume | sing
+mc: I || To manage nerves, || breathe slowly | rush | skip warm-up | apologize
+mc: C || Committing fully to a redirect shows || flexibility | stubbornness | fear | confusion
+mc: C || Avoid looking at the panel because || they'd feel they must play the listener | it's rude always | it's illegal | they leave
+sa: B || What is a slate? || Introducing yourself and your piece at the start.
+sa: B || What is a callback? || A second audition for selected performers.
+sa: B || What is a redirect? || When the panel asks you to try the piece differently.
+sa: I || What should a slate include? || Your name, the character, the play and the playwright.
+sa: I || How should you end your monologue? || Hold a beat, return to neutral and say thank you.
+sa: I || Name one way to manage audition nerves. || Breathe slowly and focus on the objective.
+sa: C || Why do panels give redirects? || To see whether you can take direction.
+sa: C || Why place the listener beside the panel instead of at it? || So the panel can watch without being drawn into the scene.
+=== DR30.C1 1
+hook: Every play starts with someone deciding to write it. A one-act play is short enough to finish this term and long enough to tell a complete story.
+sc: I can structure a one-act play with a clear dramatic arc | I can write dialogue and stage directions in correct format | I can adapt a source story for the stage
+v: one-act play :: A short play performed without an intermission.
+v: dramatic arc :: The structure of exposition, rising action, climax and resolution.
+v: inciting incident :: The event that sets the main conflict in motion.
+v: stage directions :: Written instructions about action, setting and delivery.
+v: adaptation :: Turning a story from another form into a play.
+v: script format :: The standard layout for writing a play.
+ts: Write It || Playwriting workshop || How do I write or adapt a one-act play?
+tx: Structure (10–15 minutes of stage time): ¶ • Exposition: who, where, what's normal. ¶ • Inciting incident: something disrupts normal. ¶ • Rising action: obstacles and tactics escalate. ¶ • Climax: the highest point of conflict. ¶ • Resolution: what changes. ¶ Keep it manageable: 2–4 characters, one or two locations, a single main conflict. ¶ Dialogue tips: people interrupt and avoid saying exactly what they mean (subtext); each character has a distinct voice; cut lines that don't move the story. ¶ Script format: character names in capitals centred or on the left; dialogue under the name; stage directions in italics or brackets in present tense: (She slams the door.) ¶ Adaptation: choose a short story, folktale or poem (with permission or in the public domain); identify its key events; decide what must be shown vs told; turn narration into action and dialogue. ¶ Activity: outline your play's arc on a five-box grid, write the first two pages, and share in a writers' circle.
+src: Original activity written for this lesson.
+st: Learn the dramatic arc | Choose an original idea or source to adapt | Outline the arc in five boxes | Write the first two pages in script format | Share in a writers' circle
+org: Exposition | Inciting incident | Rising action | Climax | Resolution
+an: What is your play's central conflict? | Where is the inciting incident? | How does each character sound different? | What did you cut or change when adapting?
+pr: Submit your five-box outline and the first two pages of your one-act in correct script format.
+ex: Inciting incident || A family dinner play. Inciting incident? || Disruption || A letter arrives revealing a secret || How does it raise stakes?
+ex: Format || Write a line of dialogue with a stage direction. || Name, direction, line || MAYA: (crossing to the window) He's not coming. || Why present tense?
+ex: Subtext dialogue || Rewrite "I'm angry you forgot my birthday." || Indirect || "Nice of you to stop by. Today." || What does it suggest?
+ex: Adaptation || A narrator says "She was terrified." How to stage it? || Show, don't tell || She backs away, grips the chair, speaks in a whisper || Why show?
+p: B || What is a one-act play? || A short play with no intermission.
+p: B || What is the dramatic arc? || Exposition, rising action, climax and resolution.
+p: B || What is the inciting incident? || The event that starts the main conflict.
+p: B || What are stage directions? || Instructions about action and setting.
+p: B || What is an adaptation? || Turning a story from another form into a play.
+p: I || What tense are stage directions written in? || Present tense.
+p: I || How many characters suit a one-act? || About 2–4.
+p: I || What is the climax? || The highest point of conflict.
+p: I || Why include subtext in dialogue? || Real people rarely say exactly what they mean.
+p: I || How is a character name written in a script? || In capitals before the line.
+p: I || Why limit locations? || It makes the play easier to stage.
+p: C || How do you turn narration into drama? || Show it through action and dialogue.
+p: C || Why should you cut lines that don't move the story? || To keep the play focused and paced.
+p: C || What permission issues arise in adaptation? || Use public domain works or get permission.
+p: C || Outline a one-act in five boxes. || Answers vary.
+mis: Writing too many characters and locations | Writing stage directions in past tense | Telling emotions through narration instead of action
+et: State your play's inciting incident. | Write one correctly formatted line with a stage direction.
+mc: B || A one-act play has || no intermission | three acts | two intervals | no dialogue
+mc: B || The inciting incident || starts the conflict | ends the play | is the title | is the cast
+mc: B || Stage directions describe || action and setting | ticket prices | the audience | reviews
+mc: B || An adaptation || turns a story into a play | is always original | is a review | is a costume
+mc: B || The climax is || the highest point of conflict | the start | the cast list | the intermission
+mc: B || Exposition introduces || who, where and what's normal | the ending | the review | the climax
+mc: I || Stage directions are written in || present tense | past tense | future tense | questions
+mc: I || A one-act suits about || 2–4 characters | 30 characters | 0 characters | 100 characters
+mc: I || Character names in scripts are || in capitals | in lowercase only | hidden | in italics only
+mc: I || Subtext in dialogue means || characters don't say exactly what they mean | long speeches | stage directions | songs
+mc: C || To dramatize "She was terrified", || show it through action | write it as narration | skip it | add a narrator only
+mc: C || For adaptation, use || public domain works or permission | any work freely | only films | nothing
+sa: B || What is the dramatic arc? || Exposition, rising action, climax and resolution.
+sa: B || What is the inciting incident? || The event that sets the main conflict in motion.
+sa: B || What is an adaptation? || Turning a story from another form into a play.
+sa: I || What tense are stage directions written in? || Present tense.
+sa: I || Why keep a one-act to a few characters and locations? || It keeps it focused and easy to stage.
+sa: I || Why use subtext in dialogue? || Real people often don't say exactly what they mean.
+sa: C || How do you show a narrated emotion on stage? || Through action, movement and dialogue.
+sa: C || What must you check when adapting a story? || That it's public domain or you have permission.
+=== DR30.C1 2
+hook: Your script is written. Now you need to turn it into a living performance: cast it, block it, rehearse it and bring it in front of an audience.
+sc: I can lead a rehearsal process for a one-act | I can make directorial choices that serve the script | I can collaborate with actors and technicians
+v: casting :: Choosing actors for roles.
+v: production meeting :: A meeting where the director and designers coordinate.
+v: rehearsal schedule :: A plan of what will be rehearsed and when.
+v: director's vision :: The director's overall interpretation of the play.
+v: dress rehearsal :: A full rehearsal with costumes, lights and sound.
+v: stage manager :: The person who organizes rehearsals and runs the show.
+ts: Direct the One-Act || Production project || How do I direct my one-act?
+tx: Director's workflow: ¶ 1) Vision: one sentence about what the play means and how it should feel. ¶ 2) Casting: hold short readings; cast for fit and commitment. ¶ 3) Production meeting: share the vision with lighting, sound, costume and set designers; agree on a simple, achievable design. ¶ 4) Rehearsal schedule (example over 4 weeks): Week 1 table read and blocking; Week 2 working rehearsals and off book; Week 3 runs, technical elements added; Week 4 tech, dress and performance. ¶ 5) Rehearse: use actable notes; protect the play's meaning; stay open to actors' ideas. ¶ 6) Tech and dress: run cue-to-cue, then full dress. ¶ 7) Perform and reflect. ¶ Playwright-director tip: when directing your own script, be willing to rewrite lines that don't work on their feet. ¶ Activity: Today, write your vision, hold casting readings, build a four-week schedule, and run your first table read and blocking session.
+src: Original activity written for this lesson.
+st: Write a director's vision | Hold casting readings | Hold a production meeting | Build a rehearsal schedule | Run the first table read and blocking
+org: Week | Rehearsal goals | People needed | Technical tasks
+an: How does your vision guide design choices? | What did you look for in casting? | What did the table read reveal about your script? | What lines might need rewriting?
+pr: Submit your director's vision, cast list, production meeting notes and four-week rehearsal schedule, plus a log of your first rehearsal.
+ex: Vision || Write a vision for a play about friendship ending. || One sentence || "Two friends discover they've grown in different directions, and it hurts more than a fight." || How does it guide lighting?
+ex: Schedule || When should actors be off book? || Mid-process || By the end of week 2 || Why then?
+ex: Rewrite || A line gets an unintended laugh. What do you do? || Playwright-director || Rewrite or cut it if the laugh isn't wanted || Why is this an advantage?
+ex: Production meeting || The lighting designer wants a complex design. Response? || Achievable and on vision || Discuss how it serves the vision and what's realistic in the time || Why compromise?
+p: B || What is casting? || Choosing actors for roles.
+p: B || What is a production meeting? || A meeting coordinating the director and designers.
+p: B || What is a dress rehearsal? || A full rehearsal with costumes, lights and sound.
+p: B || What is a director's vision? || The overall interpretation of the play.
+p: B || Who runs the show during performance? || The stage manager.
+p: I || When should actors be off book in a 4-week process? || By the end of week 2.
+p: I || What happens in week 1? || Table read and blocking.
+p: I || What should you look for in casting? || Fit for the role and commitment.
+p: I || Why hold a production meeting? || To align design with the vision.
+p: I || What is a cue-to-cue? || A technical rehearsal skipping between cues.
+p: I || Why keep designs simple? || They must be achievable in the time.
+p: C || What advantage does a playwright-director have? || They can rewrite lines that don't work.
+p: C || How should a director balance vision and actors' ideas? || Stay open to ideas that serve the vision.
+p: C || Why add technical elements in week 3, not week 1? || Actors need to be secure first.
+p: C || Build a 4-week schedule for your one-act. || Answers vary.
+mis: Leaving technical rehearsals until the performance day | Casting only friends | Refusing to change the script after rehearsals start
+et: State your director's vision. | Name the goal of each rehearsal week.
+mc: B || Casting is || choosing actors | building sets | writing reviews | selling tickets
+mc: B || A production meeting || coordinates director and designers | is the show | is an audition | is a party
+mc: B || A dress rehearsal includes || costumes, lights and sound | scripts only | no actors | the audience only
+mc: B || A director's vision is || the overall interpretation | a costume | a light | a script page
+mc: B || The stage manager || runs the show | writes the play | casts actors | sells snacks
+mc: B || Week 1 usually includes || table read and blocking | the performance | dress rehearsal | reviews
+mc: I || Actors are off book by || end of week 2 | opening night | week 0 | never
+mc: I || Cast for || fit and commitment | friendship only | height only | random
+mc: I || Production meetings align || design with vision | ticket prices | lunch | homework
+mc: I || Keep designs || achievable | as complex as possible | secret | unplanned
+mc: C || A playwright-director can || rewrite lines | skip rehearsal | ignore actors | avoid tech
+mc: C || Technical elements are added in || week 3 | week 1 | after the show | never
+sa: B || What is casting? || Choosing actors for roles.
+sa: B || What is a dress rehearsal? || A full rehearsal with costumes, lights and sound.
+sa: B || What is a director's vision? || The director's overall interpretation of the play.
+sa: I || When should actors be off book in a four-week process? || By the end of week 2.
+sa: I || Why hold a production meeting? || To coordinate design with the director's vision.
+sa: I || What should you look for in casting? || Fit for the role and commitment.
+sa: C || What advantage does directing your own script give you? || You can rewrite lines that don't work in rehearsal.
+sa: C || Why add technical elements later in the process? || Actors need to be secure in lines and blocking first.
+=== DR30.D1 1
+hook: Before a single nail is hammered, designers pitch their ideas with sketches, models and mood boards. A good design presentation makes the director see the world of the play.
+sc: I can create a design concept for set, lighting or costume | I can present design ideas with visual materials | I can justify design choices with evidence from the script
+v: design concept :: The central idea behind a production's visual design.
+v: mood board :: A collage of images, colours and textures that shows a design's feel.
+v: rendering :: A coloured drawing of a design.
+v: ground plan :: A bird's-eye view drawing of the set.
+v: plot :: A designer's plan, such as a lighting plot showing where lights go.
+v: colour palette :: A chosen set of colours used across a design.
+ts: Design the World || Design presentation || How do I present a theatre design?
+tx: Choose one area: set, lighting or costume, for a play the class has studied (or your one-act). ¶ Step 1, Script research: list every clue about setting, time period, mood and character. ¶ Step 2, Concept: one sentence connecting design to the play's meaning ("The house is closing in on them"). ¶ Step 3, Visuals: ¶ • Set: ground plan (to scale, e.g. 1:50) plus a rendering or simple model. ¶ • Lighting: mood board, colour palette, cue list for 3–5 key moments, simple plot. ¶ • Costume: renderings for 2–3 characters with fabric swatches and colour notes. ¶ Step 4, Justify: link each choice to the script ("Act 1 says the curtains are always drawn, so..."). ¶ Step 5, Practicality: budget, safety, quick changes, sightlines. ¶ Presentation (5 minutes): concept, visuals, three justified choices, practical considerations, questions.
+src: Original activity written for this lesson.
+st: Research the script for design clues | Write a design concept | Create visual materials | Justify choices with script evidence | Present and answer questions
+org: Script clue | Design choice | How it supports the concept | Practical note
+an: How does your concept connect to the play's meaning? | Which script clue influenced you most? | How did practical limits shape your design? | What questions did the audience ask?
+pr: Present your design (5 minutes) with visuals and submit a design statement with at least three script-justified choices.
+ex: Scale || On a 1:50 ground plan, a 6 m wide stage is how wide? || Divide by 50 || 600 cm ÷ 50 = 12 cm || How deep is a 4 m stage?
+ex: Concept || A play about a family hiding secrets. Set concept? || Visual metaphor || Walls slightly too close, doors that never quite close || How might lighting support it?
+ex: Justify || Why put a character in grey? || Script link || The script says she "fades into the background" || What colour would contrast?
+ex: Practicality || A costume change happens in 30 seconds. Design solution? || Quick change || Velcro or magnetic closures, a layered costume || Why matters?
+p: B || What is a design concept? || The central idea behind the visual design.
+p: B || What is a mood board? || A collage showing a design's feel.
+p: B || What is a rendering? || A coloured drawing of a design.
+p: B || What is a ground plan? || A bird's-eye view of the set.
+p: B || What is a colour palette? || A chosen set of colours.
+p: I || On a 1:50 plan, how long is 2 m? || 4 cm.
+p: I || On a 1:50 plan, 10 cm represents? || 5 m.
+p: I || Why justify choices with script evidence? || So the design serves the play.
+p: I || What does a lighting plot show? || Where lights are placed.
+p: I || Name one practical consideration. || Budget (also safety, quick changes, sightlines).
+p: I || Why include fabric swatches? || To show texture and colour.
+p: C || How does a concept connect design to meaning? || It turns the play's ideas into visual choices.
+p: C || How can colour show a character's journey? || The palette can shift as the character changes.
+p: C || Why consider sightlines in set design? || All the audience must see the action.
+p: C || On a 1:25 plan, how long is 3 m? || 12 cm.
+mis: Choosing designs because they look nice without script links | Ignoring scale on ground plans | Forgetting practical limits like budget and quick changes
+et: State your design concept. | Justify one choice with script evidence.
+mc: B || A design concept is || the central visual idea | a ticket | a cast list | a review
+mc: B || A mood board shows || a design's feel | the script | the cast | the schedule
+mc: B || A ground plan is || a bird's-eye view of the set | a costume sketch | a lighting cue | a poster
+mc: B || A rendering is || a coloured design drawing | a script | a review | a program
+mc: B || A colour palette is || a chosen set of colours | paint brushes only | a light | a costume
+mc: B || A lighting plot shows || where lights go | the script | the cast | the costumes
+mc: I || At 1:50, 2 m is || 4 cm | 2 cm | 10 cm | 50 cm
+mc: I || At 1:50, 6 m is || 12 cm | 6 cm | 30 cm | 3 cm
+mc: I || Justify choices with || script evidence | personal taste only | random ideas | trends
+mc: I || A quick-change solution is || Velcro closures | many buttons | heavy layers glued | no costume
+mc: C || At 1:25, 3 m is || 12 cm | 3 cm | 75 cm | 25 cm
+mc: C || Sightlines matter because || all the audience must see | it's cheaper | it's faster | it's tradition only
+sa: B || What is a design concept? || The central idea behind a production's visual design.
+sa: B || What is a ground plan? || A bird's-eye view drawing of the set.
+sa: B || What is a mood board? || A collage of images and colours showing a design's feel.
+sa: I || On a 1:50 ground plan, how long is a 5 m wall? || 10 cm.
+sa: I || Why justify design choices with script evidence? || So the design serves the play.
+sa: I || Name one practical consideration in design. || Budget (also safety, quick changes or sightlines).
+sa: C || How can colour show a character's journey? || The palette can shift as the character changes.
+sa: C || On a 1:25 plan, how long is 4 m? || 16 cm.
+=== DR30.D1 2
+hook: A theatre review helps audiences decide what to see, and helps artists understand how their work landed. A good review describes, analyzes and evaluates, with evidence.
+sc: I can describe a production clearly | I can analyze acting, directing and design choices | I can evaluate a production with supported judgments
+v: review :: A written evaluation of a performance.
+v: critic :: A person who writes reviews.
+v: production values :: The quality of technical elements such as set, lights and costumes.
+v: evaluation :: A judgment about quality supported by evidence.
+v: synopsis :: A brief summary of the plot.
+v: spoiler :: Information that reveals key surprises.
+ts: The Critic || Review writing || How do I write a theatre review?
+tx: Structure (500–700 words): ¶ 1) Headline and opening hook: one sentence capturing your overall impression. ¶ 2) Basic information: title, playwright, company or school, venue, date. ¶ 3) Brief synopsis (no spoilers). ¶ 4) Acting: specific moments ("When ___ paused before answering, the silence said more than words"). ¶ 5) Directing: pace, staging, how the vision came through. ¶ 6) Design: set, lighting, sound, costume, and how they served the story. ¶ 7) Evaluation: overall judgment with reasons; who would enjoy it. ¶ Language: use precise drama vocabulary (blocking, pace, subtext, wash, cue); describe before you judge; balance strengths and areas for improvement; be respectful to performers, especially in school productions. ¶ Activity: watch a recorded or live production (or a classmate's one-act), take notes on a four-column grid (acting, directing, design, audience response), then draft your review. Peer-edit for evidence and vocabulary.
+src: Original activity written for this lesson.
+st: Learn review structure | Watch a production and take notes | Draft the synopsis and analysis | Write a supported evaluation | Peer-edit for evidence and vocabulary
+org: Acting | Directing | Design | Audience response
+an: Which specific moment best supports your judgment? | How did design serve the story? | How did you balance praise and criticism? | Who is the audience for your review?
+pr: Write a 500–700 word theatre review with a hook, synopsis, analysis of acting, directing and design, and a supported evaluation.
+ex: Specific evidence || Rewrite "The acting was good." || Specific moment || "Ahmed's stillness while the others argued made his final outburst shocking." || Why stronger?
+ex: Spoiler || Should you reveal the twist ending? || No spoilers || No; hint at it without revealing || Why?
+ex: Balance || How do you mention a weakness respectfully? || Constructive || "The pace dipped in the middle scenes, though the final scene recovered strongly." || Why balance?
+ex: Design || How might you describe lighting? || Effect on story || "Cold blue washes made the hospital feel lonely." || What vocabulary helped?
+p: B || What is a review? || A written evaluation of a performance.
+p: B || What is a critic? || A person who writes reviews.
+p: B || What is a synopsis? || A brief plot summary.
+p: B || What is a spoiler? || Information that reveals key surprises.
+p: B || What are production values? || The quality of technical elements.
+p: I || What basic information belongs in a review? || Title, playwright, company, venue and date.
+p: I || Why use specific moments? || They support judgments with evidence.
+p: I || Name three areas to analyze. || Acting, directing and design.
+p: I || Why describe before judging? || Readers need to know what happened before your judgment.
+p: I || How long should the review be? || About 500–700 words.
+p: I || Why avoid spoilers? || So readers can enjoy the surprises.
+p: C || How should you criticize school productions? || Respectfully and constructively.
+p: C || What makes an evaluation convincing? || Clear reasons supported by evidence.
+p: C || Why mention who would enjoy the show? || It helps readers decide.
+p: C || Rewrite "The set was cool." || Sample: "The tilted set mirrored the family's off-balance relationships."
+mis: Retelling the whole plot | Giving opinions without evidence | Being harsh or personal about performers
+et: Write one specific evidence sentence about acting. | State your overall evaluation with a reason.
+mc: B || A review is || a written evaluation | a script | a costume | a ticket
+mc: B || A critic || writes reviews | directs plays | builds sets | runs lights
+mc: B || A synopsis is || a brief plot summary | the full script | a review score | a cast list
+mc: B || A spoiler || reveals surprises | is a costume | is a light | is a prop
+mc: B || Production values describe || technical quality | ticket price | cast size | the theatre's age
+mc: B || A review includes || title and playwright | the actors' addresses | ticket sales | rehearsal notes
+mc: I || Support judgments with || specific moments | rumours | guesses | nothing
+mc: I || Three areas to analyze are || acting, directing, design | snacks, seats, parking | tickets, posters, lobby | weather, time, traffic
+mc: I || Describe before judging so || readers know what happened | it's longer | it's harder | it's required
+mc: I || Avoid spoilers so || readers enjoy surprises | reviews are shorter | actors are happy | it's easier
+mc: C || A convincing evaluation has || reasons with evidence | strong opinions only | long plot retelling | no examples
+mc: C || School production criticism should be || respectful and constructive | harsh | personal | avoided entirely
+sa: B || What is a synopsis? || A brief summary of the plot.
+sa: B || What is a spoiler? || Information that reveals key surprises.
+sa: B || What are production values? || The quality of technical elements like set, lights and costumes.
+sa: I || Why should reviews include specific moments? || They support judgments with evidence.
+sa: I || Name three areas a review should analyze. || Acting, directing and design.
+sa: I || Rewrite "The lighting was nice." || "Warm amber light made the final reunion feel like home."
+sa: C || What makes an evaluation convincing? || Clear reasons supported by specific evidence.
+sa: C || How should you write about weaknesses in a school show? || Respectfully and constructively, balanced with strengths.
