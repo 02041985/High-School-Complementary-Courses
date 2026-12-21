@@ -1,0 +1,456 @@
+=== PSY20.A1 1
+hook: Do people really only use 10% of their brains? Does listening to Mozart make babies smarter? Psychologists answer questions like these with the scientific method, not opinions.
+sc: I can describe the steps of the scientific method in psychology | I can write a testable hypothesis | I can identify independent and dependent variables
+v: scientific method :: A systematic process for testing ideas with evidence.
+v: hypothesis :: A testable prediction.
+v: independent variable :: The factor the researcher changes.
+v: dependent variable :: The factor that is measured.
+v: operational definition :: A precise description of how a variable is measured.
+v: replication :: Repeating a study to check whether results hold.
+ts: Psychology as Science || Research methods || How do psychologists use the scientific method?
+tx: Steps: ¶ 1) Ask a question ("Does sleep affect memory?"). ¶ 2) Review existing research. ¶ 3) Form a hypothesis: "Students who sleep 8 hours will recall more words than students who sleep 4 hours." ¶ 4) Design a study: choose variables, participants and method. ¶ 5) Collect data. ¶ 6) Analyze results. ¶ 7) Draw conclusions and report. ¶ 8) Replicate. ¶ Variables: IV = hours of sleep; DV = number of words recalled. ¶ Operational definitions: "memory" = number of words correctly recalled from a 20-word list after 10 minutes. ¶ Good hypotheses are testable and falsifiable (could be shown wrong). ¶ Myth check: the "10% of the brain" claim is false; brain imaging shows activity across virtually all regions over a day. The "Mozart effect" on infant intelligence has not been supported by later research. ¶ Activity: write hypotheses with IVs, DVs and operational definitions for five questions; design a simple class study (e.g. does background music affect typing speed?).
+src: Original activity written for this lesson; myth information from introductory psychology sources.
+st: Learn the steps of the scientific method | Write testable hypotheses | Identify IV and DV | Write operational definitions | Design a simple class study
+org: Question | Hypothesis | IV | DV | Operational definition
+an: Why must a hypothesis be falsifiable? | How do operational definitions make research clearer? | Why is replication important? | How would you test a popular psychology claim?
+pr: Design a simple psychology study with a question, hypothesis, IV, DV, operational definitions and method steps.
+ex: Variables || "Does caffeine improve reaction time?" IV and DV? || Change vs measure || IV: caffeine (yes/no); DV: reaction time in ms || Operational definition?
+ex: Hypothesis || Write a hypothesis for screen time and sleep. || Testable || "Teens who use screens for 1 hour before bed will fall asleep later than those who don't." || How is it falsifiable?
+ex: Operational || Operationally define "stress." || Measurable || Score on a validated stress questionnaire (or heart rate) || Why choose one?
+ex: Myth || Is "we use only 10% of our brains" true? || Evidence || No; imaging shows activity across the brain || Where might the myth come from?
+p: B || What is the scientific method? || A systematic process for testing ideas.
+p: B || What is a hypothesis? || A testable prediction.
+p: B || What is the independent variable? || The factor the researcher changes.
+p: B || What is the dependent variable? || The factor that is measured.
+p: B || What is replication? || Repeating a study to check results.
+p: I || What is an operational definition? || A precise description of how a variable is measured.
+p: I || What does falsifiable mean? || It could be shown wrong by evidence.
+p: I || In "Does music affect test scores?", what is the IV? || Music.
+p: I || In that study, what is the DV? || Test scores.
+p: I || Why review existing research? || To build on what's already known.
+p: I || Is the 10% brain myth true? || No.
+p: C || Why is "Some people are happier" not a good hypothesis? || It's vague and not clearly testable.
+p: C || Operationally define "aggression" in children. || Number of hitting or pushing acts in 30 minutes of play.
+p: C || Why is replication important? || It shows results are reliable, not a fluke.
+p: C || Write a falsifiable hypothesis. || Answers vary.
+mis: Confusing IV and DV | Writing vague hypotheses | Believing popular claims without evidence
+et: Identify the IV and DV in a study. | Write one testable hypothesis.
+mc: B || The scientific method is || a systematic testing process | an opinion | a guess | a story
+mc: B || A hypothesis is || a testable prediction | a proven fact | a conclusion | a variable
+mc: B || The IV is || what the researcher changes | what is measured | a participant | a result
+mc: B || The DV is || what is measured | what is changed | the researcher | the question
+mc: B || Replication means || repeating a study | ignoring results | changing the topic | publishing
+mc: B || Falsifiable means || could be shown wrong | always true | unprovable | an opinion
+mc: I || An operational definition || describes how a variable is measured | is a dictionary meaning | is a hypothesis | is a result
+mc: I || In a caffeine and reaction time study, the IV is || caffeine | reaction time | participants | the lab
+mc: I || In that study, the DV is || reaction time | caffeine | the researcher | coffee brand
+mc: I || The 10% brain claim is || false | true | proven | partly true
+mc: C || "Some people are happier" is a poor hypothesis because it's || vague | specific | measured | falsifiable
+mc: C || Replication shows results are || reliable | wrong | biased | random
+sa: B || What is a hypothesis? || A testable prediction.
+sa: B || What is the independent variable? || The factor the researcher changes.
+sa: B || What is the dependent variable? || The factor that is measured.
+sa: I || What is an operational definition? || A precise description of how a variable is measured.
+sa: I || Identify the IV and DV: "Does exercise improve mood?" || IV: exercise; DV: mood (e.g. a mood questionnaire score).
+sa: I || What does it mean for a hypothesis to be falsifiable? || Evidence could show it to be wrong.
+sa: C || Why is replication important in psychology? || It shows results are reliable rather than a fluke.
+sa: C || Operationally define "sleep quality." || Sample: hours of uninterrupted sleep measured by a sleep tracker.
+=== PSY20.A1 2
+hook: "Left-brained people are logical!" "This quiz reveals your true personality!" Pop psychology is everywhere. Science gives you tools to tell the difference.
+sc: I can distinguish scientific psychology from pop psychology | I can identify red flags in psychological claims | I can evaluate a claim using evidence
+v: pop psychology :: Popular ideas about the mind that may not be supported by research.
+v: pseudoscience :: Claims presented as scientific without proper evidence.
+v: anecdote :: A personal story used as evidence.
+v: peer review :: Evaluation of research by other experts before publication.
+v: correlation :: A relationship between two variables.
+v: causation :: When one variable directly causes a change in another.
+ts: Science or Pop? || Critical thinking || How do I tell science from pop psychology?
+tx: Red flags: ¶ • Relies on anecdotes and testimonials ("It worked for me!"). ¶ • No peer-reviewed research, or cites studies that don't support it. ¶ • Unfalsifiable or vague claims (horoscope-like statements that fit everyone, known as the Barnum or Forer effect). ¶ • Confuses correlation with causation. ¶ • Sells a product or quick fix. ¶ • Oversimplifies (e.g. "left-brain vs right-brain people"; research shows people use both hemispheres together). ¶ Scientific signs: peer-reviewed studies; large, representative samples; control groups; replication; cautious language ("may", "is associated with"). ¶ Correlation vs causation: ice cream sales and drowning both rise in summer; heat (a third variable) explains both. ¶ Evaluating a claim (checklist): Who says it? What's the evidence? Is it peer-reviewed? Could something else explain it? Is anyone profiting? ¶ Activity: evaluate five claims (e.g. learning styles, left/right brain, personality quizzes, "you can't learn after age X", social media and mood) with the checklist, then research one in depth.
+src: Original activity written for this lesson; examples from introductory psychology and critical-thinking sources.
+st: Learn red flags of pop psychology | Learn signs of good science | Distinguish correlation and causation | Evaluate five claims | Research one claim in depth
+org: Claim | Source | Evidence | Red flags | Verdict
+an: Which red flag appeared most often? | How did correlation vs causation trip people up? | Why are anecdotes weak evidence? | What claim surprised you most?
+pr: Evaluate five psychological claims with the checklist and write a 300-word evidence-based analysis of one.
+ex: Correlation || Students who eat breakfast get better grades. Does breakfast cause better grades? || Third variables || Not necessarily; other factors like family routines may explain both || How could you test causation?
+ex: Barnum || "You sometimes doubt yourself but are strong inside." Why does it feel accurate? || Barnum effect || It's vague enough to fit almost anyone || Where do you see this?
+ex: Left/right || Are people left-brained or right-brained? || Research || No; both hemispheres work together, though some functions are lateralized || What's lateralization?
+ex: Anecdote || "My cousin tried it and it worked." Strong evidence? || Anecdote || No; one case can't show a general effect || What would be stronger?
+p: B || What is pop psychology? || Popular ideas that may lack research support.
+p: B || What is pseudoscience? || Claims presented as science without proper evidence.
+p: B || What is an anecdote? || A personal story used as evidence.
+p: B || What is peer review? || Evaluation by other experts before publication.
+p: B || What is correlation? || A relationship between two variables.
+p: I || What is causation? || One variable directly causes change in another.
+p: I || What is the Barnum effect? || Believing vague statements apply specifically to you.
+p: I || Name two red flags. || Anecdotes and selling a product.
+p: I || Why are control groups important? || They show what happens without the treatment.
+p: I || Are people left- or right-brained? || No; both hemispheres work together.
+p: I || What does "is associated with" signal? || Cautious, scientific language.
+p: C || Why doesn't correlation prove causation? || A third variable or reverse causation may explain it.
+p: C || Ice cream sales and drownings rise together. Why? || Hot weather increases both.
+p: C || How could you test whether a claim is causal? || Run a controlled experiment.
+p: C || Evaluate a claim of your choice. || Answers vary.
+mis: Treating anecdotes as proof | Assuming correlation means causation | Trusting a claim because it sounds scientific
+et: Name two red flags. | Explain correlation vs causation with an example.
+mc: B || Pop psychology is || popular ideas that may lack evidence | peer-reviewed research | a lab | a degree
+mc: B || Pseudoscience || lacks proper evidence | is peer-reviewed | is replicated | uses control groups
+mc: B || An anecdote is || a personal story | a study | a statistic | a lab
+mc: B || Peer review is || expert evaluation | a friend's opinion | a quiz | an ad
+mc: B || Correlation is || a relationship between variables | proof of cause | a hypothesis | a sample
+mc: B || A red flag is || selling a quick fix | a control group | replication | large samples
+mc: I || Causation means || one variable causes change | they're unrelated | a coincidence | a survey
+mc: I || The Barnum effect involves || vague statements seeming personal | memory loss | vision | sleep
+mc: I || Control groups show || results without treatment | the hypothesis | only the treatment | nothing
+mc: I || The left/right brain idea is || an oversimplification | fully proven | always true | a law
+mc: C || Ice cream and drownings both rise due to || hot weather | ice cream | drowning | coincidence only
+mc: C || To test causation, run || a controlled experiment | a survey only | an anecdote | a quiz
+sa: B || What is pseudoscience? || Claims presented as scientific without proper evidence.
+sa: B || What is an anecdote? || A personal story used as evidence.
+sa: B || What is peer review? || Evaluation of research by other experts before publication.
+sa: I || What is the Barnum effect? || Believing vague, general statements apply specifically to you.
+sa: I || Name two red flags of pop psychology. || Reliance on anecdotes and selling a product or quick fix.
+sa: I || Why are anecdotes weak evidence? || One case can't show a general effect.
+sa: C || Why doesn't correlation prove causation? || A third variable or reverse causation might explain the relationship.
+sa: C || How could you test whether a claim is causal? || Run a controlled experiment with random assignment.
+=== PSY20.B1 1
+hook: Your eyes detect light, but your brain decides what you see. Sensation and perception are two different steps in how we experience the world.
+sc: I can distinguish sensation from perception | I can explain transduction and thresholds | I can describe how expectations affect perception
+v: sensation :: Detecting physical energy (light, sound, pressure) with sense organs.
+v: perception :: The brain's organization and interpretation of sensations.
+v: transduction :: Converting physical energy into neural signals.
+v: absolute threshold :: The minimum stimulus detected 50% of the time.
+v: sensory adaptation :: Reduced sensitivity to an unchanging stimulus.
+v: top-down processing :: Perception guided by expectations and knowledge.
+ts: Sense and Perceive || Psychology lab || How are sensation and perception different?
+tx: Sensation: receptors detect energy (eyes: light; ears: sound waves; skin: pressure, temperature). Transduction turns this energy into neural impulses sent to the brain. ¶ Perception: the brain organizes and interprets signals (recognizing a face, hearing words in noise). ¶ Thresholds: ¶ • Absolute threshold: e.g. a candle flame seen about 48 km away on a clear, dark night (a classic textbook estimate). ¶ • Difference threshold (just noticeable difference): Weber's law says the change needed is a constant proportion; e.g. if you can notice a 2% weight change, adding 2 g to 100 g is noticeable, but you'd need 20 g for 1,000 g. ¶ Sensory adaptation: you stop noticing your watch or a room's smell. ¶ Bottom-up vs top-down: bottom-up builds from raw sensory input; top-down uses expectations (reading "THE CAT" with an ambiguous middle letter). ¶ Activity: stations: (1) sensory adaptation (hand in warm vs cold water, then lukewarm); (2) Weber's law with weighted envelopes; (3) ambiguous figures; (4) reading jumbled-letter words.
+src: Original activity written for this lesson; threshold examples are common introductory psychology illustrations.
+st: Learn sensation and transduction | Learn thresholds and Weber's law | Experience sensory adaptation | Explore top-down processing | Record lab results
+org: Station | What I sensed | What I perceived | Concept shown
+an: How did the lukewarm water feel to each hand, and why? | How does Weber's law explain the envelope results? | How did expectations change what you perceived? | Why is perception not a perfect copy of reality?
+pr: Complete the four lab stations and write a lab report explaining each result with sensation and perception concepts.
+ex: Weber || If the JND is 5%, what change is noticeable for 200 g? || 5% × 200 || 10 g || For 600 g?
+ex: Adaptation || Why do you stop noticing your shirt on your skin? || Unchanging stimulus || Sensory adaptation || Why is this useful?
+ex: Transduction || What does the retina do? || Convert energy || Converts light into neural signals || What does the cochlea do?
+ex: Top-down || Why can you read "Yuo cna raed tihs"? || Expectations || Top-down processing fills in using knowledge of words || When might it cause errors?
+p: B || What is sensation? || Detecting physical energy with sense organs.
+p: B || What is perception? || The brain's interpretation of sensations.
+p: B || What is transduction? || Converting energy into neural signals.
+p: B || What is sensory adaptation? || Reduced sensitivity to unchanging stimuli.
+p: B || What is top-down processing? || Perception guided by expectations.
+p: I || What is the absolute threshold? || The minimum stimulus detected 50% of the time.
+p: I || What is the difference threshold? || The smallest noticeable change.
+p: I || What does Weber's law state? || The noticeable change is a constant proportion.
+p: I || JND 2%; base 500 g. Noticeable change? || 10 g.
+p: I || What is bottom-up processing? || Building perception from raw sensory input.
+p: I || Where does transduction occur for hearing? || The cochlea.
+p: C || JND 4%; base 750 g. Noticeable change? || 30 g.
+p: C || Why does lukewarm water feel different to each hand after adaptation? || Each hand adapted to a different temperature.
+p: C || How can top-down processing cause errors? || Expectations make us see what we expect, not what's there.
+p: C || Why is perception not a perfect copy of reality? || The brain interprets and fills in information.
+mis: Thinking we see exactly what's there | Confusing sensation and perception | Thinking adaptation means the stimulus disappeared
+et: Explain sensation vs perception with an example. | Apply Weber's law to a number.
+mc: B || Sensation is || detecting energy | interpreting meaning | remembering | dreaming
+mc: B || Perception is || interpreting sensations | detecting light only | a reflex | a muscle
+mc: B || Transduction converts || energy into neural signals | thoughts into words | food into energy | light into heat
+mc: B || Sensory adaptation is || reduced sensitivity to unchanging stimuli | increased pain | memory loss | learning
+mc: B || Top-down processing uses || expectations | raw input only | reflexes | muscles
+mc: B || The retina converts || light | sound | pressure | taste
+mc: I || Absolute threshold is detected || 50% of the time | 100% of the time | never | 10% of the time
+mc: I || Weber's law says the JND is || a constant proportion | a constant amount | zero | random
+mc: I || JND 2% of 500 g is || 10 g | 2 g | 50 g | 100 g
+mc: I || Hearing transduction occurs in || the cochlea | the retina | the skin | the tongue
+mc: C || JND 4% of 750 g is || 30 g | 4 g | 75 g | 300 g
+mc: C || Top-down errors happen when || expectations override input | input is clear | we sleep | we adapt
+sa: B || What is the difference between sensation and perception? || Sensation detects energy; perception interprets it.
+sa: B || What is transduction? || Converting physical energy into neural signals.
+sa: B || What is sensory adaptation? || Reduced sensitivity to an unchanging stimulus.
+sa: I || What does Weber's law state? || The just noticeable difference is a constant proportion of the original stimulus.
+sa: I || If the JND is 5%, what change is noticeable for a 400 g weight? || 20 g.
+sa: I || What is top-down processing? || Perception guided by expectations and knowledge.
+sa: C || Why does lukewarm water feel warm to one hand and cool to the other after adaptation? || Each hand adapted to a different starting temperature.
+sa: C || If the JND is 3%, what change is noticeable for 1,200 g? || 36 g.
+=== PSY20.B1 2
+hook: Two lines that are exactly the same length look different. A still image seems to move. Perceptual illusions reveal the shortcuts your brain uses to make sense of the world.
+sc: I can explain Gestalt principles of perception | I can analyze how illusions reveal perceptual processes | I can explain depth and size cues
+v: illusion :: A perception that doesn't match physical reality.
+v: Gestalt :: A school of psychology emphasizing that the whole is different from the sum of its parts.
+v: figure–ground :: Separating an object (figure) from its background (ground).
+v: depth cue :: Information that helps judge distance.
+v: size constancy :: Perceiving objects as the same size even when their image on the retina changes.
+v: Müller-Lyer illusion :: Lines of equal length that look different because of arrow-like ends.
+ts: Fooling the Brain || Illusion lab || What do illusions teach us about perception?
+tx: Gestalt principles: ¶ • Figure–ground: Rubin's vase (faces or vase). ¶ • Proximity: close items are grouped. ¶ • Similarity: similar items are grouped. ¶ • Closure: we fill gaps to see complete shapes. ¶ • Continuity: we follow smooth lines. ¶ Depth cues: ¶ • Monocular: relative size, linear perspective (parallel lines converge), interposition (overlap), texture gradient, shading. ¶ • Binocular: retinal disparity (each eye sees a slightly different image), convergence. ¶ Illusions: ¶ • Müller-Lyer: the line with outward "fins" looks longer; one explanation links it to depth cues from corners of buildings, though explanations are debated. ¶ • Ponzo: two equal lines between converging lines (like railway tracks); the higher one looks longer because it seems farther away. ¶ • Ames room: a distorted room makes people look tiny or giant. ¶ Activity: rotate through illusion stations; measure the lines with a ruler; identify which principle or cue explains each illusion; create your own illusion poster.
+src: Original activity written for this lesson; illusion explanations from introductory psychology sources.
+st: Learn Gestalt principles | Learn monocular and binocular depth cues | Experience classic illusions | Measure and explain each illusion | Create an illusion poster
+org: Illusion | What I perceived | Physical reality | Principle or cue
+an: Why do illusions work even when you know they're illusions? | Which depth cue explains the Ponzo illusion? | How do Gestalt principles help us in daily life? | Why are illusions useful to psychologists?
+pr: Create an illusion poster that demonstrates one principle or depth cue, with a written explanation and a measurement showing the physical reality.
+ex: Ponzo || Why does the top line look longer? || Linear perspective || Converging lines suggest it's farther away, so the brain enlarges it || What everyday scene is similar?
+ex: Closure || Why do we see a circle in a dashed outline? || Gestalt || Closure fills in gaps || Where do logos use this?
+ex: Binocular || Close one eye and touch two fingertips. Why harder? || Lost binocular cue || Retinal disparity is lost || What cue still helps?
+ex: Size constancy || A friend walks away. Why don't they seem to shrink? || Constancy || The brain adjusts for distance || When does it fail?
+p: B || What is an illusion? || A perception that doesn't match reality.
+p: B || What is figure–ground? || Separating an object from its background.
+p: B || What is proximity in Gestalt? || Grouping close items together.
+p: B || What is closure? || Filling gaps to see whole shapes.
+p: B || What is a depth cue? || Information to judge distance.
+p: I || Name two monocular depth cues. || Linear perspective and interposition.
+p: I || Name a binocular depth cue. || Retinal disparity.
+p: I || What is size constancy? || Perceiving objects as the same size despite distance.
+p: I || What is the Müller-Lyer illusion? || Equal lines look different due to fin ends.
+p: I || What is the Ponzo illusion? || Equal lines look different between converging lines.
+p: I || What is similarity in Gestalt? || Grouping similar items.
+p: C || Why do illusions still work when we know about them? || Perceptual processes are automatic.
+p: C || How does an Ames room trick perception? || Its distorted shape looks normal, so size cues mislead.
+p: C || Why are illusions useful to psychologists? || They reveal how perception works.
+p: C || How does interposition show depth? || An object blocking another seems closer.
+mis: Thinking illusions mean our eyes are broken | Thinking perception is a direct copy of reality | Confusing monocular and binocular cues
+et: Explain one illusion with a principle or cue. | Name two Gestalt principles.
+mc: B || An illusion is || perception not matching reality | a dream | a memory | a reflex
+mc: B || Figure–ground separates || object from background | colour from shape | sound from light | left from right
+mc: B || Proximity groups || close items | far items | similar colours | sounds only
+mc: B || Closure || fills gaps | opens shapes | removes lines | adds colour
+mc: B || A depth cue helps judge || distance | colour | sound | taste
+mc: B || Rubin's vase shows || figure–ground | closure | size constancy | adaptation
+mc: I || A monocular cue is || linear perspective | retinal disparity | convergence | stereo vision
+mc: I || A binocular cue is || retinal disparity | interposition | shading | texture gradient
+mc: I || Size constancy means objects seem || the same size at different distances | to shrink | to grow | invisible
+mc: I || The Ponzo illusion uses || converging lines | colours | sounds | motion
+mc: C || Illusions still work because perception is || automatic | conscious | random | learned only once
+mc: C || Interposition shows that the blocking object is || closer | farther | bigger | smaller
+sa: B || What is figure–ground? || Separating an object (figure) from its background (ground).
+sa: B || What is closure? || Filling in gaps to see complete shapes.
+sa: B || What is an illusion? || A perception that doesn't match physical reality.
+sa: I || Name two monocular depth cues. || Linear perspective and interposition (also relative size or texture gradient).
+sa: I || What is size constancy? || Perceiving objects as the same size even as their distance changes.
+sa: I || Explain the Ponzo illusion. || Converging lines suggest depth, so the upper line seems farther and is perceived as longer.
+sa: C || Why do illusions work even when you know about them? || Perceptual processes happen automatically.
+sa: C || Why are illusions useful for psychologists? || They reveal the shortcuts and rules the brain uses in perception.
+=== PSY20.C1 1
+hook: Why does a dog sit for a treat, a student study for praise, or someone keep checking their phone? Operant conditioning explains how consequences shape behaviour.
+sc: I can explain operant conditioning | I can distinguish reinforcement from punishment, positive from negative | I can explain reinforcement schedules
+v: operant conditioning :: Learning in which behaviour is shaped by its consequences.
+v: reinforcement :: A consequence that increases a behaviour.
+v: punishment :: A consequence that decreases a behaviour.
+v: positive :: Adding a stimulus.
+v: negative :: Removing a stimulus.
+v: schedule of reinforcement :: The pattern of when reinforcement is given.
+ts: Consequences Count || Learning theory || How does operant conditioning work?
+tx: B. F. Skinner studied operant conditioning using a "Skinner box" where animals pressed levers for food. ¶ Four types: ¶ • Positive reinforcement (add something pleasant → behaviour increases): praise for homework. ¶ • Negative reinforcement (remove something unpleasant → behaviour increases): a seatbelt beep stops when you buckle up. ¶ • Positive punishment (add something unpleasant → behaviour decreases): extra chores for breaking a rule. ¶ • Negative punishment (remove something pleasant → behaviour decreases): losing phone time. ¶ Key: "positive/negative" = adding/removing; "reinforcement/punishment" = increases/decreases behaviour. Negative reinforcement is not punishment. ¶ Schedules: ¶ • Continuous: every time (fast learning, fast extinction). ¶ • Fixed ratio: after a set number (every 5 sales). ¶ • Variable ratio: after an unpredictable number (slot machines, many apps) — most resistant to extinction. ¶ • Fixed interval: after a set time (weekly pay). ¶ • Variable interval: after unpredictable time (pop quizzes). ¶ Shaping: reinforcing small steps toward a goal behaviour. ¶ Activity: classify 12 scenarios; identify schedules in apps and games; design a shaping plan to teach a new habit.
+src: Original activity written for this lesson; theory from introductory psychology sources.
+st: Learn Skinner's work | Learn the four types of consequences | Classify scenarios | Identify reinforcement schedules | Design a shaping plan
+org: Scenario | Added or removed | Behaviour up or down | Type
+an: Why is negative reinforcement often confused with punishment? | Which schedule is used in social media and games, and why? | How does shaping work? | What are limits of punishment?
+pr: Classify 12 operant conditioning scenarios and design a shaping plan to build a habit, explaining the reinforcement used.
+ex: Classify || You take a painkiller and your headache goes away, so you take one next time. Type? || Removed unpleasant; behaviour up || Negative reinforcement || Why not punishment?
+ex: Classify || A teen loses phone privileges for missing curfew. Type? || Removed pleasant; behaviour down || Negative punishment || What's the goal?
+ex: Schedule || A worker is paid for every 10 items made. Schedule? || Set number || Fixed ratio || What about a slot machine?
+ex: Shaping || How would you shape a habit of running 5 km? || Small steps || Reinforce walking, then jogging 1 km, then 2 km... up to 5 km || What reinforcer would you use?
+p: B || What is operant conditioning? || Learning through consequences.
+p: B || What is reinforcement? || A consequence that increases behaviour.
+p: B || What is punishment? || A consequence that decreases behaviour.
+p: B || What does positive mean here? || Adding a stimulus.
+p: B || What does negative mean here? || Removing a stimulus.
+p: I || Who studied operant conditioning with a box? || B. F. Skinner.
+p: I || Praise for homework is? || Positive reinforcement.
+p: I || A seatbelt beep stopping when you buckle is? || Negative reinforcement.
+p: I || Extra chores for breaking a rule is? || Positive punishment.
+p: I || Weekly pay is which schedule? || Fixed interval.
+p: I || What is shaping? || Reinforcing small steps toward a goal.
+p: C || Which schedule is most resistant to extinction? || Variable ratio.
+p: C || Pop quizzes are which schedule? || Variable interval.
+p: C || Why is negative reinforcement not punishment? || It increases behaviour.
+p: C || Why might punishment have limits? || It can cause fear or teach what not to do without teaching what to do.
+mis: Thinking negative reinforcement means punishment | Thinking positive means good | Ignoring schedules of reinforcement
+et: Classify one scenario. | Explain variable ratio with an example.
+mc: B || Operant conditioning is learning through || consequences | reflexes only | genes | dreams
+mc: B || Reinforcement || increases behaviour | decreases behaviour | stops learning | is random
+mc: B || Punishment || decreases behaviour | increases behaviour | is always physical | is reinforcement
+mc: B || Positive means || adding | removing | good | happy
+mc: B || Negative means || removing | adding | bad | sad
+mc: B || Skinner studied || operant conditioning | dreams | personality | memory only
+mc: I || A seatbelt beep stopping is || negative reinforcement | positive punishment | negative punishment | positive reinforcement
+mc: I || Losing phone time is || negative punishment | positive reinforcement | negative reinforcement | positive punishment
+mc: I || Weekly pay is || fixed interval | variable ratio | fixed ratio | variable interval
+mc: I || Shaping reinforces || small steps | only the final behaviour | nothing | punishment
+mc: C || Most resistant to extinction is || variable ratio | continuous | fixed interval | fixed ratio
+mc: C || Pop quizzes are || variable interval | fixed ratio | continuous | fixed interval
+sa: B || What is operant conditioning? || Learning in which behaviour is shaped by its consequences.
+sa: B || What is negative reinforcement? || Removing something unpleasant to increase a behaviour.
+sa: B || What is positive punishment? || Adding something unpleasant to decrease a behaviour.
+sa: I || Classify: a child gets a sticker for reading. || Positive reinforcement.
+sa: I || What is a fixed ratio schedule? || Reinforcement after a set number of responses.
+sa: I || What is shaping? || Reinforcing small steps toward a goal behaviour.
+sa: C || Why is a variable ratio schedule so powerful? || The unpredictable reward makes behaviour very resistant to extinction.
+sa: C || Why is negative reinforcement not the same as punishment? || Negative reinforcement increases behaviour; punishment decreases it.
+=== PSY20.C1 2
+hook: You can remember a song from childhood but forget what you had for lunch. Memory isn't a video recorder; it's a process of encoding, storing and rebuilding.
+sc: I can describe encoding, storage and retrieval | I can explain the multi-store model of memory | I can apply strategies to improve memory
+v: encoding :: Getting information into memory.
+v: storage :: Keeping information over time.
+v: retrieval :: Getting information out of memory.
+v: short-term memory :: Brief storage of a limited amount of information.
+v: long-term memory :: Relatively permanent storage with large capacity.
+v: chunking :: Grouping items into meaningful units.
+ts: How Memory Works || Memory lab || How is memory encoded, stored and retrieved?
+tx: Multi-store model (Atkinson and Shiffrin, 1968): sensory memory → (attention) → short-term memory → (encoding, rehearsal) → long-term memory. ¶ • Sensory memory: very brief (iconic visual memory lasts well under a second). ¶ • Short-term/working memory: about 7 ± 2 items (Miller, 1956), lasting about 15–30 seconds without rehearsal; many modern estimates suggest closer to 4 chunks. ¶ • Long-term memory: explicit (episodic events, semantic facts) and implicit (procedural skills like riding a bike). ¶ Encoding: deeper, meaningful processing improves memory (levels of processing). ¶ Retrieval: recall (fill in the blank) vs recognition (multiple choice); cues help. ¶ Forgetting: decay, interference, retrieval failure. Ebbinghaus's forgetting curve shows rapid forgetting soon after learning. ¶ Memory is reconstructive: Elizabeth Loftus showed wording ("smashed" vs "hit") changed people's speed estimates and memories of a car crash. ¶ Strategies: chunking, spaced practice, retrieval practice (self-testing), elaboration, mnemonics, sleep. ¶ Activity: memory experiments: digit span; chunking a 12-digit number; levels-of-processing word lists; a misinformation demonstration.
+src: Original activity written for this lesson; research from introductory psychology sources.
+st: Learn the multi-store model | Test your digit span | Try chunking | Compare levels of processing | Explore reconstructive memory
+org: Experiment | Result | Concept shown
+an: What was your digit span? | How did chunking change your recall? | Why did deeper processing improve memory? | What does the Loftus study suggest about eyewitness testimony?
+pr: Complete the four memory experiments, write a lab report and design a study plan using three evidence-based memory strategies.
+ex: Chunking || Chunk 4 0 3 5 5 5 1 2 3 4. || Group || 403-555-1234 || How many chunks?
+ex: Digit span || 7 ± 2 gives what range? || Add and subtract || 5 to 9 items || What do modern estimates suggest?
+ex: Recall vs recognition || Which is easier, multiple choice or fill-in-the-blank? || Cues || Recognition (multiple choice) || Why?
+ex: Loftus || "Smashed" vs "hit" changed what? || Wording || Estimated speed and false memories of broken glass || Why does this matter for courts?
+p: B || What is encoding? || Getting information into memory.
+p: B || What is storage? || Keeping information over time.
+p: B || What is retrieval? || Getting information out of memory.
+p: B || What is short-term memory? || Brief, limited storage.
+p: B || What is long-term memory? || Relatively permanent, large storage.
+p: I || What is chunking? || Grouping items into meaningful units.
+p: I || What is Miller's estimate of STM capacity? || 7 ± 2 items.
+p: I || How long does STM last without rehearsal? || About 15–30 seconds.
+p: I || What is episodic memory? || Memory for personal events.
+p: I || What is procedural memory? || Memory for skills.
+p: I || What is retrieval practice? || Self-testing to strengthen memory.
+p: C || What did Loftus show? || Wording can change memories.
+p: C || Why does deeper processing help? || Meaningful connections create stronger memories.
+p: C || What does the forgetting curve show? || Rapid forgetting soon after learning.
+p: C || Name three memory strategies. || Chunking, spaced practice and retrieval practice.
+mis: Thinking memory is like a video recording | Rereading notes instead of self-testing | Thinking forgetting means the memory is gone
+et: Describe the multi-store model. | Name one evidence-based study strategy.
+mc: B || Encoding is || getting information in | getting it out | forgetting | sleeping
+mc: B || Retrieval is || getting information out | getting it in | storing | sensing
+mc: B || STM is || brief and limited | permanent | unlimited | unconscious
+mc: B || LTM is || relatively permanent | lasting 2 seconds | tiny | a reflex
+mc: B || Chunking || groups items | deletes items | adds noise | is forgetting
+mc: B || The multi-store model was proposed by || Atkinson and Shiffrin | Skinner | Freud | Pavlov
+mc: I || Miller's STM estimate is || 7 ± 2 | 100 | 1 | 50 ± 10
+mc: I || STM lasts about || 15–30 seconds | 1 day | 1 year | forever
+mc: I || Episodic memory is for || personal events | skills | reflexes | grammar
+mc: I || Procedural memory is for || skills | facts | events | names
+mc: C || Loftus showed || wording changes memories | memory is perfect | STM is unlimited | dreams predict memory
+mc: C || The forgetting curve shows || rapid early forgetting | no forgetting | slow early forgetting | perfect recall
+sa: B || What are the three memory processes? || Encoding, storage and retrieval.
+sa: B || What is chunking? || Grouping items into meaningful units.
+sa: B || What is long-term memory? || Relatively permanent storage with large capacity.
+sa: I || What is Miller's estimate of short-term memory capacity? || 7 ± 2 items.
+sa: I || What is the difference between episodic and semantic memory? || Episodic is personal events; semantic is facts.
+sa: I || Why does retrieval practice improve memory? || Recalling information strengthens memory pathways.
+sa: C || What did Elizabeth Loftus's research show? || The wording of questions can change memories.
+sa: C || What does the forgetting curve suggest about studying? || Review soon and repeatedly to slow forgetting.
+=== PSY20.D1 1
+hook: Before a big test, your heart races, your palms sweat and your stomach flips. That's the stress response: an ancient survival system working in a modern world.
+sc: I can explain the physiological stress response | I can describe the general adaptation syndrome | I can distinguish short-term and chronic stress effects
+v: stress :: The body's response to demands or threats.
+v: stressor :: An event or situation that causes stress.
+v: fight-or-flight :: The body's rapid response to threat, preparing to fight or flee.
+v: cortisol :: A stress hormone released by the adrenal glands.
+v: general adaptation syndrome :: Selye's three stages of stress: alarm, resistance, exhaustion.
+v: eustress :: Positive stress that motivates.
+ts: Under Pressure || Biology of stress || How does the stress response work?
+tx: The stress response: ¶ 1) The brain (hypothalamus) detects a threat. ¶ 2) The sympathetic nervous system triggers fight-or-flight: adrenaline (epinephrine) increases heart rate, breathing and blood sugar; digestion slows; pupils dilate. ¶ 3) The HPA axis (hypothalamus–pituitary–adrenal) releases cortisol for longer-lasting energy. ¶ 4) The parasympathetic nervous system calms the body afterward ("rest and digest"). ¶ Hans Selye's general adaptation syndrome: ¶ • Alarm: fight-or-flight activates. ¶ • Resistance: the body stays on alert, using resources. ¶ • Exhaustion: long-term stress depletes resources, increasing illness risk. ¶ Short-term stress can sharpen focus (eustress). Chronic stress is linked to sleep problems, weakened immunity, headaches, and anxiety. ¶ Yerkes–Dodson law: performance improves with arousal up to a point, then declines. ¶ Activity: map your own stress response; identify stressors in teen life; graph the Yerkes–Dodson curve; discuss eustress vs distress. (If stress feels overwhelming, talk to a trusted adult or counsellor.)
+src: Original activity written for this lesson; information from introductory psychology and health sources.
+st: Learn the stress response pathway | Learn Selye's three stages | Compare eustress and distress | Explore the Yerkes–Dodson law | Map personal stressors
+org: Stage | What happens in the body | Example
+an: Why did the fight-or-flight response evolve? | What happens in the exhaustion stage? | When is stress helpful? | Which common teen stressors did you identify?
+pr: Create an annotated diagram of the stress response and general adaptation syndrome, with examples of eustress and chronic stress effects.
+ex: Hormones || Which hormone acts quickly in fight-or-flight? || Fast response || Adrenaline (epinephrine) || Which acts longer?
+ex: GAS || Weeks of exam pressure with no rest. Which stage? || Selye || Resistance, possibly heading to exhaustion || What are the risks?
+ex: Yerkes–Dodson || Why might you perform worse when extremely anxious? || Too much arousal || Performance declines past the optimal arousal level || What's optimal?
+ex: Parasympathetic || What calms the body after stress? || Nervous system || The parasympathetic nervous system || How can breathing help?
+p: B || What is stress? || The body's response to demands or threats.
+p: B || What is a stressor? || Something that causes stress.
+p: B || What is fight-or-flight? || A rapid response preparing to fight or flee.
+p: B || What is cortisol? || A stress hormone.
+p: B || What is eustress? || Positive, motivating stress.
+p: I || Name Selye's three stages. || Alarm, resistance and exhaustion.
+p: I || Which nervous system triggers fight-or-flight? || The sympathetic nervous system.
+p: I || What does adrenaline do? || Increases heart rate and breathing.
+p: I || What is the HPA axis? || Hypothalamus–pituitary–adrenal pathway.
+p: I || What calms the body after stress? || The parasympathetic nervous system.
+p: I || Name one effect of chronic stress. || Weakened immunity (also sleep problems).
+p: C || What is the Yerkes–Dodson law? || Performance rises with arousal to a point, then falls.
+p: C || Why did the stress response evolve? || To help survive physical threats.
+p: C || Why can modern stress be harmful? || Stressors are often long-lasting and not physical.
+p: C || Give an example of eustress. || Excitement before a performance.
+mis: Thinking all stress is bad | Thinking stress is only in the mind | Ignoring chronic stress
+et: Describe the fight-or-flight response. | Name Selye's three stages.
+mc: B || Stress is || the response to demands | always positive | a disease | a muscle
+mc: B || A stressor is || a cause of stress | a hormone | a stage | a muscle
+mc: B || Fight-or-flight prepares the body to || fight or flee | sleep | digest | relax
+mc: B || Cortisol is || a stress hormone | a vitamin | a nerve | a muscle
+mc: B || Eustress is || positive stress | harmful stress | no stress | illness
+mc: B || The first GAS stage is || alarm | exhaustion | resistance | recovery
+mc: I || Fight-or-flight is triggered by the || sympathetic nervous system | parasympathetic system | digestive system | skeletal system
+mc: I || Adrenaline || increases heart rate | slows breathing | causes sleep | lowers blood sugar
+mc: I || The parasympathetic system || calms the body | triggers panic | releases adrenaline | stops breathing
+mc: I || Chronic stress can || weaken immunity | improve sleep always | cure illness | have no effects
+mc: C || Yerkes–Dodson says performance || rises then falls with arousal | always rises | always falls | is unaffected
+mc: C || Modern stress can harm because stressors are || long-lasting | always physical | short | rare
+sa: B || What is a stressor? || An event or situation that causes stress.
+sa: B || What is fight-or-flight? || The body's rapid response that prepares it to fight or flee.
+sa: B || What is eustress? || Positive stress that motivates.
+sa: I || Name Selye's three stages of the general adaptation syndrome. || Alarm, resistance and exhaustion.
+sa: I || What does the parasympathetic nervous system do? || Calms the body after stress.
+sa: I || Name two effects of chronic stress. || Sleep problems and weakened immunity.
+sa: C || What does the Yerkes–Dodson law state? || Performance improves with arousal up to an optimal point, then declines.
+sa: C || Why can the stress response be a problem today? || Modern stressors are often long-lasting, keeping the body on alert too long.
+=== PSY20.D1 2
+hook: You can't remove all stress from life, but you can change how you respond to it. Healthy coping strategies are skills you can learn and practise.
+sc: I can distinguish problem-focused and emotion-focused coping | I can identify healthy and unhealthy coping strategies | I can create a personal coping plan
+v: coping :: Efforts to manage stress.
+v: problem-focused coping :: Dealing directly with the cause of stress.
+v: emotion-focused coping :: Managing emotional reactions to stress.
+v: resilience :: The ability to adapt and recover from difficulties.
+v: social support :: Help and comfort from other people.
+v: mindfulness :: Paying attention to the present moment without judgment.
+ts: Cope Well || Health psychology || What are healthy ways to cope with stress?
+tx: Two main types (Lazarus and Folkman): ¶ • Problem-focused: make a study schedule, break a project into steps, talk to a teacher about a deadline. Best when the stressor can be changed. ¶ • Emotion-focused: deep breathing, exercise, talking to a friend, journalling, mindfulness. Best when the stressor can't be changed right away. ¶ Healthy strategies (evidence-supported): regular physical activity; sleep (teens often need 8–10 hours); slow breathing (e.g. in 4, out 6); time management; social support; mindfulness; hobbies; limiting caffeine. ¶ Unhealthy strategies: avoidance or procrastination, substance use, excessive screen time to escape, isolating yourself, ignoring sleep. They may feel good briefly but often increase stress later. ¶ Resilience grows through supportive relationships, problem-solving skills, realistic optimism and self-care. ¶ When to get help: if stress feels overwhelming, lasts a long time or affects daily life, talk to a trusted adult, school counsellor or doctor. ¶ Activity: sort coping strategies; try a breathing exercise and a 5-minute mindfulness practice; create a personal coping plan for two real stressors.
+src: Original activity written for this lesson; strategies from health psychology sources. Students who need support should speak with a school counsellor or trusted adult.
+st: Learn problem- and emotion-focused coping | Sort healthy and unhealthy strategies | Practise breathing and mindfulness | Identify personal stressors | Create a coping plan
+org: Stressor | Can I change it? | Problem-focused strategy | Emotion-focused strategy | Support person
+an: When is problem-focused coping better? | Which strategy worked best for you in class? | Why do unhealthy strategies feel good at first? | Who are your support people?
+pr: Create a personal coping plan for two stressors with problem-focused and emotion-focused strategies, support people and a "when to get help" note.
+ex: Choose || A big test next week. Which coping type first? || Can change it || Problem-focused: make a study plan || Add an emotion-focused strategy.
+ex: Choose || A family member is ill. Which coping type? || Can't change it || Emotion-focused: talk to someone, exercise, journal || Who could support you?
+ex: Unhealthy || Why is procrastination an unhealthy coping strategy? || Short vs long term || It relieves stress now but increases it later || What could replace it?
+ex: Breathing || How long is one breath at in 4, out 6? || Add || 10 seconds || How many breaths per minute?
+p: B || What is coping? || Efforts to manage stress.
+p: B || What is problem-focused coping? || Dealing with the cause of stress.
+p: B || What is emotion-focused coping? || Managing emotional reactions.
+p: B || What is resilience? || Ability to recover from difficulties.
+p: B || What is social support? || Help from other people.
+p: I || When is problem-focused coping best? || When the stressor can be changed.
+p: I || When is emotion-focused coping best? || When the stressor can't be changed right away.
+p: I || Name two healthy strategies. || Exercise and sleep.
+p: I || Name two unhealthy strategies. || Avoidance and substance use.
+p: I || How much sleep do teens often need? || About 8–10 hours.
+p: I || What is mindfulness? || Paying attention to the present without judgment.
+p: C || Breathing in 4, out 6: breaths per minute? || 6.
+p: C || Why do unhealthy strategies increase stress later? || They don't address the problem and can create new ones.
+p: C || How does resilience develop? || Through support, skills and self-care.
+p: C || When should someone seek help? || When stress is overwhelming, long-lasting or affects daily life.
+mis: Thinking emotion-focused coping is "weak" | Using avoidance as a long-term strategy | Thinking asking for help means failing
+et: Name one problem-focused and one emotion-focused strategy. | Name one support person.
+mc: B || Coping is || managing stress | causing stress | ignoring life | a hormone
+mc: B || Problem-focused coping || addresses the cause | ignores the cause | is always emotional | is avoidance
+mc: B || Emotion-focused coping || manages feelings | changes the stressor | is studying | is planning
+mc: B || Resilience is || recovering from difficulty | never feeling stress | a hormone | a disease
+mc: B || Social support is || help from others | social media only | being alone | a test
+mc: B || A healthy strategy is || exercise | avoidance | substance use | isolation
+mc: I || Problem-focused works best when the stressor || can be changed | can't be changed | is unknown | is past
+mc: I || An unhealthy strategy is || procrastination | sleep | exercise | talking to a friend
+mc: I || Teens often need || 8–10 hours of sleep | 4 hours | 14 hours | 2 hours
+mc: I || Mindfulness is || present-moment attention | daydreaming | worrying | multitasking
+mc: C || In 4, out 6 gives || 6 breaths per minute | 10 per minute | 4 per minute | 60 per minute
+mc: C || Seek help when stress || affects daily life | is mild once | is eustress | is over
+sa: B || What is problem-focused coping? || Dealing directly with the cause of stress.
+sa: B || What is emotion-focused coping? || Managing emotional reactions to stress.
+sa: B || What is resilience? || The ability to adapt and recover from difficulties.
+sa: I || When is problem-focused coping most useful? || When the stressor can be changed.
+sa: I || Name two healthy coping strategies. || Regular exercise and enough sleep.
+sa: I || Why is avoidance an unhealthy strategy? || It relieves stress briefly but often increases it later.
+sa: C || With breathing at in 4, out 6, how many breaths per minute? || 6.
+sa: C || When should someone seek help for stress? || When it feels overwhelming, lasts a long time or affects daily life.

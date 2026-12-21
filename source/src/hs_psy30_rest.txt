@@ -1,0 +1,456 @@
+=== PSY30.A1 1
+hook: Some of psychology's most famous studies would never be allowed today. Research ethics exist to protect participants' safety, dignity and rights.
+sc: I can explain key principles of research ethics | I can apply ethical guidelines to research proposals | I can explain the role of ethics boards
+v: informed consent :: Agreement to participate after understanding what a study involves.
+v: confidentiality :: Keeping participants' information private.
+v: debriefing :: Explaining the true purpose of a study to participants afterward.
+v: deception :: Misleading participants about a study's purpose.
+v: right to withdraw :: Participants can leave a study at any time without penalty.
+v: research ethics board :: A committee that reviews studies to protect participants (REB in Canada).
+ts: Do No Harm || Ethics workshop || What makes psychological research ethical?
+tx: In Canada, research involving people follows the Tri-Council Policy Statement (TCPS 2) and is reviewed by Research Ethics Boards (REBs). The Canadian Psychological Association also has a Code of Ethics. ¶ Key principles: ¶ • Informed consent: participants understand the procedure, risks and benefits; for minors, parent/guardian consent plus the minor's assent. ¶ • Minimize harm: physical and psychological risks must be minimal and justified. ¶ • Right to withdraw at any time. ¶ • Confidentiality and privacy: data stored securely; names removed. ¶ • Deception: only if necessary and harmless, with full debriefing. ¶ • Debriefing: explain the purpose, answer questions, ensure wellbeing. ¶ • Fair treatment: no group unfairly burdened or excluded. ¶ Activity: evaluate six research proposals (e.g. "giving students false test feedback to measure mood", "observing people in a public park", "an online survey about sleep") as ethical, ethical with changes, or unethical; recommend changes.
+src: Original activity written for this lesson; check TCPS 2 and the CPA Code of Ethics for full guidelines.
+st: Learn key ethical principles | Learn the role of REBs | Evaluate six proposals | Recommend changes | Write an ethics checklist
+org: Proposal | Ethical issue | Principle | Verdict | Change needed
+an: Which principle is most important, and why? | When might deception be acceptable? | Why do minors need both consent and assent? | How do REBs protect participants?
+pr: Evaluate six research proposals using ethical principles and write an ethics checklist for a student study.
+ex: Consent || A Grade 10 student wants to survey classmates. Consent needed? || Minors || Parent/guardian consent and student assent || What else is needed?
+ex: Deception || A study tells participants it's about memory but measures conformity. Allowed? || Conditions || Only if necessary, harmless and followed by full debriefing || What must the debrief include?
+ex: Confidentiality || How can survey data be kept confidential? || Protect identity || Remove names, use codes and store data securely || Why?
+ex: Withdraw || A participant wants to stop halfway. What happens? || Right to withdraw || They may leave without penalty; their data can be removed || Why is this important?
+p: B || What is informed consent? || Agreement after understanding the study.
+p: B || What is confidentiality? || Keeping participants' information private.
+p: B || What is debriefing? || Explaining the study's true purpose afterward.
+p: B || What is deception? || Misleading participants about the study's purpose.
+p: B || What is the right to withdraw? || Participants can leave at any time.
+p: I || What is an REB? || A Research Ethics Board that reviews studies.
+p: I || What Canadian policy guides research ethics? || TCPS 2.
+p: I || What do minors need to participate? || Parent consent and their own assent.
+p: I || When is deception acceptable? || When necessary, harmless and followed by debriefing.
+p: I || Is observing people in a public place usually acceptable? || Yes, if no identifying information is recorded.
+p: I || Why must harm be minimized? || To protect participants' wellbeing.
+p: C || Is giving false negative test feedback ethical? || Only with strong justification, minimal harm and full debriefing; often not.
+p: C || Why should data be anonymized? || To protect privacy.
+p: C || How do REBs balance risks and benefits? || They judge whether benefits justify minimal risks.
+p: C || Write one item for an ethics checklist. || Answers vary.
+mis: Thinking consent from a parent is enough without the minor's assent | Thinking deception is never allowed | Forgetting debriefing
+et: Name three ethical principles. | Explain debriefing.
+mc: B || Informed consent means || agreement after understanding | forced participation | no explanation | payment
+mc: B || Confidentiality means || keeping information private | publishing names | sharing data | deception
+mc: B || Debriefing || explains the study afterward | starts the study | collects data | is payment
+mc: B || Deception is || misleading participants | full disclosure | a variable | a sample
+mc: B || The right to withdraw means || leaving at any time | finishing no matter what | paying to leave | a penalty
+mc: B || An REB || reviews studies | runs studies | pays participants | publishes results
+mc: I || Canadian research ethics are guided by || TCPS 2 | the CRTC | SOCAN | WHMIS
+mc: I || Minors need || parent consent and assent | nothing | only teacher permission | payment
+mc: I || Deception is allowed only if || necessary, harmless and debriefed | always | never | fun
+mc: I || Anonymizing data || protects privacy | increases risk | is unethical | is deception
+mc: C || False negative feedback is usually || ethically problematic | always fine | required | harmless
+mc: C || REBs weigh || risks and benefits | costs only | popularity | speed
+sa: B || What is informed consent? || Agreement to participate after understanding what a study involves.
+sa: B || What is debriefing? || Explaining the true purpose of a study to participants afterward.
+sa: B || What is the right to withdraw? || Participants can leave a study at any time without penalty.
+sa: I || What is a Research Ethics Board? || A committee that reviews studies to protect participants.
+sa: I || What do minors need to take part in research? || Parent or guardian consent and their own assent.
+sa: I || When is deception acceptable in research? || Only when necessary, harmless and followed by full debriefing.
+sa: C || Why is anonymizing data important? || It protects participants' privacy.
+sa: C || How does an REB decide whether a study can go ahead? || It weighs risks against benefits and checks ethical safeguards.
+=== PSY30.A1 2
+hook: In the 1960s, ordinary people gave what they believed were dangerous electric shocks because an authority figure told them to. Milgram's obedience study is famous and controversial.
+sc: I can summarize a famous psychology study | I can evaluate its methods, ethics and findings | I can explain its impact on psychology and ethics
+v: obedience :: Following orders from an authority figure.
+v: conformity :: Changing behaviour to match a group.
+v: confederate :: An actor who is part of a study and follows a script.
+v: generalizability :: How well results apply to other people and situations.
+v: ecological validity :: How well a study reflects real-life situations.
+v: critique :: A careful evaluation of strengths and weaknesses.
+ts: Evaluate a Classic || Study analysis || How do we evaluate a famous psychology study?
+tx: Milgram (1963, Yale): participants ("teachers") were told to give increasing "shocks" (15–450 volts) to a "learner" (a confederate) for wrong answers. No real shocks were given. In the best-known version, about 65% (26 of 40) went to the maximum 450 volts when the experimenter insisted. ¶ Strengths: controlled procedure; many variations (e.g. obedience fell when the experimenter gave orders by phone or when peers refused). ¶ Ethical concerns: deception; significant stress; pressure not to withdraw ("The experiment requires that you continue"); debriefing quality has been questioned. ¶ Later analyses (e.g. Gina Perry's archival work) raised questions about how consistently procedures were followed and whether participants believed the shocks were real. ¶ Other classics to compare: Asch's conformity lines study (1950s); the Stanford Prison Experiment (1971), now heavily criticized for demand characteristics and the researcher's role. ¶ Evaluation framework: aim, method, results, strengths, limitations (sample, validity), ethics, impact. ¶ Activity: read summaries of Milgram and one other study; complete the evaluation framework; debate "The knowledge gained justified the methods."
+src: Original activity written for this lesson; study details from introductory psychology sources and published critiques.
+st: Read the study summary | Identify aim, method and results | Evaluate strengths and limitations | Evaluate ethics | Debate its value
+org: Aim | Method | Results | Strengths | Limitations | Ethics | Impact
+an: Why did so many participants obey? | Which variations changed obedience most? | What are the strongest ethical criticisms? | How did studies like this change research ethics?
+pr: Write a 500-word evaluation of Milgram's study (or another classic) using the framework, including ethics and later critiques.
+ex: Percentage || 26 of 40 went to 450 V. Percentage? || 26 ÷ 40 || 65% || How many stopped earlier?
+ex: Confederate || Who was the "learner"? || Actor || A confederate who received no real shocks || Why use a confederate?
+ex: Variation || What happened when orders came by phone? || Distance from authority || Obedience dropped substantially || Why?
+ex: Generalizability || The original sample was American men. Limitation? || Sample || Results may not generalize to all people or cultures || How could you test this?
+p: B || What is obedience? || Following orders from an authority.
+p: B || What is conformity? || Changing behaviour to match a group.
+p: B || What is a confederate? || An actor in a study following a script.
+p: B || What is generalizability? || How well results apply to others.
+p: B || What is ecological validity? || How well a study reflects real life.
+p: I || When and where did Milgram's study take place? || 1963, Yale University.
+p: I || What percentage went to 450 V in the best-known version? || About 65%.
+p: I || Were real shocks given? || No.
+p: I || Name one ethical concern. || Deception (also stress or pressure not to withdraw).
+p: I || What did Asch study? || Conformity.
+p: I || Name a criticism of the Stanford Prison Experiment. || Demand characteristics and the researcher's role.
+p: C || Why did obedience drop with phone orders? || Authority felt more distant.
+p: C || How did such studies influence ethics? || They led to stricter ethics review and consent rules.
+p: C || What did later archival research question? || Whether procedures were consistent and participants believed the shocks.
+p: C || 40 participants, 65% obeyed fully. How many didn't? || 14.
+mis: Thinking real shocks were given | Treating famous studies as beyond criticism | Ignoring later critiques
+et: Summarize Milgram's findings. | Name one strength and one ethical concern.
+mc: B || Obedience is || following authority | following a group | ignoring orders | conformity only
+mc: B || Conformity is || matching a group | obeying authority | leading | rebelling
+mc: B || A confederate is || an actor in the study | a participant | the researcher | a reviewer
+mc: B || Milgram studied || obedience | memory | perception | sleep
+mc: B || Real shocks in Milgram's study were || not given | given at 450 V | given at 15 V | lethal
+mc: B || Asch studied || conformity | obedience | memory | dreams
+mc: I || In the best-known version, full obedience was about || 65% | 5% | 100% | 25%
+mc: I || Milgram's study took place at || Yale | Stanford | Harvard | Oxford
+mc: I || An ethical concern was || deception and stress | too much payment | short duration | no data
+mc: I || Obedience dropped when orders came || by phone | in person | louder | from peers who obeyed
+mc: C || Such studies led to || stricter ethics review | fewer rules | no consent | more deception
+mc: C || 65% of 40 participants is || 26 | 14 | 30 | 20
+sa: B || What is obedience? || Following orders from an authority figure.
+sa: B || What is a confederate? || An actor who is part of a study and follows a script.
+sa: B || What did Asch's study investigate? || Conformity to a group.
+sa: I || What did Milgram find in the best-known version of his study? || About 65% of participants went to the maximum 450 volts.
+sa: I || Name two ethical concerns about Milgram's study. || Deception and severe stress for participants.
+sa: I || What happened to obedience when the experimenter gave orders by phone? || It dropped substantially.
+sa: C || How did studies like Milgram's change research ethics? || They led to stricter ethics review, informed consent and the right to withdraw.
+sa: C || What limitation affects the generalizability of Milgram's original study? || The sample was mostly American men, so results may not apply to everyone.
+=== PSY30.B1 1
+hook: To show that one thing causes another, psychologists need a controlled experiment: random assignment, a control group and careful measurement.
+sc: I can design a controlled experiment | I can use random assignment and control groups | I can identify and control confounding variables
+v: experiment :: A study where the researcher manipulates a variable to test cause and effect.
+v: control group :: Participants who don't receive the treatment.
+v: experimental group :: Participants who receive the treatment.
+v: random assignment :: Placing participants in groups by chance.
+v: confounding variable :: A factor other than the IV that could affect the DV.
+v: double-blind :: Neither participants nor researchers know who is in which group.
+ts: Design an Experiment || Research design || How do I design a controlled experiment?
+tx: Design steps: ¶ 1) Question and hypothesis: "Does listening to music while studying reduce word recall?" ¶ 2) Variables: IV = music (on/off); DV = number of words recalled from 20. ¶ 3) Participants: sample (e.g. 40 students); obtain consent. ¶ 4) Random assignment: e.g. draw names, 20 per group. ¶ 5) Groups: experimental (music) and control (silence). ¶ 6) Control confounds: same room, time of day, word list, study time (5 min), instructions. ¶ 7) Blinding: the scorer doesn't know which group each sheet came from (single-blind for scorers; double-blind where possible). ¶ 8) Procedure: write it so it can be replicated. ¶ 9) Ethics: minimal risk, right to withdraw, debriefing. ¶ Placebo: in drug or caffeine studies, a control group gets an inactive substance to control for expectations. ¶ Activity: in groups, design a classroom experiment with a complete written procedure and an ethics checklist; peer-review another group's design for confounds.
+src: Original activity written for this lesson.
+st: Write a question and hypothesis | Define IV and DV | Plan random assignment and groups | Control confounding variables | Write a replicable procedure with ethics
+org: Element | Our design | Why
+an: How does random assignment reduce bias? | Which confounds were hardest to control? | Why blind the scorer? | Could another class replicate your procedure?
+pr: Submit a complete experimental design with hypothesis, variables, groups, random assignment, confound controls, blinding, procedure and ethics checklist.
+ex: Confound || Music group tested at 8 a.m., silence group at 2 p.m. Problem? || Time of day || Time is a confounding variable || How to fix?
+ex: Random || Why not let participants choose their group? || Bias || Self-selection could create differences between groups || How do you randomize?
+ex: Placebo || Why give a caffeine-free drink to the control group? || Expectations || To control for the placebo effect || What's double-blind?
+ex: Groups || 40 participants, two equal groups. Size? || ÷ 2 || 20 per group || What if 3 groups?
+p: B || What is an experiment? || A study manipulating a variable to test cause and effect.
+p: B || What is a control group? || Participants not receiving the treatment.
+p: B || What is the experimental group? || Participants receiving the treatment.
+p: B || What is random assignment? || Placing participants in groups by chance.
+p: B || What is a confounding variable? || A factor besides the IV that affects the DV.
+p: I || What is double-blind? || Neither participants nor researchers know group assignments.
+p: I || What is a placebo? || An inactive substance or treatment.
+p: I || Why control the time of day? || It could affect results.
+p: I || Name a way to randomly assign. || Drawing names.
+p: I || Why write a replicable procedure? || So others can repeat the study.
+p: I || 60 participants in 3 equal groups. Size? || 20.
+p: C || Why do experiments allow causal conclusions? || The IV is manipulated and confounds controlled.
+p: C || Why is self-selection a problem? || Groups may differ before the study.
+p: C || Why blind the scorer? || To prevent scoring bias.
+p: C || Identify a confound in your design. || Answers vary.
+mis: Letting participants choose groups | Forgetting a control group | Changing more than one variable
+et: Explain random assignment. | Name one confound and how you controlled it.
+mc: B || An experiment || manipulates a variable | only observes | only surveys | uses no data
+mc: B || The control group || doesn't receive the treatment | gets the treatment | runs the study | is the researcher
+mc: B || Random assignment uses || chance | choice | friendship | grades
+mc: B || A confounding variable || affects the DV besides the IV | is the IV | is the DV | is the hypothesis
+mc: B || A placebo is || inactive | the real drug | a variable | a group
+mc: B || The experimental group || receives the treatment | gets nothing | scores data | designs the study
+mc: I || Double-blind means || neither side knows groups | everyone knows | only participants know | no groups
+mc: I || Testing groups at different times creates || a confound | a control | random assignment | blinding
+mc: I || 60 people in 3 equal groups is || 20 each | 30 each | 15 each | 60 each
+mc: I || A replicable procedure lets others || repeat the study | avoid the study | change results | skip ethics
+mc: C || Experiments allow causal claims because || the IV is manipulated and confounds controlled | they're large | they're surveys | they're popular
+mc: C || Blinding the scorer prevents || scoring bias | random assignment | consent | placebos
+sa: B || What is random assignment? || Placing participants into groups by chance.
+sa: B || What is a control group? || Participants who don't receive the treatment.
+sa: B || What is a confounding variable? || A factor other than the IV that could affect the DV.
+sa: I || What is a double-blind study? || Neither participants nor researchers know who is in which group.
+sa: I || Why use a placebo in a control group? || To control for the effect of expectations.
+sa: I || Why should both groups be tested at the same time of day? || To prevent time of day from becoming a confound.
+sa: C || Why can experiments show cause and effect? || The IV is manipulated and other variables are controlled.
+sa: C || Why is letting participants choose their group a problem? || Groups may already differ, creating bias.
+=== PSY30.B1 2
+hook: Data from an experiment are just numbers until you analyze them. The mean, median and correlation help you see patterns and test your hypothesis.
+sc: I can calculate mean and median | I can interpret a correlation coefficient | I can draw conclusions from data while noting limitations
+v: mean :: The average: sum divided by the number of values.
+v: median :: The middle value when data are in order.
+v: outlier :: A value far from the others.
+v: correlation coefficient :: A number from −1 to +1 showing the strength and direction of a relationship (r).
+v: positive correlation :: Both variables increase together.
+v: negative correlation :: One variable increases as the other decreases.
+ts: Make Sense of Data || Data analysis || How do I analyze psychology data?
+tx: Mean: add values, divide by n. Median: order values; the middle value (or average of the two middle values). ¶ Example: reaction times (ms) 250, 270, 260, 300, 280, 290, 310: sum 1,960, n = 7, mean = 280 ms; ordered 250, 260, 270, 280, 290, 300, 310 → median 280 ms. ¶ Outliers: add 900 ms → mean rises to 2,860 ÷ 8 = 357.5 ms; median becomes (280 + 290) ÷ 2 = 285 ms. The median resists outliers. ¶ Correlation coefficient r: ¶ • +1 = perfect positive; 0 = no linear relationship; −1 = perfect negative. ¶ • Rough guide: |r| ≈ 0.1 weak, 0.3 moderate, 0.5+ strong. ¶ • Example: hours of sleep and test score r = +0.45 (moderate positive); screen time before bed and sleep hours r = −0.38 (moderate negative). ¶ Correlation ≠ causation. ¶ Drawing conclusions: compare group means; consider sample size, variability, confounds; say "supports" rather than "proves." ¶ Activity: analyze class data from last lesson's experiment (or provided data): calculate means and medians for each group; create a bar graph; compute or estimate r for a scatterplot (using a spreadsheet); write a conclusion.
+src: Original activity written for this lesson.
+st: Calculate means and medians | Identify outliers | Graph group results | Interpret correlation coefficients | Write a cautious conclusion
+org: Group | n | Mean | Median | Notes
+an: Did your data support the hypothesis? | How did outliers affect the mean vs median? | What does your r value show? | What limitations affect your conclusion?
+pr: Analyze an experiment's data with means, medians, a graph and a correlation, and write a conclusion including limitations.
+ex: Mean || Scores: 12, 15, 14, 10, 19. Mean? || Sum ÷ n || 70 ÷ 5 = 14 || Median?
+ex: Median || Scores: 4, 7, 7, 8, 10, 12. Median? || Average of middle two || (7 + 8) ÷ 2 = 7.5 || Mean?
+ex: Outlier || Add 50 to 12, 15, 14, 10, 19. New mean and median? || Recalculate || Mean 120 ÷ 6 = 20; median (14 + 15) ÷ 2 = 14.5 || Which better represents the data?
+ex: r || r = −0.62 between stress and sleep. Meaning? || Direction and strength || Strong negative: more stress tends to go with less sleep || Does stress cause less sleep?
+p: B || What is the mean? || Sum divided by the number of values.
+p: B || What is the median? || The middle value in order.
+p: B || What is an outlier? || A value far from the others.
+p: B || What range does r take? || −1 to +1.
+p: B || What is a positive correlation? || Both variables increase together.
+p: I || Mean of 6, 8, 10? || 8.
+p: I || Median of 3, 9, 5, 7, 1? || 5.
+p: I || Median of 2, 4, 6, 8? || 5.
+p: I || What does r = 0 mean? || No linear relationship.
+p: I || Which resists outliers, mean or median? || Median.
+p: I || What is a negative correlation? || One increases as the other decreases.
+p: C || Mean of 250, 270, 260, 300, 280, 290, 310? || 280.
+p: C || Interpret r = +0.45. || Moderate positive relationship.
+p: C || Why say "supports" rather than "proves"? || One study can't prove a hypothesis.
+p: C || Mean of 4, 7, 7, 8, 10, 12? || 8.
+mis: Using the mean when outliers distort it | Thinking correlation proves causation | Claiming one study proves a hypothesis
+et: Calculate a mean and median. | Interpret an r value.
+mc: B || The mean is || sum ÷ number of values | the middle value | the most common | the range
+mc: B || The median is || the middle value | the average | the highest | the lowest
+mc: B || An outlier is || far from other values | the mean | the median | typical
+mc: B || r ranges from || −1 to +1 | 0 to 100 | −10 to 10 | 0 to 1
+mc: B || Positive correlation means || both increase together | one rises, one falls | no relation | causation
+mc: B || Mean of 6, 8, 10 is || 8 | 6 | 10 | 24
+mc: I || Median of 3, 9, 5, 7, 1 is || 5 | 7 | 3 | 25
+mc: I || Median of 2, 4, 6, 8 is || 5 | 4 | 6 | 20
+mc: I || r = 0 means || no linear relationship | perfect relationship | causation | negative
+mc: I || The measure that resists outliers is || the median | the mean | the sum | the range
+mc: C || Mean of 12, 15, 14, 10, 19, 50 is || 20 | 14.5 | 14 | 120
+mc: C || r = +0.45 is || moderate positive | strong negative | perfect | none
+sa: B || What is the median? || The middle value when data are in order.
+sa: B || What is an outlier? || A value far from the others.
+sa: B || What does a negative correlation mean? || As one variable increases, the other decreases.
+sa: I || Find the mean of 9, 11, 13, 15, 17. || 13.
+sa: I || Find the median of 4, 7, 7, 8, 10, 12. || 7.5.
+sa: I || Why is the median useful when there are outliers? || It isn't pulled as far by extreme values.
+sa: C || Interpret r = −0.62 between stress and sleep. || A strong negative relationship: higher stress tends to go with less sleep (not proof of cause).
+sa: C || Scores 20, 22, 24, 26 and an outlier 88. What are the mean and median? || Mean 36; median 24.
+=== PSY30.C1 1
+hook: Who am I? Where do I belong? Psychologists like Erik Erikson saw adolescence as a key stage for building identity and relationships.
+sc: I can describe Erikson's psychosocial stages | I can explain attachment and its effects on relationships | I can describe emotional development across the lifespan
+v: psychosocial development :: Changes in social and emotional life across the lifespan.
+v: Erikson's stages :: Eight stages, each with a central conflict, from infancy to old age.
+v: identity vs role confusion :: Erikson's adolescent stage of forming a sense of self.
+v: attachment :: An emotional bond between a child and caregiver.
+v: secure attachment :: A bond where the child feels safe to explore and is comforted by the caregiver.
+v: emotional regulation :: Managing the intensity and expression of emotions.
+ts: Growing Up Social || Developmental psychology || How do social and emotional development unfold?
+tx: Erikson's eight stages (approximate ages): ¶ 1) Trust vs mistrust (0–1). 2) Autonomy vs shame and doubt (1–3). 3) Initiative vs guilt (3–6). 4) Industry vs inferiority (6–12). 5) Identity vs role confusion (12–18). 6) Intimacy vs isolation (young adulthood). 7) Generativity vs stagnation (middle adulthood). 8) Integrity vs despair (late adulthood). ¶ Adolescence: exploring values, interests, roles and goals; James Marcia described identity statuses (diffusion, foreclosure, moratorium, achievement). ¶ Attachment: John Bowlby's theory; Mary Ainsworth's "Strange Situation" identified secure, insecure-avoidant and insecure-resistant (ambivalent) patterns; later research added disorganized. Secure attachment is linked with healthier relationships, though attachment patterns can change over life. ¶ Emotional development: from basic emotions in infancy to complex self-conscious emotions (pride, embarrassment) and better emotional regulation with age. ¶ Activity: create a lifespan timeline of Erikson's stages with examples; analyze scenarios for Marcia's identity statuses; discuss how attachment might shape friendships.
+src: Original activity written for this lesson; theory from developmental psychology sources.
+st: Learn Erikson's eight stages | Focus on identity in adolescence | Learn Marcia's identity statuses | Learn attachment theory | Analyze scenarios
+org: Stage | Age | Conflict | Positive outcome | Example
+an: Which Erikson stage are you in, and what does it involve? | Which identity status fits common teen experiences? | How might attachment shape adult relationships? | What are limitations of stage theories?
+pr: Create a lifespan timeline of Erikson's stages with examples and analyze four identity scenarios using Marcia's statuses.
+ex: Stage || A 4-year-old wants to plan games and lead. Stage? || Erikson || Initiative vs guilt || What helps a positive outcome?
+ex: Marcia || A teen commits to a career their parents chose without exploring. Status? || Commitment, no exploration || Foreclosure || What would moratorium look like?
+ex: Attachment || A toddler explores, is upset when the parent leaves and is comforted on return. Pattern? || Ainsworth || Secure attachment || What does avoidant look like?
+ex: Stage count || Erikson has how many stages? || Count || 8 || Which is adolescence?
+p: B || What is psychosocial development? || Social and emotional change across life.
+p: B || How many stages did Erikson propose? || Eight.
+p: B || What is Erikson's adolescent stage? || Identity vs role confusion.
+p: B || What is attachment? || An emotional bond with a caregiver.
+p: B || What is emotional regulation? || Managing emotions.
+p: I || What is Erikson's first stage? || Trust vs mistrust.
+p: I || What is Erikson's school-age stage? || Industry vs inferiority.
+p: I || Who developed the Strange Situation? || Mary Ainsworth.
+p: I || Name Marcia's four statuses. || Diffusion, foreclosure, moratorium and achievement.
+p: I || What is moratorium? || Exploring without yet committing.
+p: I || What is secure attachment? || Feeling safe to explore and comforted by the caregiver.
+p: C || Which stage is young adulthood? || Intimacy vs isolation.
+p: C || What is a limitation of stage theories? || Development varies by person and culture.
+p: C || Can attachment patterns change? || Yes, with experiences and relationships.
+p: C || What is identity achievement? || Committing after exploring options.
+mis: Thinking stages happen at exact ages for everyone | Thinking attachment is fixed for life | Confusing foreclosure and achievement
+et: Name Erikson's adolescent stage. | Describe secure attachment.
+mc: B || Psychosocial development is || social and emotional change | physical growth only | memory | perception
+mc: B || Erikson proposed || 8 stages | 3 stages | 5 stages | 12 stages
+mc: B || The adolescent stage is || identity vs role confusion | trust vs mistrust | integrity vs despair | initiative vs guilt
+mc: B || Attachment is || a bond with a caregiver | a memory | a test | a stage
+mc: B || Emotional regulation is || managing emotions | ignoring emotions | creating emotions | forgetting
+mc: B || The first stage is || trust vs mistrust | identity vs role confusion | autonomy vs shame | industry vs inferiority
+mc: I || The Strange Situation was developed by || Ainsworth | Erikson | Freud | Skinner
+mc: I || Foreclosure means || commitment without exploration | exploration without commitment | neither | both
+mc: I || Moratorium means || exploring without committing | committing early | giving up | achievement
+mc: I || School-age stage is || industry vs inferiority | intimacy vs isolation | generativity vs stagnation | trust vs mistrust
+mc: C || Young adulthood is || intimacy vs isolation | identity vs role confusion | integrity vs despair | initiative vs guilt
+mc: C || A limitation of stage theories is || variation across people and cultures | too much data | too few stages | they're new
+sa: B || What is Erikson's adolescent stage? || Identity vs role confusion.
+sa: B || What is attachment? || An emotional bond between a child and caregiver.
+sa: B || What is emotional regulation? || Managing the intensity and expression of emotions.
+sa: I || Name Marcia's four identity statuses. || Diffusion, foreclosure, moratorium and achievement.
+sa: I || Describe secure attachment. || The child explores with confidence and is comforted by the caregiver after separation.
+sa: I || What is Erikson's stage for ages 6–12? || Industry vs inferiority.
+sa: C || What is a limitation of Erikson's stage theory? || Development varies across individuals and cultures.
+sa: C || What is the difference between foreclosure and identity achievement? || Foreclosure commits without exploring; achievement commits after exploring.
+=== PSY30.C1 2
+hook: Teens often take more risks, feel emotions intensely and crave peer approval. Brain research suggests part of the reason: the teenage brain is still under construction.
+sc: I can describe key changes in the adolescent brain | I can explain how brain development relates to behaviour | I can apply this knowledge to healthy decision-making
+v: prefrontal cortex :: The front brain region involved in planning, judgment and impulse control.
+v: limbic system :: Brain structures involved in emotion and reward, including the amygdala.
+v: synaptic pruning :: The removal of unused neural connections.
+v: myelination :: The coating of neurons with myelin, speeding signals.
+v: neuroplasticity :: The brain's ability to change with experience.
+v: dual systems model :: The idea that the reward system matures before the control system in adolescence.
+ts: The Teenage Brain || Neuroscience of adolescence || How does the adolescent brain develop?
+tx: Key changes: ¶ • Synaptic pruning: "use it or lose it" — unused connections are trimmed, making the brain more efficient. ¶ • Myelination: increases from back to front; the prefrontal cortex is among the last regions to mature, continuing into the mid-20s. ¶ • Limbic system: highly reactive to reward and emotion in adolescence; dopamine signalling changes increase sensitivity to rewards. ¶ Dual systems model: the reward system is very active early in adolescence while impulse control is still developing, which helps explain more risk-taking, especially with peers. (Research shows teens can make careful decisions when calm; "hot" emotional situations are harder.) ¶ Neuroplasticity: adolescence is a period of great opportunity: learning skills, languages and habits shapes the brain. ¶ Sleep: biological shift to later sleep times; teens often need 8–10 hours. ¶ Implications: plan ahead for risky situations; get sleep; build skills; choose peers who support good decisions; avoid substances that can affect brain development. ¶ Activity: label a brain diagram; analyze "hot" vs "cold" decision scenarios; design a teen guide for smart decisions based on brain science.
+src: Original activity written for this lesson; information from developmental neuroscience sources.
+st: Learn key brain regions | Learn pruning and myelination | Learn the dual systems model | Analyze hot and cold decisions | Design a teen brain guide
+org: Brain change | What it means | Effect on behaviour | Tip
+an: Why might teens take more risks with friends than alone? | What does "use it or lose it" mean for your learning? | Why is sleep important for the teen brain? | How can brain science help teens make good decisions?
+pr: Design a one-page guide for teens explaining three adolescent brain changes and evidence-based tips for decisions, sleep and learning.
+ex: Maturity || About when does the prefrontal cortex finish maturing? || Research || Into the mid-20s || What does it control?
+ex: Hot vs cold || A teen decides calmly at home not to ride with a speeding driver, but agrees at a party. Why? || Hot cognition || Emotion and peers increase reward sensitivity || How can you plan ahead?
+ex: Pruning || What happens to unused connections? || Use it or lose it || They are pruned away || How does this help?
+ex: Plasticity || Why is adolescence a good time to learn a skill? || Neuroplasticity || The brain is highly adaptable to experience || What skill would you build?
+p: B || What does the prefrontal cortex do? || Planning, judgment and impulse control.
+p: B || What does the limbic system do? || Emotion and reward.
+p: B || What is synaptic pruning? || Removing unused neural connections.
+p: B || What is myelination? || Coating neurons to speed signals.
+p: B || What is neuroplasticity? || The brain's ability to change with experience.
+p: I || When does the prefrontal cortex finish maturing? || Into the mid-20s.
+p: I || What is the dual systems model? || Reward matures before control in adolescence.
+p: I || Why might teens take more risks with peers? || Peers increase reward sensitivity.
+p: I || What does "use it or lose it" refer to? || Synaptic pruning.
+p: I || How much sleep do teens often need? || About 8–10 hours.
+p: I || In what direction does myelination tend to progress? || From back to front.
+p: C || What is the difference between hot and cold decisions? || Hot decisions are emotional and in the moment; cold ones are calm and planned.
+p: C || Why should teens avoid substances during brain development? || They can affect developing brain systems.
+p: C || How can teens use neuroplasticity? || Practise skills to strengthen connections.
+p: C || Write one tip for a hot decision situation. || Plan your response in advance.
+mis: Thinking teens can't make good decisions | Thinking the brain is finished at puberty | Blaming all teen behaviour on the brain
+et: Name two adolescent brain changes. | Explain the dual systems model.
+mc: B || The prefrontal cortex handles || planning and impulse control | vision only | breathing | hearing
+mc: B || The limbic system handles || emotion and reward | balance | language only | movement
+mc: B || Synaptic pruning || removes unused connections | adds neurons | coats neurons | stops learning
+mc: B || Myelination || speeds signals | slows signals | removes neurons | causes sleep
+mc: B || Neuroplasticity is || the brain changing with experience | a fixed brain | a disease | a reflex
+mc: B || "Use it or lose it" refers to || pruning | myelination | sleep | hormones
+mc: I || The prefrontal cortex matures || into the mid-20s | by age 10 | at birth | at 13
+mc: I || The dual systems model says || reward matures before control | control matures first | both mature at 5 | neither matures
+mc: I || Teens take more risks with || peers | parents | alone always | teachers
+mc: I || Teens often need || 8–10 hours of sleep | 4 hours | 15 hours | 2 hours
+mc: C || Hot decisions are || emotional and in the moment | calm and planned | written | slow
+mc: C || A tip for hot situations is || plan your response ahead | decide on the spot | follow the crowd | skip sleep
+sa: B || What does the prefrontal cortex do? || Planning, judgment and impulse control.
+sa: B || What is synaptic pruning? || The removal of unused neural connections.
+sa: B || What is neuroplasticity? || The brain's ability to change with experience.
+sa: I || When does the prefrontal cortex typically finish maturing? || Into the mid-20s.
+sa: I || What is the dual systems model? || The reward system matures before the impulse-control system in adolescence.
+sa: I || Why might teens take more risks around peers? || Peers increase the brain's sensitivity to rewards.
+sa: C || What is the difference between hot and cold decision-making? || Hot decisions happen under emotion and pressure; cold decisions are calm and planned.
+sa: C || How can a teen use brain science to make better decisions? || Plan ahead for risky situations, get enough sleep and choose supportive peers.
+=== PSY30.D1 1
+hook: Why do people hold onto beliefs despite evidence? Why do we judge others quickly? Social psychology studies attitudes and the biases that shape how we see others.
+sc: I can explain how attitudes form and change | I can describe common cognitive biases | I can explain stereotypes, prejudice and ways to reduce bias
+v: attitude :: A learned evaluation of a person, object or idea.
+v: cognitive dissonance :: Discomfort from holding conflicting beliefs or actions.
+v: confirmation bias :: Favouring information that supports existing beliefs.
+v: stereotype :: A generalized belief about a group.
+v: prejudice :: A negative attitude toward a group.
+v: implicit bias :: Automatic attitudes or associations we may not be aware of.
+ts: Attitudes and Bias || Social psychology || How do attitudes and biases affect us?
+tx: Attitudes have three parts (ABC): Affect (feelings), Behaviour (actions), Cognition (beliefs). ¶ Cognitive dissonance (Festinger, 1957): when actions and beliefs conflict, we feel discomfort and may change a belief to reduce it (e.g. "Smoking is bad, but I smoke" → "It's not that bad"). ¶ Common biases: ¶ • Confirmation bias: seeking information that supports what we already think. ¶ • Fundamental attribution error: blaming others' behaviour on personality, not situation. ¶ • In-group bias: favouring our own group. ¶ • Availability heuristic: judging likelihood by how easily examples come to mind. ¶ Stereotypes → prejudice (attitude) → discrimination (behaviour). ¶ Implicit bias: automatic associations measured by tools like the Implicit Association Test (IAT); researchers debate how well IAT scores predict behaviour. ¶ Reducing bias: contact with diverse others under equal-status, cooperative conditions (Allport's contact hypothesis; e.g. the jigsaw classroom); perspective-taking; slowing down decisions; seeking disconfirming evidence. ¶ Activity: identify biases in 10 scenarios; analyze a dissonance example; design a "bias interrupter" campaign for school.
+src: Original activity written for this lesson; theory from social psychology sources.
+st: Learn the ABC model of attitudes | Learn cognitive dissonance | Identify common biases | Distinguish stereotype, prejudice and discrimination | Plan ways to reduce bias
+org: Scenario | Bias | Evidence | How to counter it
+an: When have you experienced cognitive dissonance? | Which bias do you notice most in yourself? | How does contact reduce prejudice? | What could your school do to interrupt bias?
+pr: Identify biases in 10 scenarios and design a school "bias interrupter" campaign with three evidence-based strategies.
+ex: Dissonance || A student who values honesty copies homework, then says "everyone does it." What's happening? || Reduce discomfort || Cognitive dissonance reduced by justifying the action || What else could they do?
+ex: Attribution || Someone cuts you off in traffic; you assume they're rude. Bias? || Personality vs situation || Fundamental attribution error || What situation might explain it?
+ex: Availability || After a news story about a shark attack, you think shark attacks are common. Bias? || Easy examples || Availability heuristic || What data would correct it?
+ex: Chain || Order: prejudice, stereotype, discrimination. || Belief → attitude → action || Stereotype → prejudice → discrimination || Why does the order matter?
+p: B || What is an attitude? || A learned evaluation of something.
+p: B || What is cognitive dissonance? || Discomfort from conflicting beliefs or actions.
+p: B || What is confirmation bias? || Favouring information that supports existing beliefs.
+p: B || What is a stereotype? || A generalized belief about a group.
+p: B || What is prejudice? || A negative attitude toward a group.
+p: I || What does ABC stand for in attitudes? || Affect, Behaviour, Cognition.
+p: I || Who proposed cognitive dissonance? || Leon Festinger.
+p: I || What is the fundamental attribution error? || Blaming behaviour on personality, not situation.
+p: I || What is in-group bias? || Favouring your own group.
+p: I || What is discrimination? || Unfair behaviour toward a group.
+p: I || What is implicit bias? || Automatic associations we may not notice.
+p: C || What conditions make contact reduce prejudice? || Equal status, cooperation and shared goals.
+p: C || What is the jigsaw classroom? || Cooperative learning where each student holds part of the information.
+p: C || Why is the IAT debated? || Scores may not strongly predict behaviour.
+p: C || Name a strategy to reduce confirmation bias. || Seek disconfirming evidence.
+mis: Thinking only "bad people" have biases | Confusing prejudice and discrimination | Thinking any contact automatically reduces prejudice
+et: Name two cognitive biases with examples. | Explain the contact hypothesis.
+mc: B || An attitude is || a learned evaluation | a reflex | a gene | a memory only
+mc: B || Cognitive dissonance is || discomfort from conflict | pleasure | sleep | memory loss
+mc: B || Confirmation bias favours || supporting information | opposing information | random facts | nothing
+mc: B || A stereotype is || a generalized belief | a feeling | an action | a test
+mc: B || Prejudice is || a negative attitude | an action | a belief only | a law
+mc: B || Discrimination is || unfair behaviour | a thought | a feeling | a stereotype only
+mc: I || ABC stands for || Affect, Behaviour, Cognition | Action, Belief, Choice | Attitude, Bias, Culture | Ask, Book, Check
+mc: I || Festinger proposed || cognitive dissonance | operant conditioning | attachment | the IAT
+mc: I || Blaming personality over situation is || fundamental attribution error | availability | in-group bias | dissonance
+mc: I || Judging by easy examples is || availability heuristic | confirmation bias | dissonance | prejudice
+mc: C || Contact reduces prejudice under || equal status and cooperation | competition | unequal status | brief encounters only
+mc: C || The IAT is debated because || it may not predict behaviour well | it's illegal | it's new | it's too long
+sa: B || What is cognitive dissonance? || Discomfort from holding conflicting beliefs or actions.
+sa: B || What is confirmation bias? || Favouring information that supports what you already believe.
+sa: B || What is the difference between prejudice and discrimination? || Prejudice is a negative attitude; discrimination is unfair behaviour.
+sa: I || What does the ABC model of attitudes stand for? || Affect, Behaviour and Cognition.
+sa: I || What is the fundamental attribution error? || Blaming others' behaviour on personality rather than the situation.
+sa: I || What is implicit bias? || Automatic attitudes or associations we may not be aware of.
+sa: C || Under what conditions does contact reduce prejudice? || Equal status, cooperation and shared goals.
+sa: C || Name a strategy to reduce confirmation bias. || Actively seek out evidence that challenges your view.
+=== PSY30.D1 2
+hook: One in five Canadians experiences a mental health problem in any given year. Knowing the signs, reducing stigma and knowing how to get help can make a real difference.
+sc: I can explain mental health literacy | I can recognize common signs that someone may need support | I can describe how to seek help and support others
+v: mental health :: Emotional, psychological and social wellbeing.
+v: mental illness :: A diagnosable condition affecting thinking, mood or behaviour.
+v: mental health literacy :: Knowledge that helps people recognize, manage and seek help for mental health concerns.
+v: stigma :: Negative attitudes or beliefs about mental illness.
+v: help-seeking :: Reaching out for support.
+v: mental health continuum :: A range from healthy to ill that people move along over time.
+ts: Mind Matters || Mental health literacy || How can I understand mental health and seek help?
+tx: The mental health continuum: healthy → reacting → injured → ill. Everyone moves along it; recovery is common. ¶ Common signs someone may need support (lasting two weeks or more): ¶ • Changes in sleep or appetite. ¶ • Withdrawing from friends or activities. ¶ • Persistent sadness, worry or irritability. ¶ • Trouble concentrating; falling grades. ¶ • Losing interest in things they enjoyed. ¶ Stigma: myths like "it's weakness" or "people can just snap out of it" stop people from seeking help. Mental illnesses are health conditions, and treatments (counselling, therapy, medication when prescribed, lifestyle changes) are effective. ¶ Helping a friend: notice, ask ("I've noticed you seem down. How are you doing?"), listen without judgment, encourage help, involve a trusted adult, and follow up. You don't have to fix it alone. ¶ Seeking help: school counsellor, trusted teacher or family member, family doctor, local helplines or crisis services. If someone is in immediate danger, contact emergency services right away. Ask the school counsellor which services are available where you live. ¶ Activity: myths vs facts sort; role-play supportive conversations; build a "where to get help" card for your school and community.
+src: Original activity written for this lesson; Canadian statistic from the Canadian Mental Health Association. Students who need support should speak with a school counsellor or trusted adult.
+st: Learn the mental health continuum | Recognize common signs | Challenge stigma with facts | Practise supportive conversations | Build a help-seeking card
+org: Myth | Fact | Source
+an: Why is stigma harmful? | What are some signs that someone may need support? | How can you support a friend without carrying it alone? | Who are your trusted adults and resources?
+pr: Create a mental health literacy resource (poster or card) with the continuum, signs, myth-busting facts, how to help a friend and where to get help.
+ex: Continuum || A student is stressed before exams but sleeping and eating normally. Where on the continuum? || Healthy–reacting || Reacting: normal stress response || When would it be "injured"?
+ex: Ask || How could you start a conversation with a friend who seems withdrawn? || Caring question || "I've noticed you've been quiet lately. How are you doing?" || What next?
+ex: Myth || "Mental illness is a sign of weakness." True? || Fact check || False; it's a health condition, and treatment works || Why does this myth matter?
+ex: Statistic || If 1 in 5 people experience a mental health problem each year, how many in a class of 30? || 30 ÷ 5 || About 6 || What does this suggest?
+p: B || What is mental health? || Emotional, psychological and social wellbeing.
+p: B || What is mental illness? || A diagnosable condition affecting thinking, mood or behaviour.
+p: B || What is stigma? || Negative attitudes about mental illness.
+p: B || What is mental health literacy? || Knowledge to recognize and seek help for mental health concerns.
+p: B || What is help-seeking? || Reaching out for support.
+p: I || Name the four points on the continuum. || Healthy, reacting, injured and ill.
+p: I || Name two signs someone may need support. || Withdrawing and changes in sleep.
+p: I || How long might signs last before concern grows? || Two weeks or more.
+p: I || Name a school resource. || The school counsellor.
+p: I || What should you do if someone is in immediate danger? || Contact emergency services right away.
+p: I || Are mental illnesses treatable? || Yes.
+p: C || 1 in 5 of 25 students? || 5.
+p: C || Why shouldn't you keep a friend's serious concern secret? || Their safety needs a trusted adult's help.
+p: C || How does stigma prevent help-seeking? || Fear of judgment stops people reaching out.
+p: C || Write a supportive opening question. || Answers vary.
+mis: Thinking mental illness is a weakness | Thinking you must fix a friend's problem alone | Thinking people can "just snap out of it"
+et: Name two signs someone may need support. | Name two places to get help.
+mc: B || Mental health is || emotional, psychological and social wellbeing | physical fitness only | intelligence | a diagnosis
+mc: B || Stigma is || negative attitudes | support | treatment | a symptom
+mc: B || Help-seeking means || reaching out for support | hiding problems | ignoring friends | waiting
+mc: B || Mental illness is || a health condition | a weakness | a choice | a myth
+mc: B || A school resource is || the counsellor | the vending machine | the parking lot | the gym only
+mc: B || In immediate danger, || contact emergency services | wait | keep it secret | post online
+mc: I || The continuum includes || healthy, reacting, injured, ill | good, bad | happy, sad | on, off
+mc: I || A sign someone may need support is || withdrawing from friends | normal sleep | enjoying hobbies | stable mood
+mc: I || Signs of concern often last || two weeks or more | one hour | one day | one minute
+mc: I || Mental illnesses are || treatable | untreatable | contagious | rare
+mc: C || 1 in 5 of 30 students is about || 6 | 5 | 10 | 3
+mc: C || Stigma prevents help-seeking through || fear of judgment | too much support | free services | education
+sa: B || What is mental health literacy? || Knowledge that helps people recognize, manage and seek help for mental health concerns.
+sa: B || What is stigma? || Negative attitudes or beliefs about mental illness.
+sa: B || What is the mental health continuum? || A range from healthy to ill that people move along over time.
+sa: I || Name three signs someone may need support. || Withdrawing, changes in sleep or appetite, and persistent sadness.
+sa: I || How can you support a friend who seems to be struggling? || Ask, listen without judgment, encourage help and involve a trusted adult.
+sa: I || Name two places a student can seek help. || The school counsellor and a family doctor.
+sa: C || Why is stigma harmful? || It discourages people from seeking help.
+sa: C || Why should you tell a trusted adult if a friend's safety is at risk? || Their safety needs adult help, and you don't have to handle it alone.
