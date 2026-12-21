@@ -1,0 +1,456 @@
+=== FSL20.A1 1
+hook: « Le premier jour, nous allons visiter le Vieux-Québec ; le deuxième jour, nous prendrons le traversier. » Planning an itinerary in French uses travel vocabulary, dates, transport and the near future.
+sc: I can use travel and transport vocabulary | I can use the futur proche to describe plans | I can plan a multi-day itinerary with times, places and costs
+v: un itinéraire :: an itinerary
+v: le futur proche :: near future: aller + infinitive
+v: en avion / en train / en autobus / à pied :: by plane / by train / by bus / on foot
+v: un billet aller-retour :: a return ticket
+v: l'hébergement :: accommodation
+v: un budget :: a budget
+ts: Mon voyage || Travel planning project || How do I plan an itinerary in French?
+tx: Futur proche: aller (je vais, tu vas, il va, nous allons, vous allez, ils vont) + infinitive: Nous allons visiter le musée. Je vais prendre le train. ¶ Transport: en avion, en train, en voiture, en autobus, en métro, à vélo, à pied. ¶ Places: le musée, la cathédrale, le marché, la plage, le parc national, le château, le vieux port. ¶ Dates and times: le lundi 6 juillet; à 9 h 30; du 6 au 9 juillet. ¶ Prepositions with places: à + city (à Montréal), au + masc. country (au Canada), en + fem. country (en France), aux + plural (aux États-Unis). ¶ Itinerary format: Jour 1 — matin, après-midi, soir. ¶ Budget: 3 nuits à l'auberge de jeunesse à 45 $ par nuit = 135 $; billet de train aller-retour 120 $; repas 30 $ par jour × 3 = 90 $. Total: 345 $. ¶ Activity: plan a 3-day trip to a francophone destination (Québec City, Montréal, Moncton, Paris, Dakar...) with transport, activities, accommodation and budget; write it in the futur proche.
+src: Original activity written for this lesson; prices are illustrative.
+st: Learn the futur proche | Learn transport and place vocabulary | Use prepositions with places | Plan a 3-day itinerary | Calculate a budget
+org: Jour | Matin | Après-midi | Soir | Coût
+an: Which destination did you choose, and why? | How does the futur proche help describe plans? | Which preposition do you use with your destination? | Does your plan fit the budget?
+pr: Write a 3-day itinerary in French for a francophone destination using the futur proche, transport, places, times and a budget in dollars.
+ex: Futur proche || "We are going to visit the castle." || aller + infinitive || Nous allons visiter le château. || "I'm going to take the train"?
+ex: Preposition || "I'm going to France." || feminine country || Je vais en France. || "to Canada"?
+ex: Budget || 4 nights at 40 $ each? || Multiply || 160 $ || Add 25 $ per day for food for 4 days.
+ex: Transport || "We're going to Québec by train." || en train || Nous allons à Québec en train. || "on foot"?
+p: B || What is le futur proche? || Aller + infinitive.
+p: B || Translate: "by plane." || En avion.
+p: B || Translate: "on foot." || À pied.
+p: B || What is un itinéraire? || An itinerary.
+p: B || What is l'hébergement? || Accommodation.
+p: I || Conjugate aller for nous. || Nous allons.
+p: I || Translate: "I'm going to visit the museum." || Je vais visiter le musée.
+p: I || Translate: "in Montréal." || À Montréal.
+p: I || Translate: "to the United States." || Aux États-Unis.
+p: I || 3 nights at 45 $? || 135 $.
+p: I || What is un billet aller-retour? || A return ticket.
+p: C || Translate: "From July 6 to 9, we're going to stay in Québec City." || Du 6 au 9 juillet, nous allons rester à Québec.
+p: C || 3 days × 30 $ + 120 $ ticket + 135 $ lodging? || 345 $.
+p: C || Translate: "They're going to take the ferry in the afternoon." || Ils vont prendre le traversier l'après-midi.
+p: C || Plan one day of your trip. || Answers vary.
+mis: Conjugating the second verb in the futur proche | Using "en" with masculine countries | Writing prices with $ before the number in French
+et: Say one plan with the futur proche. | Use the correct preposition with your destination.
+mc: B || Futur proche is || aller + infinitive | avoir + participle | être + adjective | faire + noun
+mc: B || "By plane" is || en avion | à avion | par avion only | au avion
+mc: B || "On foot" is || à pied | en pied | au pied | par pied
+mc: B || Un itinéraire is || an itinerary | a ticket | a hotel | a map only
+mc: B || L'hébergement is || accommodation | transport | food | tickets
+mc: B || Nous + aller is || nous allons | nous allez | nous vont | nous vais
+mc: I || "I'm going to visit" is || je vais visiter | je vais visite | je visite aller | j'allons visiter
+mc: I || "In Montréal" is || à Montréal | en Montréal | au Montréal | aux Montréal
+mc: I || "To France" is || en France | à France | au France | aux France
+mc: I || "To Canada" is || au Canada | en Canada | à Canada | aux Canada
+mc: C || 3 × 30 $ + 120 $ + 135 $ is || 345 $ | 285 $ | 315 $ | 255 $
+mc: C || "To the United States" is || aux États-Unis | au États-Unis | en États-Unis | à États-Unis
+sa: B || How is the futur proche formed? || Aller (conjugated) plus an infinitive.
+sa: B || How do you say "by train" in French? || En train.
+sa: B || What is un billet aller-retour? || A return ticket.
+sa: I || Translate: "We're going to visit Old Québec." || Nous allons visiter le Vieux-Québec.
+sa: I || Which preposition goes with a feminine country like la France? || En.
+sa: I || Calculate: 5 nights at 50 $ per night. || 250 $.
+sa: C || Translate: "On the second day, they're going to take the bus to the beach." || Le deuxième jour, ils vont prendre l'autobus pour aller à la plage.
+sa: C || Translate: "From August 2 to 5, I'm going to stay in Moncton." || Du 2 au 5 août, je vais rester à Moncton.
+=== FSL20.A1 2
+hook: « Bonjour, je voudrais un billet pour Montréal, s'il vous plaît. » Role-playing travel situations prepares you to buy tickets, check into hotels, order food and ask for directions.
+sc: I can use polite travel expressions | I can ask for and give directions | I can role-play common travel situations
+v: je voudrais :: I would like
+v: s'il vous plaît :: please (formal)
+v: Où se trouve... ? :: Where is...?
+v: tournez à gauche / à droite :: turn left / right
+v: allez tout droit :: go straight ahead
+v: l'addition :: the bill (restaurant)
+ts: En voyage || Role-play || How do I handle travel situations in French?
+tx: Polite forms: je voudrais (I would like), pourriez-vous... ? (could you...?), excusez-moi, merci beaucoup, je vous en prie (you're welcome, formal). Use vous with strangers. ¶ Situations: ¶ 1) At the station: « Je voudrais un billet aller-retour pour Québec, s'il vous plaît. — En première ou en classe économique ? — En économique. C'est combien ? — C'est 95 $. » ¶ 2) At the hotel: « J'ai une réservation au nom de... Pour deux nuits. Le petit-déjeuner est compris ? » ¶ 3) At a restaurant: « Une table pour deux, s'il vous plaît. Je vais prendre... L'addition, s'il vous plaît. » ¶ 4) Directions: « Excusez-moi, où se trouve la gare ? — Allez tout droit, puis tournez à gauche. C'est à côté du musée. » ¶ Prepositions of place: à côté de, en face de, près de, loin de, entre. ¶ Problems: « Il y a un problème avec ma chambre. » « J'ai perdu mon passeport. » ¶ Activity: rotate through four role-play stations with scenario cards; partners play the traveller and the employee; record one role-play.
+src: Original activity written for this lesson; prices are illustrative.
+st: Learn polite expressions | Learn direction vocabulary | Practise station and hotel dialogues | Practise restaurant and directions dialogues | Record a role-play
+org: Situation | Phrases I need | Questions I might hear
+an: Why use vous in travel situations? | Which situation was hardest? | How do you ask for something politely? | How would you solve a problem at a hotel?
+pr: Perform and record two travel role-plays (e.g. hotel and directions) using polite expressions, questions and correct vocabulary.
+ex: Polite || "I would like a coffee, please." || je voudrais || Je voudrais un café, s'il vous plaît. || Ask for the bill.
+ex: Directions || "Go straight, then turn right." || Commands || Allez tout droit, puis tournez à droite. || Add "It's across from the bank."
+ex: Hotel || "Is breakfast included?" || Question || Le petit-déjeuner est compris ? || Ask about Wi-Fi.
+ex: Problem || "I lost my passport." || Passé composé || J'ai perdu mon passeport. || Who would you ask for help?
+p: B || What does je voudrais mean? || I would like.
+p: B || What does tournez à gauche mean? || Turn left.
+p: B || What does allez tout droit mean? || Go straight ahead.
+p: B || What is l'addition? || The bill.
+p: B || What does en face de mean? || Across from.
+p: I || Ask: "Where is the station?" || Où se trouve la gare ?
+p: I || Translate: "A table for three, please." || Une table pour trois, s'il vous plaît.
+p: I || Translate: "It's next to the museum." || C'est à côté du musée.
+p: I || How do you say "you're welcome" formally? || Je vous en prie.
+p: I || Translate: "I have a reservation for two nights." || J'ai une réservation pour deux nuits.
+p: I || Translate: "How much is it?" || C'est combien ?
+p: C || Translate: "Could you help me, please?" || Pourriez-vous m'aider, s'il vous plaît ?
+p: C || Translate: "There's a problem with my room." || Il y a un problème avec ma chambre.
+p: C || Give directions from school to a nearby place. || Answers vary.
+p: C || Translate: "The bank is between the café and the pharmacy." || La banque est entre le café et la pharmacie.
+mis: Using tu with strangers | Saying "je veux" instead of the more polite "je voudrais" | Forgetting du/de la after à côté and près
+et: Ask for something politely. | Give two directions.
+mc: B || Je voudrais means || I would like | I want now | I have | I was
+mc: B || Tournez à gauche means || turn left | turn right | go straight | stop
+mc: B || Allez tout droit means || go straight | turn around | go left | go back
+mc: B || L'addition is || the bill | the menu | the tip | the table
+mc: B || En face de means || across from | next to | behind | far from
+mc: B || With strangers, use || vous | tu | toi | te
+mc: I || "Where is the station?" is || Où se trouve la gare ? | Où est-il la gare ? | Quand la gare ? | Qui est la gare ?
+mc: I || "Next to the museum" is || à côté du musée | à côté de le musée | à côté musée | à côté au musée
+mc: I || Formal "you're welcome" is || je vous en prie | de rien toi | merci | pardon
+mc: I || "How much is it?" is || C'est combien ? | Combien c'est-tu ? | Quel prix ? only | Où est-ce ?
+mc: C || "Could you help me?" is || Pourriez-vous m'aider ? | Pouvez-tu m'aider ? | Pourrais-vous aider moi ? | Aidez-tu ?
+mc: C || "There's a problem with my room" is || Il y a un problème avec ma chambre | Il est un problème avec ma chambre | Il a problème ma chambre | C'est problème chambre
+sa: B || What does je voudrais mean? || I would like.
+sa: B || How do you ask for the bill in a restaurant? || L'addition, s'il vous plaît.
+sa: B || How do you say "turn right"? || Tournez à droite.
+sa: I || Ask a stranger: "Excuse me, where is the museum?" || Excusez-moi, où se trouve le musée ?
+sa: I || Translate: "The hotel is across from the park." || L'hôtel est en face du parc.
+sa: I || Translate: "I would like a return ticket to Montréal." || Je voudrais un billet aller-retour pour Montréal.
+sa: C || Translate: "Go straight, turn left, and the station is next to the bank." || Allez tout droit, tournez à gauche, et la gare est à côté de la banque.
+sa: C || Why is je voudrais more polite than je veux? || It's the conditional, which softens the request.
+=== FSL20.B1 1
+hook: In Québec you might hear « C'est plate » or « Je vais magasiner »; in France, « C'est nul » or « Je vais faire du shopping ». French varies across the francophone world.
+sc: I can recognize regional expressions from different francophone regions | I can compare vocabulary and pronunciation differences | I can explain why languages vary by region
+v: la francophonie :: the French-speaking world
+v: une expression régionale :: a regional expression
+v: le québécois :: Québec French
+v: un accent :: an accent
+v: un anglicisme :: an English word or structure used in French
+v: une variante :: a variant
+ts: Le français dans le monde || Language comparison || How does French vary across regions?
+tx: The Organisation internationale de la Francophonie includes dozens of member states and governments; French is spoken on every continent. ¶ Examples of regional vocabulary: ¶ • Québec: magasiner (to shop) — France: faire du shopping/les courses. ¶ • Québec: un char (informal, car) — France: une voiture (also used in Québec). ¶ • Québec: c'est plate (it's boring) — France: c'est ennuyeux/c'est nul. ¶ • Québec: un dépanneur (convenience store) — France: une supérette/une épicerie. ¶ • Québec: ma blonde / mon chum (girlfriend / boyfriend) — France: ma copine / mon copain. ¶ • Québec: une fin de semaine — France: un week-end. ¶ • Belgium and Switzerland: septante (70), nonante (90); France and Québec: soixante-dix, quatre-vingt-dix. Some Swiss regions use huitante (80). ¶ • Acadian French and Chiac (New Brunswick) mix French and English. ¶ • West Africa: many local expressions influenced by local languages. ¶ Why variation: history, geography, contact with other languages (English in Canada, Arabic in North Africa), and identity. ¶ Activity: match expressions to regions; listen to short clips from different regions; create a "regional dictionary" of 10 expressions.
+src: Original activity written for this lesson; examples from francophone linguistics sources.
+st: Learn about la francophonie | Compare Québec and France vocabulary | Learn Belgian and Swiss numbers | Listen to regional accents | Create a regional dictionary
+org: Expression | Région | Équivalent (France) | English
+an: Which regional expressions surprised you? | Why does Québec French have different words from France? | How do numbers differ in Belgium and Switzerland? | Is any variety "more correct"?
+pr: Create a regional dictionary of 10 expressions from at least three francophone regions, with equivalents, meanings and example sentences.
+ex: Number || Say 70 in Belgian French. || Regional || septante || How about in France?
+ex: Number || 92 in Switzerland? || nonante + deux || nonante-deux || In France?
+ex: Shopping || "I'm going shopping" in Québec. || magasiner || Je vais magasiner. || In France?
+ex: Convenience store || What's a dépanneur? || Québec || A convenience store || What would you say in France?
+p: B || What is la francophonie? || The French-speaking world.
+p: B || What does magasiner mean? || To shop (Québec).
+p: B || What does c'est plate mean in Québec? || It's boring.
+p: B || What is septante? || Seventy (Belgium, Switzerland).
+p: B || What is un dépanneur? || A convenience store (Québec).
+p: I || What is nonante? || Ninety (Belgium, Switzerland).
+p: I || How do you say 90 in France? || Quatre-vingt-dix.
+p: I || Québec "fin de semaine" in France? || Le week-end.
+p: I || What is un anglicisme? || An English word used in French.
+p: I || Name a region where Chiac is spoken. || New Brunswick.
+p: I || What does mon chum mean in Québec? || My boyfriend (or my friend).
+p: C || Say 75 in Belgian French and in France. || Septante-cinq; soixante-quinze.
+p: C || Why do varieties of French differ? || History, geography, contact with other languages and identity.
+p: C || Is Québec French less correct than France French? || No; all varieties are valid.
+p: C || Say 98 in Swiss French and in France. || Nonante-huit; quatre-vingt-dix-huit.
+mis: Thinking only France's French is "real" French | Thinking all francophone regions use the same words | Confusing regional numbers
+et: Give two Québec expressions and their France equivalents. | Say 70 and 90 in Belgian French.
+mc: B || La francophonie is || the French-speaking world | France only | a song | a city
+mc: B || Magasiner means || to shop | to eat | to sleep | to drive
+mc: B || C'est plate means || it's boring | it's flat only | it's fun | it's great
+mc: B || Septante is || 70 | 60 | 80 | 90
+mc: B || Un dépanneur is || a convenience store | a mechanic only | a bus | a restaurant
+mc: B || Nonante is || 90 | 80 | 70 | 19
+mc: I || 90 in France is || quatre-vingt-dix | nonante | neuf-dix | quatre-vingts
+mc: I || Fin de semaine in France is || le week-end | la semaine | le lundi | la fin
+mc: I || Un anglicisme is || an English word in French | a French word in English | a dialect | a dictionary
+mc: I || Chiac is spoken in || New Brunswick | Paris | Dakar | Geneva
+mc: C || 75 in Belgian French is || septante-cinq | soixante-quinze | sept-cinq | huitante-cinq
+mc: C || Varieties of French are || all valid | wrong except France | identical | disappearing
+sa: B || What does magasiner mean in Québec French? || To shop.
+sa: B || What is septante? || Seventy, used in Belgium and Switzerland.
+sa: B || What is la francophonie? || The French-speaking world.
+sa: I || How do you say 90 in Belgium and in France? || Nonante in Belgium; quatre-vingt-dix in France.
+sa: I || What is the France equivalent of « C'est plate »? || C'est ennuyeux (or c'est nul).
+sa: I || What is un dépanneur? || A convenience store in Québec.
+sa: C || Why does Québec French include some anglicisms? || Long contact with English in North America.
+sa: C || Say 97 in Belgian French and in France. || Nonante-sept; quatre-vingt-dix-sept.
+=== FSL20.B1 2
+hook: From Acadia to Senegal, Martinique to Québec, each francophone region has its own history, culture and way of speaking French. Presenting one region brings la francophonie to life.
+sc: I can research a francophone region's geography, history and culture | I can present information in French using varied structures | I can include regional expressions and cultural details
+v: une région :: a region
+v: la culture :: culture
+v: la cuisine :: food, cuisine
+v: une fête :: a festival, celebration
+v: la population :: population
+v: la capitale :: capital city
+ts: Une région francophone || Research presentation || How do I present a francophone region?
+tx: Choose a region (examples): Québec, Acadie (New Brunswick, Nova Scotia), Franco-Albertans (e.g. Saint-Albert, Bonnyville), France, Belgium, Switzerland, Sénégal, Côte d'Ivoire, Maroc, Haïti, Martinique, La Réunion, Louisiana (Cajun French). ¶ Presentation structure (3 minutes): ¶ 1) Situation: Où se trouve la région ? Quelle est la capitale ? Quelle est la population ? ¶ 2) History: Comment le français est-il arrivé ? (use passé composé and imparfait) ¶ 3) Culture: fêtes (e.g. le Carnaval de Québec; le Festival du Voyageur in Winnipeg; le 15 août, Fête nationale de l'Acadie; la Saint-Jean-Baptiste, 24 juin, Québec), musique, cuisine (la poutine, les crêpes, le thiéboudienne au Sénégal, le gombo en Louisiane). ¶ 4) Language: an expression or accent feature. ¶ 5) Why visit? (futur proche or conditional: « Je voudrais visiter... parce que... »). ¶ Use connectors: de plus, par exemple, cependant, enfin. ¶ Activity: research using reliable sources, prepare slides with images and a map, present with notes (not a script), and answer two questions from classmates.
+src: Original activity written for this lesson; students should verify facts with reliable sources.
+st: Choose a francophone region | Research geography and history | Research culture and language | Prepare slides and notes | Present and answer questions
+org: Situation | Histoire | Culture | Langue | Pourquoi visiter
+an: How did French come to your region? | Which festival or food stood out? | What regional expression did you learn? | Why would you like to visit?
+pr: Give a 3-minute presentation in French on a francophone region covering location, history, culture, language and why you'd visit, then answer two questions.
+ex: Location || "Acadia is in eastern Canada." || se trouver || L'Acadie se trouve dans l'est du Canada. || Name its provinces.
+ex: History || "The French arrived in the 17th century." || passé composé || Les Français sont arrivés au dix-septième siècle. || Why être?
+ex: Festival || "Québec's Winter Carnival is in February." || Present || Le Carnaval de Québec a lieu en février. || What happens there?
+ex: Visit || "I would like to visit Senegal because..." || conditional || Je voudrais visiter le Sénégal parce que... || Finish the sentence.
+p: B || What does la capitale mean? || The capital city.
+p: B || What does une fête mean? || A festival or celebration.
+p: B || What does la cuisine mean? || Food or cuisine.
+p: B || Name a francophone region in Canada. || Québec (also Acadia).
+p: B || What is la poutine? || A Québec dish of fries, cheese curds and gravy.
+p: I || Translate: "Québec is in eastern Canada." || Le Québec se trouve dans l'est du Canada.
+p: I || When is the Fête nationale de l'Acadie? || August 15.
+p: I || Name a festival in Winnipeg. || Le Festival du Voyageur.
+p: I || Translate: "The population is about ... million." || La population est d'environ ... millions.
+p: I || Name a francophone country in Africa. || Sénégal (also Côte d'Ivoire).
+p: I || Translate: "I would like to visit." || Je voudrais visiter.
+p: C || Translate: "French arrived in Louisiana with the Acadians in the 18th century." || Le français est arrivé en Louisiane avec les Acadiens au dix-huitième siècle.
+p: C || When is la Saint-Jean-Baptiste? || June 24.
+p: C || Name a Franco-Albertan community. || Saint-Albert (also Bonnyville).
+p: C || Describe one cultural tradition of your region. || Answers vary.
+mis: Reading a script word for word | Forgetting le/la with region names | Mixing up regional facts without checking sources
+et: State where your region is. | Name one cultural tradition.
+mc: B || La capitale is || the capital | the culture | the country | the coast
+mc: B || Une fête is || a festival | a feast only | a feet | a fight
+mc: B || La cuisine means || food or cuisine | kitchen only | culture | country
+mc: B || Poutine comes from || Québec | Paris | Dakar | Geneva
+mc: B || A Canadian francophone region is || Acadia | Bavaria | Catalonia | Wales
+mc: B || "I would like to visit" is || Je voudrais visiter | Je veux visiter hier | J'ai visité | Je visiterais hier
+mc: I || The Fête nationale de l'Acadie is on || August 15 | June 24 | July 1 | December 25
+mc: I || Le Festival du Voyageur is in || Winnipeg | Toronto | Vancouver | Halifax
+mc: I || A francophone country in Africa is || Sénégal | Kenya | Nigeria | Egypt
+mc: I || "Québec is in eastern Canada" is || Le Québec se trouve dans l'est du Canada | Québec est à l'ouest | Le Québec trouve est Canada | Québec se trouve en Canada est
+mc: C || La Saint-Jean-Baptiste is on || June 24 | August 15 | July 14 | May 24
+mc: C || A Franco-Albertan community is || Saint-Albert | Moncton | Lafayette | Dakar
+sa: B || What does la capitale mean? || The capital city.
+sa: B || Name a francophone region outside Canada. || Sénégal (also Belgium, Haiti or Louisiana).
+sa: B || What is la poutine? || A Québec dish of fries, cheese curds and gravy.
+sa: I || Translate: "Acadia is in eastern Canada." || L'Acadie se trouve dans l'est du Canada.
+sa: I || When is la Saint-Jean-Baptiste celebrated in Québec? || June 24.
+sa: I || Name a Franco-Albertan community. || Saint-Albert (also Bonnyville or Falher).
+sa: C || Translate: "The French arrived in Québec in the 17th century." || Les Français sont arrivés au Québec au dix-septième siècle.
+sa: C || Translate: "I would like to visit Haiti because the culture is rich." || Je voudrais visiter Haïti parce que la culture est riche.
+=== FSL20.C1 1
+hook: « Demain, je finirai mes devoirs. En 2040, nous habiterons sur Mars ? » The futur simple talks about future events, predictions and plans.
+sc: I can form the futur simple of regular verbs | I can use common irregular future stems | I can make predictions and plans
+v: le futur simple :: the simple future tense
+v: demain :: tomorrow
+v: l'année prochaine :: next year
+v: dans dix ans :: in ten years
+v: un jour :: one day
+v: une prédiction :: a prediction
+ts: Dans le futur || Grammar workshop || How do I form and use the futur simple?
+tx: Formation: infinitive (drop final -e for -re verbs) + endings -ai, -as, -a, -ons, -ez, -ont. ¶ • parler → je parlerai, tu parleras, il parlera, nous parlerons, vous parlerez, ils parleront. ¶ • finir → je finirai. ¶ • vendre → je vendrai (drop e). ¶ Irregular stems (same endings): être → ser- (je serai); avoir → aur- (j'aurai); aller → ir- (j'irai); faire → fer- (je ferai); venir → viendr- (je viendrai); pouvoir → pourr- (je pourrai); vouloir → voudr-; devoir → devr-; voir → verr-; savoir → saur-; envoyer → enverr-. ¶ Futur proche vs futur simple: futur proche for near or certain plans (Je vais manger); futur simple for more distant future, predictions and formal plans (Un jour, je voyagerai). ¶ Time expressions: demain, la semaine prochaine, l'année prochaine, dans cinq ans, en 2050, plus tard. ¶ Activity: conjugation race; write five predictions for your life in 10 years and five predictions for the world in 2050; share and react.
+src: Original activity written for this lesson.
+st: Learn the futur simple endings | Form regular verbs | Learn irregular stems | Compare with the futur proche | Write predictions
+org: Verbe | Radical | Je | Nous | Prédiction
+an: Which irregular stems are hardest to remember? | When do you use futur simple vs futur proche? | What predictions did you make? | How do time expressions help?
+pr: Write ten predictions (five about your life in 10 years, five about the world in 2050) using at least six different verbs in the futur simple, including four irregular.
+ex: Regular || Conjugate parler for nous. || infinitive + ons || nous parlerons || For ils?
+ex: -re verb || Conjugate prendre for je. || drop e || je prendrai || For vous?
+ex: Irregular || Conjugate être for tu. || ser- || tu seras || Conjugate avoir for il.
+ex: Prediction || "In 10 years, I will live in Montréal." || futur simple || Dans dix ans, j'habiterai à Montréal. || Add one with faire.
+p: B || What are the futur simple endings? || -ai, -as, -a, -ons, -ez, -ont.
+p: B || Conjugate parler for je. || Je parlerai.
+p: B || What is the future stem of être? || Ser-.
+p: B || What is the future stem of avoir? || Aur-.
+p: B || What does demain mean? || Tomorrow.
+p: I || Conjugate aller for nous. || Nous irons.
+p: I || Conjugate faire for ils. || Ils feront.
+p: I || Conjugate finir for vous. || Vous finirez.
+p: I || Conjugate vendre for elle. || Elle vendra.
+p: I || What is the future stem of pouvoir? || Pourr-.
+p: I || Translate: "Next year, I will be in Grade 12." || L'année prochaine, je serai en 12e année.
+p: C || Conjugate venir for tu. || Tu viendras.
+p: C || Conjugate voir for nous. || Nous verrons.
+p: C || When is the futur simple preferred over the futur proche? || For distant future, predictions and formal plans.
+p: C || Translate: "One day, we will be able to travel to Mars." || Un jour, nous pourrons voyager sur Mars.
+mis: Adding endings to the wrong stem for irregular verbs | Keeping the final e of -re verbs | Confusing future endings with imparfait endings
+et: Conjugate one regular and one irregular verb in the futur simple. | Make one prediction.
+mc: B || Futur simple je ending is || -ai | -ais | -as | -ait
+mc: B || Nous ending is || -ons | -ions | -ez | -ont
+mc: B || Être's future stem is || ser- | êtr- | ét- | sois-
+mc: B || Avoir's future stem is || aur- | av- | avoir- | ai-
+mc: B || Demain means || tomorrow | yesterday | today | never
+mc: B || Parler for je is || je parlerai | je parlais | je parle | je parlera
+mc: I || Aller for nous is || nous irons | nous allerons | nous allons | nous irions
+mc: I || Faire for ils is || ils feront | ils faireront | ils font | ils feraient
+mc: I || Vendre for elle is || elle vendra | elle vendrea | elle vendait | elle vendre
+mc: I || Pouvoir's stem is || pourr- | pouv- | pouvoir- | peu-
+mc: C || Venir for tu is || tu viendras | tu veniras | tu viens | tu viendrais
+mc: C || Voir for nous is || nous verrons | nous voirons | nous voyons | nous verrions
+sa: B || What are the futur simple endings? || -ai, -as, -a, -ons, -ez, -ont.
+sa: B || What is the future stem of faire? || Fer-.
+sa: B || Conjugate finir for je in the futur simple. || Je finirai.
+sa: I || Conjugate aller for ils in the futur simple. || Ils iront.
+sa: I || Translate: "Tomorrow, I will have a test." || Demain, j'aurai un examen.
+sa: I || What happens to -re verbs in the futur simple? || Drop the final e, then add the endings.
+sa: C || Translate: "In 2050, people will drive electric cars." || En 2050, les gens conduiront des voitures électriques.
+sa: C || When might you use the futur proche instead of the futur simple? || For near or certain plans.
+=== FSL20.C1 2
+hook: « Si nous plantons plus d'arbres, l'air sera plus propre. » Using si clauses with the futur simple lets you propose solutions to real problems.
+sc: I can form si + present, futur simple sentences | I can propose solutions to environmental and social problems | I can present and justify a proposal
+v: si :: if
+v: une solution :: a solution
+v: l'environnement :: the environment
+v: réduire / recycler / réutiliser :: reduce / recycle / reuse
+v: le changement climatique :: climate change
+v: proposer :: to propose
+ts: Des solutions pour demain || Proposal project || How do I propose future solutions in French?
+tx: Si clause (real condition): Si + present, futur simple. ¶ • Si nous recyclons, nous réduirons les déchets. ¶ • Si tu prends l'autobus, tu pollueras moins. ¶ • The si clause can come second: Les villes seront plus vertes si on plante des arbres. ¶ • Never use the future right after si in this structure. ¶ Problems: le changement climatique, la pollution, le gaspillage alimentaire, le manque d'eau, le temps d'écran, l'intimidation. ¶ Useful verbs: réduire, recycler, réutiliser, économiser, protéger, planter, partager, sensibiliser (raise awareness), encourager. ¶ Proposal structure: 1) Le problème; 2) Notre solution (je propose que nous... / nous proposons de + infinitive); 3) Conséquences (si clauses); 4) Conclusion. ¶ Example numbers: Si chaque élève réutilise une bouteille et économise 2 bouteilles par semaine, une école de 500 élèves économisera 1 000 bouteilles par semaine. ¶ Activity: in groups, choose a problem at school or in the community; write a proposal with at least five si clauses; present it to the class "council," which votes.
+src: Original activity written for this lesson.
+st: Learn si + present, futur simple | Learn problem and solution vocabulary | Choose a problem | Write a proposal with si clauses | Present and vote
+org: Problème | Solution | Si... | Conséquence
+an: Why can't you use the future after si? | Which solution is most realistic? | How did numbers strengthen your proposal? | How did classmates react?
+pr: Present a group proposal in French solving a school or community problem, using at least five si + futur simple sentences and one calculation.
+ex: Si clause || "If we recycle, we will reduce waste." || si + present, futur || Si nous recyclons, nous réduirons les déchets. || Swap the order.
+ex: Error || Fix: « Si nous planterons des arbres... » || present after si || Si nous plantons des arbres... || Why?
+ex: Numbers || 500 students save 2 bottles per week each. Total? || 500 × 2 || 1 000 bouteilles par semaine || Per 10 weeks?
+ex: Propose || "We propose to create a garden." || proposer de + infinitive || Nous proposons de créer un jardin. || Add a si clause.
+p: B || What does si mean? || If.
+p: B || What does recycler mean? || To recycle.
+p: B || What does l'environnement mean? || The environment.
+p: B || What tense follows si in a real condition? || Present.
+p: B || What tense is in the result clause? || Futur simple.
+p: I || Translate: "If you take the bus, you will pollute less." || Si tu prends l'autobus, tu pollueras moins.
+p: I || Translate: "If we plant trees, the air will be cleaner." || Si nous plantons des arbres, l'air sera plus propre.
+p: I || What does sensibiliser mean? || To raise awareness.
+p: I || Translate: "We propose to reduce plastic." || Nous proposons de réduire le plastique.
+p: I || What is le gaspillage alimentaire? || Food waste.
+p: I || Fix: « Si tu viendras... » || Si tu viens...
+p: C || Translate: "The school will save money if we turn off the lights." || L'école économisera de l'argent si nous éteignons les lumières.
+p: C || 300 students save 3 bottles weekly each. Weekly total? || 900 bottles.
+p: C || Translate: "If everyone shares, there will be less waste." || Si tout le monde partage, il y aura moins de gaspillage.
+p: C || Write a si clause for your project. || Answers vary.
+mis: Using the future after si | Forgetting de after proposer | Using vague solutions with no consequences
+et: Say one si + futur simple sentence. | Name one problem and solution.
+mc: B || Si means || if | yes only | so | since
+mc: B || Recycler means || to recycle | to reduce | to reuse | to repair
+mc: B || After si, use || the present | the future | the conditional | the infinitive
+mc: B || The result clause uses || the futur simple | the imparfait | the present only | the infinitive
+mc: B || L'environnement is || the environment | the government | the school | the weather only
+mc: B || Réduire means || to reduce | to recycle | to reuse | to return
+mc: I || "If we plant trees, the air will be cleaner" is || Si nous plantons des arbres, l'air sera plus propre | Si nous planterons des arbres, l'air est propre | Si nous plantions, l'air sera | Si planter, air propre
+mc: I || Sensibiliser means || to raise awareness | to feel | to sense | to be sensitive
+mc: I || "We propose to reduce" is || Nous proposons de réduire | Nous proposons réduire | Nous proposons à réduire | Nous réduirons proposer
+mc: I || Le gaspillage alimentaire is || food waste | food bank | grocery | recycling
+mc: C || 300 × 3 bottles is || 900 | 303 | 600 | 1,200
+mc: C || "If everyone shares, there will be less waste" is || Si tout le monde partage, il y aura moins de gaspillage | Si tout le monde partagera, il y a moins | Si tout partage, il est moins | Tout le monde partage si moins
+sa: B || What tense follows si in a real condition? || The present.
+sa: B || What does réutiliser mean? || To reuse.
+sa: B || What does le changement climatique mean? || Climate change.
+sa: I || Translate: "If we walk to school, we will save energy." || Si nous marchons à l'école, nous économiserons de l'énergie.
+sa: I || Correct: « Si vous irez au parc, vous verrez des oiseaux. » || Si vous allez au parc, vous verrez des oiseaux.
+sa: I || Translate: "We propose to create a recycling club." || Nous proposons de créer un club de recyclage.
+sa: C || 400 students each save 3 bottles per week. How many bottles in 5 weeks? || 6 000 bottles.
+sa: C || Translate: "If the city builds bike paths, people will use their cars less." || Si la ville construit des pistes cyclables, les gens utiliseront moins leur voiture.
+=== FSL20.D1 1
+hook: « D'abord... De plus... Cependant... Donc... » Connectors make arguments logical and persuasive in French.
+sc: I can use connectors to organize ideas | I can use connectors to add, contrast and conclude | I can write a structured argument paragraph
+v: un connecteur :: a linking word
+v: de plus / en outre :: furthermore / moreover
+v: cependant / pourtant :: however / yet
+v: par contre :: on the other hand
+v: donc / alors :: so / therefore
+v: en conclusion :: in conclusion
+ts: Bien argumenter || Writing workshop || How do I use connectors to support arguments?
+tx: Types of connectors: ¶ • Order: d'abord, premièrement, ensuite, deuxièmement, enfin. ¶ • Addition: de plus, en outre, aussi, également. ¶ • Contrast: mais, cependant, pourtant, par contre, au contraire, bien que (+ subjunctive, advanced). ¶ • Cause: parce que, car, puisque, grâce à (thanks to), à cause de (because of). ¶ • Consequence: donc, alors, c'est pourquoi, par conséquent. ¶ • Example: par exemple, comme. ¶ • Conclusion: en conclusion, pour conclure, bref. ¶ Argument paragraph structure (PEEL): Point (thesis) → Evidence/Example → Explanation → Link back. ¶ Example: « À mon avis, l'uniforme scolaire est utile. D'abord, il réduit la pression sociale. Par exemple, les élèves ne comparent pas leurs vêtements. De plus, il est économique pour les familles. Cependant, certains élèves pensent qu'il limite leur créativité. Donc, on pourrait permettre des accessoires personnels. En conclusion, l'uniforme a plus d'avantages que d'inconvénients. » ¶ Activity: sort connectors by function; improve a paragraph by adding connectors; write a PEEL paragraph on a school topic.
+src: Original activity written for this lesson.
+st: Learn connectors by type | Sort connectors | Analyze a model paragraph | Add connectors to a weak paragraph | Write a PEEL paragraph
+org: Fonction | Connecteurs | Exemple
+an: Which connectors make your writing more persuasive? | How do contrast connectors show balance? | What's the difference between à cause de and grâce à? | How does PEEL structure help?
+pr: Write a PEEL argument paragraph in French (150–200 words) on a school topic using at least eight different connectors from four categories.
+ex: Contrast || Connect: "Phones are useful. They distract students." || Contrast || Les téléphones sont utiles ; cependant, ils distraient les élèves. || Use par contre.
+ex: Consequence || "It rains, so the game is cancelled." || donc || Il pleut, donc le match est annulé. || Use c'est pourquoi.
+ex: Cause || "Thanks to the new library, we read more." || grâce à || Grâce à la nouvelle bibliothèque, nous lisons plus. || Negative cause?
+ex: Order || Put in order: enfin, d'abord, ensuite. || Sequence || D'abord, ensuite, enfin || Which shows addition?
+p: B || What does de plus mean? || Furthermore.
+p: B || What does cependant mean? || However.
+p: B || What does donc mean? || So, therefore.
+p: B || What does par exemple mean? || For example.
+p: B || What does en conclusion mean? || In conclusion.
+p: I || What does par contre mean? || On the other hand.
+p: I || What is the difference between grâce à and à cause de? || Grâce à is positive; à cause de is often negative.
+p: I || Name two addition connectors. || De plus and en outre.
+p: I || Name two contrast connectors. || Cependant and pourtant.
+p: I || What does PEEL stand for? || Point, Evidence, Explanation, Link.
+p: I || What does c'est pourquoi mean? || That's why.
+p: C || Translate: "However, some students disagree." || Cependant, certains élèves ne sont pas d'accord.
+p: C || Translate: "Because of traffic, we arrived late." || À cause de la circulation, nous sommes arrivés en retard.
+p: C || Translate: "Therefore, the school should change the rule." || Par conséquent, l'école devrait changer la règle.
+p: C || Write a sentence with en outre. || Answers vary.
+mis: Using the same connector repeatedly | Using grâce à for negative causes | Listing ideas without contrast or conclusion
+et: Use one contrast and one consequence connector. | Name the four parts of PEEL.
+mc: B || De plus means || furthermore | however | so | finally
+mc: B || Cependant means || however | therefore | for example | first
+mc: B || Donc means || so | but | also | because
+mc: B || Par exemple means || for example | in conclusion | however | first
+mc: B || En conclusion means || in conclusion | in addition | for example | however
+mc: B || D'abord means || first | finally | however | so
+mc: I || Par contre means || on the other hand | moreover | therefore | firstly
+mc: I || Grâce à is || a positive cause | a negative cause | a contrast | a conclusion
+mc: I || An addition connector is || en outre | pourtant | donc | bref
+mc: I || A contrast connector is || pourtant | de plus | aussi | également
+mc: C || "Because of traffic, we arrived late" is || À cause de la circulation, nous sommes arrivés en retard | Grâce à la circulation, nous sommes arrivés en retard | Donc la circulation | Par contre la circulation
+mc: C || "Therefore" can be || par conséquent | par contre | par exemple | pourtant
+sa: B || What does cependant mean? || However.
+sa: B || What does de plus mean? || Furthermore.
+sa: B || What does PEEL stand for? || Point, Evidence, Explanation, Link.
+sa: I || What is the difference between grâce à and à cause de? || Grâce à introduces a positive cause; à cause de usually a negative one.
+sa: I || Translate: "Uniforms are practical; however, they are expensive." || Les uniformes sont pratiques ; cependant, ils coûtent cher.
+sa: I || Name two connectors that show consequence. || Donc and par conséquent.
+sa: C || Translate: "Thanks to sport, students are healthier; therefore, the school should offer more PE." || Grâce au sport, les élèves sont en meilleure santé ; donc, l'école devrait offrir plus d'éducation physique.
+sa: C || Why are contrast connectors important in an argument? || They show you've considered other views, making the argument more balanced and convincing.
+=== FSL20.D1 2
+hook: « Je ne suis pas d'accord avec mon adversaire, car... » A debate in French tests your ability to argue, listen and respond in real time.
+sc: I can prepare arguments and evidence for a debate | I can respond to opposing arguments politely | I can participate in a structured debate in French
+v: un débat :: a debate
+v: pour / contre :: for / against
+v: un argument :: an argument
+v: réfuter :: to rebut, refute
+v: mon adversaire :: my opponent
+v: un point de vue :: a point of view
+ts: Le débat || Structured debate || How do I take part in a debate in French?
+tx: Debate format (teams of 3): ¶ 1) Opening statements (1 minute each side). ¶ 2) Arguments (each speaker 1 minute). ¶ 3) Rebuttals (réfutations). ¶ 4) Closing statements. ¶ Sample topics: « Les téléphones devraient être interdits à l'école. » « Les devoirs sont nécessaires. » « Il faut apprendre une deuxième langue. » « Les jeux vidéo sont bons pour les jeunes. » ¶ Useful phrases: ¶ • Opening: Nous sommes pour/contre... parce que... ¶ • Argument: Premièrement... De plus... Selon une étude... ¶ • Rebuttal: Je comprends votre point de vue, mais... Vous dites que... cependant... Ce n'est pas tout à fait vrai parce que... ¶ • Asking: Pouvez-vous expliquer... ? Avez-vous des preuves ? ¶ • Closing: En conclusion, nous pensons que... ¶ Etiquette: speak in turn; use vous for formality; respect time limits; attack ideas, not people. ¶ Preparation: research evidence; predict opponents' arguments and prepare rebuttals; practise with note cards (keywords, not full sentences). ¶ Activity: prepare in teams, debate one topic, and complete a self- and peer-evaluation (language, arguments, rebuttals, delivery).
+src: Original activity written for this lesson.
+st: Choose a topic and side | Research arguments and evidence | Predict and prepare rebuttals | Practise with note cards | Debate and evaluate
+org: Notre argument | Preuve | Argument adverse prévu | Notre réfutation
+an: Which argument was strongest? | How did you respond to an unexpected argument? | Which phrases helped you rebut politely? | What will you improve in your next debate?
+pr: Participate in a structured debate in French with an opening, at least two arguments with evidence, a rebuttal and a closing, then complete a self-evaluation.
+ex: Rebut || Opponent: « Les devoirs sont inutiles. » Rebut politely. || Acknowledge + counter || Je comprends votre point de vue, mais les devoirs nous aident à pratiquer. || Add evidence.
+ex: Opening || Open "for" phones in school. || Position + reason || Nous sommes pour les téléphones à l'école parce qu'ils sont utiles pour la recherche. || Add a second reason.
+ex: Ask || Ask for evidence politely. || Question || Avez-vous des preuves pour cela ? || Ask for an explanation.
+ex: Closing || Close "against" video games. || En conclusion || En conclusion, nous pensons que les jeux vidéo prennent trop de temps aux jeunes. || Summarize two points.
+p: B || What is un débat? || A debate.
+p: B || What does pour mean in a debate? || For.
+p: B || What does contre mean? || Against.
+p: B || What does réfuter mean? || To rebut.
+p: B || What is mon adversaire? || My opponent.
+p: I || Translate: "We are against homework." || Nous sommes contre les devoirs.
+p: I || Translate: "I understand your point of view, but..." || Je comprends votre point de vue, mais...
+p: I || Translate: "Do you have evidence?" || Avez-vous des preuves ?
+p: I || Translate: "According to a study..." || Selon une étude...
+p: I || Why use vous in a debate? || For formality and respect.
+p: I || What should note cards contain? || Keywords, not full sentences.
+p: C || Translate: "That's not entirely true because..." || Ce n'est pas tout à fait vrai parce que...
+p: C || Why prepare rebuttals in advance? || To respond quickly to predicted arguments.
+p: C || Translate: "In conclusion, we think that learning a second language is essential." || En conclusion, nous pensons qu'apprendre une deuxième langue est essentiel.
+p: C || Write a rebuttal for your topic. || Answers vary.
+mis: Reading full scripts instead of speaking | Attacking people instead of ideas | Ignoring the opponent's arguments
+et: Give one argument with evidence. | Give one polite rebuttal.
+mc: B || Un débat is || a debate | a test | a song | a story
+mc: B || Pour means || for | against | with | without
+mc: B || Contre means || against | for | with | about
+mc: B || Réfuter means || to rebut | to agree | to repeat | to forget
+mc: B || Mon adversaire is || my opponent | my partner | my teacher | my friend
+mc: B || In a debate, attack || ideas, not people | people | teachers | the audience
+mc: I || "We are against homework" is || Nous sommes contre les devoirs | Nous sommes pour les devoirs | Nous avons contre devoirs | Nous contre sommes
+mc: I || "Do you have evidence?" is || Avez-vous des preuves ? | Avez-vous de la preuve ? | Es-tu preuves ? | Vous preuves avez ?
+mc: I || "According to a study" is || Selon une étude | Selon un étude | À une étude | Par une étude only
+mc: I || Note cards should have || keywords | full scripts | nothing | drawings only
+mc: C || "That's not entirely true" is || Ce n'est pas tout à fait vrai | Ce n'est pas tout vrai fait | C'est pas vrai tout | Ce est faux tout
+mc: C || Prepare rebuttals to || respond quickly | avoid listening | read scripts | finish early
+sa: B || What does réfuter mean? || To rebut or refute an argument.
+sa: B || How do you say "for" and "against" in a debate? || Pour and contre.
+sa: B || What is un point de vue? || A point of view.
+sa: I || Translate: "I understand your point of view, but I disagree." || Je comprends votre point de vue, mais je ne suis pas d'accord.
+sa: I || Translate: "First, phones help students do research." || Premièrement, les téléphones aident les élèves à faire des recherches.
+sa: I || Why should debaters use vous? || It's formal and respectful.
+sa: C || Rebut: « Les jeux vidéo rendent les jeunes violents. » || Ce n'est pas tout à fait vrai ; selon plusieurs études, il n'y a pas de lien clair, et certains jeux développent la coopération.
+sa: C || Why should you predict your opponent's arguments? || So you can prepare rebuttals in advance.

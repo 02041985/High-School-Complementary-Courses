@@ -1,0 +1,456 @@
+=== FSL10.A1 1
+hook: « Je me lève à sept heures, je prends le petit-déjeuner, puis je vais à l'école. » Describing your daily routine in French uses reflexive verbs, times and sequencing words.
+sc: I can use reflexive verbs to describe my routine | I can tell time in French | I can sequence events with connecting words
+v: la routine :: daily routine
+v: se lever :: to get up
+v: se brosser les dents :: to brush one's teeth
+v: d'abord / ensuite / puis / enfin :: first / next / then / finally
+v: Il est ... heures :: It is ... o'clock
+v: et demie / et quart / moins le quart :: half past / quarter past / quarter to
+ts: Ma journée || Oral and written practice || How do I describe my daily routine in French?
+tx: Reflexive verbs use a reflexive pronoun: se lever → je me lève, tu te lèves, il/elle se lève, nous nous levons, vous vous levez, ils/elles se lèvent. ¶ Other routine verbs: se réveiller (to wake up), se doucher (to shower), s'habiller (to get dressed), se coucher (to go to bed). Non-reflexive: prendre le petit-déjeuner, aller à l'école, faire mes devoirs, dîner. ¶ Telling time: Il est sept heures (7:00). Il est sept heures et quart (7:15). Il est sept heures et demie (7:30). Il est huit heures moins le quart (7:45). In schedules, the 24-hour clock is common: 19 h 30 = 7:30 p.m. ¶ "At" a time: à sept heures. ¶ Sequencing: d'abord, ensuite, puis, après, enfin. ¶ Model: « D'abord, je me réveille à six heures et demie. Ensuite, je me douche et je m'habille. Puis, je prends le petit-déjeuner à sept heures et quart. Enfin, je vais à l'école à huit heures moins le quart. » ¶ Activity: conjugate reflexive verbs; match clock faces to times; write and present your routine with at least six activities and times.
+src: Original activity written for this lesson.
+st: Learn reflexive verb forms | Learn routine vocabulary | Tell time in French | Use sequencing words | Write and present your routine
+org: Heure | Activité | Verbe
+an: Which reflexive verbs did you use? | How do you say 7:45 in French? | How do sequencing words make your description clearer? | How is the 24-hour clock used in French-speaking countries?
+pr: Write and present a paragraph of at least 8 sentences describing your weekday routine, using reflexive verbs, times and sequencing words.
+ex: Conjugate || Conjugate se lever for nous. || Pronoun + verb || nous nous levons || And for vous?
+ex: Time || Say 6:30 in French. || et demie || Il est six heures et demie || Say 6:45.
+ex: 24-hour || What is 21 h 15? || Subtract 12 || 9:15 p.m. || Write 4:30 p.m. in 24-hour time.
+ex: Sequence || Order: enfin, d'abord, ensuite. || Logical order || d'abord, ensuite, enfin || Where does puis fit?
+p: B || How do you say "I get up"? || Je me lève.
+p: B || How do you say "I go to bed"? || Je me couche.
+p: B || What does d'abord mean? || First.
+p: B || What does enfin mean? || Finally.
+p: B || How do you say "It is 8:00"? || Il est huit heures.
+p: I || Conjugate se lever for tu. || Tu te lèves.
+p: I || Conjugate s'habiller for je. || Je m'habille.
+p: I || How do you say 7:15? || Il est sept heures et quart.
+p: I || How do you say 7:30? || Il est sept heures et demie.
+p: I || How do you say 7:45? || Il est huit heures moins le quart.
+p: I || What is 18 h 00? || 6:00 p.m.
+p: C || Conjugate se coucher for ils. || Ils se couchent.
+p: C || Write 9:40 p.m. in 24-hour time. || 21 h 40.
+p: C || Translate: "First, I wake up at six." || D'abord, je me réveille à six heures.
+p: C || Write a sentence using ensuite and a reflexive verb. || Sample: Ensuite, je me brosse les dents.
+mis: Forgetting the reflexive pronoun (je lève instead of je me lève) | Saying "sept heures et trente" in conversation instead of "et demie" | Forgetting "à" before a time
+et: Say what time you get up. | Use two sequencing words in a sentence.
+mc: B || "I get up" is || je me lève | je lève | me je lève | je suis lève
+mc: B || D'abord means || first | finally | then | after
+mc: B || Enfin means || finally | first | next | then
+mc: B || "It is 8:00" is || Il est huit heures | C'est huit | Il a huit heures | Il est huit
+mc: B || Se coucher means || to go to bed | to get up | to shower | to eat
+mc: B || S'habiller means || to get dressed | to wake up | to brush | to leave
+mc: I || Tu + se lever is || tu te lèves | tu me lèves | tu se lève | tu lèves
+mc: I || 7:30 is || sept heures et demie | sept heures et quart | sept heures moins le quart | sept heures trente minutes
+mc: I || 7:45 is || huit heures moins le quart | sept heures et quart | sept heures et demie | huit heures et quart
+mc: I || 18 h 00 is || 6:00 p.m. | 8:00 p.m. | 6:00 a.m. | 8:00 a.m.
+mc: C || Ils + se coucher is || ils se couchent | ils se couche | ils couchent | ils nous couchons
+mc: C || 9:40 p.m. is || 21 h 40 | 19 h 40 | 9 h 40 | 20 h 40
+sa: B || How do you say "I wake up" in French? || Je me réveille.
+sa: B || What does ensuite mean? || Next.
+sa: B || How do you say "It is 10 o'clock"? || Il est dix heures.
+sa: I || Conjugate se doucher for nous. || Nous nous douchons.
+sa: I || How do you say 8:15 in French? || Il est huit heures et quart.
+sa: I || What time is 20 h 30? || 8:30 p.m.
+sa: C || Translate: "Then, I get dressed and I eat breakfast." || Puis, je m'habille et je prends le petit-déjeuner.
+sa: C || How do you say 11:45? || Il est midi moins le quart (or onze heures quarante-cinq).
+=== FSL10.A1 2
+hook: « Je me lève plus tôt que mon frère. » Comparing routines helps you practise comparatives, frequency words and asking questions.
+sc: I can ask and answer questions about routines | I can compare routines using plus ... que, moins ... que, aussi ... que | I can use frequency adverbs
+v: plus ... que :: more ... than
+v: moins ... que :: less ... than
+v: aussi ... que :: as ... as
+v: tôt / tard :: early / late
+v: toujours / souvent / parfois / rarement :: always / often / sometimes / rarely
+v: ne ... jamais :: never
+ts: Nos routines || Interview and comparison || How do I compare daily routines in French?
+tx: Asking questions: ¶ • À quelle heure est-ce que tu te lèves ? (What time do you get up?) ¶ • Tu te couches à quelle heure ? ¶ • Est-ce que tu prends le petit-déjeuner ? ¶ • Qu'est-ce que tu fais après l'école ? ¶ Comparisons: ¶ • Je me lève plus tôt que Sami. (earlier than) ¶ • Je me couche plus tard que ma sœur. (later than) ¶ • Elle se douche aussi souvent que moi. (as often as) ¶ • Note: bien → mieux (better): Il dort mieux que moi. ¶ Frequency: je fais toujours mes devoirs; je fais souvent du sport; je regarde parfois la télé; je ne me lève jamais avant six heures. Place adverbs after the conjugated verb; "ne ... jamais" goes around it. ¶ Activity: interview two classmates (at least six questions), record their answers in a chart, then write a comparison paragraph with at least four comparative sentences and three frequency adverbs. Optional: compare with a teen in Québec or France from a short reading.
+src: Original activity written for this lesson.
+st: Learn question forms | Interview two classmates | Record answers in a chart | Write comparative sentences | Use frequency adverbs
+org: Question | Moi | Partenaire 1 | Partenaire 2
+an: Who gets up earliest? | What differences surprised you? | Where do frequency adverbs go in a sentence? | How did comparatives help you describe differences?
+pr: Write a comparison paragraph of at least 8 sentences comparing your routine with two classmates' routines, using comparatives and frequency adverbs.
+ex: Comparative || I get up earlier than Sami. || plus tôt que || Je me lève plus tôt que Sami. || Make it "later."
+ex: Equal || She goes to bed as late as me. || aussi ... que || Elle se couche aussi tard que moi. || Why "moi" not "je"?
+ex: Never || I never eat breakfast. || ne ... jamais || Je ne prends jamais le petit-déjeuner. || Where does ne go?
+ex: Question || Ask "What time do you go to bed?" || À quelle heure || À quelle heure est-ce que tu te couches ? || Ask about getting up.
+p: B || What does plus ... que mean? || More ... than.
+p: B || What does moins ... que mean? || Less ... than.
+p: B || What does aussi ... que mean? || As ... as.
+p: B || What does souvent mean? || Often.
+p: B || What does tôt mean? || Early.
+p: I || Translate: "I get up later than my brother." || Je me lève plus tard que mon frère.
+p: I || Translate: "I sometimes watch TV." || Je regarde parfois la télé.
+p: I || Translate: "I never go to bed before ten." || Je ne me couche jamais avant dix heures.
+p: I || Ask: "What do you do after school?" || Qu'est-ce que tu fais après l'école ?
+p: I || What is the comparative of bien? || Mieux.
+p: I || Where do frequency adverbs usually go? || After the conjugated verb.
+p: C || Translate: "She sleeps better than me." || Elle dort mieux que moi.
+p: C || Translate: "We shower as often as you (plural)." || Nous nous douchons aussi souvent que vous.
+p: C || Ask a formal question: "What time do you get up?" || À quelle heure vous levez-vous ?
+p: C || Write two comparisons about your routine. || Answers vary.
+mis: Saying "plus bien" instead of "mieux" | Using "je" after que instead of "moi" | Forgetting "ne" with jamais
+et: Make one comparison with plus ... que. | Use one frequency adverb correctly.
+mc: B || Plus ... que means || more ... than | less ... than | as ... as | never
+mc: B || Moins ... que means || less ... than | more ... than | as ... as | always
+mc: B || Aussi ... que means || as ... as | more than | less than | never
+mc: B || Toujours means || always | never | sometimes | rarely
+mc: B || Tard means || late | early | often | never
+mc: B || Parfois means || sometimes | always | never | often
+mc: I || "Earlier than" is || plus tôt que | plus tard que | aussi tôt | moins tard
+mc: I || "I never eat breakfast" is || Je ne prends jamais le petit-déjeuner | Je jamais prends | Je prends ne jamais | Je ne jamais prends
+mc: I || The comparative of bien is || mieux | plus bien | meilleur | bienne
+mc: I || After que, use || moi | je | me | mon
+mc: C || "She sleeps better than me" is || Elle dort mieux que moi | Elle dort plus bien que je | Elle dort meilleur que moi | Elle mieux dort
+mc: C || A formal "What time do you get up?" is || À quelle heure vous levez-vous ? | Quelle heure tu lèves ? | À quelle heure te lèves vous ? | Heure vous lève ?
+sa: B || What does moins ... que mean? || Less ... than.
+sa: B || What does rarement mean? || Rarely.
+sa: B || How do you say "early" and "late"? || Tôt and tard.
+sa: I || Translate: "I go to bed earlier than my sister." || Je me couche plus tôt que ma sœur.
+sa: I || Translate: "I always do my homework." || Je fais toujours mes devoirs.
+sa: I || How do you say "better" as a comparison of bien? || Mieux.
+sa: C || Translate: "My friend never gets up before seven." || Mon ami ne se lève jamais avant sept heures.
+sa: C || Ask your teacher (formal): "What time do you go to bed?" || À quelle heure vous couchez-vous ?
+=== FSL10.B1 1
+hook: « Quand j'étais petit, j'habitais à Calgary et je jouais au parc tous les jours. » The imparfait describes how things used to be and sets the scene in the past.
+sc: I can form the imparfait of regular and irregular verbs | I can use the imparfait to describe people, places and habits in the past | I can talk about my childhood
+v: l'imparfait :: the imperfect tense, used for past descriptions and habits
+v: quand j'étais petit(e) :: when I was little
+v: autrefois :: in the past, formerly
+v: tous les jours :: every day
+v: d'habitude :: usually
+v: il faisait beau :: the weather was nice
+ts: Quand j'étais petit(e) || Grammar and writing || How do I use the imparfait to describe the past?
+tx: Formation: take the nous form of the present, remove -ons, add -ais, -ais, -ait, -ions, -iez, -aient. ¶ • parler: nous parlons → parl- → je parlais, tu parlais, il parlait, nous parlions, vous parliez, ils parlaient. ¶ • finir: nous finissons → finiss- → je finissais. ¶ • faire: nous faisons → fais- → je faisais. ¶ • avoir: nous avons → av- → j'avais. ¶ • Only irregular stem: être → ét- → j'étais, tu étais, il était, nous étions, vous étiez, ils étaient. ¶ Uses: ¶ • Description: Il faisait froid. La maison était grande. J'avais les cheveux courts. ¶ • Habits/repeated actions: Je jouais au soccer tous les samedis. ¶ • Ongoing states: J'aimais les dessins animés. ¶ Key expressions: quand j'étais petit(e), autrefois, d'habitude, tous les jours, chaque été. ¶ Activity: conjugation drill; describe a childhood photo (real or imagined) in six sentences; write a paragraph "Quand j'avais sept ans..." with at least eight imparfait verbs.
+src: Original activity written for this lesson.
+st: Learn imparfait endings | Find the stem from the nous form | Learn être's irregular stem | Describe a childhood photo | Write a childhood paragraph
+org: Verbe | Radical (stem) | Je | Nous | Phrase
+an: Why is être the only irregular stem? | Which uses of the imparfait did you include? | How does the imparfait "set the scene"? | What did you enjoy describing about your childhood?
+pr: Write a paragraph of at least 10 sentences about your childhood ("Quand j'avais ... ans") using at least eight different verbs in the imparfait.
+ex: Stem || Find the imparfait stem of finir. || nous finissons − ons || finiss- || Conjugate for je.
+ex: Être || Conjugate être for nous in the imparfait. || ét- + ions || nous étions || And for ils?
+ex: Habit || "I played soccer every Saturday." || Habit → imparfait || Je jouais au soccer tous les samedis. || Why imparfait?
+ex: Weather || "It was cold." || faire in imparfait || Il faisait froid. || "It was sunny"?
+p: B || What are the imparfait endings? || -ais, -ais, -ait, -ions, -iez, -aient.
+p: B || What is the imparfait stem of parler? || Parl-.
+p: B || What is the only irregular stem? || Ét- (être).
+p: B || Translate: "When I was little." || Quand j'étais petit(e).
+p: B || What does d'habitude mean? || Usually.
+p: I || Conjugate avoir for je. || J'avais.
+p: I || Conjugate faire for il. || Il faisait.
+p: I || Conjugate finir for nous. || Nous finissions.
+p: I || Translate: "The house was big." || La maison était grande.
+p: I || Translate: "We lived in Edmonton." || Nous habitions à Edmonton.
+p: I || Name two uses of the imparfait. || Descriptions and habits.
+p: C || Conjugate manger for je. || Je mangeais.
+p: C || Translate: "Every summer, we went to the lake." || Chaque été, nous allions au lac.
+p: C || Conjugate être for vous. || Vous étiez.
+p: C || Write two imparfait sentences about your childhood. || Answers vary.
+mis: Using the infinitive as the stem | Forgetting the "e" in je mangeais | Using passé composé for repeated past habits
+et: Conjugate one verb in the imparfait. | Describe one childhood habit.
+mc: B || The imparfait describes || past habits and descriptions | future plans | commands | completed single actions only
+mc: B || The je ending is || -ais | -ait | -ions | -aient
+mc: B || The nous ending is || -ions | -iez | -ais | -ait
+mc: B || The ils ending is || -aient | -ait | -ions | -ais
+mc: B || Être's stem is || ét- | êt- | ser- | av-
+mc: B || "When I was little" is || Quand j'étais petit | Quand je suis petit | Quand j'ai été petit | Quand je serai petit
+mc: I || Avoir for je is || j'avais | j'étais | j'avait | j'ai eu
+mc: I || Faire for il is || il faisait | il fait | il faisais | il a fait
+mc: I || Finir for nous is || nous finissions | nous finions | nous finissons | nous finirons
+mc: I || "It was cold" is || Il faisait froid | Il était froid | Il fait froid | Il a fait froid
+mc: C || Manger for je is || je mangeais | je mangais | je mangeait | je mangerais
+mc: C || Aller for nous is || nous allions | nous allons | nous irons | nous alions
+sa: B || What are the imparfait endings? || -ais, -ais, -ait, -ions, -iez, -aient.
+sa: B || How do you find the imparfait stem? || Take the nous form of the present and remove -ons.
+sa: B || What is the only irregular imparfait stem? || Ét- for être.
+sa: I || Conjugate avoir for nous in the imparfait. || Nous avions.
+sa: I || Translate: "I had a dog named Max." || J'avais un chien qui s'appelait Max.
+sa: I || Translate: "Usually, we ate at six o'clock." || D'habitude, nous mangions à six heures.
+sa: C || Translate: "When I was eight, I lived in Calgary and I played hockey." || Quand j'avais huit ans, j'habitais à Calgary et je jouais au hockey.
+sa: C || Why do we say je mangeais with an "e"? || To keep the soft "g" sound before "a."
+=== FSL10.B1 2
+hook: « Il faisait beau et nous jouions au parc quand soudain, il a commencé à pleuvoir ! » Stories in French mix two past tenses: the imparfait sets the scene, the passé composé moves the action.
+sc: I can choose between the imparfait and the passé composé | I can form the passé composé with avoir and être | I can tell a story in the past using both tenses
+v: le passé composé :: a past tense for completed actions
+v: soudain / tout à coup :: suddenly
+v: un jour :: one day
+v: pendant que :: while
+v: l'auxiliaire :: helping verb (avoir or être)
+v: le participe passé :: past participle
+ts: Raconte une histoire || Storytelling || How do I tell a story using both past tenses?
+tx: Passé composé = auxiliary (avoir or être) + past participle. ¶ • -er → -é (parler → parlé); -ir → -i (finir → fini); -re → -u (vendre → vendu). Irregular: faire → fait, avoir → eu, être → été, prendre → pris, voir → vu. ¶ • Être verbs (movement/"house" verbs and reflexives): aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber, retourner, devenir, revenir, rentrer. Participles agree with the subject: elle est allée; ils sont partis. ¶ Choosing tenses: ¶ • Imparfait: background, description, weather, feelings, ongoing actions, habits. "Il pleuvait. J'étais fatigué. Je marchais..." ¶ • Passé composé: specific completed events, actions that interrupt, sequence of events. "...quand j'ai vu un chien. Il a couru vers moi." ¶ Story structure: Un jour... (setting in imparfait) → Soudain... (event in passé composé) → Ensuite... → Enfin... ¶ Activity: sort sentences by tense; complete a story with correct forms; write and tell a 12-sentence story (real or imaginary) using both tenses.
+src: Original activity written for this lesson.
+st: Review passé composé formation | Learn être verbs and agreement | Learn when to use each tense | Sort and complete sentences | Write and tell a story
+org: Imparfait (scene) | Passé composé (events)
+an: How did you decide which tense to use? | Which être verbs did you use? | How does "pendant que" or "quand" connect the two tenses? | How did both tenses make your story vivid?
+pr: Write and tell a story of at least 12 sentences in the past, using at least five imparfait and five passé composé verbs correctly.
+ex: Choose || "It was raining when I left." || Scene + event || Il pleuvait quand je suis parti(e). || Why each tense?
+ex: Être || "She arrived at 8." || Être verb + agreement || Elle est arrivée à huit heures. || Why the extra e?
+ex: Interrupt || "I was watching TV when the phone rang." || Ongoing + interruption || Je regardais la télé quand le téléphone a sonné. || Which is the interruption?
+ex: Participle || Past participle of prendre? || Irregular || pris || Of voir?
+p: B || What does the passé composé describe? || Completed past actions.
+p: B || What are the two auxiliaries? || Avoir and être.
+p: B || What does soudain mean? || Suddenly.
+p: B || Past participle of parler? || Parlé.
+p: B || Past participle of finir? || Fini.
+p: I || Past participle of faire? || Fait.
+p: I || Translate: "We went to the cinema." || Nous sommes allé(e)s au cinéma.
+p: I || Translate: "I saw a movie." || J'ai vu un film.
+p: I || Which tense for weather in a story? || Imparfait.
+p: I || Which tense for a sudden event? || Passé composé.
+p: I || Translate: "They (f.) left." || Elles sont parties.
+p: C || Translate: "It was sunny and we were walking when it started to rain." || Il faisait beau et nous marchions quand il a commencé à pleuvoir.
+p: C || Why does the participle agree with être verbs? || It agrees with the subject in gender and number.
+p: C || Translate: "While I was sleeping, my brother ate my cake." || Pendant que je dormais, mon frère a mangé mon gâteau.
+p: C || Write a two-sentence scene and event. || Answers vary.
+mis: Using avoir with être verbs | Forgetting agreement with être verbs | Using the passé composé for background descriptions
+et: Give one imparfait and one passé composé sentence from your story. | Name three être verbs.
+mc: B || The passé composé describes || completed actions | habits | descriptions | weather
+mc: B || The auxiliaries are || avoir and être | aller and faire | venir and avoir | être and faire
+mc: B || Soudain means || suddenly | slowly | usually | while
+mc: B || Parler's participle is || parlé | parli | parlu | parlant
+mc: B || Finir's participle is || fini | finé | finu | finissé
+mc: B || Aller uses || être | avoir | faire | prendre
+mc: I || "I saw a movie" is || J'ai vu un film | Je suis vu un film | Je voyais un film | J'ai voir un film
+mc: I || Weather in a story uses || imparfait | passé composé | future | present only
+mc: I || A sudden event uses || passé composé | imparfait | conditional | future
+mc: I || "They (f.) left" is || Elles sont parties | Elles ont parti | Elles sont parti | Elles partaient
+mc: C || "I was watching TV when the phone rang" is || Je regardais la télé quand le téléphone a sonné | J'ai regardé la télé quand le téléphone sonnait | Je regarde la télé quand le téléphone sonne | Je regardais la télé quand le téléphone sonnait
+mc: C || Prendre's participle is || pris | prendu | prené | prit
+sa: B || How is the passé composé formed? || Auxiliary (avoir or être) plus past participle.
+sa: B || What is the past participle of vendre? || Vendu.
+sa: B || Name three verbs that use être. || Aller, arriver and partir.
+sa: I || Translate: "She went to Montréal." || Elle est allée à Montréal.
+sa: I || When do you use the imparfait in a story? || For background, descriptions, weather, feelings and ongoing actions.
+sa: I || When do you use the passé composé in a story? || For specific completed events and interruptions.
+sa: C || Translate: "It was dark and I was scared when I heard a noise." || Il faisait noir et j'avais peur quand j'ai entendu un bruit.
+sa: C || Translate: "While we were eating, the dog arrived." || Pendant que nous mangions, le chien est arrivé.
+=== FSL10.C1 1
+hook: « Il faut dormir huit heures. Tu dois boire de l'eau. » Giving advice about health in French uses il faut and devoir followed by an infinitive.
+sc: I can give advice using il faut + infinitive | I can conjugate and use devoir | I can use health and body vocabulary
+v: il faut :: it is necessary, one must
+v: devoir :: to have to, must
+v: la santé :: health
+v: faire de l'exercice :: to exercise
+v: avoir mal à :: to have a pain in, to hurt
+v: un conseil :: a piece of advice
+ts: Conseils santé || Health advice || How do I give health advice in French?
+tx: Il faut + infinitive (general advice, impersonal): Il faut manger des légumes. Il faut dormir assez. Il ne faut pas fumer. ¶ Devoir (personal obligation) + infinitive: je dois, tu dois, il/elle/on doit, nous devons, vous devez, ils/elles doivent. ¶ • Tu dois faire de l'exercice. Vous devez boire de l'eau. ¶ • Negative: Tu ne dois pas sauter le petit-déjeuner. ¶ • Polite advice uses the conditional: Tu devrais... (You should...). ¶ Health vocabulary: la tête, le ventre, la gorge, le dos, les dents; avoir mal à la tête (headache), avoir mal au ventre, avoir mal à la gorge, avoir mal aux dents. Note: à + le = au; à + les = aux. ¶ Healthy habits: dormir huit à dix heures, boire de l'eau, faire de l'exercice, manger des fruits et des légumes, se détendre, limiter le temps d'écran. ¶ Activity: role-play doctor and patient ("J'ai mal à la tête." "Il faut te reposer et boire de l'eau."); write an advice column answering three problems.
+src: Original activity written for this lesson.
+st: Learn il faut + infinitive | Conjugate devoir | Learn body and health vocabulary | Use avoir mal à correctly | Role-play and write advice
+org: Problème | Conseil avec il faut | Conseil avec devoir
+an: When do you use il faut instead of devoir? | How do you say where something hurts? | Why does à + le become au? | What advice is most important for teens?
+pr: Write an advice column responding to three health problems, using il faut, devoir (including negatives) and body vocabulary.
+ex: Il faut || "You must sleep enough." (general) || il faut + infinitive || Il faut dormir assez. || Make it negative.
+ex: Devoir || Conjugate devoir for nous. || Irregular || nous devons || For ils?
+ex: Mal || "I have a stomach ache." || à + le ventre || J'ai mal au ventre. || "My teeth hurt"?
+ex: Advice || A friend is always tired. Advice with devoir? || Tu dois + infinitive || Tu dois te coucher plus tôt. || Add one with il faut.
+p: B || What does il faut mean? || It is necessary.
+p: B || Conjugate devoir for je. || Je dois.
+p: B || What does la santé mean? || Health.
+p: B || How do you say "headache"? || Avoir mal à la tête.
+p: B || What does un conseil mean? || A piece of advice.
+p: I || Conjugate devoir for vous. || Vous devez.
+p: I || Conjugate devoir for ils. || Ils doivent.
+p: I || Translate: "You must drink water." || Tu dois boire de l'eau.
+p: I || Translate: "One must not skip breakfast." || Il ne faut pas sauter le petit-déjeuner.
+p: I || Translate: "I have a sore throat." || J'ai mal à la gorge.
+p: I || What is à + les? || Aux.
+p: C || Translate: "My teeth hurt." || J'ai mal aux dents.
+p: C || Translate: "You should exercise more." || Tu devrais faire plus d'exercice.
+p: C || Translate: "We must not eat too much sugar." || Nous ne devons pas manger trop de sucre.
+p: C || Give advice to someone stressed. || Sample: Il faut te détendre et parler à quelqu'un.
+mis: Conjugating the verb after il faut | Saying "à le" instead of "au" | Forgetting ne ... pas around devoir
+et: Give one piece of advice with il faut. | Conjugate devoir for two subjects.
+mc: B || Il faut means || it is necessary | it is nice | there is | I want
+mc: B || Je + devoir is || je dois | je devois | je doit | je deve
+mc: B || La santé means || health | holiday | heart | sport
+mc: B || Un conseil is || advice | a council only | a doctor | a meal
+mc: B || Il faut is followed by || an infinitive | a conjugated verb | a noun only | nothing
+mc: B || "Headache" is || mal à la tête | mal au tête | mal de tête only | tête mal
+mc: I || Vous + devoir is || vous devez | vous devons | vous doivent | vous dois
+mc: I || Ils + devoir is || ils doivent | ils devent | ils doit | ils devons
+mc: I || À + le is || au | à le | aux | al
+mc: I || À + les is || aux | au | à les | als
+mc: C || "My teeth hurt" is || J'ai mal aux dents | J'ai mal au dents | J'ai mal à les dents | Mes dents mal
+mc: C || "You should" is || tu devrais | tu dois | tu as dû | tu devais
+sa: B || What does il faut mean? || It is necessary; one must.
+sa: B || Conjugate devoir for tu. || Tu dois.
+sa: B || How do you say "I have a headache"? || J'ai mal à la tête.
+sa: I || Translate: "We must exercise every day." || Nous devons faire de l'exercice tous les jours.
+sa: I || Translate: "One must not smoke." || Il ne faut pas fumer.
+sa: I || Translate: "I have a stomach ache." || J'ai mal au ventre.
+sa: C || Translate: "You (plural) should sleep more." || Vous devriez dormir plus.
+sa: C || Why do we say "j'ai mal au dos" and not "à le dos"? || À + le contracts to au.
+=== FSL10.C1 2
+hook: « Pour le déjeuner, je mange du riz, des légumes et du poulet. » Planning a healthy menu in French uses food vocabulary and partitive articles.
+sc: I can use food vocabulary | I can use partitive articles du, de la, de l', des | I can plan and present a healthy menu
+v: le petit-déjeuner / le déjeuner / le dîner :: breakfast / lunch / dinner (in Canada)
+v: du / de la / de l' / des :: some (partitive articles)
+v: les légumes / les fruits :: vegetables / fruits
+v: les grains entiers :: whole grains
+v: les aliments protéinés :: protein foods
+v: un repas équilibré :: a balanced meal
+ts: Un menu équilibré || Menu project || How do I plan a healthy menu in French?
+tx: In Canadian French: le déjeuner = lunch, le dîner = supper/dinner (in France: déjeuner = lunch, dîner = dinner, petit-déjeuner = breakfast; in Québec, déjeuner can mean breakfast, dîner lunch, souper dinner). ¶ Partitive articles (some): du (masc.), de la (fem.), de l' (before a vowel), des (plural). Je mange du pain, de la soupe, de l'eau, des légumes. ¶ After a negative: de/d': Je ne mange pas de viande. Je ne bois pas d'eau gazeuse. ¶ Quantities: un verre de lait, une tranche de pain, un peu de, beaucoup de, trop de. ¶ Canada's Food Guide (2019) plate: about half vegetables and fruits, a quarter whole grains, a quarter protein foods; water as the drink of choice. ¶ Vocabulary: le pain, le riz, les pâtes, le poulet, le poisson, les haricots, le tofu, le fromage, le yogourt, la pomme, la carotte, les épinards. ¶ Activity: plan a one-day balanced menu (three meals and a snack) with partitives; present it orally; classmates check it against the Food Guide plate.
+src: Original activity written for this lesson; Food Guide proportions from Canada's Food Guide (food-guide.canada.ca).
+st: Learn food vocabulary | Learn partitive articles | Use de after negatives | Check the Food Guide plate | Plan and present a menu
+org: Repas | Légumes et fruits | Grains entiers | Aliments protéinés | Boisson
+an: How is your menu balanced? | When do you use de instead of du? | How do meal names differ between Québec and France? | Which healthy change would be easiest for you?
+pr: Plan and present a one-day balanced menu in French with partitive articles and quantities, explaining how it matches Canada's Food Guide plate.
+ex: Partitive || "I eat some rice." || masculine || Je mange du riz. || "some soup"?
+ex: Vowel || "I drink some water." || de l' || Je bois de l'eau. || Why de l'?
+ex: Negative || "I don't eat meat." || de after negative || Je ne mange pas de viande. || "I don't drink milk"?
+ex: Plate || What fraction of the plate is vegetables and fruits? || Food Guide || About half || What about whole grains?
+p: B || What is le déjeuner in Canada? || Lunch.
+p: B || What does les légumes mean? || Vegetables.
+p: B || What partitive goes with pain (masc.)? || Du.
+p: B || What partitive goes with soupe (fem.)? || De la.
+p: B || What does un repas équilibré mean? || A balanced meal.
+p: I || Translate: "I eat some vegetables." || Je mange des légumes.
+p: I || Translate: "She drinks some water." || Elle boit de l'eau.
+p: I || Translate: "We don't eat fish." || Nous ne mangeons pas de poisson.
+p: I || What fraction of the plate is protein? || About a quarter.
+p: I || Translate: "a glass of milk." || Un verre de lait.
+p: I || What drink does the Food Guide recommend? || Water.
+p: C || Translate: "I don't drink juice, I drink water." || Je ne bois pas de jus, je bois de l'eau.
+p: C || In Québec, what is le souper? || Supper/dinner.
+p: C || Translate: "I eat a lot of fruit." || Je mange beaucoup de fruits.
+p: C || Describe a balanced lunch. || Sample: du riz brun, du poulet et des légumes, avec de l'eau.
+mis: Using du after a negative | Forgetting partitives altogether | Using des after beaucoup (should be de)
+et: Name a meal with three partitive articles. | Make one negative food sentence.
+mc: B || Le déjeuner in Canada is || lunch | breakfast always | dinner | a snack
+mc: B || Les légumes are || vegetables | fruits | grains | drinks
+mc: B || Du goes with || masculine nouns | feminine nouns | plurals | vowels only
+mc: B || De la goes with || feminine nouns | masculine nouns | plurals | negatives
+mc: B || Des goes with || plural nouns | feminine only | masculine only | negatives
+mc: B || The Food Guide drink of choice is || water | juice | pop | milk only
+mc: I || "Some water" is || de l'eau | du eau | de la eau | des eau
+mc: I || "I don't eat meat" is || Je ne mange pas de viande | Je ne mange pas de la viande | Je ne mange pas du viande | Je mange pas viande
+mc: I || About half the plate is || vegetables and fruits | protein | grains | dessert
+mc: I || "A lot of fruit" is || beaucoup de fruits | beaucoup des fruits | beaucoup du fruit | des beaucoup fruits
+mc: C || In Québec, le souper is || dinner | breakfast | lunch | dessert
+mc: C || "I don't drink juice" is || Je ne bois pas de jus | Je ne bois pas du jus | Je bois pas le jus | Je ne pas bois jus
+sa: B || What are the partitive articles? || Du, de la, de l' and des.
+sa: B || What does les grains entiers mean? || Whole grains.
+sa: B || What is le dîner in Canadian French? || Dinner/supper (in Québec it can mean lunch).
+sa: I || Translate: "I eat some bread and some cheese." || Je mange du pain et du fromage.
+sa: I || What happens to the partitive after a negative? || It becomes de (or d').
+sa: I || According to Canada's Food Guide, what fraction of the plate should be whole grains? || About a quarter.
+sa: C || Translate: "For lunch, I eat some rice, some chicken and some vegetables." || Pour le déjeuner, je mange du riz, du poulet et des légumes.
+sa: C || Translate: "We don't drink pop; we drink water." || Nous ne buvons pas de boissons gazeuses ; nous buvons de l'eau.
+=== FSL10.D1 1
+hook: « À mon avis, la musique pop est meilleure que le rock. — Je ne suis pas d'accord ! » Expressing and comparing opinions lets you join real conversations in French.
+sc: I can express opinions with phrases like à mon avis and je pense que | I can agree and disagree politely | I can compare using meilleur(e) and adjectives
+v: à mon avis :: in my opinion
+v: je pense que / je trouve que :: I think that / I find that
+v: je suis d'accord :: I agree
+v: je ne suis pas d'accord :: I disagree
+v: parce que :: because
+v: meilleur(e) / pire :: better / worse
+ts: Mon opinion || Discussion skills || How do I express and compare opinions in French?
+tx: Opinion phrases: à mon avis, je pense que, je crois que, je trouve que, selon moi, pour moi. ¶ Likes: j'adore, j'aime, je n'aime pas, je déteste; ça me plaît. ¶ Adjectives: intéressant, ennuyeux, amusant, génial, nul, difficile, facile, important, utile. Agreement: la musique est géniale; les films sont intéressants. ¶ Justify: parce que / car + reason: « Je trouve que le soccer est génial parce que c'est un sport d'équipe. » ¶ Comparisons with adjectives: plus intéressant que, moins difficile que, aussi important que. ¶ Bon → meilleur (better, adjective): Ce film est meilleur que le livre. Mauvais → pire (worse) or plus mauvais. ¶ Agreeing and disagreeing: Je suis d'accord avec toi. Tu as raison. Je ne suis pas d'accord. Au contraire... Moi aussi. Moi non plus. ¶ Activity: opinion "four corners" (tout à fait d'accord, d'accord, pas d'accord, pas du tout d'accord) on statements like "Les devoirs sont utiles"; then pair discussions comparing two films, sports or apps.
+src: Original activity written for this lesson.
+st: Learn opinion phrases | Use adjectives with agreement | Justify with parce que | Compare with meilleur and plus ... que | Agree and disagree politely
+org: Sujet | Mon opinion | Raison | Comparaison
+an: Which opinion phrases did you use most? | How did you justify your opinions? | When do you use meilleur instead of plus bon? | How can you disagree politely?
+pr: Record a 2-minute discussion with a partner comparing two films, sports or apps, using opinion phrases, justifications, comparisons and agreement/disagreement.
+ex: Opinion || "In my opinion, math is useful." || à mon avis || À mon avis, les maths sont utiles. || Why utiles with s?
+ex: Better || "This book is better than the film." || bon → meilleur || Ce livre est meilleur que le film. || "worse"?
+ex: Justify || "I think hockey is great because it's fast." || parce que || Je pense que le hockey est génial parce que c'est rapide. || Add a comparison.
+ex: Disagree || Respond politely to « Le rap est nul. » || Disagree || Je ne suis pas d'accord. À mon avis, le rap est créatif. || Another way?
+p: B || What does à mon avis mean? || In my opinion.
+p: B || What does je suis d'accord mean? || I agree.
+p: B || What does parce que mean? || Because.
+p: B || What does ennuyeux mean? || Boring.
+p: B || What does génial mean? || Great.
+p: I || Translate: "I find that science is interesting." || Je trouve que les sciences sont intéressantes.
+p: I || Translate: "I disagree." || Je ne suis pas d'accord.
+p: I || What is the comparative of bon? || Meilleur.
+p: I || Translate: "Soccer is more fun than basketball." || Le soccer est plus amusant que le basketball.
+p: I || Translate: "You're right." || Tu as raison.
+p: I || What does moi non plus mean? || Me neither.
+p: C || Translate: "This pizza is better than that one." || Cette pizza est meilleure que celle-là.
+p: C || Translate: "In my opinion, homework is less important than sleep." || À mon avis, les devoirs sont moins importants que le sommeil.
+p: C || Why meilleure with an e? || It agrees with a feminine noun.
+p: C || Give and justify an opinion. || Answers vary.
+mis: Saying "plus bon" instead of "meilleur" | Forgetting adjective agreement | Saying "je suis d'accord avec" without a pronoun or noun
+et: Give an opinion with a reason. | Compare two things with meilleur.
+mc: B || À mon avis means || in my opinion | I agree | because | I disagree
+mc: B || Je suis d'accord means || I agree | I disagree | I think | I like
+mc: B || Parce que means || because | but | although | therefore
+mc: B || Ennuyeux means || boring | exciting | easy | useful
+mc: B || Génial means || great | terrible | boring | hard
+mc: B || Je ne suis pas d'accord means || I disagree | I agree | I don't know | I don't care
+mc: I || The comparative of bon is || meilleur | plus bon | mieux | bonner
+mc: I || "You're right" is || Tu as raison | Tu es raison | Tu as droit | Tu es juste
+mc: I || Moi non plus means || me neither | me too | not me | me more
+mc: I || "More fun than" is || plus amusant que | plus amusant de | plus que amusant | amusant plus
+mc: C || "This pizza is better" is || Cette pizza est meilleure | Cette pizza est meilleur | Cette pizza est mieux | Cette pizza est plus bonne
+mc: C || "Homework is less important" is || Les devoirs sont moins importants | Les devoirs sont moins important | Le devoir sont moins importants | Les devoirs est moins importants
+sa: B || What does je pense que mean? || I think that.
+sa: B || How do you say "I disagree"? || Je ne suis pas d'accord.
+sa: B || What does nul mean when giving an opinion? || Rubbish or terrible.
+sa: I || Translate: "In my opinion, music is important because it helps us relax." || À mon avis, la musique est importante parce qu'elle nous aide à nous détendre.
+sa: I || What is the comparative of bon? || Meilleur(e).
+sa: I || Translate: "Me too." || Moi aussi.
+sa: C || Translate: "I find that this film is better than the book." || Je trouve que ce film est meilleur que le livre.
+sa: C || Respond politely to « Le sport est ennuyeux. » with a disagreement and reason. || Je ne suis pas d'accord ; je trouve que le sport est amusant parce qu'on travaille en équipe.
+=== FSL10.D1 2
+hook: From Céline Dion to Stromae, francophone artists reach audiences around the world. Presenting an artist lets you combine everything you've learned: description, past tenses and opinions.
+sc: I can research a francophone artist | I can describe the artist's life and work using present and past tenses | I can present and give my opinion about their work
+v: un(e) artiste :: an artist
+v: francophone :: French-speaking
+v: un(e) chanteur / chanteuse :: a singer
+v: une chanson :: a song
+v: né(e) à :: born in
+v: connu(e) pour :: known for
+ts: Un artiste francophone || Presentation project || How do I present a francophone artist?
+tx: Choose an artist (examples): ¶ • Céline Dion (Québec, Canada): singer, born in Charlemagne, Québec, in 1968. ¶ • Cœur de pirate (Béatrice Martin, Québec): singer-songwriter. ¶ • Les Cowboys Fringants (Québec): folk-rock group. ¶ • Stromae (Paul Van Haver, Belgium): singer known for "Alors on danse" (2009) and "Papaoutai" (2013). ¶ • Angèle (Belgium): pop singer. ¶ • Natasha St-Pier (New Brunswick, Acadia). ¶ • Aya Nakamura (born in Mali, raised in France). ¶ Or a painter, author or filmmaker from the francophone world (e.g. Xavier Dolan, filmmaker from Québec). ¶ Presentation structure (2–3 minutes): ¶ 1) Introduction: Je vais vous présenter... ¶ 2) Biography (passé composé and imparfait): Il/Elle est né(e) à... en... Quand il/elle était jeune, il/elle aimait... ¶ 3) Work (present): Il/Elle chante... Ses chansons parlent de... ¶ 4) Your opinion: À mon avis... Ma chanson préférée est... parce que... ¶ 5) Conclusion and a short clip (teacher-approved). ¶ Activity: research using reliable sources, write a script, create visuals and present to the class.
+src: Original activity written for this lesson; check biographical facts with reliable sources.
+st: Choose a francophone artist | Research biography and work | Write a script with past and present tenses | Add your opinion | Present with visuals
+org: Section | Information | Verb tenses used
+an: Why did you choose this artist? | Which tenses did you use in the biography? | What is the artist known for? | What did you learn about the francophone world?
+pr: Give a 2–3 minute presentation in French about a francophone artist with a biography (past tenses), their work (present) and your justified opinion.
+ex: Birth || "Céline Dion was born in Québec in 1968." || naître → né(e) || Céline Dion est née au Québec en 1968. || Why "au Québec"?
+ex: Childhood || "When he was young, he played the drums." || imparfait || Quand il était jeune, il jouait de la batterie. || Why imparfait?
+ex: Known for || "She is known for her powerful voice." || connue pour || Elle est connue pour sa voix puissante. || Why connue?
+ex: Opinion || "My favourite song is ... because the lyrics are moving." || parce que || Ma chanson préférée est ... parce que les paroles sont touchantes. || What else could you say?
+p: B || What does francophone mean? || French-speaking.
+p: B || What does une chanson mean? || A song.
+p: B || What does connu pour mean? || Known for.
+p: B || How do you say "a female singer"? || Une chanteuse.
+p: B || How do you start a presentation? || Je vais vous présenter...
+p: I || Translate: "He was born in Belgium." || Il est né en Belgique.
+p: I || Translate: "She was born in 1968." || Elle est née en 1968.
+p: I || Which tense describes childhood habits? || Imparfait.
+p: I || Which tense describes a specific achievement? || Passé composé.
+p: I || Translate: "His songs talk about family." || Ses chansons parlent de la famille.
+p: I || Name a francophone artist from Québec. || Céline Dion (also Cœur de pirate).
+p: C || Translate: "When she was young, she sang in church." || Quand elle était jeune, elle chantait à l'église.
+p: C || Translate: "In 2013, he released Papaoutai." || En 2013, il a sorti « Papaoutai ».
+p: C || Why do we say en Belgique but au Québec? || Belgique is feminine (en); Québec as a province is masculine (au).
+p: C || Give your opinion on an artist's work. || Answers vary.
+mis: Using avoir with naître | Forgetting agreement in né(e) and connu(e) | Using only the present tense for biography
+et: Give one biography sentence in the past. | State your opinion with a reason.
+mc: B || Francophone means || French-speaking | English-speaking | from France only | musical
+mc: B || Une chanson is || a song | a singer | a dance | a concert
+mc: B || Connu pour means || known for | born in | lives in | sings about
+mc: B || A female singer is || une chanteuse | un chanteur | une chanson | une chanteure
+mc: B || "I'm going to present" is || Je vais vous présenter | J'ai présenté | Je présenterais | Je présentais
+mc: B || Né(e) à means || born in | known for | living in | went to
+mc: I || "He was born in Belgium" is || Il est né en Belgique | Il a né en Belgique | Il était né à Belgique | Il naît Belgique
+mc: I || "She was born" is || elle est née | elle a née | elle est né | elle naissait
+mc: I || Childhood habits use || imparfait | passé composé | future | conditional
+mc: I || A specific achievement uses || passé composé | imparfait | future | infinitive
+mc: C || "In 2013, he released" is || En 2013, il a sorti | En 2013, il sortait | En 2013, il est sorti | En 2013, il sortira
+mc: C || Québec as a province takes || au | en | à la | aux
+sa: B || What does francophone mean? || French-speaking.
+sa: B || How do you say "known for" (feminine)? || Connue pour.
+sa: B || Name a francophone artist from Belgium. || Stromae (also Angèle).
+sa: I || Translate: "She was born in Charlemagne, Québec." || Elle est née à Charlemagne, au Québec.
+sa: I || Translate: "His songs talk about love." || Ses chansons parlent de l'amour.
+sa: I || Which tense would you use for "When he was a child, he loved music"? || The imparfait: Quand il était enfant, il adorait la musique.
+sa: C || Translate: "In my opinion, her best song is ... because it is very emotional." || À mon avis, sa meilleure chanson est ... parce qu'elle est très émouvante.
+sa: C || Why do we say "elle est née" with an extra e? || Naître uses être, so the participle agrees with the feminine subject.
