@@ -1,0 +1,456 @@
+=== MU30.A1 1
+hook: A symphony, a pop song and a jazz standard all have a hidden architecture. Recognizing musical forms helps you follow long pieces and write your own.
+sc: I can identify common musical forms by ear and on paper | I can label sections with letters | I can explain how repetition and contrast create form
+v: binary form :: A two-part form, AB.
+v: ternary form :: A three-part form, ABA.
+v: rondo :: A form where a main theme returns between contrasting sections, such as ABACA.
+v: theme and variations :: A theme followed by altered versions of it.
+v: sonata form :: A form with exposition, development and recapitulation.
+v: strophic :: A song form where every verse uses the same music.
+ts: Musical Architecture || Form analysis || How can I identify musical forms?
+tx: Forms: ¶ • Strophic (AAA): same music each verse; many folk songs and hymns. ¶ • Binary (AB): two contrasting sections, each often repeated (AABB); common in Baroque dances. ¶ • Ternary (ABA): statement, contrast, return. ¶ • Rondo (ABACA or ABACABA): a recurring refrain; e.g. the last movements of many Classical-era concertos. ¶ • Theme and variations (A A1 A2 A3...): the theme changes in rhythm, harmony, key or texture; e.g. Mozart's variations on "Ah vous dirai-je, maman" ("Twinkle, Twinkle"). ¶ • Sonata form: Exposition (first theme in the home key, second theme in a new key), Development (themes broken up and moved through keys), Recapitulation (both themes return in the home key), sometimes a coda. ¶ • 12-bar blues and verse–chorus in popular music. ¶ Analysis tips: listen for returning melodies, key changes, texture changes and cadences that mark section ends. ¶ Activity: listen to five excerpts and label forms with letters and timestamps; draw a "form map" for one.
+src: Original activity written for this lesson; forms from standard music theory.
+st: Learn common forms | Listen for repetition and contrast | Label sections with letters | Identify the form of five excerpts | Draw a form map
+org: Excerpt | Sections (letters) | Timestamps | Form | Clues
+an: What clues told you a section had returned? | How does rondo differ from ternary? | What changes in a variation? | Why do composers balance repetition and contrast?
+pr: Label the form of five listening excerpts and draw a detailed form map of one, with timestamps and evidence.
+ex: Rondo || Sections: A B A C A. Form? || Returning A || Rondo || How is it different from ABA?
+ex: Sonata || Name the three main parts of sonata form. || Structure || Exposition, development, recapitulation || What happens to the key in each?
+ex: Variation || How can a theme be varied? || Change elements || Change rhythm, harmony, key, tempo or texture || Which keeps the melody recognizable?
+ex: Strophic || A song has 4 verses with the same music. Form? || AAAA || Strophic || How is verse–chorus different?
+p: B || What is binary form? || AB.
+p: B || What is ternary form? || ABA.
+p: B || What is rondo form? || A recurring theme with contrasting sections, ABACA.
+p: B || What is strophic form? || The same music for every verse.
+p: B || What is theme and variations? || A theme followed by altered versions.
+p: I || Name the parts of sonata form. || Exposition, development and recapitulation.
+p: I || In the exposition, where is the second theme? || In a new key.
+p: I || In the recapitulation, what key are both themes in? || The home key.
+p: I || What happens in the development? || Themes are broken up and moved through keys.
+p: I || What is a coda? || An ending section.
+p: I || What tune did Mozart write variations on? || "Ah vous dirai-je, maman" (Twinkle, Twinkle).
+p: C || How does rondo differ from ternary? || The A section returns more than once.
+p: C || What clues mark a new section? || Cadences, key changes and texture changes.
+p: C || Why do composers balance repetition and contrast? || Repetition gives unity; contrast gives interest.
+p: C || Label: verse, verse, verse with identical music. || AAA, strophic.
+mis: Labelling every repeated phrase as a new section | Confusing rondo with ternary | Thinking sonata form is any piece called a sonata
+et: Label a form with letters. | Name the three parts of sonata form.
+mc: B || Binary form is || AB | ABA | ABACA | AAA
+mc: B || Ternary form is || ABA | AB | AAA | ABAC
+mc: B || Rondo form is || ABACA | AB | AAA | ABC
+mc: B || Strophic form is || AAA | ABA | AB | ABACA
+mc: B || Theme and variations || alters a theme | never repeats | has no theme | is only drums
+mc: B || A coda is || an ending section | an intro | a key | a tempo
+mc: I || Sonata form parts are || exposition, development, recapitulation | verse, chorus, bridge | intro, drop, outro | A, B, A
+mc: I || In the exposition, the second theme is in || a new key | the home key | no key | silence
+mc: I || In the recapitulation, themes are in || the home key | a new key | no key | random keys
+mc: I || The development || moves themes through keys | ends the piece | introduces the piece | is silent
+mc: C || Rondo differs from ternary because || A returns more than once | it has no A | it's shorter | it has no contrast
+mc: C || Repetition gives || unity | contrast | silence | confusion
+sa: B || What is ternary form? || ABA: statement, contrast and return.
+sa: B || What is rondo form? || A main theme returning between contrasting sections, such as ABACA.
+sa: B || What is strophic form? || A song form where every verse uses the same music.
+sa: I || Name the three parts of sonata form. || Exposition, development and recapitulation.
+sa: I || What happens in a development section? || Themes are broken up and moved through different keys.
+sa: I || What changes in a variation? || Rhythm, harmony, key, tempo or texture.
+sa: C || How does rondo differ from ternary? || In rondo, the A section returns more than once.
+sa: C || Why balance repetition and contrast? || Repetition gives unity and contrast gives interest.
+=== MU30.A1 2
+hook: Analyzing a full piece is like being a detective: you gather clues from melody, harmony, rhythm, form and context, then explain how it all works together.
+sc: I can analyze a complete piece using all musical elements | I can connect musical choices to meaning and context | I can present an analysis with evidence
+v: analysis :: A detailed examination of how a piece works.
+v: context :: The historical, cultural and personal background of a piece.
+v: motif :: A short musical idea that is developed.
+v: climax :: The most intense point of a piece.
+v: texture :: How many layers of sound there are and how they relate.
+v: evidence :: Specific musical details, with timestamps, that support a claim.
+ts: Full Analysis || Analytical project || How do I analyze a full song or piece?
+tx: Analysis framework: ¶ 1) Context: composer or artist, date, genre, purpose, culture. ¶ 2) Form: map sections with letters and timestamps. ¶ 3) Melody: range, shape, motifs and how they develop. ¶ 4) Harmony: key, progressions (Roman numerals), modulations. ¶ 5) Rhythm: tempo, metre, groove, syncopation. ¶ 6) Texture and timbre: instrumentation, layering, production. ¶ 7) Dynamics: how intensity builds; where the climax is. ¶ 8) Meaning: how the musical choices express the lyrics, story or emotion. ¶ Writing with evidence: "At 2:14, the drums drop out and the vocal sings alone, making the lyric 'I'm still here' feel exposed." ¶ Choose one piece (any genre, teacher-approved, 3–6 minutes). Produce a written analysis (800–1,000 words) or a 5-minute presentation with audio clips.
+src: Original activity written for this lesson.
+st: Research the context | Map the form | Analyze melody, harmony and rhythm | Analyze texture, timbre and dynamics | Connect choices to meaning with evidence
+org: Element | Observation | Timestamp | Effect or meaning
+an: What is the most important musical choice in the piece? | Where is the climax, and how is it built? | How does context shape the music? | How do the music and lyrics (or title) connect?
+pr: Submit an 800–1,000 word analysis (or 5-minute presentation) of a complete piece using the framework, with timestamped evidence for every claim.
+ex: Evidence || Rewrite "The song gets intense." || Timestamp + detail || "From 3:05, drums double-time and the strings rise, building to the climax at 3:40." || Why stronger?
+ex: Motif || How might a motif develop? || Changes || Repeated higher, inverted, in a new rhythm or on new instruments || Find one in your piece.
+ex: Modulation || The final chorus moves up a half step. Effect? || Key change || It lifts the energy for the ending || What is this called?
+ex: Context || Why research context? || Background || It explains choices, such as protest lyrics responding to events || Find one fact about your piece.
+p: B || What is analysis? || A detailed examination of how a piece works.
+p: B || What is context? || The background of a piece.
+p: B || What is a motif? || A short musical idea that is developed.
+p: B || What is the climax? || The most intense point.
+p: B || What is evidence in analysis? || Specific details with timestamps.
+p: I || Name four elements to analyze. || Melody, harmony, rhythm and form.
+p: I || How can a motif be developed? || By changing pitch, rhythm or instrument.
+p: I || What is a modulation? || A change of key.
+p: I || How can texture build a climax? || By adding layers.
+p: I || Why use timestamps? || So readers can find the evidence.
+p: I || What does the effect of a choice describe? || How it makes the listener feel or think.
+p: C || Write an evidence sentence about dynamics. || Sample: "At 1:30, the sudden drop to piano makes the lyric feel intimate."
+p: C || How does context change interpretation? || It reveals the purpose and influences.
+p: C || Why connect music to meaning? || Analysis explains why choices matter.
+p: C || A chorus modulates up a whole step from C. New key? || D major.
+mis: Describing the piece without explaining effects | Making claims without timestamps | Ignoring context
+et: Write one evidence sentence with a timestamp. | Identify the climax of your piece.
+mc: B || Analysis is || examining how a piece works | listening once | rating a song | memorizing lyrics
+mc: B || Context is || background of a piece | the tempo | the key | the lyrics only
+mc: B || A motif is || a short musical idea | a whole song | an instrument | a key
+mc: B || The climax is || the most intense point | the intro | the outro | silence
+mc: B || Evidence includes || timestamps and details | opinions only | rumours | ratings
+mc: B || A modulation is || a key change | a tempo change | a lyric change | a fade
+mc: I || A motif can develop by || changing rhythm or pitch | being deleted | becoming silent | staying identical
+mc: I || Adding layers can || build a climax | end the song | reduce energy | silence the song
+mc: I || Timestamps help readers || find evidence | skip songs | change keys | dance
+mc: I || Effects describe || how choices affect listeners | the price | the length | the label
+mc: C || Up a whole step from C is || D | C♯ | E | B♭
+mc: C || Context can reveal || purpose and influences | the volume | the file format | the speaker
+sa: B || What is a motif? || A short musical idea that is developed.
+sa: B || What is context? || The historical, cultural and personal background of a piece.
+sa: B || What is the climax of a piece? || Its most intense point.
+sa: I || Why include timestamps in an analysis? || So readers can find and hear the evidence.
+sa: I || How can a motif be developed? || By changing its pitch, rhythm or instrumentation.
+sa: I || What is a modulation? || A change of key.
+sa: C || Why connect musical choices to meaning? || To explain why the choices matter, not just what they are.
+sa: C || If a chorus modulates up a half step from G major, what is the new key? || A♭ major.
+=== MU30.B1 1
+hook: For every famous singer there are dozens of people making the music happen: producers, engineers, managers, teachers, composers for games and film. The music industry has more careers than most people realize.
+sc: I can describe how the music industry works | I can explain how musicians earn money | I can research music careers and their pathways
+v: royalty :: A payment to a rights holder each time music is used.
+v: copyright :: Legal ownership of a creative work.
+v: performing rights organization :: A group that collects royalties when music is performed or broadcast, such as SOCAN in Canada.
+v: producer :: A person who guides the creation and sound of a recording.
+v: streaming :: Listening to music online without downloading it.
+v: A&R :: Artists and repertoire, the people who find and develop artists for labels.
+ts: The Business of Music || Industry research || How does the music industry work, and what careers does it offer?
+tx: Income streams: ¶ • Performance royalties (radio, live, streaming) collected in Canada by SOCAN. ¶ • Mechanical royalties for reproducing songs (physical, downloads, streams). ¶ • Sync licensing: music in films, games, ads. ¶ • Live shows, merchandise, teaching, session work. ¶ • Streaming pays fractions of a cent per stream; payouts vary by service and contract. ¶ Copyright: in Canada, a song's copyright generally lasts for the creator's life plus 70 years. Songs have two copyrights: the composition (melody and lyrics) and the sound recording. ¶ Careers: performer, songwriter, composer (film, game, ad), producer, recording and live sound engineer, music teacher, music therapist, A&R, artist manager, concert promoter, music journalist, instrument technician. ¶ Pathways: university or college music programs, audio-engineering programs, apprenticeships, self-taught plus portfolio. ¶ Activity: research one career: duties, skills, education, typical income range (cite sources), and a real person in that career. Present a one-page career profile.
+src: Original activity written for this lesson; copyright and SOCAN information should be checked on official Canadian sources for current details.
+st: Learn income streams | Learn about copyright and royalties | Explore music careers | Research one career | Create a career profile
+org: Career | Duties | Skills | Education | Pathway
+an: Which income streams matter most for musicians today? | Why do songs have two copyrights? | Which career surprised you? | What skills do many music careers share?
+pr: Create a one-page career profile for a music career with duties, skills, education pathway, income information (with sources) and a real example.
+ex: Two copyrights || What two copyrights does a song have? || Composition and recording || Composition (melody/lyrics) and sound recording || Who might own each?
+ex: Royalty || A song plays on Canadian radio. Who collects performance royalties? || PRO || SOCAN || What does SOCAN stand for?
+ex: Sync || A song is used in a video game. Income type? || Licensing || Sync licensing || Why is it valuable?
+ex: Career || A person who sets up microphones and mixes a recording? || Role || Recording engineer || How is this different from a producer?
+p: B || What is a royalty? || A payment each time music is used.
+p: B || What is copyright? || Legal ownership of a creative work.
+p: B || What does a producer do? || Guides the creation and sound of a recording.
+p: B || What is streaming? || Listening online without downloading.
+p: B || What does A&R stand for? || Artists and repertoire.
+p: I || Who collects performance royalties in Canada? || SOCAN.
+p: I || What is sync licensing? || Licensing music for film, games or ads.
+p: I || What two copyrights does a song have? || The composition and the sound recording.
+p: I || How long does copyright generally last in Canada? || The creator's life plus 70 years.
+p: I || Name three music careers. || Producer, music therapist and composer.
+p: I || What is a mechanical royalty? || Payment for reproducing a song.
+p: C || Why do streaming payouts matter to artists? || Each stream pays very little, so many streams are needed.
+p: C || How can a musician earn from multiple streams? || Live shows, merch, teaching, sync and royalties.
+p: C || How does a producer differ from an engineer? || The producer guides the creative vision; the engineer handles technical recording.
+p: C || Why should musicians understand contracts? || Contracts decide who owns rights and earns income.
+mis: Thinking only famous performers earn money in music | Thinking streaming pays a lot per play | Thinking a song has only one copyright
+et: Name two income streams. | Describe one music career.
+mc: B || A royalty is || payment when music is used | a crown | a concert | an instrument
+mc: B || Copyright is || legal ownership | a song title | a CD | a lyric sheet
+mc: B || A producer || guides a recording's sound | sells tickets | tunes pianos only | writes reviews
+mc: B || Streaming is || listening online | buying CDs | live concerts | radio only
+mc: B || A&R means || artists and repertoire | audio and radio | arts and records | album and release
+mc: B || SOCAN collects || performance royalties | taxes | tickets | instruments
+mc: I || Sync licensing is music in || films, games or ads | concerts only | CDs only | radio only
+mc: I || A song has copyrights for || composition and recording | lyrics only | title only | the cover art only
+mc: I || Canadian copyright generally lasts || life plus 70 years | 10 years | forever | 1 year
+mc: I || A mechanical royalty pays for || reproducing a song | live tickets | merch | teaching
+mc: C || Streaming payouts are || fractions of a cent per stream | $1 per stream | $10 per stream | nothing ever
+mc: C || A producer differs from an engineer because the producer || guides the creative vision | only sets microphones | sells albums | writes contracts
+sa: B || What is a royalty? || A payment to a rights holder each time music is used.
+sa: B || What does a producer do? || Guides the creation and sound of a recording.
+sa: B || Who collects performance royalties in Canada? || SOCAN.
+sa: I || What two copyrights does a song have? || The composition and the sound recording.
+sa: I || What is sync licensing? || Licensing music for use in film, games or ads.
+sa: I || Name two music careers other than performer. || Producer and music therapist.
+sa: C || Why do musicians need several income streams? || Streaming pays little per play, so income comes from many sources.
+sa: C || How does a producer differ from a recording engineer? || The producer guides the creative vision; the engineer handles the technical recording.
+=== MU30.B1 2
+hook: Turn on a commercial radio station in Canada and at least about a third of the popular music you hear must be Canadian. Canadian content rules shaped the careers of many Canadian artists.
+sc: I can explain the MAPL system | I can determine whether a song qualifies as Canadian content | I can evaluate the purpose and effects of CanCon rules
+v: CanCon :: Canadian content requirements for broadcasting.
+v: CRTC :: The Canadian Radio-television and Telecommunications Commission, which regulates broadcasting.
+v: MAPL :: The system for deciding if a song is Canadian: Music, Artist, Performance, Lyrics.
+v: quota :: A required minimum percentage.
+v: cultural policy :: Government rules intended to support a country's culture.
+v: Online Streaming Act :: A 2023 Canadian law extending broadcasting rules to online streaming services.
+ts: CanCon || Policy investigation || How do Canadian content rules work?
+tx: The CRTC introduced Canadian content rules for radio in 1971. ¶ MAPL (created by Stan Klees): a song is Canadian content if it meets at least 2 of 4 criteria: ¶ • M (Music): composed entirely by a Canadian. ¶ • A (Artist): performed principally by a Canadian. ¶ • P (Performance): recorded or performed and broadcast live wholly in Canada. ¶ • L (Lyrics): written entirely by a Canadian. ¶ Quotas: commercial radio stations generally must ensure at least 35% of their popular music is Canadian; French-language stations must also play a high percentage of French-language vocal music (generally 65%). Exact rules vary by station type; check the CRTC website for current details. ¶ The Online Streaming Act (2023) brought online streaming services under the Broadcasting Act; the CRTC continues to develop how this applies. ¶ Debate: Supporters say CanCon helped artists such as Céline Dion, The Tragically Hip and others build careers at home. Critics say quotas can force repetitive playlists, and that streaming makes radio quotas less relevant. ¶ Activity: test 6 songs with MAPL (teacher provides credits), then hold a structured debate: "CanCon rules should be extended to streaming services."
+src: Original activity written for this lesson; check current rules on the CRTC website (crtc.gc.ca).
+st: Learn the history of CanCon | Apply MAPL to six songs | Learn current quotas | Research arguments for and against | Debate the policy
+org: Song | M | A | P | L | Qualifies?
+an: Why did Canada create CanCon rules? | Which songs qualified, and why? | What are the strongest arguments on each side? | How does streaming change the debate?
+pr: Complete MAPL tests for six songs and write a 400-word position paper on whether CanCon rules should extend to streaming, addressing both sides.
+ex: MAPL || A song written and performed by a Canadian, recorded in the US. Qualifies? || Count criteria || M, A, L = 3; yes || Which letter is missing?
+ex: MAPL 2 || A US singer records a song written entirely by a Canadian in Toronto. Qualifies? || Count || M, P, L = 3; yes || Is the artist Canadian?
+ex: Not CanCon || A Canadian singer records a US-written song in Los Angeles. Qualifies? || Count || A only = 1; no || What would make it qualify?
+ex: Quota || A station plays 200 popular songs a day. Minimum Canadian at 35%? || 0.35 × 200 || 70 songs || What if it plays 150?
+p: B || What is CanCon? || Canadian content requirements for broadcasting.
+p: B || What is the CRTC? || The regulator of Canadian broadcasting.
+p: B || What does MAPL stand for? || Music, Artist, Performance, Lyrics.
+p: B || How many MAPL criteria must a song meet? || At least 2 of 4.
+p: B || What is a quota? || A required minimum percentage.
+p: I || When were CanCon radio rules introduced? || 1971.
+p: I || What is the general CanCon quota for commercial popular music radio? || 35%.
+p: I || What does P mean in MAPL? || Recorded or performed and broadcast live wholly in Canada.
+p: I || A station plays 120 popular songs. Minimum Canadian at 35%? || 42 songs.
+p: I || Who created the MAPL system? || Stan Klees.
+p: I || What did the Online Streaming Act (2023) do? || Brought streaming services under the Broadcasting Act.
+p: C || Give one argument for CanCon. || It helps Canadian artists reach audiences at home.
+p: C || Give one argument against CanCon. || It can create repetitive playlists or be outdated with streaming.
+p: C || A Canadian writes the lyrics only; everything else is American. Qualifies? || No; only 1 criterion.
+p: C || Why might streaming make quotas harder to apply? || Listeners choose songs and algorithms recommend them.
+mis: Thinking a Canadian artist automatically makes a song CanCon | Thinking CanCon applies only to English music | Assuming quotas are the same for every station
+et: Test one song with MAPL. | Give one argument on each side of the CanCon debate.
+mc: B || CanCon means || Canadian content rules | Canadian concerts | a band | a record label
+mc: B || The CRTC || regulates broadcasting | records albums | sells tickets | writes songs
+mc: B || MAPL stands for || Music, Artist, Performance, Lyrics | Media, Audio, Production, Labels | Melody, Album, Pitch, Length | Music, Audio, Play, Live
+mc: B || A song needs || 2 of 4 MAPL criteria | all 4 | 1 of 4 | 3 of 4
+mc: B || A quota is || a required minimum percentage | a song | a royalty | a concert
+mc: B || CanCon radio rules began in || 1971 | 1871 | 2001 | 1991
+mc: I || Commercial popular music radio's general quota is || 35% | 5% | 90% | 100%
+mc: I || MAPL was created by || Stan Klees | Céline Dion | the BBC | SOCAN
+mc: I || 35% of 120 songs is || 42 | 35 | 12 | 60
+mc: I || P in MAPL means || performed or recorded in Canada | produced by a label | popular | played often
+mc: C || A Canadian singer, US writers, US recording: || not CanCon (1 criterion) | CanCon | 2 criteria | 3 criteria
+mc: C || The Online Streaming Act || brought streaming under broadcasting law | banned streaming | ended CanCon | created SOCAN
+sa: B || What does MAPL stand for? || Music, Artist, Performance, Lyrics.
+sa: B || How many MAPL criteria must a song meet? || At least two of the four.
+sa: B || What is the CRTC? || The Canadian Radio-television and Telecommunications Commission.
+sa: I || A station plays 300 popular songs a week. At 35%, how many must be Canadian? || 105.
+sa: I || When were CanCon radio rules introduced? || 1971.
+sa: I || Does a song written and performed by Canadians but recorded abroad qualify? || Yes, it meets M, A and L.
+sa: C || Give one argument for and one against CanCon rules. || For: supports Canadian artists; against: can create repetitive playlists or be outdated with streaming.
+sa: C || What did the Online Streaming Act (2023) change? || It brought online streaming services under the Broadcasting Act.
+=== MU30.C1 1
+hook: Practising for an hour doesn't guarantee progress. Rehearsing with specific goals — fix bars 17–24, nail the tempo change — turns rehearsal time into real improvement.
+sc: I can set specific rehearsal goals | I can use targeted strategies to fix problem passages | I can track progress across rehearsals
+v: SMART goal :: A goal that is Specific, Measurable, Achievable, Relevant and Time-bound.
+v: problem passage :: A short section that causes repeated mistakes.
+v: chunking :: Practising a small section at a time.
+v: deliberate practice :: Focused practice on specific weaknesses with feedback.
+v: tempo ladder :: Gradually raising the metronome speed as accuracy improves.
+v: rehearsal log :: A record of goals, strategies and progress.
+ts: Goal-Driven Rehearsal || Rehearsal planning || How do I rehearse with goals?
+tx: Choose your recital piece (solo or small ensemble, 3–5 minutes). ¶ 1) Diagnose: record a full run; mark bars with problems (notes, rhythm, intonation, dynamics, memory). ¶ 2) Set SMART goals: "By Friday, play bars 17–24 at 96 BPM with no wrong notes, three times in a row." ¶ 3) Strategies: ¶ • Chunking: 2–4 bars at a time, with one note of overlap into the next chunk. ¶ • Tempo ladder: start at a tempo you can play perfectly (e.g. 72 BPM), raise by 4 BPM after three clean reps. ¶ • Rhythm variations: practise a fast run in dotted rhythms. ¶ • Backward chaining: learn the last bar first, then add the bar before. ¶ • Slow, mindful reps instead of mindless repetition. ¶ 4) Track: rehearsal log with goal, strategy, minutes, result. ¶ Tempo maths: from 72 to 96 BPM in steps of 4 takes 6 steps. ¶ Activity: record a baseline run, mark problem passages, write three SMART goals and complete today's first focused session.
+src: Original activity written for this lesson.
+st: Record a baseline run | Mark problem passages | Write SMART goals | Apply targeted strategies | Log progress
+org: Date | Goal | Strategy | Minutes | Result
+an: Which problem passage is most important to fix first? | Which strategy worked best? | How did your tempo improve? | How does a rehearsal log change your practice?
+pr: Submit a baseline recording, three SMART goals and a rehearsal log for at least three sessions showing measurable progress.
+ex: SMART || Rewrite "Get better at the middle part." || Specific and measurable || "By Thursday, play bars 33–40 at 88 BPM with even 16ths, three times in a row." || What makes it measurable?
+ex: Tempo ladder || Start 72 BPM, target 96, +4 each step. Steps? || (96 − 72) ÷ 4 || 6 steps || How many with +6?
+ex: Chunking || How do you overlap chunks? || Link sections || Include the first note of the next chunk || Why overlap?
+ex: Backward chaining || Why learn the last bar first? || Strong ending || You keep playing toward familiar music, so endings are secure || When is it useful?
+p: B || What is a SMART goal? || Specific, Measurable, Achievable, Relevant, Time-bound.
+p: B || What is a problem passage? || A section that causes repeated mistakes.
+p: B || What is chunking? || Practising small sections.
+p: B || What is a tempo ladder? || Gradually raising the metronome speed.
+p: B || What is a rehearsal log? || A record of goals, strategies and progress.
+p: I || What is deliberate practice? || Focused practice on weaknesses with feedback.
+p: I || From 60 to 84 BPM by 4s, how many steps? || 6.
+p: I || Why record a baseline run? || To diagnose problems and measure progress.
+p: I || What is backward chaining? || Learning the end first and adding earlier bars.
+p: I || How do rhythm variations help? || They strengthen control of fast passages.
+p: I || When should you raise the tempo? || After several clean repetitions.
+p: C || From 66 to 108 BPM by 6s, how many steps? || 7.
+p: C || Why is mindless repetition ineffective? || Mistakes get practised along with correct notes.
+p: C || How do you choose which passage to fix first? || The one with the biggest effect on the performance.
+p: C || Write a SMART goal for your piece. || Answers vary.
+mis: Always practising from the beginning | Raising tempo before playing accurately | Practising without specific goals
+et: State one SMART goal. | Describe one strategy that helped.
+mc: B || SMART goals are || specific and measurable | vague | long-term only | secret
+mc: B || A problem passage || causes repeated mistakes | is the easiest part | is the title | is silent
+mc: B || Chunking means || practising small sections | playing the whole piece only | skipping sections | resting
+mc: B || A tempo ladder || raises speed gradually | lowers speed always | ignores tempo | changes key
+mc: B || A rehearsal log records || goals and progress | ticket sales | lyrics | grades only
+mc: B || Deliberate practice is || focused on weaknesses | random | always fun | mindless
+mc: I || 60 to 84 BPM by 4s takes || 6 steps | 4 steps | 8 steps | 24 steps
+mc: I || A baseline recording helps || diagnose problems | perform | skip practice | change pieces
+mc: I || Backward chaining learns || the end first | the start first | the middle only | nothing
+mc: I || Raise tempo after || several clean reps | one mistake | any attempt | the concert
+mc: C || 66 to 108 BPM by 6s takes || 7 steps | 6 steps | 8 steps | 42 steps
+mc: C || Mindless repetition can || practise mistakes | always help | replace goals | improve memory always
+sa: B || What is a SMART goal? || A goal that is Specific, Measurable, Achievable, Relevant and Time-bound.
+sa: B || What is chunking? || Practising a small section at a time.
+sa: B || What is a tempo ladder? || Gradually raising the metronome speed as accuracy improves.
+sa: I || From 72 to 96 BPM in steps of 4, how many steps are needed? || 6.
+sa: I || Why record a baseline run? || To find problems and measure progress.
+sa: I || What is backward chaining? || Learning the last bar first and adding earlier bars one by one.
+sa: C || Why is mindless repetition ineffective? || It practises mistakes along with correct notes.
+sa: C || Write a SMART goal for a problem passage. || Sample: "By Friday, play bars 9–16 at 100 BPM with no wrong notes, three times in a row."
+=== MU30.C1 2
+hook: The recital is your chance to share everything you've worked on. Afterward, honest self-assessment turns this performance into the starting point for your next one.
+sc: I can perform a prepared piece with confidence and musicality | I can manage performance nerves | I can self-assess a performance against criteria
+v: musicality :: Expressive, sensitive performance beyond correct notes.
+v: stage presence :: How confidently a performer engages the audience.
+v: performance anxiety :: Nervousness before or during a performance.
+v: self-assessment :: Evaluating your own work against criteria.
+v: recital :: A performance by a soloist or small group.
+v: etiquette :: Expected behaviour for performers and audience.
+ts: Recital || Performance and reflection || How do I perform and self-assess?
+tx: Before performing: warm up; tune; visualize the opening; breathe slowly (4 in, 6 out). Nerves are normal: the racing heart is adrenaline, which can be energy. ¶ Performance etiquette: walk on confidently; acknowledge the audience; introduce your piece (title, composer or artist, one interesting fact); pause before starting; if you make a mistake, keep going; at the end, hold the final moment, then bow or nod. ¶ Musicality: shape phrases, use dynamics, communicate the mood. ¶ Self-assessment criteria (1–4): accuracy (notes and rhythm), tone and intonation, musicality (dynamics, phrasing), stage presence, recovery from errors. ¶ After: watch your recording within 24 hours. Note three strengths, two areas to grow and one goal for the next performance. Compare with teacher and peer feedback.
+src: Original activity written for this lesson.
+st: Warm up and manage nerves | Introduce and perform your piece | Use recital etiquette | Watch your recording | Self-assess against criteria
+org: Criterion | Self score | Evidence (timestamp) | Peer or teacher score | Goal
+an: How did you manage nerves? | Where did your musicality come through most? | How did you recover from any mistakes? | How did your self-assessment compare with feedback?
+pr: Perform your recital piece and submit a self-assessment with scores, timestamped evidence and one goal for your next performance.
+ex: Nerves || Name two strategies for performance anxiety. || Body and mind || Slow breathing and visualizing a successful opening || What else helps?
+ex: Mistake || You miss a note in bar 12. What do you do? || Keep going || Continue without stopping or reacting || Why?
+ex: Introduce || Write an introduction. || Title, composer, fact || "I'll play Clair de lune by Claude Debussy, inspired by a poem by Paul Verlaine." || What else could you add?
+ex: Self-assess || You scored 2 on musicality. Next goal? || Specific || "Plan and mark dynamics for every phrase in the B section." || How will you check?
+p: B || What is musicality? || Expressive performance beyond correct notes.
+p: B || What is stage presence? || Confident engagement with the audience.
+p: B || What is performance anxiety? || Nervousness about performing.
+p: B || What is self-assessment? || Evaluating your own work.
+p: B || What is a recital? || A performance by a soloist or small group.
+p: I || Name a breathing strategy for nerves. || Breathe in 4, out 6.
+p: I || What should you do after a mistake? || Keep going.
+p: I || What should an introduction include? || Title, composer or artist and a fact.
+p: I || Why watch your recording within 24 hours? || While the experience is fresh.
+p: I || How should you end a performance? || Hold the final moment, then bow or nod.
+p: I || How can adrenaline help? || It gives energy and focus.
+p: C || Why compare self-assessment with feedback? || To check accuracy and see blind spots.
+p: C || How can you show musicality in a slow piece? || Shape phrases with dynamics and rubato.
+p: C || Why include timestamps in self-assessment? || To give specific evidence.
+p: C || Write one goal for your next performance. || Answers vary.
+mis: Stopping or apologizing after a mistake | Thinking nerves mean you're unprepared | Judging a performance only on wrong notes
+et: Name one strength of your performance. | State one goal for next time.
+mc: B || Musicality is || expressive performance | correct notes only | volume only | speed
+mc: B || Stage presence is || confident engagement | stage lighting | the stage size | a costume
+mc: B || Performance anxiety is || nervousness | excitement only | boredom | tiredness
+mc: B || Self-assessment is || evaluating your own work | grading others | ignoring feedback | skipping reflection
+mc: B || A recital is || a solo or small-group performance | a rehearsal | a lesson | a recording only
+mc: B || After a mistake, || keep going | stop | apologize | restart always
+mc: I || A calming breath pattern is || in 4, out 6 | in 1, out 1 | hold 60 seconds | no breathing
+mc: I || An introduction includes || title, composer and a fact | your grades | your address | nothing
+mc: I || Watch your recording || within 24 hours | never | a year later | only if perfect
+mc: I || End by || holding the final moment | running off | talking | apologizing
+mc: C || Comparing with feedback || reveals blind spots | is pointless | replaces practice | lowers marks
+mc: C || Timestamps in self-assessment give || specific evidence | general opinions | tempo | key
+sa: B || What is musicality? || Expressive, sensitive performance beyond correct notes.
+sa: B || What is stage presence? || How confidently a performer engages the audience.
+sa: B || What should you do if you make a mistake? || Keep going without stopping.
+sa: I || Name a strategy for performance anxiety. || Slow breathing (also visualization).
+sa: I || What should an introduction include? || The title, the composer or artist and an interesting fact.
+sa: I || Why watch your recording soon after? || While the performance is fresh in your mind.
+sa: C || Why compare self-assessment with teacher feedback? || To check your judgment and find blind spots.
+sa: C || How can a performer show musicality? || By shaping phrases with dynamics and expression.
+=== MU30.D1 1
+hook: A great mix starts with great recordings. Microphone choice, placement and gain staging decide how good your song can sound before any effects are added.
+sc: I can choose and place microphones for different sources | I can set input gain to avoid clipping | I can record multiple tracks cleanly
+v: dynamic microphone :: A durable mic good for loud sources, such as drums and amps.
+v: condenser microphone :: A sensitive mic good for vocals and acoustic instruments; needs phantom power.
+v: polar pattern :: The directions a microphone picks up sound from, such as cardioid.
+v: gain :: The input level of a signal.
+v: pop filter :: A screen that reduces plosive sounds like "p" and "b".
+v: sample rate :: How many times per second audio is measured, such as 44.1 kHz.
+ts: Record It || Recording session || How do I record tracks cleanly?
+tx: Setup: ¶ • DAW settings: 44.1 kHz or 48 kHz sample rate; 24-bit depth. ¶ • Mic choice: condenser (cardioid) for vocals and acoustic guitar; dynamic for loud amps, snare and kick. Condensers need +48 V phantom power. ¶ • Placement: vocals about 15–25 cm from the mic with a pop filter; acoustic guitar mic aimed near where the neck meets the body (about the 12th fret), 15–30 cm away, not straight at the sound hole (boomy). ¶ • Cardioid pattern picks up mainly from the front, rejecting sound from behind. ¶ Gain staging: ask the performer to play their loudest part; set gain so peaks reach about −12 to −6 dBFS; never touch 0 dBFS (clipping can't be fixed). ¶ Recording workflow: record a guide track to a click; record each part on its own track; label tracks; do several takes; use headphones to avoid bleed. ¶ Sample rate fact: 44.1 kHz = 44,100 samples per second. ¶ Activity: in groups, record a guide track and at least three overdubbed parts (e.g. vocal, guitar, percussion) for your song.
+src: Original activity written for this lesson.
+st: Set sample rate and bit depth | Choose and place microphones | Set gain with the loudest part | Record a guide track to a click | Overdub parts and label tracks
+org: Track | Mic | Placement | Peak level | Takes
+an: Why did you choose each microphone? | How did placement change the sound? | Where did your peaks land? | How did recording to a click help?
+pr: Record a guide track and at least three overdubbed parts, and submit a session sheet listing mic choice, placement and peak levels for each track.
+ex: Mic choice || Which mic for a loud guitar amp? || Durable, handles loud sound || Dynamic mic || Which for a soft vocal?
+ex: Gain || Peaks hit 0 dBFS. Fix? || Lower gain || Reduce input gain so peaks reach about −12 to −6 dBFS || Why can't you fix clipping later?
+ex: Plosives || Vocal "p" sounds thump. Fix? || Pop filter || Add a pop filter and angle the mic slightly || What distance helps?
+ex: Samples || How many samples in 2 seconds at 44.1 kHz? || 44,100 × 2 || 88,200 || At 48 kHz?
+p: B || What is a dynamic microphone good for? || Loud sources like drums and amps.
+p: B || What is a condenser microphone good for? || Vocals and acoustic instruments.
+p: B || What is gain? || The input level of a signal.
+p: B || What does a pop filter do? || Reduces plosive sounds.
+p: B || What is a polar pattern? || The directions a mic picks up sound from.
+p: I || What does cardioid mean? || Picks up mainly from the front.
+p: I || What do condensers need? || +48 V phantom power.
+p: I || What peak level should you aim for? || About −12 to −6 dBFS.
+p: I || How many samples per second at 44.1 kHz? || 44,100.
+p: I || Why record to a click? || To keep parts in time for editing.
+p: I || Why use headphones while recording? || To avoid bleed into the mic.
+p: C || Why not aim a mic straight at a guitar's sound hole? || It sounds boomy.
+p: C || How many samples in 3 seconds at 48 kHz? || 144,000.
+p: C || Why can't clipping be fixed later? || The waveform information is lost.
+p: C || Why set gain using the loudest part? || So the loudest moments don't clip.
+mis: Setting gain on a quiet part | Recording everything on one track | Thinking any clipping can be fixed in the mix
+et: Explain your mic choice for one track. | State your target peak level.
+mc: B || A dynamic mic suits || loud sources | soft whispers only | nothing | video
+mc: B || A condenser mic suits || vocals and acoustic instruments | only kick drums | only amps | only drums outdoors
+mc: B || Gain is || input level | tempo | key | pan
+mc: B || A pop filter reduces || plosives | bass | reverb | tempo
+mc: B || Cardioid picks up mainly from || the front | the back | all sides equally | nowhere
+mc: B || Condensers need || phantom power | batteries only always | no power | Wi-Fi
+mc: I || Aim peaks around || −12 to −6 dBFS | 0 dBFS | +6 dBFS | −60 dBFS
+mc: I || 44.1 kHz means || 44,100 samples per second | 441 samples | 4.41 samples | 44 samples
+mc: I || Record to a click to || stay in time | change key | add reverb | export
+mc: I || Headphones while recording prevent || bleed | clipping | tuning | quantize
+mc: C || 3 seconds at 48 kHz is || 144,000 samples | 48,000 | 96,000 | 14,400
+mc: C || Clipping can't be fixed because || waveform information is lost | it's illegal | it's too quiet | it's in mono
+sa: B || What is a condenser microphone good for? || Vocals and acoustic instruments.
+sa: B || What does a pop filter do? || Reduces plosive sounds like "p" and "b".
+sa: B || What is gain? || The input level of a signal.
+sa: I || What peak level should you aim for when recording? || About −12 to −6 dBFS.
+sa: I || What does a cardioid polar pattern do? || Picks up sound mainly from the front.
+sa: I || How many samples are in 2 seconds at 44.1 kHz? || 88,200.
+sa: C || Why set gain using the loudest part of a performance? || So the loudest moments don't clip.
+sa: C || Why can't clipping be fixed in the mix? || The waveform information is lost when it clips.
+=== MU30.D1 2
+hook: Mixing makes the tracks work together; mastering makes the final song sound polished and consistent on earbuds, car speakers and streaming services.
+sc: I can mix recorded tracks using EQ, compression, panning and effects | I can master a track for consistent loudness | I can export a finished song for distribution
+v: compression :: Reducing the difference between loud and soft parts.
+v: threshold :: The level above which a compressor starts working.
+v: ratio :: How strongly a compressor reduces sound above the threshold.
+v: mastering :: The final stage of preparing a mix for release.
+v: limiter :: A strong compressor that stops peaks from going above a ceiling.
+v: LUFS :: Loudness Units relative to Full Scale, a measure of perceived loudness.
+ts: Mix and Master || Production project || How do I mix and master a song?
+tx: Mixing order: ¶ 1) Clean up: trim silence, remove noise, comp the best takes. ¶ 2) Levels and panning. ¶ 3) EQ: high-pass vocals and guitars around 80–100 Hz; cut mud around 200–400 Hz if needed. ¶ 4) Compression: on vocals, try a ratio of 3:1 with a threshold so the compressor reduces peaks by about 3–6 dB. Example: at 4:1, a signal 8 dB over the threshold comes out 2 dB over. ¶ 5) Effects: reverb and delay for space; automation for changes across the song. ¶ Mastering: ¶ • Light EQ on the whole mix; gentle compression; a limiter with a ceiling around −1 dBTP to prevent clipping after conversion. ¶ • Loudness: many streaming services normalize playback to roughly −14 LUFS integrated; pushing louder may just get turned down. ¶ • Check on several systems (earbuds, laptop, car). ¶ Export: WAV 44.1 kHz / 24-bit master for distribution; MP3 (320 kbps) for sharing. ¶ Activity: mix last lesson's recordings, master the stereo mix, check loudness with a meter and export.
+src: Original activity written for this lesson; loudness targets vary by service and should be checked.
+st: Clean up and comp takes | Balance levels and panning | Apply EQ and compression | Add effects and automation | Master, check loudness and export
+org: Track | EQ | Compression | Effects | Notes
+an: How did compression change the vocal? | How did you make the vocal sit on top of the mix? | What loudness did you master to, and why? | How did the song sound on different speakers?
+pr: Export a mixed and mastered song (WAV and MP3) and submit a production report explaining your mixing and mastering choices with loudness readings.
+ex: Ratio || 4:1 compression; signal is 8 dB over threshold. Output? || 8 ÷ 4 || 2 dB over threshold || What about 3:1 and 9 dB over?
+ex: High-pass || Why high-pass a vocal at 80 Hz? || Remove rumble || It removes low-frequency noise the voice doesn't need || What else might you cut?
+ex: Loudness || Your master is −8 LUFS; a service normalizes to −14. What happens? || Turned down || Playback is turned down about 6 dB || Why might over-compression then hurt?
+ex: Limiter || Why set a ceiling around −1 dBTP? || Safety margin || To prevent clipping after conversion to compressed formats || What is a limiter?
+p: B || What is compression? || Reducing the difference between loud and soft.
+p: B || What is the threshold? || The level where compression starts.
+p: B || What is the ratio? || How strongly sound above the threshold is reduced.
+p: B || What is mastering? || The final stage of preparing a mix for release.
+p: B || What is a limiter? || A strong compressor that stops peaks above a ceiling.
+p: I || 3:1 ratio, 9 dB over threshold. Output over threshold? || 3 dB.
+p: I || 4:1 ratio, 12 dB over threshold. Output over threshold? || 3 dB.
+p: I || What does LUFS measure? || Perceived loudness.
+p: I || About what loudness do many streaming services normalize to? || About −14 LUFS.
+p: I || Why high-pass vocals? || To remove low-frequency rumble.
+p: I || What format is the distribution master? || WAV, 44.1 kHz / 24-bit.
+p: C || A master at −10 LUFS is normalized to −14. Change? || Turned down 4 dB.
+p: C || 2:1 ratio, 10 dB over threshold. Gain reduction? || 5 dB.
+p: C || Why check a master on several systems? || Listeners use many different speakers.
+p: C || Why can over-compression hurt a song? || It removes dynamics and can sound flat or tiring.
+mis: Making the master as loud as possible | Compressing every track heavily | Mastering without checking on other speakers
+et: Explain one compression setting. | State your master's loudness and why.
+mc: B || Compression || reduces loud–soft differences | adds reverb | changes key | pans sound
+mc: B || The threshold is || where compression starts | the final volume | the tempo | the key
+mc: B || The ratio sets || how strongly sound is reduced | the tempo | the key | the pan
+mc: B || Mastering is || final preparation for release | recording | writing lyrics | tuning
+mc: B || A limiter || stops peaks above a ceiling | adds bass | changes tempo | adds lyrics
+mc: B || LUFS measures || perceived loudness | tempo | pitch | length
+mc: I || 4:1, 8 dB over → output || 2 dB over | 4 dB over | 8 dB over | 32 dB over
+mc: I || 3:1, 9 dB over → output || 3 dB over | 9 dB over | 27 dB over | 6 dB over
+mc: I || Streaming normalization is often about || −14 LUFS | 0 LUFS | −40 LUFS | +6 LUFS
+mc: I || High-pass on vocals removes || low rumble | high sparkle | reverb | timing
+mc: C || 2:1, 10 dB over → gain reduction || 5 dB | 10 dB | 2 dB | 20 dB
+mc: C || A −8 LUFS master normalized to −14 is || turned down 6 dB | turned up 6 dB | unchanged | muted
+sa: B || What is compression? || Reducing the difference between loud and soft parts.
+sa: B || What is mastering? || The final stage of preparing a mix for release.
+sa: B || What does LUFS measure? || Perceived loudness.
+sa: I || With a 4:1 ratio, a signal 8 dB over threshold comes out how far over? || 2 dB.
+sa: I || Why high-pass a vocal track? || To remove low-frequency rumble it doesn't need.
+sa: I || What does a limiter do? || Stops peaks from going above a set ceiling.
+sa: C || A master at −9 LUFS is normalized to −14. What happens? || It is turned down 5 dB.
+sa: C || Why can over-compression hurt a master? || It removes dynamics, making the song sound flat or tiring.
