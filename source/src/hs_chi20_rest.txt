@@ -1,0 +1,456 @@
+=== CHI20.A1 1
+hook: 你去过中国吗？(Nǐ qù guo Zhōngguó ma?) "Have you ever been to China?" The particle 过 after a verb talks about past experiences.
+sc: I can use verb + 过 to talk about experiences | I can negate experiences with 没(有)…过 | I can ask and answer questions about experiences
+v: 过 (guo) :: particle for past experience
+v: 没…过 (méi… guo) :: have never
+v: 从来没…过 (cónglái méi… guo) :: have never ever
+v: 次 (cì) :: time(s), occurrence
+v: 以前 (yǐqián) :: before, in the past
+v: 经验 (jīngyàn) :: experience
+ts: 你…过吗？ || Grammar and conversation || How do I talk about experiences with 过?
+tx: Verb + 过 = have done (at some time): ¶ • 我去过北京。(Wǒ qù guo Běijīng.) I have been to Beijing. ¶ • 她吃过北京烤鸭。(Tā chī guo Běijīng kǎoyā.) She has eaten Peking duck. ¶ Negative: 没(有) + verb + 过: 我没去过上海。I have never been to Shanghai. Stronger: 我从来没吃过臭豆腐。(I have never ever eaten stinky tofu.) ¶ Questions: ¶ • 你看过这部电影吗？¶ • 你去过中国没有？¶ • Answers: 去过。/ 没去过。¶ Frequency with 次: 我去过两次北京。or 我去过北京两次。(I've been to Beijing twice.) ¶ 过 vs 了: ¶ • 了 = a specific completed action: 我昨天看了那部电影。¶ • 过 = experience at some time: 我看过那部电影。(I have seen that movie before.) ¶ Experience topics: 去过 (been to), 吃过 (eaten), 看过 (seen), 学过 (studied), 坐过 (ridden), 爬过 (climbed), 见过 (met). ¶ Activity: "Find someone who..." (找一个…过…的人) with 10 experiences; report results using 过 and 次.
+src: Original activity written for this lesson.
+st: Learn verb + 过 | Learn negatives with 没…过 | Ask experience questions | Use 次 for frequency | Contrast 过 and 了
+org: 经验 | 同学名字 | 几次
+an: How is 过 different from 了? | Where does 次 go in a sentence? | What experiences do your classmates share? | Which experience would you most like to have?
+pr: Complete "Find someone who..." and write ten sentences about classmates' and your own experiences using 过, 没…过, 从来没…过 and 次.
+ex: Experience || "I have eaten dumplings." || 过 || 我吃过饺子。 || Make it negative.
+ex: Never || "I have never been to Shanghai." || 没…过 || 我没去过上海。 || Use 从来.
+ex: Frequency || "I've been to Vancouver three times." || 次 || 我去过温哥华三次。 || Another word order?
+ex: 过 vs 了 || "I saw that movie yesterday" vs "I've seen that movie." || Specific vs experience || 我昨天看了那部电影。/ 我看过那部电影。 || Why different?
+p: B || What does 过 show? || A past experience.
+p: B || How do you say "have never"? || 没…过.
+p: B || What does 次 mean? || Times.
+p: B || Translate: "I have been to Beijing." || 我去过北京。
+p: B || What does 以前 mean? || Before, in the past.
+p: I || Translate: "I have never eaten Peking duck." || 我没吃过北京烤鸭。
+p: I || Ask: "Have you seen this movie?" || 你看过这部电影吗？
+p: I || Translate: "I have studied French." || 我学过法语。
+p: I || Translate: "She has been to Canada twice." || 她去过两次加拿大。
+p: I || What does 从来没…过 add? || Emphasis: never ever.
+p: I || Answer "Have you been to China?" negatively. || 没去过。
+p: C || Translate: "I have never ever climbed the Great Wall." || 我从来没爬过长城。
+p: C || Explain the difference between 我看了 and 我看过. || 了 is a specific completed action; 过 is experience.
+p: C || Translate: "Have you ever met a famous person?" || 你见过名人吗？
+p: C || Write two sentences about your experiences. || Answers vary.
+mis: Using 了 with 没…过 | Confusing 过 (experience) with 了 (specific completion) | Putting 次 before the verb
+et: Say one thing you have done with 过. | Say one thing you have never done.
+mc: B || 过 shows || past experience | future plans | commands | questions
+mc: B || "Have never" is || 没…过 | 不…过 | 没…了 | 不…了
+mc: B || 次 means || times | minutes | days | people
+mc: B || "I have been to Beijing" is || 我去过北京。 | 我过去北京。 | 我去北京过了。 | 我没去北京。
+mc: B || 以前 means || before | after | now | later
+mc: B || 经验 means || experience | test | trip | plan
+mc: I || "I have never eaten Peking duck" is || 我没吃过北京烤鸭。 | 我不吃过北京烤鸭。 | 我没吃了北京烤鸭。 | 我吃没过北京烤鸭。
+mc: I || "Have you seen this movie?" is || 你看过这部电影吗？ | 你过看这部电影吗？ | 你看这部电影过吗？ | 你没看过吗这部电影？
+mc: I || "She has been to Canada twice" is || 她去过两次加拿大。 | 她两次去过加拿大。 | 她去两次过加拿大。 | 她去过二次加拿大。
+mc: I || 从来没…过 means || never ever | always | sometimes | once
+mc: C || 我看过那部电影 means || I've seen that movie before | I saw it yesterday | I will see it | I'm watching it
+mc: C || "Have you ever met a famous person?" is || 你见过名人吗？ | 你见名人过吗？ | 你过见名人吗？ | 你见了名人过吗？
+sa: B || What does 过 show after a verb? || That someone has had the experience before.
+sa: B || How do you say "I have never been to Shanghai"? || 我没去过上海。
+sa: B || What does 次 mean? || Times, occurrences.
+sa: I || Translate: "I have ridden the high-speed train once." || 我坐过一次高铁。
+sa: I || Ask: "Have you ever studied Japanese?" || 你学过日语吗？
+sa: I || Translate: "My mother has never been to Asia." || 我妈妈没去过亚洲。
+sa: C || Explain the difference between 我吃了饺子 and 我吃过饺子. || The first is a specific completed action; the second means I have had the experience.
+sa: C || Translate: "I have never ever eaten stinky tofu, but I want to try." || 我从来没吃过臭豆腐，但是我想试试。
+=== CHI20.A1 2
+hook: 我打算坐高铁从北京去上海。(Wǒ dǎsuàn zuò gāotiě cóng Běijīng qù Shànghǎi.) Planning a trip in China uses transport, places, time and intentions.
+sc: I can describe travel plans with 打算, 想 and 要 | I can use 从…到… and 坐 + transport | I can plan an itinerary to famous Chinese sites
+v: 打算 (dǎsuàn) :: to plan to
+v: 旅游 (lǚyóu) :: to travel, tourism
+v: 从…到… (cóng… dào…) :: from... to...
+v: 坐 (zuò) :: to take (transport)
+v: 高铁 (gāotiě) :: high-speed train
+v: 景点 (jǐngdiǎn) :: tourist attraction
+ts: 去中国旅游 || Travel planning || How do I plan a trip in China?
+tx: Intentions: 打算 + verb (plan to); 想 + verb (want to); 要 + verb (will, going to). ¶ • 我打算明年去中国旅游。¶ Transport: 坐飞机 (zuò fēijī, by plane), 坐高铁 (by high-speed train), 坐火车 (by train), 坐地铁 (by subway), 坐出租车 (by taxi). ¶ • Word order: Subject + time + 坐 + transport + 去 + place: 我们下个月坐飞机去北京。¶ From... to...: 从北京到上海坐高铁大概要四个半小时。(The high-speed train from Beijing to Shanghai takes about 4.5 hours.) ¶ Famous sites (景点): ¶ • 北京: 长城 (Chángchéng, Great Wall), 故宫 (Gùgōng, Forbidden City), 天安门 (Tiān'ānmén). ¶ • 西安: 兵马俑 (Bīngmǎyǒng, Terracotta Warriors). ¶ • 上海: 外滩 (Wàitān, the Bund). ¶ • 杭州: 西湖 (Xīhú, West Lake). ¶ • 桂林: 漓江 (Lí Jiāng, Li River). ¶ • 成都: 大熊猫 (dà xióngmāo, giant pandas). ¶ Itinerary: 第一天 (day 1), 上午, 下午, 晚上. ¶ Budget: 酒店一晚四百元，住五晚 = 两千元. ¶ Activity: plan a 5-day trip with at least three cities, transport between them, activities and a budget in 元.
+src: Original activity written for this lesson; travel times are approximate.
+st: Learn intention verbs | Learn transport and 从…到… | Learn famous sites | Write a 5-day itinerary | Calculate a budget
+org: 第几天 | 城市 | 景点 | 交通 | 费用
+an: Which cities did you choose, and why? | How will you travel between cities? | Which site are you most excited about? | Does your plan fit your budget?
+pr: Write a 5-day itinerary in Mandarin for a trip to at least three Chinese cities with transport, sites, times and a budget in 元.
+ex: Plan || "I plan to go to Xi'an next year." || 打算 || 我打算明年去西安。 || "I want to see the pandas"?
+ex: Transport || "We will take the high-speed train to Shanghai." || 坐 + transport + 去 || 我们坐高铁去上海。 || "by plane to Beijing"?
+ex: From–to || "From Beijing to Xi'an takes about 4.5 hours." || 从…到… || 从北京到西安坐高铁大概要四个半小时。 || Why 大概?
+ex: Budget || Hotel 400 元 a night for 5 nights? || Multiply || 2000 元 (两千元) || Add 150 元 food per day for 5 days.
+p: B || What does 打算 mean? || To plan to.
+p: B || What does 旅游 mean? || To travel.
+p: B || What does 坐飞机 mean? || To take a plane.
+p: B || What does 高铁 mean? || High-speed train.
+p: B || What is 长城? || The Great Wall.
+p: I || What is 故宫? || The Forbidden City.
+p: I || Where are the Terracotta Warriors? || Xi'an (西安).
+p: I || Translate: "I want to see giant pandas in Chengdu." || 我想在成都看大熊猫。
+p: I || Translate: "from Shanghai to Hangzhou" || 从上海到杭州.
+p: I || What is 外滩? || The Bund in Shanghai.
+p: I || 300 元 × 4 nights? || 1200 元.
+p: C || Translate: "Next month we plan to take the plane from Calgary to Beijing." || 下个月我们打算从卡尔加里坐飞机去北京。
+p: C || 2000 元 hotel + 750 元 food? || 2750 元.
+p: C || Translate: "On the second day, in the morning, we will visit the Forbidden City." || 第二天上午，我们要参观故宫。
+p: C || Plan one day of your trip. || Answers vary.
+mis: Putting transport after the destination | Forgetting 坐 with transport | Putting time at the end of the sentence
+et: State one travel plan with 打算. | Describe transport with 坐 and 从…到….
+mc: B || 打算 means || plan to | travel | arrive | leave
+mc: B || 旅游 means || travel | hotel | ticket | train
+mc: B || 坐飞机 means || take a plane | sit on a plane only | fly a plane | buy a plane
+mc: B || 高铁 is || a high-speed train | a highway | a tall building | a subway
+mc: B || 长城 is || the Great Wall | the Forbidden City | a long river | a city
+mc: B || 景点 is || a tourist attraction | a hotel | a restaurant | a map
+mc: I || 故宫 is || the Forbidden City | the Great Wall | the Bund | West Lake
+mc: I || The Terracotta Warriors are in || Xi'an | Beijing | Shanghai | Chengdu
+mc: I || 外滩 is in || Shanghai | Beijing | Hangzhou | Xi'an
+mc: I || "From Shanghai to Hangzhou" is || 从上海到杭州 | 到上海从杭州 | 上海从到杭州 | 从杭州到上海
+mc: C || 300 元 × 4 is || 1200 元 | 304 元 | 700 元 | 120 元
+mc: C || Correct word order is || 我们坐高铁去上海。 | 我们去上海坐高铁。 | 坐高铁我们上海去。 | 我们上海去坐高铁。
+sa: B || What does 打算 mean? || To plan to.
+sa: B || What is 兵马俑? || The Terracotta Warriors.
+sa: B || How do you say "take the subway"? || 坐地铁 (zuò dìtiě).
+sa: I || Translate: "I plan to visit the Great Wall." || 我打算参观长城。
+sa: I || Translate: "We will take the high-speed train from Beijing to Xi'an." || 我们要从北京坐高铁去西安。
+sa: I || Where is 西湖? || Hangzhou.
+sa: C || Calculate: a hotel at 450 元 per night for 4 nights. || 1800 元.
+sa: C || Translate: "On the first day, in the afternoon, we will go to the Bund." || 第一天下午，我们要去外滩。
+=== CHI20.B1 1
+hook: In many Chinese cities, people pay for almost everything by scanning a QR code with their phone. Comparing technology use reveals how daily life differs.
+sc: I can describe how I use technology | I can compare technology use in China and Canada using 比 and 跟…一样 | I can use technology vocabulary
+v: 手机 (shǒujī) :: mobile phone
+v: 上网 (shàngwǎng) :: to go online
+v: 应用 (yìngyòng) :: app
+v: 扫码 (sǎo mǎ) :: to scan a QR code
+v: 网购 (wǎnggòu) :: online shopping
+v: 社交媒体 (shèjiāo méitǐ) :: social media
+ts: 科技生活 || Comparison || How does technology use compare in China and Canada?
+tx: Technology vocabulary: 手机, 电脑 (diànnǎo, computer), 平板 (píngbǎn, tablet), 上网, 发短信 (fā duǎnxìn, text), 打电话 (dǎ diànhuà, call), 看视频 (kàn shìpín, watch videos), 玩游戏 (wán yóuxì, play games), 网购, 扫码支付 (sǎo mǎ zhīfù, pay by QR code). ¶ In China (generalizations): ¶ • 微信 (Wēixìn, WeChat) is used for messaging, payments, mini-apps and more. ¶ • 支付宝 (Zhīfùbǎo, Alipay) and WeChat Pay are widely used; many people rarely carry cash. ¶ • Short-video apps like 抖音 (Dǒuyīn) are very popular. ¶ • Food delivery (外卖 wàimài) and bike sharing (共享单车 gòngxiǎng dānchē) are common in cities. ¶ In Canada: many people use debit/credit cards and tap payments; apps such as Instagram, TikTok and Snapchat; texting and messaging apps. ¶ Comparison sentences: 在中国，用手机付钱比在加拿大更普遍。(Paying by phone is more common in China than in Canada.) 我们跟中国学生一样，都喜欢看视频。¶ How often/long: 我每天上网两个小时。(Duration after the verb.) ¶ Activity: class survey on technology use (hours per day, favourite apps); graph results; read a short text about a Chinese teen's tech use; write a comparison.
+src: Original activity written for this lesson; technology habits vary across regions and individuals.
+st: Learn technology vocabulary | Survey classmates' tech use | Read about a Chinese teen | Compare using 比 and 跟…一样 | Present findings
+org: 科技 | 我 | 中国学生 | 比较
+an: What is the biggest difference you found? | What similarities exist between Chinese and Canadian teens? | Why might mobile payment be more common in China? | Where does duration go in a sentence?
+pr: Write a 10-sentence comparison of technology use in China and Canada using technology vocabulary, 比, 跟…一样 and duration phrases.
+ex: Duration || "I go online for 3 hours every day." || Duration after verb || 我每天上网三个小时。 || "I play games for 1 hour"?
+ex: Compare || "Mobile payment is more common in China than in Canada." || 比…更 || 在中国，用手机付钱比在加拿大更普遍。 || Rewrite with 没有.
+ex: Same || "We, like Chinese students, like watching videos." || 跟…一样 || 我们跟中国学生一样，都喜欢看视频。 || Another similarity?
+ex: Survey || 18 of 24 students use social media daily. Percentage? || 18 ÷ 24 || 75% || How would you say it?
+p: B || What is 手机? || Mobile phone.
+p: B || What does 上网 mean? || To go online.
+p: B || What does 扫码 mean? || Scan a QR code.
+p: B || What is 网购? || Online shopping.
+p: B || What is 微信? || WeChat.
+p: I || What is 支付宝? || Alipay.
+p: I || What is 外卖? || Food delivery.
+p: I || Translate: "I watch videos every day." || 我每天看视频。
+p: I || Translate: "I use my phone for 4 hours a day." || 我每天用手机四个小时。
+p: I || What is 共享单车? || Shared bikes.
+p: I || Translate: "I like online shopping." || 我喜欢网购。
+p: C || Translate: "Chinese teens use WeChat more than Canadian teens." || 中国青少年比加拿大青少年更常用微信。
+p: C || 18 of 24 is what percentage? || 75%.
+p: C || Why might cashless payment be common in Chinese cities? || Widespread smartphone apps like WeChat Pay and Alipay.
+p: C || Write a comparison sentence about technology. || Answers vary.
+mis: Putting duration before the verb | Assuming everyone in a country uses technology the same way | Using 很 in 比 sentences
+et: Describe your daily technology use with duration. | Make one comparison with China.
+mc: B || 手机 is || a mobile phone | a computer | a tablet | a TV
+mc: B || 上网 means || go online | go upstairs | go to school | go home
+mc: B || 扫码 means || scan a code | sweep floor | buy food | send text
+mc: B || 网购 is || online shopping | online gaming | web design | email
+mc: B || 微信 is || WeChat | Weibo | Alipay | TikTok
+mc: B || 外卖 is || food delivery | outside sale | takeaway box only | foreign trade
+mc: I || 支付宝 is || Alipay | WeChat | Douyin | a bank
+mc: I || "I use my phone 4 hours a day" is || 我每天用手机四个小时。 | 我四个小时每天用手机。 | 我用四个小时手机每天。 | 每天我四小时用手机个。
+mc: I || 共享单车 are || shared bikes | taxis | buses | scooters only
+mc: I || 抖音 is || a short-video app | a payment app | a map | a bank
+mc: C || 18 ÷ 24 is || 75% | 18% | 66% | 80%
+mc: C || Duration in Mandarin goes || after the verb | before the subject | at the start | nowhere
+sa: B || What does 上网 mean? || To go online.
+sa: B || What is 网购? || Online shopping.
+sa: B || What does 扫码支付 mean? || To pay by scanning a QR code.
+sa: I || Translate: "I text my friends every day." || 我每天给朋友发短信。
+sa: I || What is 微信 used for in China? || Messaging, payments, mini-apps and more.
+sa: I || Translate: "I play games for two hours on weekends." || 周末我玩两个小时游戏。
+sa: C || Translate: "We, like Chinese students, all use social media." || 我们跟中国学生一样，都用社交媒体。
+sa: C || 15 of 20 classmates shop online. What percentage is that? || 75%.
+=== CHI20.B1 2
+hook: 我觉得手机对学生有好处，也有坏处。(Wǒ juéde shǒujī duì xuésheng yǒu hǎochu, yě yǒu huàichu.) Giving opinions about technology uses opinion phrases, advantages and disadvantages.
+sc: I can express opinions with 我觉得 and 我认为 | I can discuss advantages and disadvantages with 对…有好处/坏处 | I can use 一方面…另一方面… to present balanced views
+v: 我觉得 (wǒ juéde) :: I think, I feel
+v: 我认为 (wǒ rènwéi) :: I believe (more formal)
+v: 好处 (hǎochu) :: advantage, benefit
+v: 坏处 (huàichu) :: disadvantage, harm
+v: 对…有… (duì… yǒu…) :: to have... for...
+v: 一方面…另一方面… (yì fāngmiàn… lìng yì fāngmiàn…) :: on one hand... on the other hand...
+ts: 科技的好处和坏处 || Discussion and writing || How do I give opinions about technology in Mandarin?
+tx: Opinion phrases: 我觉得… / 我认为… / 在我看来… (zài wǒ kàn lái, in my view) / 我同意 (agree) / 我不同意 (disagree). ¶ Advantages/disadvantages: ¶ • 手机对学习有好处。(Phones are beneficial to studying.) ¶ • 玩游戏太多对眼睛有坏处。(Playing too many games is bad for the eyes.) ¶ • 好处是… 坏处是… ¶ Balanced view: 一方面，手机让我们方便联系朋友；另一方面，用得太多会影响睡眠。¶ Reasons: 因为…所以…, 比如 (bǐrú, for example), 而且 (érqiě, moreover). ¶ Useful words: 方便 fāngbiàn (convenient), 有用 yǒuyòng (useful), 浪费时间 làngfèi shíjiān (waste time), 影响 yǐngxiǎng (affect), 上瘾 shàngyǐn (addicted), 联系 liánxì (contact), 学习 xuéxí (study), 健康 jiànkāng (health). ¶ Topics: 手机, 社交媒体, 网络游戏, 人工智能 (réngōng zhìnéng, AI), 网课 (wǎngkè, online classes). ¶ Activity: opinion line (agree/disagree); write pros and cons for one technology; pair discussions using 一方面…另一方面….
+src: Original activity written for this lesson.
+st: Learn opinion phrases | Learn 对…有好处/坏处 | Brainstorm pros and cons | Use 一方面…另一方面 | Discuss with a partner
+org: 科技 | 好处 | 坏处 | 我的看法
+an: What is your opinion about phones at school? | What are the biggest advantages and disadvantages of social media? | How does 一方面…另一方面 make your view balanced? | Did your partner change your mind?
+pr: Write a balanced 150-character paragraph in Mandarin on one technology using 我觉得/我认为, 对…有好处/坏处, 一方面…另一方面 and 比如.
+ex: Advantage || "Phones are good for studying." || 对…有好处 || 手机对学习有好处。 || Write a disadvantage.
+ex: Balanced || "On one hand, AI is useful; on the other hand, it can make us lazy." || 一方面…另一方面… || 一方面，人工智能很有用；另一方面，它可能让我们变懒。 || Another example?
+ex: Opinion || "I believe online classes are convenient." || 我认为 || 我认为网课很方便。 || Add a reason with 因为.
+ex: Example || "For example, I use an app to learn Chinese." || 比如 || 比如，我用一个应用学中文。 || Another example?
+p: B || What does 我觉得 mean? || I think, I feel.
+p: B || What does 好处 mean? || Advantage.
+p: B || What does 坏处 mean? || Disadvantage.
+p: B || What does 方便 mean? || Convenient.
+p: B || What does 我同意 mean? || I agree.
+p: I || Translate: "Phones are good for studying." || 手机对学习有好处。
+p: I || Translate: "Playing too many games is bad for the eyes." || 玩游戏太多对眼睛有坏处。
+p: I || What does 浪费时间 mean? || To waste time.
+p: I || What does 比如 mean? || For example.
+p: I || Translate: "I don't agree." || 我不同意。
+p: I || What is 人工智能? || Artificial intelligence.
+p: C || Translate: "On one hand, social media helps us contact friends; on the other hand, it wastes time." || 一方面，社交媒体帮助我们联系朋友；另一方面，它浪费时间。
+p: C || Translate: "In my view, online classes are not as good as face-to-face classes." || 在我看来，网课没有面对面的课好。
+p: C || Translate: "Using phones too much affects sleep." || 用手机太多会影响睡眠。
+p: C || Write a balanced opinion. || Answers vary.
+mis: Saying 对…是好处 instead of 对…有好处 | Giving opinions without reasons or examples | Forgetting to present both sides
+et: Give one advantage and one disadvantage. | Give a balanced opinion with 一方面…另一方面.
+mc: B || 我觉得 means || I think | I sleep | I know | I want
+mc: B || 好处 means || advantage | disadvantage | good place | goodbye
+mc: B || 坏处 means || disadvantage | advantage | bad place only | broken
+mc: B || 方便 means || convenient | expensive | difficult | fast
+mc: B || 我同意 means || I agree | I disagree | I think | I understand
+mc: B || 比如 means || for example | compare | but | so
+mc: I || "Phones are good for studying" is || 手机对学习有好处。 | 手机对学习是好处。 | 手机有学习好处对。 | 学习对手机有好处。
+mc: I || 浪费时间 means || waste time | save time | spend money | have time
+mc: I || 人工智能 is || artificial intelligence | a robot only | the internet | a computer game
+mc: I || "I don't agree" is || 我不同意。 | 我没同意。 | 我同意不。 | 不我同意。
+mc: C || 一方面…另一方面… means || on one hand... on the other hand | first... finally | because... so | although... but
+mc: C || "Using phones too much affects sleep" is || 用手机太多会影响睡眠。 | 太多用手机影响会睡眠。 | 用太多手机睡眠影响。 | 手机太多用影响睡眠会。
+sa: B || What does 我认为 mean? || I believe.
+sa: B || What does 坏处 mean? || Disadvantage or harm.
+sa: B || How do you say "convenient"? || 方便 (fāngbiàn).
+sa: I || Translate: "Social media is bad for our health." || 社交媒体对我们的健康有坏处。
+sa: I || Translate: "I think online shopping is very convenient." || 我觉得网购很方便。
+sa: I || What does 上瘾 mean? || To be addicted.
+sa: C || Translate: "On one hand, games are fun; on the other hand, they can make people addicted." || 一方面，游戏很好玩；另一方面，它们会让人上瘾。
+sa: C || Why should an opinion paragraph include both advantages and disadvantages? || It shows a balanced, thoughtful view.
+=== CHI20.C1 1
+hook: 因为今天下雨，所以我们不去公园。(Yīnwèi jīntiān xià yǔ, suǒyǐ wǒmen bú qù gōngyuán.) The pair 因为…所以… connects causes and results.
+sc: I can use 因为…所以… to explain causes and results | I can ask and answer 为什么 questions | I can link ideas logically in speaking and writing
+v: 因为 (yīnwèi) :: because
+v: 所以 (suǒyǐ) :: so, therefore
+v: 为什么 (wèishénme) :: why
+v: 原因 (yuányīn) :: reason
+v: 结果 (jiéguǒ) :: result
+v: 由于 (yóuyú) :: due to (formal)
+ts: 因为…所以… || Grammar workshop || How do I explain causes and results in Mandarin?
+tx: Pattern: 因为 + cause，所以 + result. ¶ • 因为我很累，所以我早睡了。(Because I was tired, I went to bed early.) ¶ • Either word can stand alone: 我早睡了，因为我很累。/ 我很累，所以早睡了。¶ • Unlike English, Mandarin often uses both 因为 and 所以 in the same sentence. ¶ Questions: 你为什么学中文？(Why do you study Chinese?) Answer: 因为我想去中国工作。¶ Subject placement: the subject can come before or after 因为: 我因为生病，所以没来上课。or 因为我生病，所以没来上课。¶ Formal: 由于天气不好，比赛取消了。(Due to bad weather, the game was cancelled.) ¶ Common causes: 生病 shēngbìng (sick), 下雨 xià yǔ (rain), 太忙 tài máng (too busy), 喜欢 xǐhuan (like), 有考试 yǒu kǎoshì (have a test). ¶ Activity: match causes and results; answer 为什么 questions about your life; write a "chain story" where each result becomes the next cause.
+src: Original activity written for this lesson.
+st: Learn 因为…所以… | Practise subject placement | Ask and answer 为什么 questions | Use formal 由于 | Write a cause-and-result chain
+org: 原因 (因为) | 结果 (所以)
+an: How is 因为…所以 different from English "because... so"? | Where can the subject go? | Why do you study Chinese? | How did your chain story develop?
+pr: Write a chain story of at least eight sentences linking causes and results with 因为…所以…, and answer five 为什么 questions about yourself.
+ex: Cause–result || "Because I have a test, I'm studying." || 因为…所以… || 因为我有考试，所以我在学习。 || Reverse the order.
+ex: Why || Answer "你为什么学中文？" || 因为 || 因为我想去中国旅游。 || Give another reason.
+ex: Formal || "Due to the snow, school was cancelled." || 由于 || 由于下雪，学校停课了。 || Use 因为 instead.
+ex: Chain || 因为我起晚了，所以… || Continue || 所以我没吃早饭。因为我没吃早饭，所以我很饿。 || Add one more link.
+p: B || What does 因为 mean? || Because.
+p: B || What does 所以 mean? || So, therefore.
+p: B || What does 为什么 mean? || Why.
+p: B || What does 原因 mean? || Reason.
+p: B || What does 结果 mean? || Result.
+p: I || Translate: "Because it's raining, we're not going to the park." || 因为下雨，所以我们不去公园。
+p: I || Ask: "Why are you tired?" || 你为什么很累？
+p: I || Translate: "I didn't come to class because I was sick." || 我没来上课，因为我生病了。
+p: I || Can 因为 and 所以 be used together? || Yes.
+p: I || What does 由于 mean? || Due to (formal).
+p: I || Translate: "I'm very busy, so I can't go." || 我很忙，所以不能去。
+p: C || Translate: "Due to bad weather, the game was cancelled." || 由于天气不好，比赛取消了。
+p: C || Translate: "Because I like Chinese food, I want to learn to cook it." || 因为我喜欢中国菜，所以我想学做中国菜。
+p: C || Translate: "Why do you want to go to China?" || 你为什么想去中国？
+p: C || Write a three-link cause chain. || Answers vary.
+mis: Thinking 因为 and 所以 can't appear together | Putting 所以 before the cause | Using 为什么 without a question
+et: Make one 因为…所以… sentence. | Answer one 为什么 question.
+mc: B || 因为 means || because | so | but | if
+mc: B || 所以 means || so | because | although | then
+mc: B || 为什么 means || why | what | when | where
+mc: B || 原因 means || reason | result | origin only | answer
+mc: B || 结果 means || result | reason | fruit | end only
+mc: B || 由于 means || due to | although | if | when
+mc: I || "Because it's raining, we're not going" is || 因为下雨，所以我们不去。 | 所以下雨，因为我们不去。 | 下雨所以因为不去。 | 因为我们不去，所以下雨。
+mc: I || "Why are you tired?" is || 你为什么很累？ | 你很累为什么吗？ | 为什么吗你累？ | 你累什么为？
+mc: I || In Mandarin, 因为 and 所以 || can be used together | can't be together | must be separate sentences | are the same word
+mc: I || "I'm busy, so I can't go" is || 我很忙，所以不能去。 | 我所以忙不能去。 | 因为忙我不能所以去。 | 我忙因为不能去。
+mc: C || "Due to bad weather, the game was cancelled" is || 由于天气不好，比赛取消了。 | 由于比赛取消了，天气不好。 | 天气由于不好比赛取消。 | 比赛由于取消天气不好了。
+mc: C || "Why do you want to go to China?" is || 你为什么想去中国？ | 你想为什么去中国？ | 为什么你中国想去？ | 你想去中国为什么吗？
+sa: B || What does 因为…所以… express? || Cause and result.
+sa: B || How do you ask "why?" || 为什么 (wèishénme)?
+sa: B || What does 由于 mean? || Due to (formal).
+sa: I || Translate: "Because I'm hungry, I'm going to eat." || 因为我饿了，所以我要吃饭。
+sa: I || Answer: "你为什么喜欢运动？" || 因为运动对健康有好处。
+sa: I || Translate: "She didn't come because she was busy." || 她没来，因为她很忙。
+sa: C || Translate: "Because there was a lot of snow, school was cancelled and we stayed home." || 因为下了很多雪，所以学校停课了，我们在家。
+sa: C || How is 因为…所以 different from English? || Mandarin often uses both words in the same sentence, while English usually uses only one.
+=== CHI20.C1 2
+hook: Red envelopes at Spring Festival, mooncakes under the full moon, dragon boats racing on the river: Chinese traditions carry meaning, history and family values.
+sc: I can describe major Chinese festivals and their customs | I can compare Chinese traditions with traditions I know | I can explain why traditions matter using 因为…所以…
+v: 节日 (jiérì) :: festival, holiday
+v: 春节 (Chūnjié) :: Spring Festival (Lunar New Year)
+v: 红包 (hóngbāo) :: red envelope
+v: 中秋节 (Zhōngqiū Jié) :: Mid-Autumn Festival
+v: 端午节 (Duānwǔ Jié) :: Dragon Boat Festival
+v: 传统 (chuántǒng) :: tradition
+ts: 中国传统节日 || Cultural comparison || How do Chinese traditions compare with others?
+tx: Major festivals (dates follow the lunar calendar, so they change each year in the Gregorian calendar): ¶ • 春节 (Spring Festival): usually late January to mid-February. Customs: family reunion dinner on New Year's Eve (年夜饭 niányèfàn), 饺子 in northern China, 红包 with money for children, 春联 (chūnlián, couplets) on doors, fireworks (where permitted), lion and dragon dances. Greeting: 新年快乐！(Xīnnián kuàilè!) 恭喜发财！(Gōngxǐ fācái!) ¶ • 元宵节 (Yuánxiāo Jié, Lantern Festival): 15th day of the first lunar month; lanterns and 汤圆 (tāngyuán, sweet rice balls). ¶ • 清明节 (Qīngmíng Jié): early April; families sweep and visit ancestors' graves. ¶ • 端午节 (Dragon Boat Festival): 5th day of the 5th lunar month; dragon boat races and 粽子; linked to the poet 屈原 (Qū Yuán). ¶ • 中秋节 (Mid-Autumn Festival): 15th day of the 8th lunar month; mooncakes (月饼), admiring the full moon, family gatherings; the legend of 嫦娥 (Cháng'é). ¶ Comparisons: 春节跟加拿大的新年一样，都是新的一年的开始，但是春节比较长。中秋节有点儿像感恩节，因为家人都在一起。¶ Activity: jigsaw groups research one festival; teach the class; complete a comparison chart with a festival you celebrate; write a paragraph using 因为…所以… and 跟…一样.
+src: Original activity written for this lesson; festival information from cultural sources.
+st: Learn major festivals | Research one festival in groups | Teach the class | Compare with your traditions | Write a comparison paragraph
+org: 节日 | 时间 | 习俗 (xísú) | 食物 | 跟我的节日比较
+an: Why do so many festivals focus on family? | Why do festival dates change each year? | Which festival is most similar to one you celebrate? | What values do these traditions show?
+pr: Write a 10-sentence comparison of a Chinese festival and a festival you celebrate, using festival vocabulary, 因为…所以…, 跟…一样 and 比.
+ex: Greeting || How do you wish someone Happy New Year? || 春节 greeting || 新年快乐！or 恭喜发财！ || What do children receive?
+ex: Food || What is eaten at Dragon Boat Festival? || Festival food || 粽子 (zòngzi) || Who is it linked to?
+ex: Compare || "Mid-Autumn Festival is a bit like Thanksgiving." || 有点儿像 || 中秋节有点儿像感恩节。 || Add a reason with 因为.
+ex: Lunar || Why does Spring Festival's date change? || Calendar || It follows the lunar calendar || When is it usually?
+p: B || What is 春节? || Spring Festival (Lunar New Year).
+p: B || What is 红包? || A red envelope with money.
+p: B || What is 中秋节? || Mid-Autumn Festival.
+p: B || What does 传统 mean? || Tradition.
+p: B || What is eaten at Mid-Autumn Festival? || Mooncakes (月饼).
+p: I || What is 年夜饭? || New Year's Eve reunion dinner.
+p: I || What happens at 清明节? || Families visit and sweep ancestors' graves.
+p: I || What is eaten at the Lantern Festival? || 汤圆 (sweet rice balls).
+p: I || Who is the Dragon Boat Festival linked to? || The poet Qu Yuan (屈原).
+p: I || Translate: "Happy New Year!" || 新年快乐！
+p: I || What are 春联? || Spring couplets on doors.
+p: C || Translate: "Because family is important, everyone goes home for Spring Festival." || 因为家人很重要，所以春节大家都回家。
+p: C || Why do festival dates change each year? || They follow the lunar calendar.
+p: C || Translate: "Spring Festival is longer than Canadian New Year." || 春节比加拿大的新年长。
+p: C || Compare a Chinese festival with one you celebrate. || Answers vary.
+mis: Thinking Spring Festival is on January 1 | Thinking all regions celebrate the same way | Confusing Mid-Autumn and Lantern Festival foods
+et: Name two festivals and one custom each. | Make one comparison with your own tradition.
+mc: B || 春节 is || Spring Festival | Mid-Autumn | Dragon Boat | Christmas
+mc: B || 红包 is || a red envelope | a red bag | a gift box | a lantern
+mc: B || 中秋节 is || Mid-Autumn Festival | Spring Festival | Lantern Festival | Qingming
+mc: B || 传统 means || tradition | modern | festival | family
+mc: B || Mooncakes are eaten at || 中秋节 | 春节 | 端午节 | 清明节
+mc: B || "Happy New Year!" is || 新年快乐！ | 生日快乐！ | 中秋快乐！ | 圣诞快乐！
+mc: I || 年夜饭 is || New Year's Eve dinner | breakfast | a lantern | a dance
+mc: I || At 清明节, families || visit ancestors' graves | eat mooncakes | race boats | give red envelopes
+mc: I || 汤圆 are eaten at || the Lantern Festival | Qingming | Mid-Autumn | National Day
+mc: I || The Dragon Boat Festival is linked to || Qu Yuan | Chang'e | Confucius | Li Bai
+mc: C || Festival dates change because they follow || the lunar calendar | the solar calendar only | government choice | weather
+mc: C || "Spring Festival is longer than Canadian New Year" is || 春节比加拿大的新年长。 | 春节比加拿大的新年很长。 | 加拿大的新年比春节长。 | 春节长比加拿大新年。
+sa: B || What is 红包? || A red envelope with money, often given to children.
+sa: B || What is eaten at the Dragon Boat Festival? || 粽子 (zòngzi).
+sa: B || What does 传统 mean? || Tradition.
+sa: I || What is the legend linked to Mid-Autumn Festival? || The legend of Chang'e (嫦娥), who flew to the moon.
+sa: I || Translate: "At Spring Festival, families eat dumplings together." || 春节的时候，家人一起吃饺子。
+sa: I || When is Spring Festival usually celebrated? || Late January to mid-February.
+sa: C || Translate: "Mid-Autumn Festival is a bit like Thanksgiving because families are together." || 中秋节有点儿像感恩节，因为家人都在一起。
+sa: C || Why do Chinese festival dates change on the Gregorian calendar? || They follow the lunar calendar.
+=== CHI20.D1 1
+hook: 虽然中文很难，但是很有意思。(Suīrán Zhōngwén hěn nán, dànshì hěn yǒu yìsi.) "Although Chinese is difficult, it's very interesting." 虽然…但是… shows contrast.
+sc: I can use 虽然…但是… to show contrast | I can use 可是 and 不过 as alternatives | I can express nuanced opinions
+v: 虽然 (suīrán) :: although
+v: 但是 (dànshì) :: but
+v: 可是 (kěshì) :: but (spoken)
+v: 不过 (búguò) :: however, but (softer)
+v: 难 (nán) :: difficult
+v: 有意思 (yǒu yìsi) :: interesting
+ts: 虽然…但是… || Grammar workshop || How do I show contrast with 虽然…但是…?
+tx: Pattern: 虽然 + clause 1，但是 + clause 2. ¶ • 虽然下雨，但是我们还是去了公园。(Although it rained, we still went to the park.) 还是 (háishi) = still. ¶ • Unlike English, Mandarin usually uses both 虽然 and 但是 (or 可是). ¶ • Subject can come before or after 虽然: 我虽然很累，但是还要做作业。¶ Alternatives for "but": 但是 (neutral), 可是 (more spoken), 不过 (softer, "however"). ¶ Combining with other patterns: ¶ • 虽然…但是…也…: 虽然他很忙，但是他也常常运动。¶ • With 比: 虽然北京比卡尔加里大，但是卡尔加里的空气比较好。¶ Uses: nuanced opinions (虽然手机很方便，但是用得太多不好), describing people (虽然她很年轻，但是很有经验), describing experiences (虽然旅行很累，但是很好玩). ¶ Activity: complete sentence halves; describe your school, city and Chinese learning with 虽然…但是…; peer "contrast challenge" (one says a fact, the other adds a contrast).
+src: Original activity written for this lesson.
+st: Learn 虽然…但是… | Learn 还是 for "still" | Use 可是 and 不过 | Combine with other patterns | Create contrast sentences
+org: 虽然… | 但是…
+an: How is 虽然…但是 different from English "although... but"? | When would you use 不过 instead of 但是? | How does 还是 add meaning? | How do contrast sentences make your opinions more nuanced?
+pr: Write ten contrast sentences about your school, city, hobbies and learning Chinese using 虽然…但是…, 还是, 可是 and 不过.
+ex: Contrast || "Although Chinese is hard, I like it." || 虽然…但是… || 虽然中文很难，但是我很喜欢。 || Use 可是.
+ex: Still || "Although it rained, we still went out." || 还是 || 虽然下雨，但是我们还是出去了。 || Why 还是?
+ex: Subject || Place 我 before 虽然. || Subject first || 我虽然很累，但是还要学习。 || Place it after.
+ex: Softer || "The food is good; however, it's a bit expensive." || 不过 || 这里的菜很好吃，不过有点儿贵。 || Why softer?
+p: B || What does 虽然 mean? || Although.
+p: B || What does 但是 mean? || But.
+p: B || What does 难 mean? || Difficult.
+p: B || What does 有意思 mean? || Interesting.
+p: B || What does 可是 mean? || But (spoken).
+p: I || Translate: "Although I'm tired, I'm happy." || 虽然我很累，但是我很高兴。
+p: I || What does 还是 mean in contrast sentences? || Still.
+p: I || Translate: "Although it's cold, we still play outside." || 虽然很冷，但是我们还是在外面玩。
+p: I || Can 虽然 and 但是 be used together? || Yes, usually.
+p: I || What does 不过 mean? || However (softer).
+p: I || Translate: "This phone is good, but it's expensive." || 这个手机很好，但是很贵。
+p: C || Translate: "Although Beijing is bigger than Calgary, Calgary's air is better." || 虽然北京比卡尔加里大，但是卡尔加里的空气比较好。
+p: C || Translate: "Although he is busy, he also exercises often." || 虽然他很忙，但是他也常常运动。
+p: C || Translate: "Although travelling is tiring, it's fun." || 虽然旅行很累，但是很好玩。
+p: C || Write a contrast sentence about learning Chinese. || Answers vary.
+mis: Dropping 但是 after 虽然 | Putting 但是 before the first clause | Forgetting 还是 when meaning "still"
+et: Make one 虽然…但是… sentence. | Use 不过 in a sentence.
+mc: B || 虽然 means || although | because | if | when
+mc: B || 但是 means || but | so | and | because
+mc: B || 难 means || difficult | easy | south | male
+mc: B || 有意思 means || interesting | meaningful only | has meaning | boring
+mc: B || 可是 means || but | can be | maybe | yes
+mc: B || 不过 means || however | not over | pass | never
+mc: I || "Although I'm tired, I'm happy" is || 虽然我很累，但是我很高兴。 | 但是我很累，虽然我很高兴。 | 虽然我很高兴，所以很累。 | 我很累虽然但是高兴。
+mc: I || 还是 here means || still | or | also | again
+mc: I || 虽然 and 但是 are || usually used together | never together | the same | opposites
+mc: I || "This phone is good, but expensive" is || 这个手机很好，但是很贵。 | 这个手机很好，所以很贵。 | 虽然手机很贵。 | 但是手机很好很贵。
+mc: C || "Although he's busy, he also exercises" is || 虽然他很忙，但是他也常常运动。 | 虽然他也很忙，但是常常不运动。 | 他很忙所以运动。 | 但是他忙虽然运动。
+mc: C || 不过 is || softer than 但是 | stronger than 但是 | a question | a command
+sa: B || What does 虽然 mean? || Although.
+sa: B || What does 有意思 mean? || Interesting.
+sa: B || Name two words for "but" besides 但是. || 可是 and 不过.
+sa: I || Translate: "Although math is hard, I like it." || 虽然数学很难，但是我很喜欢。
+sa: I || Translate: "Although it snowed, we still went to school." || 虽然下雪了，但是我们还是去上学了。
+sa: I || How is Mandarin's 虽然…但是… different from English? || Mandarin usually uses both words; English uses only "although" or "but."
+sa: C || Translate: "Although my city is small, it is very beautiful." || 虽然我的城市很小，但是很漂亮。
+sa: C || Translate: "The restaurant is good; however, it's a bit far." || 这家饭馆很好，不过有点儿远。
+=== CHI20.D1 2
+hook: 你说得有道理，但是我不同意。(Nǐ shuō de yǒu dàolǐ, dànshì wǒ bù tóngyì.) "You make a good point, but I disagree." Debating politely in Mandarin means respecting others while defending your view.
+sc: I can express agreement and disagreement politely | I can support arguments with reasons and examples | I can take part in a short structured debate
+v: 同意 (tóngyì) :: to agree
+v: 不同意 (bù tóngyì) :: to disagree
+v: 有道理 (yǒu dàolǐ) :: makes sense, reasonable
+v: 辩论 (biànlùn) :: debate
+v: 观点 (guāndiǎn) :: point of view
+v: 理由 (lǐyóu) :: reason
+ts: 辩论 || Structured debate || How do I debate politely in Mandarin?
+tx: Polite agreement/disagreement: ¶ • 我同意你的观点。(I agree with your view.) ¶ • 你说得有道理。(You make sense.) ¶ • 我不太同意。(I don't quite agree; softer than 我不同意.) ¶ • 我明白你的意思，但是… (I understand what you mean, but...) ¶ • 我的看法不一样。(My view is different.) ¶ Presenting arguments: ¶ • 我认为…，因为… ¶ • 第一，… 第二，… 最后，… ¶ • 比如… ¶ • 虽然…但是… (acknowledge, then counter) ¶ • 总之… (in conclusion) ¶ Debate format (teams of 2–3): ¶ 1) Opening (正方 zhèngfāng = for side; 反方 fǎnfāng = against side). ¶ 2) Two arguments each. ¶ 3) Rebuttal. ¶ 4) Closing. ¶ Topics: 学生应该穿校服吗？(Should students wear uniforms?) 中学生应该有手机吗？网课比面对面的课好吗？学生应该有作业吗？¶ Politeness in Chinese communication often avoids direct confrontation; softeners like 不太, 可能, 我觉得 help. ¶ Activity: prepare arguments and rebuttals with note cards; hold debates; audience votes; self-evaluate.
+src: Original activity written for this lesson.
+st: Learn polite agreement and disagreement | Learn argument structure | Prepare arguments and rebuttals | Hold a structured debate | Vote and self-evaluate
+org: 我们的理由 | 比如 | 对方可能说 | 我们的回答
+an: Which polite phrases did you use? | How did 虽然…但是… help you rebut? | Why are softeners like 不太 important in Chinese communication? | What would you improve next time?
+pr: Participate in a structured debate in Mandarin, giving an opening, two arguments with examples, one polite rebuttal and a closing, then complete a self-evaluation.
+ex: Polite || Disagree softly with "学生不应该有作业。" || Softener || 我不太同意，因为作业能帮助我们练习。 || Use 我明白你的意思.
+ex: Argue || "First, uniforms save time; second, they are cheaper." || 第一…第二… || 第一，校服节省时间；第二，校服比较便宜。 || Add 比如.
+ex: Rebut || Acknowledge then counter. || 虽然…但是… || 虽然手机很方便，但是在课上会影响学习。 || Another rebuttal?
+ex: Close || End your side. || 总之 || 总之，我们认为中学生应该有手机。 || Summarize your reasons.
+p: B || What does 同意 mean? || To agree.
+p: B || What does 有道理 mean? || Makes sense.
+p: B || What is 辩论? || A debate.
+p: B || What is 观点? || Point of view.
+p: B || What is 理由? || Reason.
+p: I || Translate: "I agree with your view." || 我同意你的观点。
+p: I || Translate: "I don't quite agree." || 我不太同意。
+p: I || Translate: "I understand what you mean, but..." || 我明白你的意思，但是…
+p: I || What is 正方? || The "for" side.
+p: I || What is 反方? || The "against" side.
+p: I || Translate: "First... second... finally..." || 第一…第二…最后…
+p: C || Why use softeners like 不太 in Chinese debates? || To disagree politely and avoid direct confrontation.
+p: C || Translate: "Although online classes are convenient, face-to-face classes are more effective." || 虽然网课很方便，但是面对面的课更有效。
+p: C || Translate: "In conclusion, we believe students should wear uniforms." || 总之，我们认为学生应该穿校服。
+p: C || Write one rebuttal for your topic. || Answers vary.
+mis: Disagreeing bluntly without softeners | Giving arguments without reasons | Ignoring the other side's points
+et: Agree and disagree politely. | Give one argument with a reason.
+mc: B || 同意 means || agree | same idea | disagree | understand
+mc: B || 有道理 means || makes sense | has a road | is rude | is wrong
+mc: B || 辩论 is || a debate | a speech | a test | a story
+mc: B || 观点 is || point of view | viewpoint tower | observation | opinion poll
+mc: B || 理由 is || a reason | a rule | a result | a request
+mc: B || 我不同意 means || I disagree | I agree | I don't know | I'm not the same
+mc: I || A softer disagreement is || 我不太同意 | 我很不同意 | 你错了 | 我不要
+mc: I || "I understand what you mean, but" is || 我明白你的意思，但是 | 我意思明白，所以 | 我明白但是意思 | 你的意思我不明白
+mc: I || 正方 is || the "for" side | the "against" side | the judge | the audience
+mc: I || 反方 is || the "against" side | the "for" side | the host | the timer
+mc: C || Softeners are used to || disagree politely | confuse | speed up | agree only
+mc: C || "In conclusion, we believe" is || 总之，我们认为 | 第一，我们认为 | 但是我们认为 | 比如我们认为
+sa: B || What does 有道理 mean? || Makes sense; reasonable.
+sa: B || What is 理由? || A reason.
+sa: B || What are 正方 and 反方? || The "for" and "against" sides in a debate.
+sa: I || Translate: "You make a good point, but I disagree." || 你说得有道理，但是我不同意。
+sa: I || Translate: "First, phones help us learn; second, they help us contact family." || 第一，手机帮助我们学习；第二，手机帮助我们联系家人。
+sa: I || Why might someone say 我不太同意 instead of 我不同意? || It's softer and more polite.
+sa: C || Rebut: "学生应该每天都有作业。" || 虽然作业能帮助我们练习，但是每天都有作业会让学生太累。
+sa: C || Translate: "In conclusion, we think middle school students should not have too much homework." || 总之，我们认为中学生不应该有太多作业。
