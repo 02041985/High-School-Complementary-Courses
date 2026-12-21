@@ -1,0 +1,456 @@
+=== IM30.A1 1
+hook: Advanced players don't have one sound; they have many. A dark, warm tone for a chorale, a bright edge for a fanfare, a whisper for a soft ending — tone colour is an expressive tool.
+sc: I can produce different tone colours on my instrument | I can use vibrato with control | I can choose tone colours that suit the music
+v: tone colour :: The character of a sound, such as dark, bright, warm or edgy.
+v: vibrato :: A slight, regular wavering of pitch or intensity for expression.
+v: resonance :: A full, ringing sound.
+v: overtones :: Higher frequencies within a sound that shape its colour.
+v: air speed :: How fast the air moves through a wind instrument.
+v: timbral contrast :: Changing tone colour for expressive effect.
+ts: Colours of Sound || Advanced technique || How do I vary my tone colour?
+tx: How tone colour changes: ¶ • Wind players: oral cavity shape ("oh" for darker, "ee" for brighter), air speed, embouchure firmness, mouthpiece angle. ¶ • Brass: open, relaxed throat for warmth; faster air for brilliance; mutes (straight, cup, harmon) for special colours. ¶ • Strings: bow placement (closer to bridge = brighter, sul ponticello; over fingerboard = softer, sul tasto), bow speed and pressure. ¶ • Percussion: mallet choice (hard = bright, soft = warm), striking spot. ¶ Vibrato: ¶ • Winds: usually from the air/diaphragm (flute, sax) or jaw (sax, some brass); clarinet often plays without vibrato in band. ¶ • Strings: from the arm, wrist or finger. ¶ • Practise with a metronome: 4 pulses per beat at 60 BPM, then 5, then 6; it should sound natural, not mechanical. ¶ Bright sounds have stronger high overtones; dark sounds have stronger lower ones. ¶ Activity: play a long tone in three colours (dark, neutral, bright); record and compare. Then play a short excerpt twice with contrasting colours and decide which suits it.
+src: Original activity written for this lesson.
+st: Learn how your instrument changes colour | Play long tones in three colours | Practise measured vibrato | Record and compare | Apply colour choices to an excerpt
+org: Colour | Technique used | Where it suits the music
+an: Which colour was hardest to produce? | How did vowel shape or bow placement change the sound? | How did measured vibrato become natural? | Which colour suited your excerpt, and why?
+pr: Record a long tone in three tone colours and an excerpt in two contrasting colours, and explain your technique and musical choices.
+ex: Vowel || Which vowel shape tends to darken a wind tone? || Oral cavity || "Oh" or "ah" || Which brightens?
+ex: Strings || Where should you bow for a softer, airy colour? || Bow placement || Over the fingerboard (sul tasto) || What is sul ponticello?
+ex: Vibrato || At 60 BPM with 5 pulses per beat, how many pulses per second? || 5 × 60/60 || 5 pulses per second || At 72 BPM?
+ex: Choice || A chorale. Which colour? || Style || Warm, dark and blended || What suits a fanfare?
+p: B || What is tone colour? || The character of a sound.
+p: B || What is vibrato? || A slight regular wavering of pitch or intensity.
+p: B || What is resonance? || A full, ringing sound.
+p: B || What are overtones? || Higher frequencies within a sound.
+p: B || What is air speed? || How fast air moves through an instrument.
+p: I || Which vowel darkens a wind tone? || "Oh."
+p: I || Which vowel brightens a wind tone? || "Ee."
+p: I || What does sul ponticello mean? || Bowing near the bridge for a bright, glassy sound.
+p: I || What does sul tasto mean? || Bowing over the fingerboard for a soft sound.
+p: I || Which mallets give a bright sound? || Hard mallets.
+p: I || How do you practise vibrato? || Measured pulses with a metronome.
+p: C || At 72 BPM with 4 pulses per beat, how many pulses per second? || 4.8.
+p: C || Why do bright sounds sound bright? || Stronger high overtones.
+p: C || Why might clarinets play without vibrato in band? || It's a traditional style choice for blend.
+p: C || Choose a colour for a soft lullaby ending. || Warm, dark, soft with gentle vibrato.
+mis: Using one tone colour for every piece | Using constant, fast vibrato everywhere | Thinking louder equals brighter only
+et: Demonstrate two tone colours. | Explain one colour choice for a piece.
+mc: B || Tone colour is || the character of a sound | the tempo | the key | the rhythm
+mc: B || Vibrato is || a regular wavering | a mistake | a rest | a scale
+mc: B || Resonance is || a full, ringing sound | a thin sound | silence | a rhythm
+mc: B || Overtones are || higher frequencies in a sound | lower tempos | rests | keys
+mc: B || Hard mallets give || a bright sound | a dark sound | no sound | a muffled sound
+mc: B || A chorale suits || a warm, dark tone | a harsh tone | a muted shout | no tone
+mc: I || "Oh" vowel shape tends to || darken tone | brighten tone | raise pitch | stop sound
+mc: I || Sul ponticello is bowing || near the bridge | over the fingerboard | with the wood | without a bow
+mc: I || Sul tasto is bowing || over the fingerboard | near the bridge | at the frog only | pizzicato
+mc: I || Practise vibrato with || a metronome | no plan | the TV | fast random pulses
+mc: C || At 72 BPM, 4 pulses per beat gives || 4.8 pulses per second | 4 pulses per second | 7.2 pulses per second | 2.4 pulses per second
+mc: C || Bright sounds have || stronger high overtones | no overtones | stronger low overtones | lower pitch
+sa: B || What is tone colour? || The character of a sound, such as dark, bright or warm.
+sa: B || What is vibrato? || A slight, regular wavering of pitch or intensity for expression.
+sa: B || What are overtones? || Higher frequencies within a sound that shape its colour.
+sa: I || Which vowel shape helps darken a wind tone? || "Oh" or "ah."
+sa: I || What is sul tasto? || Bowing over the fingerboard for a soft, airy sound.
+sa: I || How should you practise vibrato? || With measured pulses against a metronome, then make it natural.
+sa: C || At 60 BPM with 6 pulses per beat, how many pulses per second? || 6.
+sa: C || Why does a bright sound seem bright? || It has stronger high overtones.
+=== IM30.A1 2
+hook: Two students practise for the same time; one improves twice as fast. The difference is usually strategy: how, not just how long, you practise.
+sc: I can use evidence-based practice strategies | I can plan efficient practice sessions | I can measure and track improvement
+v: spaced practice :: Spreading practice over several shorter sessions.
+v: interleaved practice :: Mixing different skills or passages within a session.
+v: mental practice :: Rehearsing music in your head without playing.
+v: slow practice :: Playing below tempo to build accuracy.
+v: plateau :: A period where progress seems to stop.
+v: practice plan :: A written plan of goals and activities for a session.
+ts: Practise Smarter || Practice planning || How can I practise more efficiently?
+tx: Evidence-based strategies: ¶ • Spaced practice: three 20-minute sessions across a week usually help retention more than one 60-minute session. ¶ • Interleaving: rotate among scales, an excerpt and sight-reading rather than one block of each. ¶ • Slow practice: accuracy first; speed comes from secure motions. ¶ • Mental practice: hear and "finger" a passage silently; useful when tired or travelling. ¶ • Recording: listening back reveals problems you don't notice while playing. ¶ • Rest: short breaks every 20–25 minutes help focus and prevent strain. ¶ Sample 30-minute session: warm-up long tones (5) → scales (5) → problem passage with tempo ladder (10) → sight-reading (5) → play-through of piece (5). ¶ Breaking plateaus: change the strategy, change the tempo, practise a passage in a different rhythm, or ask for feedback. ¶ Activity: write a week-long practice plan with SMART goals; keep a log (date, minutes, strategies, result) and record a passage on day 1 and day 7.
+src: Original activity written for this lesson; strategies reflect common findings in learning research.
+st: Learn evidence-based strategies | Design a 30-minute session | Write a week-long plan | Log each session | Compare day 1 and day 7 recordings
+org: Day | Minutes | Strategies | Goal | Result
+an: Which strategy produced the most progress? | How did spaced practice compare with long sessions? | When did you hit a plateau, and how did you break it? | What did your recordings reveal?
+pr: Submit a week-long practice plan, daily log and day 1 and day 7 recordings with a reflection on which strategies worked.
+ex: Spaced || Which is usually better: one 60-minute session or three 20-minute sessions? || Spacing effect || Three 20-minute sessions || Why?
+ex: Session || Plan 30 minutes with 5 parts. || Allocate time || 5 + 5 + 10 + 5 + 5 = 30 minutes || Why spend most on the problem passage?
+ex: Plateau || You've been stuck at 100 BPM for days. Ideas? || Change strategy || Practise in new rhythms, slow right down, or chunk smaller || What else?
+ex: Mental practice || When is mental practice useful? || Without instrument || When tired, injured or travelling || What do you imagine?
+p: B || What is spaced practice? || Spreading practice across shorter sessions.
+p: B || What is interleaved practice? || Mixing skills within a session.
+p: B || What is mental practice? || Rehearsing in your head.
+p: B || What is slow practice? || Playing below tempo for accuracy.
+p: B || What is a plateau? || A period where progress seems to stop.
+p: I || Why is spaced practice effective? || It improves long-term retention.
+p: I || How often should you take short breaks? || Every 20–25 minutes.
+p: I || Why record your practice? || To hear problems you miss while playing.
+p: I || Name a way to break a plateau. || Change rhythm or tempo.
+p: I || What should a practice plan include? || Goals and activities with times.
+p: I || When is mental practice useful? || When you can't play, such as when travelling.
+p: C || You practise 25 minutes a day for 6 days. Total? || 150 minutes.
+p: C || Why does interleaving help? || It strengthens recall and flexibility.
+p: C || Why spend the most time on problem passages? || They limit the whole performance.
+p: C || Design a 40-minute session. || Answers vary.
+mis: Only playing pieces from the start | Practising for hours without breaks | Measuring practice only by time
+et: Name two strategies you used. | Describe your progress from day 1 to day 7.
+mc: B || Spaced practice || spreads sessions out | crams once | skips practice | only plays scales
+mc: B || Interleaving || mixes skills | repeats one skill only | avoids practice | is resting
+mc: B || Mental practice || rehearses in your head | is loud | uses a metronome only | is sleeping
+mc: B || Slow practice builds || accuracy | speed only | volume | nothing
+mc: B || A plateau is || stalled progress | a goal | a scale | a tempo
+mc: B || Take breaks every || 20–25 minutes | 5 hours | never | 2 minutes
+mc: I || Three 20-minute sessions usually beat || one 60-minute session | nothing | scales | rest
+mc: I || Recording reveals || unnoticed problems | nothing | tempo only | the key
+mc: I || To break a plateau, || change strategy | quit | repeat the same way | play faster only
+mc: I || A practice plan includes || goals and timed activities | lunch | ticket sales | random notes
+mc: C || 25 minutes for 6 days totals || 150 minutes | 125 minutes | 31 minutes | 180 minutes
+mc: C || Interleaving helps by || strengthening recall | reducing effort | removing goals | replacing practice
+sa: B || What is spaced practice? || Spreading practice over several shorter sessions.
+sa: B || What is mental practice? || Rehearsing music in your head without playing.
+sa: B || What is a plateau? || A period where progress seems to stop.
+sa: I || Why is spaced practice effective? || It improves long-term retention.
+sa: I || Why record practice sessions? || To hear problems you don't notice while playing.
+sa: I || Name a way to break a practice plateau. || Practise in a different rhythm or slow down.
+sa: C || You practise 20 minutes, 5 days a week, for 3 weeks. Total minutes? || 300 minutes.
+sa: C || Why spend the most time on problem passages? || They limit the quality of the whole performance.
+=== IM30.B1 1
+hook: Quintuplets, ties across beats, syncopations in fast tempos — advanced music throws complex rhythms at you on the first read. Systems help you decode them in seconds.
+sc: I can subdivide complex rhythms quickly | I can read tuplets, syncopations and ties across beats | I can sight-read complex rhythms in context
+v: subdivision :: Dividing the beat into smaller equal parts.
+v: tuplet :: A group of notes played in the time of a different number, such as 5 in the time of 4.
+v: syncopation :: Emphasis on weak beats or off-beats.
+v: tie across the beat :: A tie that hides where a beat falls.
+v: rhythmic anchor :: A beat you lock onto to stay in time.
+v: polyrhythm :: Two different rhythms played at the same time, such as 3 against 2.
+ts: Decode the Rhythm || Sight-reading workshop || How do I read complex rhythms at sight?
+tx: Strategies: ¶ • Find the beats: draw (mentally or in pencil) vertical lines where each beat falls. ¶ • Subdivide: in 4/4 with sixteenths, count "1 e & a"; find which subdivision each note starts on. ¶ • Ties across beats: say the note but don't re-articulate; e.g. eighth–quarter–eighth ("1 &-(2) &") is a classic syncopation. ¶ • Tuplets: triplets = 3 in the time of 2; quintuplets = 5 in the time of 4 (sixteenths); fit them evenly across the beat. ¶ • Polyrhythm 3 against 2: the combined pattern is "1, 2-and, 3" over 6 subdivisions (two hands: notes at 0, 2, 4 and 0, 3). ¶ • Anchors: lock onto beat 1 and any strong beat; let the rest fall between. ¶ Durations at 60 BPM: quarter = 1 s; sixteenth = 0.25 s; each note of a quintuplet sixteenth group = 0.2 s. ¶ Activity: 1) Decode 8 rhythm cards (write counts). 2) Clap them with a metronome. 3) Sight-read two short etudes containing these rhythms.
+src: Original activity written for this lesson.
+st: Mark where beats fall | Subdivide and count | Decode ties and syncopations | Fit tuplets evenly | Sight-read etudes with complex rhythms
+org: Rhythm | Count | Beat placement | Trick used
+an: Which rhythm was hardest to decode? | How did marking beats help? | How do you keep a quintuplet even? | How did anchors help you stay in time?
+pr: Write the counts for eight complex rhythm cards, clap them accurately with a metronome and sight-read two etudes.
+ex: Syncopation || Count eighth–quarter–eighth in one beat pair. || Subdivide || "1 & (2) &" — the quarter starts on "&" of 1 and is held through 2 || Where's the accent?
+ex: Quintuplet || At 60 BPM, how long is each note in a 5-note group over one beat? || 1 ÷ 5 || 0.2 seconds || Compared with sixteenths?
+ex: 3 against 2 || Where do the notes fall over 6 subdivisions? || LCM of 2 and 3 || Three: 1, 3, 5; two: 1, 4 || How do you say it?
+ex: Tie || A quarter tied to an eighth starting on beat 2. Ends where? || Add durations || Lasts 1.5 beats: from 2 to the "&" of 3 || Do you re-articulate?
+p: B || What is subdivision? || Dividing the beat into smaller parts.
+p: B || What is a tuplet? || Notes in the time of a different number.
+p: B || What is syncopation? || Emphasis on weak beats or off-beats.
+p: B || What is a triplet? || 3 notes in the time of 2.
+p: B || What is a polyrhythm? || Two different rhythms at once.
+p: I || How do you count sixteenths in 4/4? || "1 e & a."
+p: I || What is a quintuplet? || 5 notes in the time of 4.
+p: I || At 60 BPM, how long is a sixteenth note? || 0.25 seconds.
+p: I || At 60 BPM, how long is each note of a 5-note beat group? || 0.2 seconds.
+p: I || Do you re-articulate a tied note? || No.
+p: I || What is a rhythmic anchor? || A beat you lock onto.
+p: C || At 120 BPM, how long is each note of a 5-note beat group? || 0.1 seconds.
+p: C || What subdivisions show 3 against 2? || 6 subdivisions; 3 on 1, 3, 5 and 2 on 1, 4.
+p: C || A dotted quarter starts on beat 1 in 4/4. When does the next note start? || On the "&" of 2.
+p: C || How can pencil beat lines help? || They show where beats fall in complex bars.
+mis: Guessing rhythms instead of subdividing | Re-articulating tied notes | Rushing tuplets so they are uneven
+et: Count a syncopated rhythm aloud. | Explain how to fit a quintuplet.
+mc: B || Subdivision means || dividing the beat | speeding up | stopping | tuning
+mc: B || A tuplet is || notes in the time of another number | a rest | a key | a chord
+mc: B || Syncopation emphasizes || off-beats | beat 1 only | rests | the key
+mc: B || A triplet is || 3 in the time of 2 | 2 in the time of 3 | 5 in the time of 4 | 4 in the time of 3
+mc: B || A polyrhythm is || two rhythms at once | one rhythm | silence | one note
+mc: B || Sixteenths in 4/4 count as || 1 e & a | 1 & 2 & | 1 la li | 1 2 3 4
+mc: I || A quintuplet is || 5 in the time of 4 | 4 in the time of 5 | 3 in the time of 2 | 6 in the time of 4
+mc: I || At 60 BPM, a sixteenth lasts || 0.25 s | 0.5 s | 0.2 s | 1 s
+mc: I || At 60 BPM, a quintuplet note over one beat lasts || 0.2 s | 0.25 s | 0.5 s | 0.1 s
+mc: I || Tied notes are || not re-articulated | re-tongued | silent | doubled
+mc: C || At 120 BPM, a quintuplet note over one beat lasts || 0.1 s | 0.2 s | 0.25 s | 0.05 s
+mc: C || After a dotted quarter on beat 1, the next note starts on || the & of 2 | beat 2 | beat 3 | the & of 1
+sa: B || What is syncopation? || Emphasis on weak beats or off-beats.
+sa: B || What is a triplet? || Three notes in the time of two.
+sa: B || What is subdivision? || Dividing the beat into smaller equal parts.
+sa: I || How long is a sixteenth note at 60 BPM? || 0.25 seconds.
+sa: I || What is a quintuplet? || Five notes in the time of four.
+sa: I || Do you re-articulate a tied note? || No; you hold it as one note.
+sa: C || At 120 BPM, how long is each note of a five-note group over one beat? || 0.1 seconds.
+sa: C || How do the notes of 3 against 2 line up? || Over six subdivisions, the three falls on 1, 3, 5 and the two on 1, 4.
+=== IM30.B1 2
+hook: Every musician makes mistakes while reading. What separates advanced readers is how fast they recover — often before anyone notices.
+sc: I can recover quickly from errors while sight-reading | I can use landmarks to re-enter | I can maintain musical flow despite mistakes
+v: recovery :: Getting back on track after an error.
+v: landmark :: A recognizable point, such as a rehearsal mark, downbeat or melody.
+v: reading ahead :: Looking beyond the notes being played.
+v: eye–hand span :: How far ahead your eyes are from what you're playing.
+v: simplify :: Playing the most important notes when a passage is too hard.
+v: flow :: Continuous musical motion without stopping.
+ts: Keep the Flow || Sight-reading recovery || How do I recover from mistakes while reading?
+tx: Recovery principles: ¶ • The beat never stops. Drop wrong notes; never go back. ¶ • Jump to the next downbeat or landmark (rehearsal letter, phrase start, return of the melody). ¶ • Simplify: if a run is too fast, play the first and last notes of each beat, or just the notes on beats. ¶ • Read ahead: widen your eye–hand span from 1 beat to 1 bar over time. ¶ • Keep musical shape: dynamics and phrasing still matter even when notes slip. ¶ • Stay calm: a neutral face; the audience often doesn't know. ¶ Training drills: ¶ 1) Covered-bar reading: a partner covers the bar you're playing, forcing you to read ahead. ¶ 2) Skip drill: teacher calls "jump to letter C" mid-play; you find it and continue. ¶ 3) Simplify drill: read a hard etude playing only beat notes, then add more. ¶ 4) Ensemble read: the whole band reads; the conductor never stops. ¶ Activity: complete the four drills, then read a new etude and self-rate recovery speed.
+src: Original activity written for this lesson.
+st: Learn recovery principles | Do the covered-bar drill | Practise skipping to landmarks | Simplify a hard passage | Read a new etude without stopping
+org: Drill | What happened | Recovery used | Rating
+an: How quickly did you recover in the skip drill? | How did covered-bar reading change your eye–hand span? | When did simplifying help? | What will you do differently in your next read?
+pr: Complete the four recovery drills and a full etude read without stopping, and write a self-rating with strategies for faster recovery.
+ex: Lost || You lose your place in bar 14. Next step? || Landmark || Keep counting and come in at the next rehearsal mark or downbeat || Why not go back?
+ex: Simplify || A fast run of sixteenths at 120 BPM is too hard. Simplify? || Beat notes || Play the first note of each beat, keep the rhythm going || What does the audience hear?
+ex: Eye–hand span || Why read ahead? || Prepare || So you can prepare fingerings and rhythms before you reach them || How do you train it?
+ex: Flow || You played a wrong note. What should your face show? || Neutral || Nothing; stay calm and continue || Why?
+p: B || What is recovery? || Getting back on track after an error.
+p: B || What is a landmark? || A recognizable point in the music.
+p: B || What is reading ahead? || Looking beyond the notes being played.
+p: B || What is eye–hand span? || How far ahead your eyes are.
+p: B || What is flow? || Continuous musical motion.
+p: I || Should you go back to fix a wrong note? || No.
+p: I || Name a landmark. || A rehearsal letter.
+p: I || How can you simplify a fast run? || Play the notes on the beats.
+p: I || What is the covered-bar drill? || A partner covers the bar you're playing to make you read ahead.
+p: I || Why keep musical shape when notes slip? || The music still sounds expressive.
+p: I || What should your face show after a mistake? || Nothing; stay neutral.
+p: C || How can you widen your eye–hand span? || Practise covered-bar reading regularly.
+p: C || Why do audiences often not notice mistakes? || When flow continues, errors pass quickly.
+p: C || When is simplifying better than trying every note? || When the passage is beyond your current reading speed.
+p: C || Write a recovery plan for your next sight-read. || Answers vary.
+mis: Stopping to fix errors | Reading only the current note | Showing frustration on your face
+et: Describe one recovery you made. | Explain how you simplified a passage.
+mc: B || Recovery means || getting back on track | stopping | restarting | quitting
+mc: B || A landmark is || a recognizable point | a mistake | a rest | a key
+mc: B || Reading ahead means || looking beyond current notes | looking back | closing eyes | stopping
+mc: B || Eye–hand span is || how far ahead your eyes are | hand size | a fingering | a key
+mc: B || Flow is || continuous motion | stopping | silence | tuning
+mc: B || After a wrong note, || keep going | go back | stop | apologize
+mc: I || A landmark example is || a rehearsal letter | a wrong note | the stand | the chair
+mc: I || To simplify a run, play || the beat notes | nothing | random notes | louder
+mc: I || The covered-bar drill trains || reading ahead | tuning | posture | volume
+mc: I || Your face after a mistake should be || neutral | upset | laughing | surprised
+mc: C || Widen eye–hand span by || covered-bar practice | reading slower always | memorizing only | looking down
+mc: C || Simplify when || the passage exceeds your reading speed | never | always | only in rehearsals
+sa: B || What is recovery in sight-reading? || Getting back on track after an error.
+sa: B || What is a landmark? || A recognizable point such as a rehearsal mark or downbeat.
+sa: B || What is eye–hand span? || How far ahead your eyes are from what you're playing.
+sa: I || Should you go back to fix a wrong note while reading? || No; keep the beat going.
+sa: I || How can you simplify a fast passage? || Play the notes on the beats and keep the rhythm going.
+sa: I || What is the covered-bar drill? || A partner covers the bar you're playing so you must read ahead.
+sa: C || Why do audiences often not notice reading mistakes? || When flow continues, errors pass quickly.
+sa: C || How can you widen your eye–hand span? || Practise reading ahead regularly, such as with covered-bar drills.
+=== IM30.C1 1
+hook: Advanced repertoire demands more than right notes: you need the technique for the hard passages, a practice timeline and a deep understanding of the music.
+sc: I can choose advanced repertoire suited to my level | I can create a preparation timeline | I can research a piece's background and style
+v: repertoire :: Pieces a musician prepares and performs.
+v: etude :: A study piece focused on a technical skill.
+v: solo with accompaniment :: A piece for soloist with piano or ensemble.
+v: preparation timeline :: A schedule from first read to performance.
+v: performance practice :: How music was performed in its original time and style.
+v: edition :: A published version of a piece, which may include editor's markings.
+ts: Prepare Repertoire || Repertoire project || How do I prepare advanced repertoire?
+tx: Choosing repertoire: within reach but challenging; suits your range and strengths; check provincial or festival lists (for example, conservatory or festival syllabi) for level. ¶ Preparation timeline (8 weeks example): ¶ • Week 1: listen to several recordings; research composer and period; mark the score (tricky spots, breaths, form). ¶ • Weeks 2–4: learn notes and rhythms slowly; tempo ladders on hard passages. ¶ • Weeks 5–6: musicality (dynamics, phrasing, style); rehearse with accompanist. ¶ • Week 7: performance runs for friends/family; record. ¶ • Week 8: polish and perform. ¶ Research: composer's life and period; why the piece was written; style traits (see next lesson); performance practice. ¶ Editions: compare editor's markings with the composer's; urtext editions aim to show what the composer wrote. ¶ Activity: choose your piece, research it, mark the score and write an 8-week timeline with weekly goals.
+src: Original activity written for this lesson.
+st: Choose repertoire at the right level | Listen to recordings | Research composer and style | Mark the score | Write an 8-week timeline
+org: Week | Goal | Strategies | Check-in
+an: Why did you choose this piece? | What did recordings teach you? | What are the three hardest passages? | How does the composer's period affect how you'll play it?
+pr: Submit your chosen piece, a one-page research summary, a marked score and an 8-week preparation timeline.
+ex: Level || A piece is far beyond your current tempo. Choose it? || Within reach || Choose something challenging but achievable in the time || Why?
+ex: Timeline || When should you start working with the accompanist? || Mid-process || Around week 5, once notes are secure || Why not week 1?
+ex: Edition || What is an urtext edition? || Composer's text || An edition that aims to show exactly what the composer wrote || Why compare editions?
+ex: Recordings || Why listen to several recordings? || Interpretation || To hear different interpretations and avoid copying one || What will you note?
+p: B || What is repertoire? || Pieces a musician prepares and performs.
+p: B || What is an etude? || A study piece for a technical skill.
+p: B || What is a preparation timeline? || A schedule from first read to performance.
+p: B || What is performance practice? || How music was performed in its original style.
+p: B || What is an edition? || A published version of a piece.
+p: I || What is an urtext edition? || One aiming to show what the composer wrote.
+p: I || Why listen to several recordings? || To hear different interpretations.
+p: I || When should notes be secure in an 8-week plan? || By about week 4.
+p: I || When might you start with an accompanist? || Around week 5.
+p: I || Why research the composer? || To understand style and context.
+p: I || Why do performance runs before the concert? || To practise performing under pressure.
+p: C || How do you judge if a piece is the right level? || It's challenging but achievable in the timeline.
+p: C || Why compare editions? || Editors may add markings the composer didn't.
+p: C || If you have 6 weeks instead of 8, what changes? || Compress phases and prioritize hard passages early.
+p: C || Write a goal for week 3. || Answers vary.
+mis: Choosing a piece far beyond your level | Copying one recording exactly | Leaving the accompanist until the last week
+et: Explain your piece choice. | State two goals from your timeline.
+mc: B || Repertoire is || pieces you perform | a tuner | a scale | a uniform
+mc: B || An etude is || a study piece | a march | a song | a rest
+mc: B || A timeline is || a schedule | a key | a rhythm | a dynamic
+mc: B || Performance practice is || original performance style | daily practice | a concert | a rehearsal
+mc: B || An edition is || a published version | a recording | an instrument | a review
+mc: B || Listen to several recordings to || hear interpretations | copy one exactly | skip practice | avoid reading
+mc: I || An urtext edition shows || what the composer wrote | editor's opinions only | simplified notes | lyrics
+mc: I || Notes should be secure by about || week 4 | week 8 | week 1 | never
+mc: I || Start with an accompanist around || week 5 | week 8 | week 0 | after the concert
+mc: I || Performance runs help you || practise under pressure | avoid practice | change pieces | skip warm-ups
+mc: C || Compare editions because || editors may add markings | they're identical | it's required | it's faster
+mc: C || Right level repertoire is || challenging but achievable | far too hard | too easy | random
+sa: B || What is repertoire? || The pieces a musician prepares and performs.
+sa: B || What is an etude? || A study piece focused on a technical skill.
+sa: B || What is performance practice? || How music was performed in its original time and style.
+sa: I || What is an urtext edition? || An edition that aims to show exactly what the composer wrote.
+sa: I || Why listen to several recordings? || To hear different interpretations and form your own.
+sa: I || When should you begin rehearsing with an accompanist? || Once notes are secure, around the middle of the timeline.
+sa: C || How do you know a piece is the right level? || It's challenging but achievable in your timeline.
+sa: C || Why compare different editions? || Editors may add markings the composer didn't write.
+=== IM30.C1 2
+hook: Bach, Mozart, Brahms and Ellington all need different playing. Stylistic accuracy means knowing what each style expects and playing it convincingly.
+sc: I can identify style traits of major musical periods | I can apply articulation, dynamics and ornamentation to suit a style | I can perform advanced repertoire with stylistic accuracy
+v: Baroque :: About 1600–1750; ornaments, terraced dynamics, continuo.
+v: Classical :: About 1750–1820; balance, clarity, elegant phrasing.
+v: Romantic :: About 1820–1900; expression, rubato, wide dynamics.
+v: ornament :: A decoration of a note, such as a trill or turn.
+v: terraced dynamics :: Sudden changes between loud and soft levels.
+v: stylistic accuracy :: Performing in a way that fits the music's style and period.
+ts: Play in Style || Performance preparation || How do I perform with stylistic accuracy?
+tx: Style traits: ¶ • Baroque (Bach, Handel, Vivaldi): light, articulated notes; terraced dynamics; trills often starting on the upper note; little or no continuous vibrato; steady tempo. ¶ • Classical (Haydn, Mozart, early Beethoven): clarity, balanced phrases, short appoggiaturas, controlled dynamics with crescendos; light staccato. ¶ • Romantic (Brahms, Tchaikovsky, Saint-Saëns): long lines, rubato, rich tone, wide dynamics, more vibrato. ¶ • 20th century: varied; follow the composer's detailed markings exactly; extended techniques. ¶ • Jazz: swing, scoops, falls, ghost notes; listen to recordings. ¶ Applying style to your repertoire: identify the period; choose articulation, vibrato, dynamics and ornament style; check with recordings and teacher. ¶ Performance: perform your repertoire for the class; peers identify stylistic choices and give feedback using a style checklist.
+src: Original activity written for this lesson; style traits are general guidelines from standard performance-practice sources.
+st: Learn style traits by period | Identify your piece's style | Choose stylistic articulation, dynamics and ornaments | Rehearse with recordings | Perform and get style feedback
+org: Style trait | Where in my piece | How I play it
+an: Which style traits are most important in your piece? | How did ornament or vibrato choices change the sound? | What did recordings reveal? | Did peers hear your stylistic choices?
+pr: Perform your repertoire with stylistic accuracy and submit a style plan explaining at least four choices linked to the period.
+ex: Baroque dynamics || How do Baroque dynamics often work? || Terraced || Sudden shifts between loud and soft, often by section || How is this different from Romantic?
+ex: Trill || Where does a Baroque trill usually start? || Upper note || On the note above || What about a Classical trill?
+ex: Rubato || Where would you use rubato? || Romantic || In a Romantic piece, at expressive peaks || Why not in Baroque?
+ex: Classical || What articulation suits Mozart? || Clarity || Light, clear, balanced articulation || Why?
+p: B || When was the Baroque period? || About 1600–1750.
+p: B || When was the Classical period? || About 1750–1820.
+p: B || What is an ornament? || A decoration of a note.
+p: B || What are terraced dynamics? || Sudden changes between loud and soft.
+p: B || What is stylistic accuracy? || Performing to fit the style and period.
+p: I || Where does a Baroque trill usually start? || On the upper note.
+p: I || Name a Baroque composer. || Bach (also Handel or Vivaldi).
+p: I || Name a Classical composer. || Mozart (also Haydn).
+p: I || Which period uses the most rubato? || Romantic.
+p: I || How should vibrato be used in Baroque music? || Sparingly.
+p: I || What should you do in 20th-century music? || Follow the composer's markings exactly.
+p: C || Compare Baroque and Romantic dynamics. || Baroque is terraced; Romantic uses wide, gradual changes.
+p: C || Why use light articulation in Classical music? || It gives clarity and balance.
+p: C || How can recordings help stylistic accuracy? || They show how experts interpret the style.
+p: C || Write a style plan for your piece. || Answers vary.
+mis: Playing every style the same way | Using heavy vibrato in Baroque music | Adding rubato to every period
+et: Name two style traits for your piece's period. | Explain one stylistic choice.
+mc: B || Baroque was about || 1600–1750 | 1750–1820 | 1820–1900 | 1900–2000
+mc: B || Classical was about || 1750–1820 | 1600–1750 | 1820–1900 | 1950–2000
+mc: B || An ornament is || a note decoration | a rest | a key | a tempo
+mc: B || Terraced dynamics are || sudden loud–soft changes | gradual crescendos | silence | constant volume
+mc: B || Bach is a || Baroque composer | Classical composer | Romantic composer | jazz composer
+mc: B || Mozart is a || Classical composer | Baroque composer | Romantic composer | minimalist
+mc: I || Baroque trills often start on || the upper note | the lower note | the main note always | a rest
+mc: I || Rubato is most typical of || Romantic music | Baroque music | marches | minimalism
+mc: I || In Baroque music, vibrato is || used sparingly | constant and wide | forbidden | required on every note
+mc: I || Classical articulation is || light and clear | heavy | always legato | always accented
+mc: C || Baroque vs Romantic dynamics: || terraced vs wide gradual | identical | Romantic is terraced | Baroque has none
+mc: C || In 20th-century music, || follow the markings exactly | ignore markings | add rubato everywhere | play Baroque style
+sa: B || What are terraced dynamics? || Sudden changes between loud and soft levels.
+sa: B || What is an ornament? || A decoration of a note, such as a trill.
+sa: B || When was the Romantic period? || About 1820–1900.
+sa: I || Where does a Baroque trill usually start? || On the upper note.
+sa: I || Which period is most associated with rubato? || The Romantic period.
+sa: I || How should vibrato be used in Baroque music? || Sparingly, as an ornament rather than constantly.
+sa: C || How do Baroque and Romantic dynamics differ? || Baroque uses terraced dynamics; Romantic uses wide, gradual changes.
+sa: C || Why is light articulation suited to Classical music? || It creates clarity and balance.
+=== IM30.D1 1
+hook: Honour bands, post-secondary music programs and youth orchestras all ask for audition excerpts and scales. Preparing them well gives you real opportunities.
+sc: I can identify typical audition requirements | I can prepare excerpts and scales to audition standard | I can create an audition preparation plan
+v: audition :: A performance to be selected for a group or program.
+v: excerpt :: A short section from a larger work.
+v: audition requirements :: The pieces, scales and other tasks an audition asks for.
+v: blind audition :: An audition behind a screen so the panel can't see the player.
+v: tempo marking :: The speed indicated in the music.
+v: preparation plan :: A schedule for getting ready for an audition.
+ts: Audition Prep || Audition preparation || How do I prepare audition excerpts and scales?
+tx: Typical requirements (check each audition's website): ¶ • Major scales (often all 12, or a set), sometimes minor and chromatic, at a set tempo (e.g. eighth notes at ♩ = 100). ¶ • Two or three contrasting excerpts (lyrical and technical). ¶ • Sight-reading. ¶ • A solo piece (for some programs). ¶ Preparing excerpts: ¶ • Know the context: listen to the full piece; learn what's happening in the ensemble. ¶ • Prepare at the marked tempo; practise slightly faster than marked so performance tempo feels comfortable. ¶ • Prioritize rhythm, intonation, tone and dynamics; panels listen for fundamentals. ¶ Scales: practise in random order (draw cards); include the full range required. ¶ Plan (6 weeks): Week 1 gather materials and recordings; Weeks 2–3 learn and tempo ladder; Week 4 full runs and recordings; Week 5 mock audition; Week 6 polish and rest before the day. ¶ Activity: find a real audition (honour band, youth orchestra or post-secondary program); list its requirements; build your 6-week plan; begin learning excerpt 1.
+src: Original activity written for this lesson; always check actual audition requirements online.
+st: Find a real audition's requirements | Gather excerpts and recordings | Build a 6-week plan | Learn excerpt 1 and scales | Track progress
+org: Requirement | Tempo target | Current tempo | Week ready
+an: What audition did you choose, and what does it require? | Which excerpt is most challenging? | How will you practise scales in random order? | What fundamentals will the panel listen for?
+pr: Submit the audition requirements, a 6-week preparation plan and a progress recording of one excerpt and four scales.
+ex: Scale tempo || Scales in eighths at ♩ = 100. Notes per second? || 100 × 2 ÷ 60 || About 3.33 notes per second || What about sixteenths?
+ex: Tempo ladder || Excerpt at 132; you're at 108; +6 per step. Steps? || (132 − 108) ÷ 6 || 4 steps || How many days at 1 step per 2 days?
+ex: Random scales || Why draw scales randomly? || Audition reality || Panels ask scales in any order || How do you practise?
+ex: Context || Why listen to the full piece behind an excerpt? || Understand role || You learn the style, tempo and what others play || What will you note?
+p: B || What is an audition? || A performance to be selected.
+p: B || What is an excerpt? || A short section from a larger work.
+p: B || What is a blind audition? || An audition behind a screen.
+p: B || What is a tempo marking? || The speed indicated in the music.
+p: B || What is a preparation plan? || A schedule for getting ready.
+p: I || Name three typical audition requirements. || Scales, excerpts and sight-reading.
+p: I || Why practise slightly faster than marked? || So performance tempo feels comfortable.
+p: I || What fundamentals do panels listen for? || Rhythm, intonation, tone and dynamics.
+p: I || Why practise scales in random order? || Auditions may ask in any order.
+p: I || Where should you find requirements? || The audition's official website.
+p: I || Why listen to the whole piece? || To understand context and style.
+p: C || ♩ = 100 in sixteenths. Notes per second? || About 6.67.
+p: C || From 108 to 132 BPM in steps of 6. Steps? || 4.
+p: C || Why are blind auditions used? || To reduce bias.
+p: C || Why rest before audition day? || To be fresh and focused.
+mis: Practising excerpts without knowing the full piece | Only practising scales in order | Ignoring fundamentals while chasing speed
+et: List your audition's requirements. | Name one fundamental panels listen for.
+mc: B || An audition is || a performance for selection | a rehearsal | a lesson | a review
+mc: B || An excerpt is || a short section of a work | a whole symphony | a scale | a tuner
+mc: B || A blind audition is || behind a screen | with no music | in the dark | silent
+mc: B || A tempo marking is || the indicated speed | the key | the dynamic | the form
+mc: B || Requirements are found on || the official website | social media rumours | guesses | nowhere
+mc: B || Typical requirements include || scales and excerpts | costumes | dance | essays only
+mc: I || Practise slightly faster than marked so || performance tempo feels easy | you rush | you show off | it's random
+mc: I || Panels listen for || fundamentals like rhythm and intonation | your outfit | your instrument brand | your age
+mc: I || Practise scales in || random order | only one order | no order | backwards only
+mc: I || Listen to the full piece to || understand context | skip practice | memorize faster | change keys
+mc: C || ♩ = 100 in sixteenths gives about || 6.67 notes per second | 3.33 | 1.67 | 10
+mc: C || Blind auditions reduce || bias | sound | difficulty | time
+sa: B || What is an excerpt? || A short section from a larger work.
+sa: B || What is a blind audition? || An audition behind a screen so the panel can't see the player.
+sa: B || Name three common audition requirements. || Scales, excerpts and sight-reading.
+sa: I || Why practise excerpts slightly faster than marked? || So the performance tempo feels comfortable.
+sa: I || Why practise scales in random order? || Auditions may ask for them in any order.
+sa: I || What fundamentals do audition panels listen for? || Rhythm, intonation, tone and dynamics.
+sa: C || You're at 108 BPM and need 132, rising 6 BPM per step. How many steps? || 4.
+sa: C || How many notes per second are eighth notes at ♩ = 120? || 4.
+=== IM30.D1 2
+hook: The best way to prepare for an audition is to rehearse the audition itself: the walk in, the scales on demand, the excerpts and the nerves.
+sc: I can perform a mock audition under realistic conditions | I can manage nerves using practical strategies | I can use panel feedback to plan final preparation
+v: mock audition :: A practice audition set up like the real thing.
+v: panel :: The people judging an audition.
+v: rubric :: A scoring guide with criteria and levels.
+v: warm-up routine :: A planned sequence to prepare body and instrument.
+v: arousal :: The body's level of alertness, which affects performance.
+v: final preparation :: The last stage of practice before the real event.
+ts: Mock Audition || Audition simulation || How do I perform a mock audition?
+tx: Setup: a student panel of three with a rubric; a waiting area; a screen for blind audition (optional); a timer. ¶ Audition format (about 8 minutes): ¶ 1) Enter; state your name and instrument. ¶ 2) Panel requests 3 scales (random order). ¶ 3) Excerpt 1 (lyrical), then excerpt 2 (technical). ¶ 4) Sight-reading: 30 seconds to look, then play. ¶ 5) Thank the panel; exit. ¶ Managing nerves: a planned 10–15-minute warm-up (long tones, slurs, scales, excerpt openings); slow breathing (in 4, out 6); a short pre-play routine (set posture, breathe, hear the first bar in your head). Some arousal helps performance; too much hurts it, so breathe and focus on the music. ¶ Rubric (1–4 each): tone, intonation, rhythm/tempo, technique, musicality, sight-reading. ¶ After: read panel scores and comments; compare with your own; plan the final two weeks of practice around the lowest two criteria. ¶ Serving on the panel: listen for fundamentals; write one strength and one specific suggestion.
+src: Original activity written for this lesson.
+st: Set up the mock audition | Warm up with a planned routine | Perform scales, excerpts and sight-reading | Receive panel scores | Plan final preparation
+org: Criterion | Panel score | My score | Comment | Final-prep action
+an: How did your warm-up and pre-play routine affect nerves? | Which criteria scored lowest? | What did serving on the panel teach you? | How will you use the final two weeks?
+pr: Complete a mock audition and submit panel scores, your self-assessment and a two-week final preparation plan targeting your lowest criteria.
+ex: Score || Panel scores: 3, 4, 2, 3, 4, 3. Total out of 24? || Add || 19 out of 24 || Which criterion needs work?
+ex: Percentage || What is 19/24 as a percentage? || Divide || About 79% || What score would be 90%?
+ex: Pre-play || Describe a pre-play routine. || Routine || Set posture, breathe in 4 out 6, hear the first bar in your head, then play || Why the same every time?
+ex: Feedback || Rewrite "Sounded bad." || Specific || "The high notes in excerpt 2 were sharp; try relaxing the embouchure and checking with a tuner." || Why specific?
+p: B || What is a mock audition? || A practice audition like the real thing.
+p: B || What is a panel? || The people judging an audition.
+p: B || What is a rubric? || A scoring guide.
+p: B || What is a warm-up routine? || A planned sequence to prepare.
+p: B || What is final preparation? || The last stage of practice before the event.
+p: I || Name three parts of the audition format. || Scales, excerpts and sight-reading.
+p: I || What breathing pattern calms nerves? || In 4, out 6.
+p: I || What is a pre-play routine? || A short, repeated sequence before playing.
+p: I || Does some arousal help performance? || Yes, a moderate level helps.
+p: I || How should you use panel feedback? || Target the lowest criteria.
+p: I || How long might a warm-up be? || 10–15 minutes.
+p: C || Scores 4, 3, 3, 2, 4, 3. Total out of 24? || 19.
+p: C || What score out of 24 is 90%? || About 21.6, so 22.
+p: C || Why give specific panel feedback? || So the player knows exactly what to fix.
+p: C || Why make the mock audition realistic? || To practise handling real pressure.
+mis: Warming up with full excerpts only | Ignoring panel feedback | Changing everything in the final week
+et: Describe your pre-play routine. | Name your lowest criterion and your plan for it.
+mc: B || A mock audition is || a practice audition | the real audition | a concert | a lesson
+mc: B || A panel || judges the audition | is a stage | is a scale | is music
+mc: B || A rubric is || a scoring guide | an instrument | a tempo | a key
+mc: B || A warm-up routine || prepares body and instrument | ends practice | is a concert | is sight-reading
+mc: B || Final preparation is || the last practice stage | the first read | a vacation | the audition itself
+mc: B || The format includes || scales, excerpts and sight-reading | dancing | an essay | singing only
+mc: I || A calming breath is || in 4, out 6 | in 10, out 1 | holding 1 minute | no breath
+mc: I || A pre-play routine is || a repeated sequence before playing | a long speech | random | a tuning note only
+mc: I || Moderate arousal || helps performance | always hurts | does nothing | stops playing
+mc: I || Use feedback to || target lowest criteria | ignore it | change instrument | quit
+mc: C || 3, 4, 2, 3, 4, 3 totals || 19 | 18 | 20 | 21
+mc: C || 19 out of 24 is about || 79% | 19% | 90% | 65%
+sa: B || What is a mock audition? || A practice audition set up like the real thing.
+sa: B || What is a rubric? || A scoring guide with criteria and levels.
+sa: B || What is a pre-play routine? || A short, repeated sequence before playing to focus.
+sa: I || Name three parts of a typical audition. || Scales, excerpts and sight-reading.
+sa: I || Does some nervous arousal help performance? || Yes, a moderate level can sharpen focus.
+sa: I || How should you use mock audition feedback? || Plan final practice around the lowest-scoring criteria.
+sa: C || Panel scores are 4, 4, 3, 2, 3, 4. What is the total out of 24? || 20.
+sa: C || What is 20 out of 24 as a percentage? || About 83%.
