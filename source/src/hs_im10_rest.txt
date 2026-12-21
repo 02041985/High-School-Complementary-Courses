@@ -1,0 +1,456 @@
+=== IM10.A1 1
+hook: When a band tunes and plays a "concert B♭" scale, trumpets, clarinets and saxophones all read different written notes, yet everyone sounds the same pitch. Concert scales are a band's common language.
+sc: I can play the concert B♭ major scale on my instrument | I can explain concert pitch and transposition | I can play scales with steady tempo and good tone
+v: concert pitch :: The actual sounding pitch, as played by a piano or flute.
+v: transposing instrument :: An instrument whose written note differs from the sounding note.
+v: B♭ instrument :: An instrument such as clarinet, trumpet or tenor sax that sounds a whole step lower than written.
+v: scale :: A series of notes in order of pitch.
+v: tone :: The quality of an instrument's sound.
+v: embouchure :: The position of the lips and mouth on a wind instrument.
+ts: Concert Scales || Ensemble technique || How do I play concert scales?
+tx: Concert B♭ major: B♭ C D E♭ F G A B♭ (2 flats). ¶ Written notes for concert B♭ (start note): ¶ • Concert-pitch instruments (flute, oboe, bassoon, trombone, euphonium bass clef, tuba, mallets): B♭. ¶ • B♭ instruments (clarinet, trumpet, tenor sax, bass clarinet): written C (C major, no sharps or flats). ¶ • E♭ instruments (alto sax, baritone sax): written G (G major, 1 sharp). ¶ • F horn: written F (F major, 1 flat). ¶ Why? B♭ instruments sound a whole step lower than written; alto sax sounds a major 6th lower; F horn a perfect 5th lower. ¶ Concert E♭ major: E♭ F G A♭ B♭ C D E♭ (3 flats); B♭ instruments write F major; alto sax writes C major. ¶ Scale routine: long tone on the first note (4 beats), then the scale up and down in quarter notes at 72 BPM, then eighth notes; focus on tone, steady air and even tempo. ¶ Activity: play concert B♭ and E♭ as a full band, then section by section; partners check tone and evenness.
+src: Original activity written for this lesson; transposition intervals are standard band theory.
+st: Learn concert pitch and transposition | Find your written starting note | Play concert B♭ with long tones | Play at 72 BPM in quarters and eighths | Add concert E♭
+org: Concert scale | My written scale | Key signature | Tempo reached
+an: Why do instruments read different notes for the same concert pitch? | Which scale note was hardest to play in tune? | How did long tones help your tone? | How did the band sound when everyone matched?
+pr: Play concert B♭ and E♭ major scales at 72 BPM in eighth notes with good tone, and write the written-pitch scale for your instrument.
+ex: Transpose || Concert B♭ for trumpet? || Write a whole step higher || Written C || What about clarinet?
+ex: Alto sax || Concert B♭ for alto sax? || Write a major 6th higher || Written G || Key signature?
+ex: Concert E♭ || Concert E♭ for clarinet? || Up a whole step || Written F || For alto sax?
+ex: Tempo || At 72 BPM, how long is a quarter note? || 60 ÷ 72 || About 0.83 seconds || How long is an eighth?
+p: B || What is concert pitch? || The actual sounding pitch.
+p: B || What is a transposing instrument? || One whose written note differs from the sounding note.
+p: B || Name a B♭ instrument. || Clarinet (also trumpet or tenor sax).
+p: B || Write concert B♭ major. || B♭ C D E♭ F G A B♭.
+p: B || What is embouchure? || The position of the lips and mouth on a wind instrument.
+p: I || What does a trumpet read for concert B♭? || C.
+p: I || What does an alto sax read for concert B♭? || G.
+p: I || What does an F horn read for concert B♭? || F.
+p: I || How many flats in concert B♭ major? || Two.
+p: I || Write concert E♭ major. || E♭ F G A♭ B♭ C D E♭.
+p: I || What does a clarinet read for concert E♭? || F.
+p: C || What does an alto sax read for concert E♭? || C.
+p: C || How much lower does a B♭ instrument sound than written? || A whole step (major 2nd).
+p: C || How much lower does an alto sax sound than written? || A major 6th.
+p: C || At 72 BPM, how long is an eighth note? || About 0.42 seconds.
+mis: Thinking everyone reads the same note | Rushing scales and losing tone | Forgetting the key signature in the written scale
+et: Name your written note for concert B♭. | Play the scale at 72 BPM.
+mc: B || Concert pitch is || the sounding pitch | the written note always | a band name | a tempo
+mc: B || A transposing instrument || reads different notes than it sounds | always reads concert pitch | has no keys | plays only rhythm
+mc: B || A B♭ instrument is || clarinet | flute | trombone | tuba
+mc: B || Concert B♭ major has || two flats | one flat | no flats | three flats
+mc: B || Embouchure is || lip and mouth position | finger position | posture | breath only
+mc: B || Long tones improve || tone | speed only | reading | memory
+mc: I || Trumpet reads concert B♭ as || C | B♭ | G | F
+mc: I || Alto sax reads concert B♭ as || G | C | F | B♭
+mc: I || F horn reads concert B♭ as || F | C | G | E♭
+mc: I || Concert E♭ major has || three flats | two flats | one flat | four flats
+mc: C || Alto sax reads concert E♭ as || C | F | G | E♭
+mc: C || B♭ instruments sound || a whole step lower than written | a whole step higher | the same | an octave higher
+sa: B || What is concert pitch? || The actual sounding pitch, as played by a piano or flute.
+sa: B || Write the concert B♭ major scale. || B♭ C D E♭ F G A B♭.
+sa: B || What is a transposing instrument? || An instrument whose written note differs from its sounding note.
+sa: I || What does a clarinet read for concert B♭? || C.
+sa: I || What does an alto sax read for concert B♭? || G.
+sa: I || How many flats are in concert E♭ major? || Three: B♭, E♭ and A♭.
+sa: C || What does a clarinet read for concert E♭? || F.
+sa: C || How much lower than written does an alto sax sound? || A major 6th.
+=== IM10.A1 2
+hook: The same note can sound smooth, short, punchy or heavy, depending on how you start and end it. Articulation gives music its character.
+sc: I can identify articulation markings | I can play legato, staccato, accent, tenuto and slurs | I can use articulations to match the style of a piece
+v: articulation :: How a note is started and ended.
+v: staccato :: Short and detached, shown by a dot.
+v: legato :: Smooth and connected.
+v: accent :: Emphasized at the start, shown by >.
+v: tenuto :: Held for full value, shown by a line.
+v: slur :: A curved line connecting different pitches played without re-tonguing.
+ts: Articulate || Technique workshop || How do I use articulations?
+tx: Markings: ¶ • Staccato (dot): short, separated; about half the written length. ¶ • Tenuto (line): full value, slight weight. ¶ • Accent (>): stronger start, then relax. ¶ • Marcato (^): strong and separated, heavier than an accent. ¶ • Slur (curved line over different pitches): tongue only the first note. ¶ • Tie (curve between the same pitch): hold as one note. ¶ Wind technique: tongue on "too" for normal, "doo" for legato, light "tut" for staccato. Keep air steady between notes; the tongue interrupts, the air doesn't stop. ¶ Percussion: staccato = dampened or light; accent = stronger stroke; legato rolls for sustained notes. ¶ Strings: détaché (separate bows), slurs (multiple notes per bow), staccato (stopped bow). ¶ Activity: play concert B♭ scale with each articulation; then play a short exercise with mixed articulations; finally, match articulations to styles (march = accents and staccato; ballad = legato and slurs).
+src: Original activity written for this lesson; markings are standard notation.
+st: Learn articulation markings | Practise tonguing syllables | Play the scale with each articulation | Play a mixed exercise | Match articulation to style
+org: Marking | Symbol | How to play | Style it suits
+an: Which articulation was hardest to control? | How does air support change between staccato and legato? | How did articulation change the scale's character? | What's the difference between a slur and a tie?
+pr: Perform the concert B♭ scale with four different articulations and a short mixed-articulation exercise, with a written guide to each marking.
+ex: Staccato || How long is a staccato quarter note? || About half || About an eighth note's length, separated || How do you stop the sound?
+ex: Slur vs tie || Curve over C to D vs C to C? || Different pitches vs same || C–D is a slur; C–C is a tie || How do you play each?
+ex: Accent || How do you play an accent? || Strong start || Stronger tongue and air at the start, then relax || How is marcato different?
+ex: Style || A march. Which articulations? || Crisp style || Accents and staccato || What suits a lullaby?
+p: B || What is articulation? || How a note is started and ended.
+p: B || What does a dot above a note mean? || Staccato.
+p: B || What does > mean? || Accent.
+p: B || What does a line above a note mean? || Tenuto.
+p: B || What is legato? || Smooth and connected.
+p: I || How do you play a slur? || Tongue only the first note.
+p: I || What is a tie? || A curve joining two of the same pitch to hold as one note.
+p: I || What syllable suits legato tonguing? || "Doo."
+p: I || What is marcato? || Strong and separated, heavier than an accent.
+p: I || Which articulations suit a march? || Accents and staccato.
+p: I || Should air stop between tongued notes? || No, keep air steady.
+p: C || How long is a staccato half note at 60 BPM? || About 1 second (half its 2 seconds).
+p: C || How do string players play a slur? || Multiple notes in one bow.
+p: C || Why does articulation matter for style? || It shapes the character of the music.
+p: C || Compare tenuto and staccato. || Tenuto is full length; staccato is short and separated.
+mis: Confusing slurs and ties | Stopping air between staccato notes | Making accents too long or harsh
+et: Name and demonstrate two articulations. | Explain the difference between a slur and a tie.
+mc: B || Articulation is || how notes start and end | the key | the tempo | the dynamics only
+mc: B || A dot means || staccato | accent | tenuto | fermata
+mc: B || > means || accent | staccato | crescendo only | slur
+mc: B || A line above a note means || tenuto | staccato | marcato | rest
+mc: B || Legato is || smooth and connected | short | loud | accented
+mc: B || ^ means || marcato | tenuto | staccato | tie
+mc: I || In a slur, tongue || only the first note | every note | no notes | the last note
+mc: I || A tie joins || two of the same pitch | different pitches | rests | measures only
+mc: I || Legato syllable is || "doo" | "tut" | "kah" | "pah"
+mc: I || A march often uses || accents and staccato | legato only | slurs only | no articulation
+mc: C || A staccato half note at 60 BPM lasts about || 1 second | 2 seconds | 4 seconds | 0.1 seconds
+mc: C || Tenuto differs from staccato because it is || full length | short | silent | accented heavily
+sa: B || What is staccato? || Short and detached, shown by a dot.
+sa: B || What is an accent? || A note emphasized at the start, shown by >.
+sa: B || What is tenuto? || A note held for full value, shown by a line.
+sa: I || What is the difference between a slur and a tie? || A slur connects different pitches; a tie joins the same pitch.
+sa: I || How do you play a slur on a wind instrument? || Tongue only the first note.
+sa: I || Should the air stop between tongued notes? || No, the air stays steady while the tongue interrupts.
+sa: C || Which articulations suit a ballad? || Legato and slurs.
+sa: C || How do string players play staccato? || With a stopped bow.
+=== IM10.B1 1
+hook: Professional musicians often perform music they've seen for the first time just minutes earlier. Sight-reading is a skill, and a checklist makes it easier.
+sc: I can use a checklist to scan music before reading | I can identify key, time signature, tempo and tricky spots | I can keep going while sight-reading
+v: sight-reading :: Playing music at first sight.
+v: key signature :: Sharps or flats at the start showing the key.
+v: time signature :: Numbers showing beats per bar and which note gets the beat.
+v: accidental :: A sharp, flat or natural added before a note.
+v: repeat sign :: A symbol telling you to play a section again.
+v: STARS :: A sight-reading checklist: Sharps/flats, Time, Accidentals, Rhythms, Signs.
+ts: STARS || Sight-reading skills || How do I prepare to sight-read?
+tx: Before playing (60–90 seconds), scan with STARS: ¶ • S — Sharps and flats: key signature. Finger or say any tricky key notes. ¶ • T — Time signature and tempo: 4/4? 3/4? 6/8? Tempo marking? ¶ • A — Accidentals: circle mentally; remember they last the whole bar. ¶ • R — Rhythms: find the hardest rhythm; clap or tap it. ¶ • S — Signs: dynamics, articulations, repeats, D.C./D.S., codas, first and second endings. ¶ While playing: ¶ • Keep the beat going; never stop. ¶ • Look ahead (read the next beat or bar). ¶ • If you miss a note, drop it and catch the next downbeat. ¶ • Prioritize rhythm over notes: a right rhythm with a wrong note is less noticeable. ¶ Activity: 1) Teacher shows a 16-bar exercise; students complete a STARS scan in 90 seconds. 2) Clap the rhythms. 3) Play through once without stopping. 4) Discuss what you missed and repeat with a new exercise.
+src: Original activity written for this lesson; STARS is a common sight-reading mnemonic.
+st: Learn the STARS checklist | Scan an exercise in 90 seconds | Clap tricky rhythms | Play through without stopping | Reflect and try a new exercise
+org: STARS item | What I found | How I prepared
+an: Which STARS item helped most? | Did you keep going when you made a mistake? | Why is rhythm more important than notes when sight-reading? | How can you get better at looking ahead?
+pr: Complete STARS scans and play-throughs for three sight-reading exercises and write a reflection on your progress.
+ex: Accidental || A F♯ appears early in a bar. Is the next F in the bar sharp? || Accidentals last the bar || Yes, unless cancelled by a natural || What about the next bar?
+ex: Time signature || 3/4 means? || Beats per bar || 3 quarter-note beats per bar || What does 6/8 mean?
+ex: Repeat || First and second endings: what's the order? || Play through || Play to the 1st ending, repeat, skip the 1st ending and play the 2nd || Why?
+ex: Mistake || You miss two notes. What do you do? || Catch the downbeat || Drop them and come back in on the next beat 1 || Why not stop?
+p: B || What is sight-reading? || Playing music at first sight.
+p: B || What does STARS stand for? || Sharps/flats, Time, Accidentals, Rhythms, Signs.
+p: B || What is a time signature? || Beats per bar and which note gets the beat.
+p: B || What is an accidental? || A sharp, flat or natural added before a note.
+p: B || What is a repeat sign? || A symbol to play a section again.
+p: I || How long does an accidental last? || The rest of the bar.
+p: I || What does 4/4 mean? || 4 quarter-note beats per bar.
+p: I || What should you prioritize when sight-reading? || Rhythm.
+p: I || What should you do if you miss a note? || Keep going and catch the next downbeat.
+p: I || Why look ahead? || To prepare for what's coming.
+p: I || What does D.C. mean? || Go back to the beginning.
+p: C || What does D.S. al Coda mean? || Go back to the sign, then jump to the coda.
+p: C || Why is a wrong note with right rhythm less noticeable? || The ensemble stays together.
+p: C || What does 6/8 mean? || 6 eighth notes per bar, usually felt in 2.
+p: C || How can you improve sight-reading over time? || Read new music regularly.
+mis: Stopping to fix every mistake | Skipping the scan before playing | Forgetting that accidentals last the whole bar
+et: Do a STARS scan out loud. | Explain what to do after a mistake.
+mc: B || Sight-reading means || playing at first sight | memorizing | improvising | tuning
+mc: B || In STARS, T is || time signature | tone | tempo only | tuning
+mc: B || An accidental is || a sharp, flat or natural | a mistake | a rest | a repeat
+mc: B || A time signature shows || beats per bar | the key | dynamics | tempo only
+mc: B || A repeat sign means || play again | stop | skip | slow down
+mc: B || 3/4 has || 3 beats per bar | 4 beats per bar | 3 bars | 4 notes
+mc: I || Accidentals last || the rest of the bar | one note only | the whole piece | one beat
+mc: I || Prioritize || rhythm | notes | dynamics | tone only
+mc: I || After a mistake, || catch the next downbeat | stop | restart | play louder
+mc: I || D.C. means || go back to the beginning | go to the coda | stop | repeat once
+mc: C || D.S. al Coda means || go to the sign, then the coda | go to the end | start again | skip the coda
+mc: C || 6/8 is usually felt in || 2 | 6 | 3 | 4
+sa: B || What does STARS stand for? || Sharps/flats, Time, Accidentals, Rhythms, Signs.
+sa: B || What is sight-reading? || Playing music at first sight.
+sa: B || What is an accidental? || A sharp, flat or natural added before a note.
+sa: I || How long does an accidental last? || Until the end of the bar.
+sa: I || What should you do if you miss notes while sight-reading? || Keep going and come in on the next downbeat.
+sa: I || What does D.C. mean? || Go back to the beginning.
+sa: C || Why prioritize rhythm over notes when sight-reading? || The ensemble stays together even if a note is wrong.
+sa: C || What does 6/8 mean? || Six eighth notes per bar, usually felt in two beats.
+=== IM10.B1 2
+hook: Sight-reading alone is hard; sight-reading in a band is a different challenge. Now you must also listen, count rests and stay with forty other players.
+sc: I can sight-read as part of an ensemble | I can count rests and enter correctly | I can listen and adjust while reading
+v: rest :: A symbol showing silence for a set length.
+v: multi-bar rest :: A symbol showing several bars of rest.
+v: cue notes :: Small notes showing another part to help you enter.
+v: conductor :: The person who leads the ensemble with gestures.
+v: downbeat :: The first beat of a bar.
+v: ensemble awareness :: Listening to and fitting with other players.
+ts: Read Together || Ensemble sight-reading || How do I sight-read in an ensemble?
+tx: Ensemble skills: ¶ • Watch the conductor: the downbeat is the largest downward gesture; breathe on the preparation beat. ¶ • Count rests: count bars on your fingers ("1-2-3-4, 2-2-3-4, 3-2-3-4..."); listen for cue notes or melodies from other sections. ¶ • Multi-bar rests: a number above a thick bar (e.g. 8) means 8 bars of rest. ¶ • Listen: are you with the percussion? Is your section balanced? ¶ • Recover: if lost, look for a rehearsal letter or number the conductor calls, or a strong entry you know. ¶ Process: ¶ 1) Conductor gives 90 seconds for STARS scan. ¶ 2) Section leaders point out tricky spots. ¶ 3) Read through without stopping. ¶ 4) Conductor gives two quick fixes. ¶ 5) Read again. ¶ Timing: at 120 BPM in 4/4, 8 bars of rest last 16 seconds; counting carefully matters. ¶ Activity: sight-read two short band pieces using this process; after each, rate your entries and rests.
+src: Original activity written for this lesson.
+st: Scan the music with STARS | Watch the conductor's preparation | Count rests and use cues | Read through without stopping | Fix and read again
+org: Piece | Entries correct? | Rests counted? | Recovery used? | Fix for next time
+an: How did you count long rests? | How did cue notes help? | How did watching the conductor help your entries? | What did you do if you got lost?
+pr: Sight-read two ensemble pieces and complete a self-rating of entries, rest counting and recovery with one improvement goal.
+ex: Multi-bar rest || 12 bars of rest at 96 BPM in 4/4. How long? || 12 × 4 × 60/96 || 30 seconds || How can you count it?
+ex: Cue || What are cue notes for? || Help entries || They show another part so you know when to come in || Do you play them?
+ex: Lost || You've lost your place. What do you do? || Find a landmark || Listen and look for the next rehearsal letter or a familiar melody || Why not ask mid-piece?
+ex: Downbeat || How do you see the downbeat? || Conductor || The largest downward gesture || When do you breathe?
+p: B || What is a rest? || Silence for a set length.
+p: B || What is a multi-bar rest? || A symbol for several bars of rest.
+p: B || What are cue notes? || Small notes showing another part.
+p: B || What does the conductor do? || Leads the ensemble with gestures.
+p: B || What is the downbeat? || The first beat of a bar.
+p: I || How do you count multi-bar rests? || Count bars on your fingers.
+p: I || When should wind players breathe? || On the preparation beat.
+p: I || At 120 BPM in 4/4, how long are 8 bars? || 16 seconds.
+p: I || What are rehearsal letters for? || Landmarks to find your place.
+p: I || What is ensemble awareness? || Listening and fitting with others.
+p: I || Do you play cue notes? || Usually not; they help you enter.
+p: C || 12 bars of rest at 96 BPM in 4/4 last how long? || 30 seconds.
+p: C || Why do section leaders point out tricky spots? || To prepare the section together.
+p: C || 16 bars at 80 BPM in 3/4 last how long? || 36 seconds.
+p: C || Why read through before fixing? || To find the real problems in context.
+mis: Losing count during long rests | Ignoring the conductor | Stopping when lost instead of finding a landmark
+et: Explain how you count rests. | Describe how you'd recover if lost.
+mc: B || A rest is || silence | a loud note | a key | a repeat
+mc: B || A multi-bar rest shows || several bars of silence | one beat | a key change | a tempo change
+mc: B || Cue notes || show another part | must be played loudly | are rests | are dynamics
+mc: B || The downbeat is || beat 1 | beat 4 | the last note | a rest
+mc: B || The conductor || leads with gestures | plays every part | tunes only | writes music
+mc: B || Breathe on || the preparation beat | the downbeat | any time | never
+mc: I || Count rests on || your fingers | the stand | nothing | the floor
+mc: I || At 120 BPM in 4/4, 8 bars last || 16 seconds | 8 seconds | 32 seconds | 4 seconds
+mc: I || Rehearsal letters are || landmarks | rests | dynamics | keys
+mc: I || If lost, || find a landmark and rejoin | stop the band | play louder | leave
+mc: C || 12 bars at 96 BPM in 4/4 last || 30 seconds | 12 seconds | 48 seconds | 24 seconds
+mc: C || 16 bars at 80 BPM in 3/4 last || 36 seconds | 48 seconds | 16 seconds | 24 seconds
+sa: B || What is a multi-bar rest? || A symbol showing several bars of rest.
+sa: B || What are cue notes? || Small notes showing another part to help you enter.
+sa: B || What is the downbeat? || The first beat of a bar.
+sa: I || How long are 8 bars of rest at 120 BPM in 4/4? || 16 seconds.
+sa: I || When should wind players breathe before an entry? || On the conductor's preparation beat.
+sa: I || What should you do if you get lost? || Find a landmark such as a rehearsal letter and rejoin.
+sa: C || How long are 12 bars of rest at 96 BPM in 4/4? || 30 seconds.
+sa: C || Why read through a piece before stopping to fix things? || To find the real problems in context.
+=== IM10.C1 1
+hook: In a great section, you can't pick out individual players. Blend means matching tone, volume, pitch and style so the section sounds like one big instrument.
+sc: I can match tone and volume with my section | I can adjust intonation by listening | I can follow the section leader
+v: blend :: Individual sounds combining into one sound.
+v: intonation :: Playing in tune.
+v: section leader :: The principal player who guides the section.
+v: balance :: The relative loudness of parts.
+v: unison :: Everyone playing the same pitch.
+v: beats (acoustic) :: A wavering sound when two pitches are slightly out of tune.
+ts: Blend In || Section rehearsal || How do I blend with my section?
+tx: Blend principles: ¶ • Listen to the section leader and match their tone, vibrato (or no vibrato) and note length. ¶ • Play softer than you think: if you can hear yourself above everyone, you're too loud. ¶ • Pyramid of sound: lower instruments play slightly fuller; higher instruments lighter, so the band sounds warm and balanced. ¶ Intonation: ¶ • Tune to a concert B♭ or F; use a tuner, then your ears. ¶ • Listen for "beats": a wavering sound when two pitches are slightly apart. As you move closer to in tune, the beats slow down and disappear. ¶ • Too sharp (high)? Pull out the slide/barrel/mouthpiece slightly. Too flat? Push in. ¶ • On some notes, adjust with embouchure or alternate fingerings. ¶ Exercises: 1) Unison long tones: section plays concert F together; each player in turn joins softly and matches. 2) Pass-the-note: one player starts, the next continues the scale, so it sounds like one player. 3) Chorale: play a slow chorale, focusing on blend and tuning chords.
+src: Original activity written for this lesson.
+st: Tune with a tuner and by ear | Match the section leader | Play unison long tones | Pass the scale around the section | Play a chorale focused on blend
+org: Exercise | What I listened for | What I adjusted
+an: How did you know when you were in tune? | How did you match the leader's tone? | Why should higher instruments play lighter? | How did the chorale sound by the end?
+pr: Record your section playing a chorale before and after blend work and write a reflection on tone, balance and intonation changes.
+ex: Beats || Two notes create fast wavering. What does it mean? || Out of tune || The pitches are noticeably apart; adjust until beats slow and stop || Which way do you adjust?
+ex: Sharp || The tuner says you're sharp. Fix? || Lengthen instrument || Pull the tuning slide or mouthpiece out slightly || What if flat?
+ex: Volume || You can hear yourself clearly above the section. Fix? || Too loud || Play softer to blend || What does that tell you?
+ex: Pyramid || Who plays fuller in the pyramid of sound? || Low instruments || Tubas, low brass and low reeds || Why?
+p: B || What is blend? || Sounds combining into one.
+p: B || What is intonation? || Playing in tune.
+p: B || Who is the section leader? || The principal player guiding the section.
+p: B || What is unison? || Everyone playing the same pitch.
+p: B || What is balance? || Relative loudness of parts.
+p: I || What are acoustic beats? || A wavering sound when pitches are slightly out of tune.
+p: I || What do you do if you're sharp? || Pull the slide or mouthpiece out.
+p: I || What do you do if you're flat? || Push the slide or mouthpiece in.
+p: I || What is the pyramid of sound? || Lower parts fuller, higher parts lighter.
+p: I || How do you know you're too loud in the section? || You can hear yourself above everyone.
+p: I || What should you match from the leader? || Tone, note length and style.
+p: C || How do beats change as you get closer to in tune? || They slow down and disappear.
+p: C || Why tune by ear as well as with a tuner? || Pitch changes with context and chords.
+p: C || Why does the pyramid of sound create warmth? || A strong bass foundation supports the higher parts.
+p: C || How can a chorale improve blend? || Slow notes let players listen and adjust.
+mis: Playing louder to be heard | Tuning once and never listening again | Ignoring the section leader
+et: Explain how to fix a sharp note. | Describe what acoustic beats sound like.
+mc: B || Blend means || sounds combining into one | playing loudest | soloing | stopping
+mc: B || Intonation is || playing in tune | playing fast | playing loud | reading music
+mc: B || The section leader || guides the section | conducts the band | tunes pianos | sells tickets
+mc: B || Unison means || same pitch together | different parts | silence | improvising
+mc: B || Balance is || relative loudness | tempo | key | rhythm
+mc: B || If you hear yourself above everyone, || play softer | play louder | stop | leave
+mc: I || Acoustic beats show || slight mistuning | perfect tuning | rhythm | tempo
+mc: I || If sharp, || pull out | push in | play louder | stop
+mc: I || If flat, || push in | pull out | play softer | stop
+mc: I || In the pyramid, low instruments play || fuller | lighter | silent | faster
+mc: C || As you get in tune, beats || slow and disappear | speed up | get louder | double
+mc: C || Tune by ear too because || pitch changes with context | tuners are wrong | it's faster | it's required only in jazz
+sa: B || What is blend? || Individual sounds combining into one sound.
+sa: B || What is intonation? || Playing in tune.
+sa: B || What is unison? || Everyone playing the same pitch.
+sa: I || What should you do if you are sharp? || Pull the slide, barrel or mouthpiece out slightly.
+sa: I || What are acoustic beats? || A wavering sound when two pitches are slightly out of tune.
+sa: I || What is the pyramid of sound? || Lower instruments play fuller and higher instruments lighter.
+sa: C || How do beats change as two players get closer in tune? || They slow down and disappear.
+sa: C || Why is a chorale good for practising blend? || Slow, sustained notes let players listen and adjust.
+=== IM10.C1 2
+hook: Jazz eighth notes aren't written the way they're played. Swinging them, long-short, is what makes a big band groove.
+sc: I can play swing eighth notes with a long-short feel | I can apply jazz articulation such as "doo-dah" | I can play a simple jazz chart in style
+v: swing :: A rhythmic feel where paired eighth notes are played long-short.
+v: straight eighths :: Eighth notes played evenly.
+v: triplet feel :: Swing eighths based on a triplet, with the first note two-thirds and the second one-third of the beat.
+v: backbeat :: Emphasis on beats 2 and 4.
+v: jazz articulation :: Syllables such as "doo," "dah" and "dat" used to shape jazz notes.
+v: big band :: A jazz ensemble with saxophones, trumpets, trombones and rhythm section.
+ts: Swing It || Jazz workshop || How do I play swing eighth notes?
+tx: Swing feel: written eighths are played like a triplet with the first two notes tied: long-short. At 120 BPM, a beat is 0.5 s; the long note is about 0.33 s and the short about 0.17 s (in strict triplet swing; real swing varies with tempo). ¶ Jazz articulation: ¶ • "Doo" = long, legato. ¶ • "Dah" = long with an accent. ¶ • "Dat" = short and accented. ¶ • Off-beat eighths are often slightly accented: "doo-BAH doo-BAH." ¶ • Quarter notes are often short in swing ("dit"). ¶ Feel: tap your foot or snap on beats 2 and 4 (the backbeat). ¶ Exercises: 1) Say the rhythm "doo-bah doo-bah" with the teacher. 2) Play concert B♭ scale in swung eighths. 3) Listen to a big band recording (for example Count Basie's band) and copy the feel. 4) Play a simple 12-bar blues head as a band.
+src: Original activity written for this lesson; swing ratio described approximately, as it varies with tempo and style.
+st: Learn the long-short swing feel | Practise jazz syllables | Play the scale swung | Listen to a big band recording | Play a blues head in style
+org: Element | How I play it | How it sounds
+an: How is swing different from straight eighths? | Which jazz syllable was hardest? | What did the recording teach you? | How did snapping on 2 and 4 help?
+pr: Perform a 12-bar blues head with swing eighths and jazz articulation, and explain the swing feel in a short paragraph.
+ex: Triplet || At 120 BPM, how long are the swung notes? || Beat = 0.5 s; 2/3 and 1/3 || About 0.33 s and 0.17 s || What happens at faster tempos?
+ex: Syllables || How would you say a short accented note? || Jazz syllable || "Dat" || What about a long note?
+ex: Backbeat || Where should you snap in swing? || 2 and 4 || On beats 2 and 4 || Why not 1 and 3?
+ex: Quarter notes || How are quarter notes often played in swing? || Short || Short and detached ("dit") || How are they written?
+p: B || What is swing? || Paired eighths played long-short.
+p: B || What are straight eighths? || Evenly played eighths.
+p: B || What is the backbeat? || Emphasis on beats 2 and 4.
+p: B || What is a big band? || A jazz ensemble of saxes, trumpets, trombones and rhythm section.
+p: B || What syllable is long and legato? || "Doo."
+p: I || What is the swing triplet feel? || First note 2/3, second note 1/3 of the beat.
+p: I || At 120 BPM, how long is a beat? || 0.5 seconds.
+p: I || At 60 BPM, how long is the long swing note? || About 0.67 seconds.
+p: I || Which eighths are often accented in swing? || The off-beats.
+p: I || What does "dat" mean? || Short and accented.
+p: I || How are swing quarter notes often played? || Short.
+p: C || At 60 BPM, how long is the short swing note? || About 0.33 seconds.
+p: C || Why does real swing vary from strict triplets? || It changes with tempo and style.
+p: C || Name a famous big band leader. || Count Basie (also Duke Ellington).
+p: C || How does accenting off-beats create groove? || It pushes the rhythm forward.
+mis: Playing swing eighths as dotted eighth–sixteenth | Snapping on 1 and 3 | Playing everything legato with no accents
+et: Say a swing rhythm with jazz syllables. | Explain the triplet feel.
+mc: B || Swing eighths are played || long-short | even | short-long | silent
+mc: B || Straight eighths are || even | long-short | dotted | tied
+mc: B || The backbeat is || 2 and 4 | 1 and 3 | 1 only | all beats
+mc: B || "Doo" is || long and legato | short | accented | silent
+mc: B || "Dat" is || short and accented | long | legato | tied
+mc: B || A big band includes || saxes, trumpets and trombones | only strings | only voices | only drums
+mc: I || The swing triplet feel splits the beat || 2/3 and 1/3 | 1/2 and 1/2 | 3/4 and 1/4 | 1/3 and 2/3
+mc: I || At 120 BPM, a beat lasts || 0.5 s | 1 s | 0.25 s | 2 s
+mc: I || In swing, off-beats are often || accented | silent | longer | ignored
+mc: I || Swing quarter notes are often || short | very long | silent | tied
+mc: C || At 60 BPM, the long swing note is about || 0.67 s | 0.33 s | 1 s | 0.5 s
+mc: C || A famous big band leader is || Count Basie | Mozart | Beethoven | Vivaldi
+sa: B || What is swing feel? || Paired eighth notes played long-short.
+sa: B || What is the backbeat? || Emphasis on beats 2 and 4.
+sa: B || What does "dat" mean in jazz articulation? || A short, accented note.
+sa: I || What is the triplet feel in swing? || The first note gets about two-thirds of the beat and the second one-third.
+sa: I || Which eighth notes are often accented in swing? || The off-beats.
+sa: I || How are quarter notes often played in swing? || Short and detached.
+sa: C || At 60 BPM, how long is the short swing note? || About 0.33 seconds.
+sa: C || Why does real swing differ from strict triplets? || The feel changes with tempo and style.
+=== IM10.D1 1
+hook: Breathing in the wrong place can break a beautiful melody in half. Planning breaths and shaping phrases makes music sing.
+sc: I can identify phrases in a piece | I can mark breaths that keep phrases intact | I can shape a phrase with dynamics
+v: phrase :: A musical sentence, often 4 or 8 bars long.
+v: breath mark :: A comma-like symbol (’) showing where to breathe.
+v: phrasing :: Shaping a musical line so it sounds like a sentence.
+v: cadence :: A resting point at the end of a phrase.
+v: crescendo :: Gradually getting louder.
+v: stagger breathing :: Section members breathing at different times to keep a sound continuous.
+ts: Breathe and Shape || Musicianship workshop || How do I mark breaths and shape phrases?
+tx: Finding phrases: look for cadences (resting notes, long notes), rests, repeated patterns and lyrics if it's a song arrangement. Phrases are often 4 or 8 bars. ¶ Breath rules: ¶ • Breathe at the end of phrases, often after long notes or at rests. ¶ • Never breathe across a bar line in the middle of a phrase or between a pickup and the downbeat. ¶ • Take the breath from the end of the note before, not from the next note. ¶ • For very long phrases, the section can stagger breathe: each player breathes at a different place, leaving out a note or two and re-entering softly. ¶ Phrase shaping: most phrases grow toward a high point (often the highest note or a strong harmony) and relax at the cadence. Mark small crescendo and diminuendo hairpins. ¶ Activity: 1) Sing a melody from your concert music and find phrases. 2) Mark breaths in pencil. 3) Mark the high point of each phrase. 4) Play with your section, matching breaths and shaping.
+src: Original activity written for this lesson.
+st: Find phrases in your concert music | Mark breaths in pencil | Mark the high point of each phrase | Add dynamic shaping | Play with the section, matching breaths
+org: Phrase | Bars | Breath mark | High point | Dynamic shape
+an: How did singing help you find phrases? | Where did the section disagree on breaths? | How does shaping change the melody? | Where might stagger breathing help?
+pr: Submit your concert part with pencilled breath marks and phrase shaping, and perform one marked phrase with your section.
+ex: Phrase length || A melody has cadences at bars 4, 8, 12 and 16. Phrase length? || Cadence points || 4-bar phrases || Where would you breathe?
+ex: Breath placement || Should you breathe between a pickup and the downbeat? || Phrase rule || No; the pickup leads into the downbeat || Where instead?
+ex: Stealing time || Where does the breath's time come from? || End of note before || Shorten the last note of the phrase slightly || Why not delay the next note?
+ex: Stagger || A 12-bar phrase is too long for one breath. Solution? || Section || Stagger breathe at different places || How do you re-enter?
+p: B || What is a phrase? || A musical sentence.
+p: B || What is a breath mark? || A symbol showing where to breathe.
+p: B || What is phrasing? || Shaping a musical line.
+p: B || What is a cadence? || A resting point at the end of a phrase.
+p: B || What is a crescendo? || Gradually getting louder.
+p: I || How long are many phrases? || 4 or 8 bars.
+p: I || Where should you breathe? || At the end of phrases.
+p: I || Should you breathe between a pickup and the downbeat? || No.
+p: I || Where does breath time come from? || The end of the note before.
+p: I || What is stagger breathing? || Breathing at different times so the sound is continuous.
+p: I || Why mark breaths in pencil? || They may change in rehearsal.
+p: C || How do you find a phrase's high point? || Look for the highest note or strongest harmony.
+p: C || How should you re-enter after a stagger breath? || Softly, blending back in.
+p: C || Why does phrase shaping matter? || It makes the music sound expressive like a sentence.
+p: C || Phrases end at bars 8 and 16 in a 16-bar melody. Phrase length? || 8 bars.
+mis: Breathing wherever you run out of air | Delaying the next note to breathe | Playing every note at the same volume
+et: Show one breath mark in your music. | Explain where you'd shape a phrase.
+mc: B || A phrase is || a musical sentence | one note | a rest | a key
+mc: B || A breath mark looks like || a comma | a dot | a line | a circle
+mc: B || A cadence is || a resting point | a tempo | a key | a rest only
+mc: B || A crescendo || gets louder | gets softer | gets faster | stops
+mc: B || Phrasing is || shaping a line | tuning | sight-reading | counting
+mc: B || Breathe at || phrase endings | mid-phrase | between pickup and downbeat | randomly
+mc: I || Many phrases are || 4 or 8 bars | 1 bar | 100 bars | 3 beats
+mc: I || Breath time comes from || the end of the note before | the next note | nowhere | the conductor
+mc: I || Stagger breathing keeps || sound continuous | everyone silent | tempo fast | key changing
+mc: I || Mark breaths in || pencil | pen | marker | nothing
+mc: C || A phrase's high point is often || the highest note | the first note | a rest | the last bar always
+mc: C || After a stagger breath, re-enter || softly | loudly | late | never
+sa: B || What is a phrase? || A musical sentence, often 4 or 8 bars long.
+sa: B || What is a cadence? || A resting point at the end of a phrase.
+sa: B || What is a breath mark? || A comma-like symbol showing where to breathe.
+sa: I || Where should you take the time for a breath? || From the end of the note before.
+sa: I || Why not breathe between a pickup and the downbeat? || The pickup leads into the downbeat as one idea.
+sa: I || What is stagger breathing? || Section members breathing at different times to keep the sound continuous.
+sa: C || How do you shape a phrase? || Grow toward the high point and relax at the cadence.
+sa: C || How should you re-enter after a stagger breath? || Softly, blending back into the section.
+=== IM10.D1 2
+hook: Lights dim, the conductor raises a baton and the room goes silent. Concert performance brings together everything you've practised, plus professionalism on stage.
+sc: I can follow concert etiquette | I can perform my part with accuracy and musicality | I can reflect on the concert performance
+v: concert etiquette :: Expected behaviour for performers and audience at a concert.
+v: concert dress :: The required uniform or clothing for performing.
+v: tuning note :: The pitch an ensemble tunes to before playing.
+v: stage presence :: Looking and acting professional on stage.
+v: bow :: A gesture acknowledging applause.
+v: reflection :: Thinking back on a performance to learn from it.
+ts: Concert Night || Performance || How do I perform in a concert?
+tx: Before: concert dress; arrive at call time; warm up (long tones, scales, tricky passages); tune; check music order and pencil markings; use the washroom; silence phones. ¶ On stage: ¶ • Walk on in order; sit up straight; instruments in rest position. ¶ • Watch the conductor for the instrument-up gesture. ¶ • Between pieces: stay still and quiet; turn pages silently. ¶ • If you make a mistake, keep going; your face shouldn't show it. ¶ • At the end of a piece, hold still until the conductor lowers their arms. ¶ • Stand when the conductor signals for applause. ¶ Musical focus: count rests, watch for tempo changes and fermatas, follow your breath plan, blend. ¶ After: pack carefully; help with chairs and stands; reflect. ¶ Reflection prompts: proudest moment, one challenge, what the audience heard, a goal for next concert. Use a recording if available.
+src: Original activity written for this lesson.
+st: Prepare with dress, warm-up and tuning | Walk on and sit in order | Perform watching the conductor | Use concert etiquette between pieces | Reflect after the concert
+org: Piece | Proudest moment | Challenge | Goal
+an: How did your warm-up prepare you? | How did you handle any mistakes? | How did the ensemble respond to the conductor? | What goal will you set for the next concert?
+pr: Perform in the concert and write a reflection covering preparation, your proudest moment, a challenge and a goal, using the recording if possible.
+ex: Mistake || You miss an entry in the concert. What do you do? || Recover quietly || Find your place, rejoin and keep a neutral face || Why not react?
+ex: End || When do you lower your instrument? || Conductor || After the conductor lowers their arms || Why wait?
+ex: Fermata || How do you play a fermata in concert? || Watch || Hold until the conductor cuts off || What symbol is it?
+ex: Timing || Call time is 6:15; concert at 7:00. Minutes to prepare? || Subtract || 45 minutes || How will you use them?
+p: B || What is concert etiquette? || Expected concert behaviour.
+p: B || What is concert dress? || The required performing clothing.
+p: B || What is a tuning note? || The pitch an ensemble tunes to.
+p: B || What is stage presence? || Looking professional on stage.
+p: B || What is a bow? || A gesture acknowledging applause.
+p: I || What should you do between pieces? || Stay still and quiet.
+p: I || When should you lower your instrument? || After the conductor lowers their arms.
+p: I || What should you do after a mistake? || Keep going with a neutral face.
+p: I || How do you play a fermata in concert? || Hold until the conductor cuts off.
+p: I || Name two warm-up activities. || Long tones and scales.
+p: I || Why silence phones? || To avoid distracting performers and audience.
+p: C || Call time 5:40, concert 6:30. Minutes to prepare? || 50 minutes.
+p: C || Why help pack chairs and stands? || Ensemble members share responsibility.
+p: C || Why reflect using a recording? || You hear what the audience heard.
+p: C || How can stage presence affect the audience? || A professional look builds confidence and focus.
+mis: Reacting visibly to mistakes | Moving or talking between pieces | Lowering instruments before the conductor finishes
+et: Name three concert etiquette rules. | State one goal for your next concert.
+mc: B || Concert etiquette is || expected behaviour | a uniform | a tune | a piece
+mc: B || Concert dress is || required clothing | anything casual | pyjamas | sports gear
+mc: B || A tuning note is || the pitch to tune to | the last note | a rest | a tempo
+mc: B || Stage presence is || looking professional | playing loudest | moving a lot | talking
+mc: B || Between pieces, || stay still and quiet | talk | practise loudly | leave
+mc: B || A bow acknowledges || applause | the conductor's mistake | the tuning note | silence
+mc: I || Lower your instrument after || the conductor lowers their arms | the last note | the audience claps | you want
+mc: I || After a mistake, || keep going calmly | stop | laugh | apologize
+mc: I || A fermata is held || until the conductor cuts off | for one beat | never | forever
+mc: I || Warm up with || long tones and scales | the concert pieces at full speed only | nothing | games
+mc: C || Call time 5:40, concert 6:30 gives || 50 minutes | 40 minutes | 60 minutes | 90 minutes
+mc: C || Reflecting with a recording lets you || hear what the audience heard | skip reflection | change the concert | re-perform
+sa: B || What is concert etiquette? || Expected behaviour for performers and audience at a concert.
+sa: B || What is a tuning note? || The pitch an ensemble tunes to before playing.
+sa: B || What should you do between pieces? || Stay still and quiet.
+sa: I || What should you do if you miss an entry? || Find your place, rejoin and keep a neutral face.
+sa: I || When should you lower your instrument at the end of a piece? || After the conductor lowers their arms.
+sa: I || How do you play a fermata in concert? || Hold the note until the conductor cuts off.
+sa: C || Call time is 6:15 and the concert starts at 7:00. How many minutes do you have to prepare? || 45 minutes.
+sa: C || Why reflect using a recording? || You can hear what the audience heard.

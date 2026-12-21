@@ -1,0 +1,456 @@
+=== IM20.A1 1
+hook: Band music moves through many keys. The more major scales you own, the fewer wrong-note surprises you'll meet in new pieces.
+sc: I can play concert F and A♭ major scales | I can work out written scales for my transposing instrument | I can play scales from memory at a steady tempo
+v: circle of fifths :: A diagram showing keys arranged by their number of sharps or flats.
+v: enharmonic :: Two names for the same pitch, such as F♯ and G♭.
+v: scale degree :: A note's position in a scale (1 to 8).
+v: octave :: The distance from one note to the next note with the same name.
+v: memorize :: To play without looking at the music.
+v: concert key :: The key as it sounds at concert pitch.
+ts: More Keys || Technique practice || How do I play major scales in more keys?
+tx: Flat keys around the circle of fifths: F (1 flat: B♭), B♭ (2: B♭ E♭), E♭ (3: + A♭), A♭ (4: + D♭), D♭ (5: + G♭). Order of flats: B E A D G C F. ¶ Concert F major: F G A B♭ C D E F. ¶ • B♭ instruments write G major (1 sharp, F♯). ¶ • Alto/baritone sax write D major (2 sharps). ¶ • F horn writes C major. ¶ Concert A♭ major: A♭ B♭ C D♭ E♭ F G A♭. ¶ • B♭ instruments write B♭ major (2 flats). ¶ • Alto/baritone sax write F major (1 flat). ¶ • F horn writes E♭ major (3 flats). ¶ Memorization strategy: say the note names aloud; finger the scale silently; play slowly in quarter notes; then eighths; then add the octave if your range allows. ¶ Scale check: play concert F and A♭ at 80 BPM in eighth notes from memory, up and down, with good tone and even rhythm.
+src: Original activity written for this lesson; transpositions are standard.
+st: Learn the order of flats | Find your written scales | Say and finger the notes | Play slowly, then in eighths | Play from memory at 80 BPM
+org: Concert key | Flats | My written key | My written sharps/flats
+an: Which new scale note was hardest to remember? | How does the circle of fifths help? | Why do transposing instruments sometimes read sharps when the concert key has flats? | Which memorization step helped most?
+pr: Play concert F and A♭ major scales from memory at 80 BPM in eighth notes and write out your written versions with key signatures.
+ex: Clarinet || Concert F for clarinet? || Up a whole step || Written G major (1 sharp) || Concert A♭?
+ex: Alto sax || Concert A♭ for alto sax? || Up a major 6th || Written F major (1 flat) || Concert F?
+ex: Order of flats || Flats in A♭ major? || First 4 in BEAD || B♭ E♭ A♭ D♭ || D♭ major?
+ex: Enharmonic || Another name for G♭? || Same pitch || F♯ || Another name for D♭?
+p: B || What is the circle of fifths? || A diagram of keys by number of sharps or flats.
+p: B || What is an enharmonic? || Two names for the same pitch.
+p: B || What is an octave? || From one note to the next of the same name.
+p: B || How many flats in F major? || One.
+p: B || What is the order of flats? || B E A D G C F.
+p: I || Write concert F major. || F G A B♭ C D E F.
+p: I || Write concert A♭ major. || A♭ B♭ C D♭ E♭ F G A♭.
+p: I || What does a clarinet write for concert F? || G major.
+p: I || What does an alto sax write for concert F? || D major.
+p: I || What does a trumpet write for concert A♭? || B♭ major.
+p: I || How many flats in A♭ major? || Four.
+p: C || What does an F horn write for concert A♭? || E♭ major.
+p: C || What does an alto sax write for concert A♭? || F major.
+p: C || How many flats in D♭ major? || Five.
+p: C || Give an enharmonic for D♭. || C♯.
+mis: Forgetting the new flat added in each key | Confusing concert and written key | Speeding up the easy notes in a scale
+et: Name the flats in A♭ major. | Give your written key for concert F.
+mc: B || The circle of fifths shows || keys by sharps or flats | tempos | dynamics | forms
+mc: B || Enharmonic notes are || two names, same pitch | two pitches, one name | rests | chords
+mc: B || F major has || one flat | two flats | no flats | one sharp
+mc: B || The order of flats begins || B E A D | F C G D | C D E F | A B C D
+mc: B || An octave is || one note to the next with the same name | two notes | a chord | a tempo
+mc: B || A♭ major has || four flats | three flats | two flats | five flats
+mc: I || Clarinet writes concert F as || G major | F major | E♭ major | D major
+mc: I || Alto sax writes concert F as || D major | G major | C major | F major
+mc: I || Trumpet writes concert A♭ as || B♭ major | A♭ major | F major | C major
+mc: I || Concert A♭ major's 4th note is || D♭ | D | E♭ | C
+mc: C || F horn writes concert A♭ as || E♭ major | B♭ major | F major | A♭ major
+mc: C || Alto sax writes concert A♭ as || F major | B♭ major | C major | D major
+sa: B || What is the order of flats? || B E A D G C F.
+sa: B || What are enharmonic notes? || Two names for the same pitch.
+sa: B || Write concert F major. || F G A B♭ C D E F.
+sa: I || What does a clarinet write for concert F? || G major.
+sa: I || Write concert A♭ major. || A♭ B♭ C D♭ E♭ F G A♭.
+sa: I || What does an alto sax write for concert F? || D major.
+sa: C || What does an F horn write for concert A♭? || E♭ major.
+sa: C || How many flats are in D♭ major, and what are they? || Five: B♭ E♭ A♭ D♭ G♭.
+=== IM20.A1 2
+hook: The chromatic scale uses every note: twelve half steps to the octave. Mastering it unlocks fingerings for any accidental you meet.
+sc: I can play a chromatic scale over at least one octave | I can name notes using sharps going up and flats going down | I can play the chromatic scale evenly at increasing tempos
+v: chromatic scale :: A scale of all twelve half steps.
+v: half step :: The smallest interval in Western music.
+v: chromatic fingering :: A fingering chosen for smooth chromatic movement.
+v: alternate fingering :: A different fingering for the same note.
+v: evenness :: Notes spaced and weighted equally.
+v: range :: The span of notes you can play.
+ts: Every Note || Technique practice || How do I play the chromatic scale fluently?
+tx: The chromatic scale has 12 different notes per octave (13 including the top note). ¶ Naming: ascending usually uses sharps: C C♯ D D♯ E F F♯ G G♯ A A♯ B C. Descending uses flats: C B B♭ A A♭ G G♭ F E E♭ D D♭ C. Note E–F and B–C have no note between them. ¶ Starting note: band chromatic scales often begin on concert B♭ or F. ¶ Fingering tips: ¶ • Clarinet: use side keys and alternate fingerings for B–C♯ across the break. ¶ • Flute: use the thumb B♭ or 1-and-1 fingering where taught. ¶ • Brass: plan valve or slide combinations; e.g. trumpet uses 1-3 or 1-2-3 with slide adjustments for some low notes. ¶ • Saxophone: side B♭ and C keys. ¶ Practice: say the note names; play in quarter notes at 60 BPM; then eighths; then triplets; raise tempo by 4 BPM after three clean octaves. Record to check evenness. ¶ Goal: one octave (or more) chromatic in eighths at 96 BPM.
+src: Original activity written for this lesson.
+st: Learn chromatic note names | Learn chromatic fingerings for your instrument | Play slowly in quarter notes | Increase to eighths and triplets | Record and check evenness
+org: Tempo | Rhythm | Octaves | Clean? | Next step
+an: Which fingering change was hardest? | Why do we use sharps up and flats down? | How did recording reveal unevenness? | How will the chromatic scale help in your music?
+pr: Play a chromatic scale over at least one octave, up and down, in eighth notes at your highest clean tempo (goal 96 BPM), and submit a practice log.
+ex: Count || How many different notes in one octave of the chromatic scale? || All half steps || 12 || How many with the top note?
+ex: Names || Name the notes ascending from F to B♭. || Sharps going up || F F♯ G G♯ A A♯ B♭... (A♯ and B♭ are enharmonic) || Descending?
+ex: No note || Which pairs have no note between them? || Natural half steps || E–F and B–C || Why?
+ex: Tempo || At 96 BPM in eighths, how many notes per second? || 96 × 2 ÷ 60 || 3.2 notes per second || What about 120 BPM?
+p: B || What is a chromatic scale? || A scale of all twelve half steps.
+p: B || How many different notes per octave? || 12.
+p: B || What is a half step? || The smallest interval in Western music.
+p: B || What is an alternate fingering? || A different fingering for the same note.
+p: B || What is evenness? || Notes spaced and weighted equally.
+p: I || Write the chromatic scale ascending from C. || C C♯ D D♯ E F F♯ G G♯ A A♯ B C.
+p: I || Write it descending from C. || C B B♭ A A♭ G G♭ F E E♭ D D♭ C.
+p: I || Which natural notes are a half step apart? || E–F and B–C.
+p: I || Why use sharps ascending? || They show the note rising.
+p: I || At 60 BPM in eighths, how many notes per second? || 2.
+p: I || How do you check evenness? || Record and listen.
+p: C || At 96 BPM in eighths, how many notes per second? || 3.2.
+p: C || At 120 BPM in triplets, how many notes per second? || 6.
+p: C || How many notes in a two-octave chromatic scale including the top? || 25.
+p: C || Why practise chromatic scales? || They build fingerings for accidentals.
+mis: Adding a note between E–F or B–C | Using slow fingerings across the break | Rushing the easy notes
+et: Name the chromatic scale ascending from C. | Explain the natural half steps.
+mc: B || A chromatic scale uses || all twelve half steps | seven notes | five notes | one note
+mc: B || One octave has || 12 different notes | 7 | 8 | 10
+mc: B || A half step is || the smallest interval | two whole steps | an octave | a chord
+mc: B || An alternate fingering is || another fingering for the same note | a wrong note | a rest | a key
+mc: B || Ascending chromatic scales use || sharps | flats | no accidentals | naturals only
+mc: B || Descending chromatic scales use || flats | sharps | naturals only | no notes
+mc: I || Natural half steps are || E–F and B–C | C–D and F–G | A–B and D–E | G–A and C–D
+mc: I || After A going up comes || A♯ | B♭ always | G♯ | C
+mc: I || At 60 BPM in eighths, notes per second are || 2 | 1 | 4 | 60
+mc: I || Check evenness by || recording | guessing | speeding up | skipping notes
+mc: C || At 96 BPM in eighths, notes per second are || 3.2 | 1.6 | 6.4 | 96
+mc: C || A two-octave chromatic scale has || 25 notes | 24 | 13 | 26
+sa: B || What is a chromatic scale? || A scale of all twelve half steps.
+sa: B || How many different notes are in one octave of the chromatic scale? || 12.
+sa: B || Which natural notes are only a half step apart? || E–F and B–C.
+sa: I || Write the chromatic scale descending from C. || C B B♭ A A♭ G G♭ F E E♭ D D♭ C.
+sa: I || Why are sharps used ascending and flats descending? || They show the direction of movement.
+sa: I || At 60 BPM in eighth notes, how many notes per second? || 2.
+sa: C || At 120 BPM in triplets, how many notes per second? || 6.
+sa: C || How many notes are in a two-octave chromatic scale including the top note? || 25.
+=== IM20.B1 1
+hook: Not all music counts in 2, 3 or 4. Music in 5/8 or 7/8 groups beats unevenly, and some pieces change metre every bar. Feeling these groups is the key.
+sc: I can count and feel irregular metres like 5/8 and 7/8 | I can follow metre changes in a piece | I can keep the eighth note constant across changes
+v: mixed metre :: Music where the time signature changes frequently.
+v: irregular metre :: A metre with uneven beat groupings, such as 5/8 or 7/8.
+v: beat grouping :: How eighth notes are grouped, such as 2+3.
+v: constant eighth :: Keeping the eighth note the same speed across metre changes.
+v: asymmetrical :: Uneven or unbalanced.
+v: conducting pattern :: Gestures showing the beats of a metre.
+ts: Uneven Beats || Rhythm workshop || How do I perform mixed metres?
+tx: Irregular metres group eighth notes into 2s and 3s: ¶ • 5/8 = 2+3 ("1-2, 1-2-3") or 3+2. ¶ • 7/8 = 2+2+3, 2+3+2 or 3+2+2. ¶ • The composer usually shows the grouping with beams. ¶ Counting: say "1-and 1-and-a" or use words: 2 = "ap-ple," 3 = "pine-ap-ple." 7/8 (2+2+3) = "apple apple pineapple." ¶ Mixed metre: bars change between 3/4, 2/4, 5/8 and so on. Keep the eighth note constant unless marked otherwise (e.g. "♪ = ♪"). ¶ Conducting: 5/8 is conducted in 2 uneven beats (short-long or long-short); 7/8 in 3 uneven beats. ¶ Exercises: 1) Clap and say 5/8 and 7/8 groupings. 2) Play concert B♭ scale in 5/8 (2+3), accenting group starts. 3) Read a short mixed-metre exercise: 4/4 | 3/4 | 5/8 | 7/8 | 2/4. 4) Listen to "Take Five" (Dave Brubeck Quartet, in 5/4) and a Balkan folk tune in 7/8.
+src: Original activity written for this lesson.
+st: Learn 5/8 and 7/8 groupings | Say and clap with words | Play a scale in 5/8 | Read a mixed-metre exercise | Listen to irregular metre examples
+org: Metre | Grouping | Words | Conducted in
+an: How did the words help you feel the groupings? | What was hardest about changing metres? | Why keep the eighth note constant? | How did irregular metre feel in the recordings?
+pr: Perform a mixed-metre exercise (at least five changes) accurately and write out the groupings and counting for each bar.
+ex: 7/8 || Count 7/8 grouped 2+2+3. || Groups || "1-2, 1-2, 1-2-3" (apple apple pineapple) || Try 3+2+2.
+ex: Eighths || How many eighth notes in 3/4? || 3 × 2 || 6 eighth notes || How many in 5/8?
+ex: Duration || At ♪ = 240, how long is a 7/8 bar? || 7 × 60/240 || 1.75 seconds || How long is 5/8?
+ex: Constant eighth || A bar of 2/4 follows a bar of 6/8 with ♪ = ♪. What stays the same? || Eighth note speed || The eighth note; the beat feel changes || Why?
+p: B || What is mixed metre? || Frequently changing time signatures.
+p: B || What is irregular metre? || A metre with uneven groupings.
+p: B || What is beat grouping? || How eighth notes are grouped.
+p: B || Name a grouping for 5/8. || 2+3.
+p: B || Name a grouping for 7/8. || 2+2+3.
+p: I || How many eighth notes in 7/8? || 7.
+p: I || How many eighth notes in 3/4? || 6.
+p: I || How is 5/8 conducted? || In 2 uneven beats.
+p: I || How is 7/8 conducted? || In 3 uneven beats.
+p: I || What words fit 2+3? || "Apple pineapple."
+p: I || What does ♪ = ♪ mean? || Keep the eighth note constant.
+p: C || At ♪ = 240, how long is a 5/8 bar? || 1.25 seconds.
+p: C || At ♪ = 240, how long is a 7/8 bar? || 1.75 seconds.
+p: C || How do beams show grouping? || Notes are beamed in their 2s and 3s.
+p: C || What metre is "Take Five" in? || 5/4.
+mis: Counting 7/8 as if it were 4/4 | Changing the eighth-note speed between metres | Ignoring the beaming that shows grouping
+et: Count a bar of 7/8 aloud. | Explain constant eighth.
+mc: B || Mixed metre has || changing time signatures | one time signature | no beats | no rhythm
+mc: B || Irregular metres group in || 2s and 3s | 4s only | 1s | 8s
+mc: B || A 5/8 grouping is || 2+3 | 4+1 | 1+4 | 5+0
+mc: B || A 7/8 grouping is || 2+2+3 | 4+3 only | 1+6 | 7+0
+mc: B || "Pineapple" represents || 3 | 2 | 4 | 1
+mc: B || 7/8 has || 7 eighth notes | 7 quarter notes | 8 beats | 4 beats
+mc: I || 3/4 has || 6 eighth notes | 3 eighth notes | 4 eighth notes | 8 eighth notes
+mc: I || 5/8 is conducted in || 2 uneven beats | 5 even beats | 4 beats | 1 beat
+mc: I || 7/8 is conducted in || 3 uneven beats | 7 beats | 2 beats | 4 beats
+mc: I || ♪ = ♪ means || keep the eighth constant | double speed | halve speed | stop
+mc: C || At ♪ = 240, a 7/8 bar lasts || 1.75 s | 1.25 s | 2 s | 0.75 s
+mc: C || "Take Five" is in || 5/4 | 4/4 | 7/8 | 3/4
+sa: B || What is mixed metre? || Music where the time signature changes frequently.
+sa: B || Give a grouping for 7/8. || 2+2+3 (also 2+3+2 or 3+2+2).
+sa: B || What is beat grouping? || How eighth notes are grouped, such as 2+3.
+sa: I || How many eighth notes are in a bar of 3/4? || 6.
+sa: I || How is 7/8 conducted? || In three uneven beats.
+sa: I || What does ♪ = ♪ mean? || Keep the eighth note the same speed across the change.
+sa: C || At ♪ = 240, how long is a bar of 5/8? || 1.25 seconds.
+sa: C || How do beams show grouping in irregular metre? || Notes are beamed together in their 2s and 3s.
+=== IM20.B1 2
+hook: Jigs, marches and many film themes are written in compound metre, where each beat divides into three. Reading 6/8 well means feeling two big beats, not six small ones.
+sc: I can explain simple and compound metre | I can count and read rhythms in 6/8, 9/8 and 12/8 | I can sight-read music in compound metre
+v: compound metre :: A metre where each beat divides into three, such as 6/8.
+v: simple metre :: A metre where each beat divides into two, such as 2/4.
+v: dotted quarter note :: A note worth three eighth notes; the beat in compound metre.
+v: duplet :: Two notes in the time of three, used in compound metre.
+v: 6/8 :: Six eighth notes per bar, felt in two dotted-quarter beats.
+v: 12/8 :: Twelve eighth notes per bar, felt in four dotted-quarter beats.
+ts: Feel in Two || Sight-reading workshop || How do I read compound metre?
+tx: Simple vs compound: ¶ • Simple: beat divides into 2 (2/4, 3/4, 4/4). ¶ • Compound: beat divides into 3 (6/8 = 2 beats, 9/8 = 3 beats, 12/8 = 4 beats). The beat is a dotted quarter. ¶ Counting 6/8: "1-la-li 2-la-li" or "1 & a 2 & a." ¶ Common rhythms: dotted quarter (1 beat); quarter + eighth ("1 – a," long-short); three eighths ("1 la li"); dotted eighth–sixteenth–eighth (skipping rhythm). ¶ Tempo: compound tempos are often marked per dotted quarter, e.g. ♩. = 80. ¶ Duplets: two notes in the time of three eighths. ¶ Sight-reading steps: STARS scan; find the dotted-quarter beat; clap tricky bars; play through without stopping. ¶ Activity: 1) Clap common 6/8 rhythms. 2) Sight-read three short exercises in 6/8, 9/8 and 12/8. 3) Read a band march or jig excerpt in 6/8.
+src: Original activity written for this lesson.
+st: Compare simple and compound metre | Learn compound counting | Clap common rhythms | Sight-read in 6/8, 9/8 and 12/8 | Read a band excerpt
+org: Metre | Beats per bar | Beat note | Division
+an: Why is 6/8 felt in 2? | Which compound rhythm was hardest? | How does a 6/8 march feel different from 3/4? | How did the STARS scan help?
+pr: Sight-read three compound-metre exercises and a band excerpt, and write a counting guide for each metre.
+ex: 6/8 vs 3/4 || Both have 6 eighth notes. Difference? || Grouping || 6/8 = 2 beats of 3 eighths; 3/4 = 3 beats of 2 eighths || How do they feel?
+ex: Long-short || How do you count quarter + eighth in 6/8? || Counting || "1 (la) li" — quarter on 1, eighth on li || What does it feel like?
+ex: Tempo || ♩. = 80 in 6/8. How long is a bar? || 2 beats × 60/80 || 1.5 seconds || How long is a 12/8 bar?
+ex: Beats || How many beats in 9/8? || 9 ÷ 3 || 3 dotted-quarter beats || In 12/8?
+p: B || What is compound metre? || Beats divide into three.
+p: B || What is simple metre? || Beats divide into two.
+p: B || What is the beat in 6/8? || A dotted quarter note.
+p: B || How many beats in 6/8? || Two.
+p: B || How many eighths in a dotted quarter? || Three.
+p: I || How many beats in 9/8? || Three.
+p: I || How many beats in 12/8? || Four.
+p: I || How do you count 6/8? || "1-la-li 2-la-li."
+p: I || What is a duplet? || Two notes in the time of three.
+p: I || Is 3/4 simple or compound? || Simple.
+p: I || Which genres often use 6/8? || Marches and jigs.
+p: C || At ♩. = 80, how long is a 12/8 bar? || 3 seconds.
+p: C || At ♩. = 60, how long is a 9/8 bar? || 3 seconds.
+p: C || How does 6/8 differ from 3/4? || 6/8 has 2 beats of 3; 3/4 has 3 beats of 2.
+p: C || How many eighth notes in 12/8? || 12.
+mis: Counting 6/8 in six beats at a fast tempo | Confusing 6/8 with 3/4 | Forgetting compound tempos are per dotted quarter
+et: Explain simple vs compound metre. | Count a 6/8 rhythm aloud.
+mc: B || Compound metre beats divide into || three | two | four | one
+mc: B || Simple metre beats divide into || two | three | five | seven
+mc: B || The beat in 6/8 is || a dotted quarter | a quarter | an eighth | a half
+mc: B || 6/8 has || 2 beats | 6 beats always | 3 beats | 4 beats
+mc: B || A dotted quarter equals || 3 eighths | 2 eighths | 4 eighths | 1 eighth
+mc: B || 3/4 is || simple | compound | irregular | free
+mc: I || 9/8 has || 3 beats | 9 beats | 2 beats | 4 beats
+mc: I || 12/8 has || 4 beats | 12 beats | 3 beats | 6 beats
+mc: I || A duplet is || 2 notes in the time of 3 | 3 in the time of 2 | a rest | a tie
+mc: I || 6/8 is often used in || marches and jigs | only ballads | only rap | only chants
+mc: C || At ♩. = 80, a 12/8 bar lasts || 3 s | 1.5 s | 4 s | 2 s
+mc: C || At ♩. = 60, a 9/8 bar lasts || 3 s | 9 s | 1 s | 6 s
+sa: B || What is compound metre? || A metre where each beat divides into three.
+sa: B || What is the beat note in 6/8? || A dotted quarter note.
+sa: B || How many beats are in a bar of 6/8? || Two.
+sa: I || How many beats are in 12/8? || Four.
+sa: I || How is 6/8 different from 3/4? || 6/8 has two beats of three eighths; 3/4 has three beats of two eighths.
+sa: I || What is a duplet? || Two notes in the time of three eighths.
+sa: C || At ♩. = 80, how long is a bar of 6/8? || 1.5 seconds.
+sa: C || At ♩. = 60, how long is a bar of 12/8? || 4 seconds.
+=== IM20.C1 1
+hook: Six notes and a feeling. The blues scale gives you an instant toolbox for improvising, and you can't play a "wrong" note for long if you know where to land.
+sc: I can play the blues scale in concert B♭ | I can explain the 12-bar blues form | I can create short improvised phrases using the blues scale
+v: blues scale :: A six-note scale: 1, ♭3, 4, ♯4/♭5, 5, ♭7.
+v: blue note :: A flattened note (♭3, ♭5, ♭7) that gives the blues its sound.
+v: 12-bar blues :: A 12-bar chord form using I, IV and V.
+v: lick :: A short melodic idea used in improvisation.
+v: call and response :: One phrase answered by another.
+v: dominant seventh chord :: A major triad with a flat 7th, used in the blues.
+ts: Blues Toolbox || Improvisation workshop || How do I use the blues scale?
+tx: Concert B♭ blues scale: B♭ D♭ E♭ E F A♭ B♭ (E is the ♭5, also written F♭). ¶ Written blues scales: ¶ • B♭ instruments (written C): C E♭ F F♯ G B♭ C. ¶ • E♭ instruments (written G): G B♭ C C♯ D F G. ¶ • F horn (written F): F A♭ B♭ B C E♭ F. ¶ 12-bar blues in concert B♭ (dominant 7th chords): ¶ | B♭7 | B♭7 | B♭7 | B♭7 | E♭7 | E♭7 | B♭7 | B♭7 | F7 | E♭7 | B♭7 | B♭7 | ¶ (I = B♭7, IV = E♭7, V = F7.) ¶ Building licks: ¶ • Start with 2–3 notes. ¶ • Use rhythm: repeat a short idea with different rhythms. ¶ • Leave space: rests are part of improvisation. ¶ • End phrases on strong notes: the root (B♭) or 5th (F). ¶ Activity: 1) Learn the blues scale up and down. 2) Call and response: teacher plays a 2-bar lick, students copy. 3) Create a 2-bar lick using only 3 notes from the scale. 4) Trade 2-bar phrases around the room over a backing track.
+src: Original activity written for this lesson; blues theory is standard.
+st: Learn the concert B♭ blues scale | Learn the 12-bar blues form | Copy licks with call and response | Create a 3-note lick | Trade phrases over a backing track
+org: Lick | Notes used | Rhythm idea | Ending note
+an: Which blue note gave the most "bluesy" sound? | How did limiting yourself to three notes help? | How did rests change your phrases? | Where in the 12-bar form did you feel the chord changes?
+pr: Improvise two 4-bar phrases over a concert B♭ 12-bar blues backing track and write down the blues scale notes and form.
+ex: Scale degrees || Name the degrees of the blues scale. || Formula || 1, ♭3, 4, ♯4/♭5, 5, ♭7 || Build it on C.
+ex: C blues || Build the blues scale on C. || Apply the formula || C E♭ F F♯ G B♭ C || Which are blue notes?
+ex: Form || What chord is in bar 9 of a B♭ blues? || V || F7 || What's in bar 10?
+ex: Ending || Which notes make strong phrase endings? || Stable notes || The root or the 5th || Why?
+p: B || How many notes in the blues scale? || Six.
+p: B || What is a blue note? || A flattened note giving the blues sound.
+p: B || How many bars in a 12-bar blues? || 12.
+p: B || What is a lick? || A short melodic idea.
+p: B || What is call and response? || One phrase answered by another.
+p: I || Write the concert B♭ blues scale. || B♭ D♭ E♭ E F A♭ B♭.
+p: I || What is the I chord in concert B♭ blues? || B♭7.
+p: I || What is the IV chord? || E♭7.
+p: I || What is the V chord? || F7.
+p: I || Which bars use the IV chord in a 12-bar blues? || Bars 5, 6 and 10.
+p: I || Write the C blues scale. || C E♭ F F♯ G B♭ C.
+p: C || Write the G blues scale. || G B♭ C C♯ D F G.
+p: C || Why leave space in a solo? || Rests make phrases clearer and more musical.
+p: C || What is a dominant 7th chord? || A major triad with a flat 7th.
+p: C || Write the 12-bar blues in Roman numerals. || I I I I | IV IV I I | V IV I I.
+mis: Playing nonstop with no rests | Thinking improvisation means random notes | Ignoring where you are in the form
+et: Play the blues scale on your instrument. | Name the chords in bars 1, 5 and 9.
+mc: B || The blues scale has || six notes | seven notes | five notes | twelve notes
+mc: B || A blue note is || a flattened note | a sharp | a rest | a key
+mc: B || A 12-bar blues has || 12 bars | 8 bars | 16 bars | 32 bars
+mc: B || A lick is || a short melodic idea | a chord | a rest | a key
+mc: B || Call and response is || a phrase and its answer | a tuning note | a rest | a tempo
+mc: B || Strong phrase endings use || the root or 5th | any random note | only blue notes | rests only
+mc: I || Concert B♭ blues scale is || B♭ D♭ E♭ E F A♭ B♭ | B♭ C D E♭ F G A | B♭ D F A♭ | B♭ C D♭ E F G
+mc: I || In concert B♭ blues, IV is || E♭7 | F7 | B♭7 | C7
+mc: I || In concert B♭ blues, V is || F7 | E♭7 | B♭7 | G7
+mc: I || The IV chord appears in bars || 5, 6 and 10 | 1 and 2 | 9 only | 11 and 12
+mc: C || G blues scale is || G B♭ C C♯ D F G | G A B C D E F♯ | G B D F | G A♭ B♭ C D E♭
+mc: C || A dominant 7th chord is || a major triad with a flat 7th | a minor triad | a diminished chord | a major 7th
+sa: B || How many notes are in the blues scale? || Six.
+sa: B || What is a blue note? || A flattened note, such as ♭3, ♭5 or ♭7, that gives the blues its sound.
+sa: B || What is a lick? || A short melodic idea used in improvisation.
+sa: I || Write the concert B♭ blues scale. || B♭ D♭ E♭ E F A♭ B♭.
+sa: I || What are the I, IV and V chords in concert B♭ blues? || B♭7, E♭7 and F7.
+sa: I || Write the blues scale on C. || C E♭ F F♯ G B♭ C.
+sa: C || Write the 12-bar blues in Roman numerals. || I I I I | IV IV I I | V IV I I.
+sa: C || Why are rests important in improvisation? || They make phrases clearer and give the music space.
+=== IM20.C1 2
+hook: Twelve bars, three chords and your own ideas. Improvising over the blues is a conversation: listen to the band, say something, then let someone else answer.
+sc: I can improvise a solo over a 12-bar blues | I can follow the form while improvising | I can develop motifs in my solo
+v: solo :: A section where one player improvises.
+v: chorus (jazz) :: One time through the whole form, e.g. 12 bars.
+v: motif development :: Repeating and changing a short idea.
+v: comping :: Chordal accompaniment played behind a soloist.
+v: trading fours :: Players taking turns improvising four bars each.
+v: head :: The main written melody of a jazz tune.
+ts: Take a Solo || Improvisation performance || How do I improvise over a 12-bar blues?
+tx: Jazz performance structure: head (melody) → solos (each one or more choruses) → head → ending. ¶ Following the form: count bars in groups of four (1–4 on I, 5–6 IV, 7–8 I, 9 V, 10 IV, 11–12 I). Listen for the IV chord in bar 5 as a landmark. ¶ Motif development: ¶ 1) Play a short motif (2–4 notes). ¶ 2) Repeat it. ¶ 3) Change one thing: rhythm, starting beat, octave, or one note. ¶ 4) Answer it with a contrasting idea. ¶ Shaping a solo: start simple, build intensity (higher, more notes, louder), then wind down near the end of your chorus. ¶ Target notes: over E♭7 (IV), try landing on D♭ or G; over F7 (V), try A or E♭ for colour (the blues scale also works throughout). ¶ Activity: 1) Practise motif development with a partner. 2) Trade fours around the band over a backing track. 3) Each student plays one full 12-bar chorus solo while the rhythm section comps; the band plays the head before and after.
+src: Original activity written for this lesson.
+st: Learn jazz performance structure | Practise counting the form | Develop a motif | Trade fours | Play a full chorus solo
+org: Bar | Chord | My idea | How I developed it
+an: How did you keep track of the form? | How did you develop your motif? | How did your solo build and wind down? | What did you hear in others' solos that you'd try?
+pr: Perform a one-chorus (12-bar) solo over the blues with motif development, and write a reflection on form, motifs and shape.
+ex: Chorus || How many bars in one blues chorus? || Full form || 12 bars || How many in two choruses?
+ex: Trading fours || How many players solo in one chorus of trading fours? || 12 ÷ 4 || 3 players || How many in two choruses?
+ex: Develop || Motif: B♭–D♭–B♭. Develop it. || Change one element || Play it starting on beat 2, then up an octave || Try changing the rhythm.
+ex: Landmark || How do you know you're at bar 5? || Listen || The chord changes to the IV (E♭7) || What's the next landmark?
+p: B || What is a solo? || A section where one player improvises.
+p: B || What is a chorus in jazz? || One time through the form.
+p: B || What is comping? || Chordal accompaniment behind a soloist.
+p: B || What is the head? || The main written melody.
+p: B || What is trading fours? || Taking turns improvising four bars each.
+p: I || What is the jazz performance order? || Head, solos, head.
+p: I || How many bars in two blues choruses? || 24.
+p: I || How do you develop a motif? || Repeat it and change one element.
+p: I || What landmark shows bar 5? || The change to the IV chord.
+p: I || How many players solo in a chorus of trading fours? || Three.
+p: I || How can a solo build intensity? || Higher notes, more notes or louder.
+p: C || How many players solo in two choruses of trading fours? || Six.
+p: C || Why start a solo simply? || To leave room to build.
+p: C || Why should soloists listen to the rhythm section? || To respond to the groove and keep the form.
+p: C || Which chord is in bar 10? || IV.
+mis: Losing the form during a solo | Playing all your ideas at once | Not listening to the rhythm section
+et: Explain how you tracked the form. | Describe one motif you developed.
+mc: B || A solo is || one player improvising | the whole band reading | silence | tuning
+mc: B || A jazz chorus is || one time through the form | a vocal section | the ending | a choir
+mc: B || Comping is || chordal accompaniment | soloing | tuning | resting
+mc: B || The head is || the main melody | the drummer | the ending | the tempo
+mc: B || Trading fours means || four-bar turns | four players at once | four keys | four tempos
+mc: B || Jazz order is || head, solos, head | solos only | head only | solos, head, solos
+mc: I || Two blues choruses have || 24 bars | 12 bars | 36 bars | 8 bars
+mc: I || Develop a motif by || changing one element | playing random notes | stopping | copying exactly forever
+mc: I || Bar 5 is marked by || the IV chord | the V chord | silence | the ending
+mc: I || A chorus of trading fours gives turns to || 3 players | 4 players | 12 players | 1 player
+mc: C || Two choruses of trading fours give turns to || 6 players | 3 players | 8 players | 12 players
+mc: C || Bar 10 of a 12-bar blues uses || IV | V | I | ii
+sa: B || What is a chorus in jazz? || One time through the whole form.
+sa: B || What is comping? || Chordal accompaniment played behind a soloist.
+sa: B || What is the head? || The main written melody of a jazz tune.
+sa: I || What is the order of a typical jazz performance? || Head, solos, head.
+sa: I || How do you develop a motif? || Repeat it and change one element, such as rhythm or octave.
+sa: I || How many bars are in two choruses of a 12-bar blues? || 24.
+sa: C || How many players solo in two choruses of trading fours? || Six.
+sa: C || Why build a solo gradually? || It gives the solo shape and leaves room to grow.
+=== IM20.D1 1
+hook: In a small ensemble there's no conductor and only one player per part. You lead, follow and listen all at once.
+sc: I can rehearse a small ensemble without a conductor | I can give and follow visual cues | I can make musical decisions as a group
+v: chamber ensemble :: A small group with one player per part, such as a quartet.
+v: cue :: A visual signal, such as a breath or nod, for starting or changing.
+v: score :: Music showing all parts together.
+v: rehearsal mark :: A letter or number used to find places in the music.
+v: musical decision :: A group choice about tempo, dynamics, balance or style.
+v: leadership :: Taking responsibility for guiding the group.
+ts: No Conductor || Chamber rehearsal || How do we rehearse a small ensemble?
+tx: Groups: trios, quartets or quintets (e.g. brass quintet, woodwind quintet, sax quartet, percussion ensemble). ¶ Roles: one leader cues starts and endings; the melody passes between players, so leadership can shift. ¶ Cues: ¶ • Start: the leader breathes in tempo (one beat before) with an upward instrument motion; down on the downbeat. ¶ • Cut-off: a small circle or lift of the instrument. ¶ • Fermata: the leader holds and cues the release. ¶ Seating: in a semicircle so everyone can see each other. ¶ Rehearsal process: ¶ 1) Agree on tempo with a metronome, then without. ¶ 2) Read through. ¶ 3) Each player names one problem; prioritize. ¶ 4) Work sections by rehearsal mark. ¶ 5) Make musical decisions: dynamics, balance (who has the melody?), articulation styles. ¶ 6) Record a run; listen together. ¶ Etiquette: one person speaks at a time; give specific, respectful feedback ("at B, can we balance so the horn's melody comes through?").
+src: Original activity written for this lesson.
+st: Form groups and choose a leader | Learn start and cut-off cues | Agree on tempo and read through | Work sections by rehearsal mark | Make musical decisions and record
+org: Rehearsal mark | Problem | Decision | Result
+an: How did cues replace the conductor? | Who had the melody in each section? | Which group decision improved the music most? | How did listening to the recording help?
+pr: Submit a rehearsal log with musical decisions for each section and a recording of your group's run-through.
+ex: Start cue || How does the leader cue the start? || Breath in tempo || Breathes one beat before with an upward motion, down on the downbeat || Why breathe in tempo?
+ex: Balance || At letter C, the tuba has the melody. What do others do? || Balance || Play softer so the tuba's melody comes through || How will you check?
+ex: Feedback || Rewrite "You're too loud." || Specific, respectful || "At B, can you bring your dynamic down so the clarinet melody is clearer?" || Why is this better?
+ex: Score || Why study the score? || All parts || To see who has the melody and how parts fit || What will you mark?
+p: B || What is a chamber ensemble? || A small group with one player per part.
+p: B || What is a cue? || A visual signal to start or change.
+p: B || What is a score? || Music showing all parts.
+p: B || What is a rehearsal mark? || A letter or number for finding places.
+p: B || What is leadership in an ensemble? || Guiding the group.
+p: I || How does a leader cue the start? || Breathe in tempo with an upward motion.
+p: I || How is a cut-off shown? || A small circle or lift.
+p: I || Why sit in a semicircle? || So everyone can see each other.
+p: I || Who leads in a chamber group? || A chosen leader, often whoever has the melody.
+p: I || Name a musical decision. || Dynamics (also balance, tempo, articulation).
+p: I || Why record a run-through? || To listen and evaluate together.
+p: C || Why should cues be in tempo? || So everyone feels the tempo before starting.
+p: C || How can leadership shift in a piece? || The melody player leads their section.
+p: C || Why give specific feedback? || It tells players exactly what to change.
+p: C || How should a group handle disagreements? || Try both options and decide by listening.
+mis: Waiting for someone else to lead | Giving vague or personal feedback | Playing without studying who has the melody
+et: Demonstrate a start cue. | Name one musical decision your group made.
+mc: B || A chamber ensemble has || one player per part | 50 players | a conductor always | no music
+mc: B || A cue is || a visual signal | a chord | a key | a rest
+mc: B || A score shows || all parts | one part | lyrics only | tempo only
+mc: B || A rehearsal mark is || a letter or number | a dynamic | a rest | a key
+mc: B || Sit in a semicircle so || everyone can see | it's quieter | it's faster | it's tradition only
+mc: B || A cut-off cue is || a small circle or lift | a shout | a stomp | a clap
+mc: I || The start cue includes || a breath in tempo | a count of ten | a shout | nothing
+mc: I || A musical decision includes || dynamics and balance | lunch | seating only | uniforms
+mc: I || Recording helps the group || evaluate together | skip practice | change pieces | leave
+mc: I || Leadership often follows || the melody | the loudest player | the youngest | the tallest
+mc: C || Cues are in tempo so || everyone feels the tempo | they're louder | they're shorter | it's random
+mc: C || For a disagreement, || try both and decide by listening | argue | vote randomly | stop
+sa: B || What is a chamber ensemble? || A small group with one player per part.
+sa: B || What is a score? || Music showing all the parts together.
+sa: B || What is a cue? || A visual signal, such as a breath or nod, for starting or changing.
+sa: I || How does a leader cue the start without a conductor? || Breathes in tempo one beat before with an upward motion.
+sa: I || Why sit in a semicircle? || So everyone can see and hear each other.
+sa: I || Name two musical decisions a group makes. || Dynamics and balance.
+sa: C || Why give specific, respectful feedback? || Players know exactly what to change and stay motivated.
+sa: C || How can a group resolve a musical disagreement? || Try both options and decide by listening.
+=== IM20.D1 2
+hook: Performing in a small ensemble means everyone is a soloist and a supporter at once. Independence lets you hold your own part while fitting perfectly with others.
+sc: I can hold my part independently in a small ensemble | I can respond to others in real time | I can perform with confidence and evaluate the group
+v: independence :: Playing your own part securely without relying on others.
+v: one on a part :: Each player is the only one on their part.
+v: listening :: Actively hearing and responding to others while playing.
+v: tempo drift :: The tempo gradually speeding up or slowing down by accident.
+v: ensemble evaluation :: Assessing how well a group performs together.
+v: recovery :: Getting back together after a mistake.
+ts: On Your Own Together || Chamber performance || How do I perform with independence?
+tx: Independence skills: ¶ • Know your part thoroughly: practise alone with a metronome. ¶ • Know the other parts: study the score; sing others' melodies. ¶ • Count internally even when others play rhythms against you. ¶ • Prevent tempo drift: agree on a tempo landmark; listen to the lowest part or percussion; avoid rushing in loud passages. ¶ Responding in real time: if someone rushes, gently hold the tempo or adjust together; if someone gets lost, keep playing so they can find their place; if the group gets lost, the leader cues the next rehearsal mark. ¶ Performance: introduce the group, the piece and composer; seat and tune; leader cues; perform; acknowledge applause together. ¶ Evaluation rubric (1–4): accuracy, ensemble precision (starts, stops, tempo), balance, musicality, independence. ¶ Activity: perform for the class; peers evaluate with the rubric; groups watch their recording and set two goals.
+src: Original activity written for this lesson.
+st: Practise your part alone with a metronome | Study the score and others' parts | Rehearse with tempo landmarks | Perform for the class | Evaluate using the rubric and recording
+org: Criterion | Score | Evidence | Goal
+an: How secure was your part without help from others? | Did tempo drift? Where? | How did the group recover from mistakes? | What two goals will the group set?
+pr: Perform your chamber piece for the class and submit a group evaluation with rubric scores, evidence from the recording and two goals.
+ex: Tempo drift || The group sped up from 100 to 112 BPM. Percentage increase? || (112 − 100) ÷ 100 || 12% || How can you prevent it?
+ex: Lost player || A partner gets lost. What do you do? || Keep playing || Keep your part steady so they can find their place || Why not stop?
+ex: Independence || How can you practise holding your part against a different rhythm? || Practice strategy || Play your part while a recording of the other parts plays || What else helps?
+ex: Introduce || Write an introduction. || Group, piece, composer || "We're the Maplewood Brass Quintet, playing 'Canzon' by Giovanni Gabrieli." || What else could you add?
+p: B || What is independence? || Playing your own part securely.
+p: B || What does one on a part mean? || Each player is alone on their part.
+p: B || What is tempo drift? || Accidental speeding up or slowing down.
+p: B || What is recovery? || Getting back together after a mistake.
+p: B || What is ensemble evaluation? || Assessing how well a group performs together.
+p: I || How can you prevent tempo drift? || Listen to the lowest part and avoid rushing.
+p: I || What should you do if a partner gets lost? || Keep playing steadily.
+p: I || Why study others' parts? || To know how your part fits.
+p: I || What does the leader do if the group gets lost? || Cues the next rehearsal mark.
+p: I || Why practise with a metronome alone? || To make your part secure.
+p: I || Name one rubric criterion. || Ensemble precision.
+p: C || A group drifts from 90 to 99 BPM. Percentage increase? || 10%.
+p: C || Why do groups often rush in loud passages? || Excitement and energy push the tempo.
+p: C || Why acknowledge applause together? || It shows the group as one ensemble.
+p: C || Write two goals for your group. || Answers vary.
+mis: Relying on another player to know when to come in | Stopping when someone else makes a mistake | Ignoring tempo drift
+et: Describe one moment you held your part independently. | Name one group goal.
+mc: B || Independence means || playing your part securely | copying others | stopping often | resting
+mc: B || One on a part means || each player alone on a part | one band | one piece | one note
+mc: B || Tempo drift is || accidental tempo change | a key change | a dynamic | a rest
+mc: B || Recovery means || getting back together | stopping | leaving | tuning
+mc: B || Ensemble evaluation assesses || how the group performs together | ticket sales | uniforms | room size
+mc: B || If a partner gets lost, || keep playing | stop | laugh | play louder
+mc: I || Prevent drift by || listening to the bass and avoiding rushing | speeding up | ignoring others | playing louder
+mc: I || Study others' parts to || know how your part fits | skip practice | change parts | avoid counting
+mc: I || If the group is lost, the leader || cues the next rehearsal mark | leaves | restarts the concert | stops forever
+mc: I || Practise alone with || a metronome | nothing | the TV | a radio
+mc: C || From 90 to 99 BPM is || a 10% increase | a 9% increase | a 99% increase | a 1% increase
+mc: C || Groups rush in loud passages because of || excitement | boredom | tuning | rests
+sa: B || What is independence in an ensemble? || Playing your own part securely without relying on others.
+sa: B || What is tempo drift? || The tempo accidentally speeding up or slowing down.
+sa: B || What is recovery? || Getting back together after a mistake.
+sa: I || How can you prevent tempo drift? || Listen to the lowest part or percussion and avoid rushing.
+sa: I || What should you do if a partner gets lost? || Keep playing steadily so they can find their place.
+sa: I || Why study the other parts in the score? || To understand how your part fits with others.
+sa: C || A group speeds up from 100 to 112 BPM. What is the percentage increase? || 12%.
+sa: C || Why do ensembles often rush in loud passages? || Excitement and energy push the tempo forward.
