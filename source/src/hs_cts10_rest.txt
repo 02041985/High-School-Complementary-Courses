@@ -1,0 +1,456 @@
+=== CTS10.A1 1
+hook: Whether it's a chef's knife, a soldering iron or a sewing machine, every CTS area starts with the same thing: using basic tools correctly and safely.
+sc: I can identify basic tools for my CTS area | I can use tools with correct technique | I can explain why correct technique improves safety and quality
+v: CTS :: Career and Technology Studies, Alberta's program of hands-on career courses.
+v: hand tool :: A tool powered by the user, such as a screwdriver or knife.
+v: power tool :: A tool powered by electricity, battery or air.
+v: technique :: The correct method for using a tool.
+v: PPE :: Personal protective equipment, such as safety glasses or gloves.
+v: demonstration :: A teacher showing the correct way to do a task.
+ts: Tools of the Trade || Skills station || How do I use basic tools correctly?
+tx: CTS areas include construction, foods, fashion, cosmetology, communication technology, computing science, design, mechanics, and more. Each has core tools. ¶ Tool safety basics (all areas): ¶ • Watch the demonstration before using any tool; you must be checked off by the teacher. ¶ • Inspect the tool: damaged handles, frayed cords or dull blades are unsafe. ¶ • Wear the right PPE: safety glasses, hair tied back, closed-toe shoes, no loose clothing or jewellery. ¶ • Use the right tool for the job; never improvise. ¶ • Cut or work away from your body; keep fingers clear of blades and bits. ¶ • Unplug power tools before changing blades or bits. ¶ Example techniques: ¶ • Foods: the claw grip when chopping (fingertips tucked under, knuckles guiding the blade). ¶ • Construction: measure twice, cut once; clamp work before drilling. ¶ • Fashion: guide fabric gently; keep fingers 2–3 cm from the needle. ¶ • Communication tech: handle cameras by the strap and body, not the lens. ¶ Activity: rotate through four tool stations in your CTS area; complete a tool ID sheet, watch demonstrations and get checked off.
+src: Original activity written for this lesson; follow school and Alberta Education CTS safety requirements.
+st: Learn general tool safety | Watch tool demonstrations | Identify tools and their uses | Practise correct technique | Get checked off by the teacher
+org: Tool | Use | Correct technique | PPE | Checked off?
+an: Why must you watch a demonstration first? | Which technique did you find hardest? | How does correct technique improve quality as well as safety? | Which tools need extra caution?
+pr: Complete a tool ID and technique sheet for four tools in your CTS area, with teacher sign-off on each.
+ex: Claw grip || How do you hold food when chopping? || Claw grip || Fingertips tucked, knuckles guide the blade || Why?
+ex: Inspect || A drill cord is frayed. What do you do? || Unsafe tool || Don't use it; tag it and tell the teacher || Why tag it?
+ex: Measure || Why measure twice, cut once? || Accuracy || To avoid wasting material || What happens if you skip it?
+ex: Unplug || Why unplug before changing a bit? || Safety || To prevent accidental start-up || What about battery tools?
+p: B || What does CTS stand for? || Career and Technology Studies.
+p: B || What is a hand tool? || A tool powered by the user.
+p: B || What is a power tool? || A tool powered by electricity, battery or air.
+p: B || What is PPE? || Personal protective equipment.
+p: B || What is technique? || The correct method for using a tool.
+p: I || What should you do before using a new tool? || Watch the demonstration and get checked off.
+p: I || What should you do with a damaged tool? || Don't use it; report it.
+p: I || Why work away from your body? || To avoid injury if the tool slips.
+p: I || What is the claw grip? || Fingertips tucked under with knuckles guiding the knife.
+p: I || Why tie long hair back? || So it can't catch in tools or machines.
+p: I || Why clamp work before drilling? || So it doesn't spin or move.
+p: C || How does correct technique improve quality? || It gives accurate, consistent results.
+p: C || Why use the right tool for the job? || Wrong tools slip, break or damage work.
+p: C || Why unplug battery tools by removing the battery? || To prevent accidental start-up.
+p: C || Explain one technique from your CTS area. || Answers vary.
+mis: Using a tool before being shown | Using a damaged tool | Thinking PPE is optional for short tasks
+et: Demonstrate one tool technique. | Name two PPE items for your area.
+mc: B || CTS stands for || Career and Technology Studies | Computer Training School | Creative Tools Studio | Construction Trade Skills
+mc: B || A hand tool is powered by || the user | electricity | air | batteries
+mc: B || PPE means || personal protective equipment | power plug equipment | project planning editor | personal project evaluation
+mc: B || Before using a new tool, || watch the demonstration | just try it | ask a friend only | skip safety
+mc: B || A damaged tool should be || reported and not used | used carefully | hidden | fixed by you
+mc: B || Safety glasses are || PPE | a hand tool | a power tool | a material
+mc: I || The claw grip protects || fingertips | the blade | the board | the food
+mc: I || Work away from your body because || tools can slip | it's faster | it looks better | it's required only in foods
+mc: I || Clamp work before drilling so it || doesn't move | gets hot | looks clean | is measured
+mc: I || Tie long hair back so it || can't catch in machines | looks neat | stays dry | is safer from cold
+mc: C || Correct technique improves || safety and quality | speed only | nothing | appearance only
+mc: C || Remove the battery before changing a bit to || prevent accidental start-up | save power | cool it down | clean it
+sa: B || What does PPE stand for? || Personal protective equipment.
+sa: B || What is a power tool? || A tool powered by electricity, battery or air.
+sa: B || What should you do before using a new tool? || Watch the demonstration and be checked off by the teacher.
+sa: I || What should you do with a frayed cord? || Don't use the tool; tag it and report it.
+sa: I || What is the claw grip? || Fingertips tucked under with knuckles guiding the knife.
+sa: I || Why clamp a workpiece before drilling? || So it doesn't spin or move.
+sa: C || How does correct technique improve quality? || It produces accurate, consistent results.
+sa: C || Why use the right tool for each job? || The wrong tool can slip, break or damage the work.
+=== CTS10.A1 2
+hook: Professional kitchens, shops and studios follow one rule: a clean, organized workspace is a safe, efficient workspace.
+sc: I can organize my workspace before, during and after a task | I can clean and store tools correctly | I can explain how organization affects safety and efficiency
+v: workspace :: The area where you do a task.
+v: mise en place :: French for "everything in its place"; setting up before you start.
+v: 5S :: A workplace organization method: Sort, Set in order, Shine, Standardize, Sustain.
+v: hazard :: Anything that could cause harm.
+v: clean-as-you-go :: Cleaning during a task, not just at the end.
+v: storage :: The proper place where tools and materials are kept.
+ts: Clean and Ready || Workshop routines || How do I keep a clean, organized workspace?
+tx: Before: plan your task; gather only the tools and materials you need; lay them out in order of use (mise en place). ¶ During: clean as you go; keep walkways clear; put tools back when finished with them; wipe spills immediately (slips are among the most common workplace injuries). ¶ After: clean tools (wash knives separately and never leave them in a sink of water); return tools to labelled storage; sweep or wipe surfaces; dispose of waste correctly (recycling, sharps, hazardous). ¶ 5S: ¶ • Sort: remove what you don't need. ¶ • Set in order: a place for everything (shadow boards, labelled bins). ¶ • Shine: clean regularly. ¶ • Standardize: everyone follows the same routines. ¶ • Sustain: make it a habit. ¶ Activity: Do a timed task (e.g. a simple recipe, cutting and sanding a part, or setting up a camera kit) twice: once with a messy station and once after applying 5S. Record time and hazards spotted. Then complete a clean-up checklist.
+src: Original activity written for this lesson.
+st: Plan and gather materials | Lay out mise en place | Clean as you go | Return tools and clean surfaces | Apply 5S and compare
+org: 5S step | What I did | Result
+an: How did 5S change your time? | Which hazards did you spot in the messy station? | Why is clean-as-you-go better than cleaning at the end? | Which 5S step is hardest to sustain?
+pr: Complete the timed task before and after 5S, record time and hazards, and submit a 5S plan for your CTS workspace.
+ex: Time || Messy: 18 minutes; organized: 12 minutes. Percent saved? || (18 − 12) ÷ 18 || About 33% || What caused the difference?
+ex: Knives || Why never leave knives in a sink of water? || Hidden hazard || Someone could reach in and be cut || What should you do instead?
+ex: Spill || A spill on the floor. Action? || Immediate || Wipe it up right away or mark it and report it || Why immediately?
+ex: Set in order || What is a shadow board? || Visual storage || A board with tool outlines so missing tools are obvious || Why helpful?
+p: B || What does mise en place mean? || Everything in its place.
+p: B || What is a hazard? || Anything that could cause harm.
+p: B || What is clean-as-you-go? || Cleaning during a task.
+p: B || What does 5S stand for? || Sort, Set in order, Shine, Standardize, Sustain.
+p: B || What is storage? || The proper place tools are kept.
+p: I || Why keep walkways clear? || To prevent trips.
+p: I || What should you do with a spill? || Wipe it up immediately.
+p: I || Where should knives be washed? || Separately, not left in a sink.
+p: I || What is a shadow board? || A board with tool outlines.
+p: I || Why gather only needed tools? || To reduce clutter.
+p: I || Why sort waste correctly? || For safety and the environment.
+p: C || Messy 20 min, organized 15 min. Percent saved? || 25%.
+p: C || Why is Sustain the hardest 5S step? || Habits slip without routines.
+p: C || How does organization improve efficiency? || Less time searching and fewer mistakes.
+p: C || Write a 5S plan for one station. || Answers vary.
+mis: Leaving cleaning until the end | Putting tools back in the wrong place | Thinking organization only matters in kitchens
+et: Name the five steps of 5S. | Describe one clean-as-you-go habit.
+mc: B || Mise en place means || everything in its place | clean up | cook fast | sharpen knives
+mc: B || A hazard is || anything that could cause harm | a tool | a recipe | a project
+mc: B || Clean-as-you-go means || cleaning during the task | only at the end | never | next day
+mc: B || The first S in 5S is || Sort | Shine | Sustain | Standardize
+mc: B || Wipe spills || immediately | at the end | tomorrow | never
+mc: B || Keep walkways || clear | full of bags | wet | blocked
+mc: I || A shadow board || shows tool outlines | is a dark room | is a chalkboard | stores food
+mc: I || Knives should not be left || in a sink of water | on a magnetic rack | in a block | in a sheath
+mc: I || Set in order means || a place for everything | cleaning | removing items | training
+mc: I || Gathering only needed tools || reduces clutter | wastes time | increases hazards | is optional
+mc: C || 20 to 15 minutes saves || 25% | 5% | 33% | 75%
+mc: C || Sustain is hardest because || habits slip | it's first | it's expensive | it's optional
+sa: B || What does mise en place mean? || Everything in its place: setting up before you start.
+sa: B || What does 5S stand for? || Sort, Set in order, Shine, Standardize, Sustain.
+sa: B || What is clean-as-you-go? || Cleaning during a task, not just at the end.
+sa: I || Why never leave knives in a sink of water? || Someone could reach in and be cut.
+sa: I || What is a shadow board? || A board with tool outlines so missing tools are easy to see.
+sa: I || What should you do with a spill on the floor? || Clean it up right away or mark and report it.
+sa: C || A task took 24 minutes messy and 18 minutes organized. What percentage was saved? || 25%.
+sa: C || How does organization improve efficiency? || Less time is spent searching and fewer mistakes are made.
+=== CTS10.B1 1
+hook: A cake with the wrong amount of flour, a shelf cut 2 cm short, a shirt with uneven seams: most project failures start with measurement and preparation.
+sc: I can measure accurately using the correct tools and units | I can prepare materials to specifications | I can convert between units when needed
+v: measurement :: Finding the size, amount or quantity of something.
+v: metric system :: A measurement system using units like millimetres, grams and litres.
+v: imperial system :: A measurement system using units like inches, pounds and cups.
+v: tolerance :: The allowed variation from a specified measurement.
+v: specification :: A precise description of what is required.
+v: yield :: The amount a recipe or plan produces.
+ts: Measure Twice || Skills lab || How do I measure and prepare materials accurately?
+tx: Choose the tool for the task: ¶ • Length: ruler, tape measure, calipers (mm precision). ¶ • Mass: digital scale (g). ¶ • Volume: measuring cups and spoons, graduated cylinders (mL). ¶ • Angles: square, protractor, angle finder. ¶ Conversions: 1 inch = 2.54 cm; 1 foot = 30.48 cm; 1 cup ≈ 250 mL (Canadian metric cup); 1 tbsp ≈ 15 mL; 1 tsp ≈ 5 mL; 1 kg ≈ 2.2 lb. ¶ Accuracy tips: read at eye level; level dry ingredients with a straight edge; zero (tare) the scale; measure from the true edge of a tape (hook end), not a worn end. ¶ Tolerance: "300 mm ± 2 mm" means anything from 298 to 302 mm is acceptable. ¶ Scaling a recipe: multiply each ingredient by (new yield ÷ old yield). ¶ Activity: complete measurement stations (length, mass, volume, angle), a conversion worksheet, and prepare materials for your basic project to a given specification.
+src: Original activity written for this lesson.
+st: Choose the right measuring tool | Practise accurate measuring techniques | Convert between units | Apply tolerances | Prepare materials to specification
+org: Item | Specification | Measured | Within tolerance? | Unit conversion
+an: Which measurement was hardest to do accurately? | How did tolerance change how precise you needed to be? | When did you need to convert units? | What preparation mistake would be most costly?
+pr: Complete the measurement stations and conversion worksheet, and prepare your project materials within tolerance, with a measurement log.
+ex: Convert || Convert 12 inches to cm. || × 2.54 || 30.48 cm || Convert 50 cm to inches.
+ex: Tolerance || Spec 450 mm ± 3 mm. Is 447 mm OK? || Range || Yes; 447–453 is acceptable || Is 454 mm OK?
+ex: Scale recipe || Recipe serves 4 with 300 g flour. For 10? || × 10/4 || 750 g || How much for 6?
+ex: Volume || How many mL in 3 tbsp? || × 15 || 45 mL || How many tsp is that?
+p: B || What is a specification? || A precise description of what is required.
+p: B || What is tolerance? || Allowed variation from a measurement.
+p: B || Name a tool for measuring mass. || A digital scale.
+p: B || How many cm in 1 inch? || 2.54.
+p: B || What is yield? || The amount a recipe produces.
+p: I || Convert 6 inches to cm. || 15.24 cm.
+p: I || How many mL in 2 tbsp? || 30 mL.
+p: I || Spec 200 mm ± 1 mm. Range? || 199–201 mm.
+p: I || What does tare mean on a scale? || Reset to zero.
+p: I || Recipe for 6 uses 3 eggs. For 12? || 6 eggs.
+p: I || Convert 2 kg to pounds. || About 4.4 lb.
+p: C || Recipe for 4 uses 250 mL milk. For 6? || 375 mL.
+p: C || Convert 100 cm to inches. || About 39.4 inches.
+p: C || Spec 75 mm ± 0.5 mm. Is 75.6 mm OK? || No.
+p: C || Why read measurements at eye level? || To avoid parallax error.
+mis: Reading measurements from an angle | Forgetting to tare the scale | Mixing metric and imperial without converting
+et: Convert one measurement between metric and imperial. | Explain tolerance with an example.
+mc: B || A specification is || a precise requirement | a guess | a tool | a material
+mc: B || Tolerance is || allowed variation | the exact size | a tool | a unit
+mc: B || 1 inch equals || 2.54 cm | 25.4 cm | 1 cm | 10 cm
+mc: B || A digital scale measures || mass | length | angle | volume only
+mc: B || Yield is || the amount produced | the cost | the time | the tool
+mc: B || 1 tbsp is about || 15 mL | 5 mL | 50 mL | 250 mL
+mc: I || 6 inches is || 15.24 cm | 6 cm | 60 cm | 2.36 cm
+mc: I || Spec 200 ± 1 mm allows || 199–201 mm | 190–210 mm | 200 mm only | 198–202 mm
+mc: I || Tare means || reset to zero | add weight | convert units | round up
+mc: I || 2 kg is about || 4.4 lb | 2.2 lb | 1 lb | 8 lb
+mc: C || 250 mL for 4 becomes for 6 || 375 mL | 300 mL | 500 mL | 1,500 mL
+mc: C || Spec 75 ± 0.5 mm: is 75.6 mm OK? || No | Yes | Only if sanded | Only in imperial
+sa: B || What is tolerance? || The allowed variation from a specified measurement.
+sa: B || How many centimetres are in one inch? || 2.54.
+sa: B || What does tare mean on a scale? || Resetting it to zero.
+sa: I || Convert 10 inches to centimetres. || 25.4 cm.
+sa: I || A recipe for 4 uses 200 g of flour. How much for 10? || 500 g.
+sa: I || A part must be 300 mm ± 2 mm. Is 297 mm acceptable? || No; the range is 298–302 mm.
+sa: C || Convert 45 mL to tablespoons. || 3 tbsp.
+sa: C || Why read a measurement at eye level? || To avoid parallax error.
+=== CTS10.B1 2
+hook: A finished project shows you can follow a plan from start to finish. Today you bring together tools, measurement and organization to complete your first CTS project.
+sc: I can follow a project plan step by step | I can complete a basic project safely to specification | I can check quality against criteria
+v: project plan :: A step-by-step outline of how to complete a project.
+v: procedure :: The ordered steps for a task.
+v: quality check :: Inspecting work against standards.
+v: criteria :: Standards used to judge work.
+v: finish :: The final surface treatment or presentation of a project.
+v: checkpoint :: A point where work is checked before continuing.
+ts: Build It || Project day || How do I complete a basic project?
+tx: Example projects by area: foods (a balanced lunch dish), construction (a small shelf or box), fashion (a tote bag or pillowcase), communication technology (a 30-second video), design (a logo), computing (a simple program). ¶ Follow your plan: ¶ 1) Read the whole procedure first. ¶ 2) Set up mise en place. ¶ 3) Work through steps in order; tick each off. ¶ 4) Checkpoints: stop and check measurements or quality before moving on (e.g. dry-fit a box before gluing; taste before plating; preview before exporting). ¶ 5) Finish: sand and finish wood; press seams; plate neatly; colour-correct video. ¶ 6) Clean up. ¶ Quality check: compare your project with the criteria (measurements within tolerance, safe, neat finish, meets function). ¶ Time management: estimate time per step; check progress at the halfway point. ¶ Activity: complete your project using your plan, record checkpoints and complete a quality checklist.
+src: Original activity written for this lesson.
+st: Read the whole procedure | Set up and gather materials | Work step by step with checkpoints | Apply a finish | Quality-check and clean up
+org: Step | Planned time | Actual time | Checkpoint result
+an: Which checkpoint caught a mistake? | How accurate were your time estimates? | How well did your project meet the criteria? | What would you do differently?
+pr: Complete your basic project and submit a project log with checkpoints, time comparisons and a quality checklist.
+ex: Checkpoint || Why dry-fit before gluing? || Check fit || To find problems while they can still be fixed || What's a foods checkpoint?
+ex: Time || Planned 60 minutes; halfway check at 30 minutes shows 40% done. On track? || Compare || No; you're behind and need to adjust || What could you do?
+ex: Read first || Why read the whole procedure first? || Anticipate || To prepare materials and avoid surprises || What might surprise you?
+ex: Quality || Your box is 2 mm over tolerance. Next step? || Fix || Sand or trim to within tolerance, then re-check || Why re-check?
+p: B || What is a project plan? || A step-by-step outline.
+p: B || What is a procedure? || Ordered steps for a task.
+p: B || What is a quality check? || Inspecting work against standards.
+p: B || What are criteria? || Standards used to judge work.
+p: B || What is a checkpoint? || A point to check work before continuing.
+p: I || Why read the whole procedure first? || To prepare and avoid surprises.
+p: I || What is dry-fitting? || Assembling without glue to check fit.
+p: I || What is a finish? || The final surface treatment.
+p: I || When should you check time progress? || At the halfway point.
+p: I || Name a foods checkpoint. || Tasting before plating.
+p: I || Why tick off steps? || To track progress and avoid skipping steps.
+p: C || Planned 80 minutes; at 40 minutes you're 30% done. What's the issue? || You're behind schedule.
+p: C || Why are checkpoints cheaper than fixing at the end? || Mistakes caught early waste less material and time.
+p: C || How do criteria guide quality? || They show exactly what good work looks like.
+p: C || Write one quality criterion for your project. || Answers vary.
+mis: Skipping checkpoints to save time | Starting without reading the procedure | Ignoring the finish
+et: Describe one checkpoint. | State how your project met one criterion.
+mc: B || A project plan is || a step-by-step outline | a tool | a grade | a material
+mc: B || A procedure is || ordered steps | a tool | a result | a hazard
+mc: B || A quality check || inspects work | ends the project | buys materials | cleans up
+mc: B || Criteria are || standards for judging | tools | materials | steps
+mc: B || A checkpoint is || a check before continuing | the finish | the start | a tool
+mc: B || Read the procedure || before starting | after finishing | never | halfway
+mc: I || Dry-fitting means || assembling without glue | painting | cutting | sanding
+mc: I || A finish is || the final surface treatment | the first cut | the plan | the cleanup
+mc: I || Check time progress at || the halfway point | the end only | never | the start only
+mc: I || A foods checkpoint is || tasting before plating | sweeping | storing | ordering
+mc: C || 40 minutes in with 30% done of an 80-minute plan means || behind schedule | ahead | on track | finished
+mc: C || Checkpoints save || time and materials | nothing | money only | cleaning
+sa: B || What is a checkpoint? || A point where work is checked before continuing.
+sa: B || What are criteria? || Standards used to judge work.
+sa: B || What is a finish? || The final surface treatment or presentation.
+sa: I || Why read the whole procedure first? || To prepare and avoid surprises.
+sa: I || What is dry-fitting? || Assembling parts without glue to check fit.
+sa: I || When should you check your time progress? || At the halfway point.
+sa: C || Why are checkpoints valuable? || They catch mistakes early, saving time and materials.
+sa: C || Your plan is 60 minutes; at 30 minutes you're 70% done. What does this mean? || You're ahead of schedule.
+=== CTS10.C1 1
+hook: In every workplace, people give and receive feedback daily. Learning to do it well makes you a better maker and a better teammate.
+sc: I can give specific, respectful feedback using criteria | I can receive feedback openly | I can identify useful feedback for improvement
+v: feedback :: Information about performance used to improve.
+v: constructive :: Helpful and aimed at improvement.
+v: specific :: Clear and detailed.
+v: criteria :: Standards used to judge work.
+v: peer review :: Feedback from classmates.
+v: two stars and a wish :: A format with two strengths and one suggestion.
+ts: Feedback Loop || Peer review || How do I give and receive feedback?
+tx: Giving feedback: ¶ • Be specific: "The corners are square and tight" vs "Good job." ¶ • Use criteria: refer to the project checklist. ¶ • Be kind and helpful: comment on the work, not the person. ¶ • Suggest a next step: "Try sanding with 220-grit to remove the scratches on the top." ¶ • Format: two stars (strengths) and a wish (suggestion). ¶ Receiving feedback: ¶ • Listen without interrupting or defending. ¶ • Ask clarifying questions: "Which part looks uneven?" ¶ • Thank the reviewer. ¶ • Decide what to act on: not all feedback is equally useful. ¶ Sentence starters: "One strength is...", "I noticed...", "You might try...", "Could you explain...?" ¶ Activity: gallery walk of completed CTS10 projects. Each student reviews three projects using the criteria and two stars and a wish, then reads their own feedback and highlights the most useful points.
+src: Original activity written for this lesson.
+st: Learn qualities of good feedback | Practise sentence starters | Review three projects with criteria | Receive and read your feedback | Highlight useful points
+org: Project | Star 1 | Star 2 | Wish | Criterion used
+an: Which feedback you received was most useful, and why? | How did criteria make your feedback stronger? | How did you feel receiving feedback? | Which feedback will you act on?
+pr: Give two stars and a wish to three peers using criteria, and write a reflection on the most useful feedback you received.
+ex: Specific || Rewrite "Nice." || Use criteria || "The seams are straight and evenly spaced at 1.5 cm." || Why better?
+ex: Wish || Rewrite "Your video is boring." || Kind and helpful || "You might try adding cuts every 3–5 seconds to keep the pace up." || What makes it helpful?
+ex: Receiving || Someone says your shelf wobbles. Response? || Clarify || "Thanks — which corner seems loose?" || Why ask?
+ex: Decide || You get conflicting feedback. What do you do? || Check criteria || Compare with the criteria and your goals; test both ideas if possible || Why?
+p: B || What is feedback? || Information about performance used to improve.
+p: B || What does constructive mean? || Helpful and aimed at improvement.
+p: B || What is peer review? || Feedback from classmates.
+p: B || What is two stars and a wish? || Two strengths and one suggestion.
+p: B || What does specific mean? || Clear and detailed.
+p: I || Why use criteria in feedback? || It focuses feedback on the standards.
+p: I || Should feedback focus on the person or the work? || The work.
+p: I || What should you do when receiving feedback? || Listen, ask questions and thank the reviewer.
+p: I || Give a sentence starter for a suggestion. || "You might try..."
+p: I || Why ask clarifying questions? || To understand exactly what to change.
+p: I || Is all feedback equally useful? || No.
+p: C || How do you decide which feedback to act on? || Compare with criteria and goals.
+p: C || Why include a next step? || So the maker knows how to improve.
+p: C || Rewrite "It's bad" as constructive feedback. || Sample: "The edges are rough; try sanding them smooth."
+p: C || Why thank the reviewer? || It encourages honest, helpful feedback.
+mis: Giving vague praise only | Defending your work instead of listening | Making feedback personal
+et: Give one specific star. | Give one helpful wish.
+mc: B || Feedback is || information for improvement | a grade only | a tool | a project
+mc: B || Constructive means || helpful | harsh | vague | personal
+mc: B || Peer review is || feedback from classmates | teacher grading | self-marking | a test
+mc: B || Two stars and a wish gives || 2 strengths, 1 suggestion | 2 grades | 2 wishes | 1 star
+mc: B || Specific feedback is || clear and detailed | vague | short only | rude
+mc: B || Feedback should focus on || the work | the person | friendships | grades
+mc: I || Criteria help feedback || focus on standards | become vague | get longer | be personal
+mc: I || When receiving feedback, || listen and ask questions | argue | ignore it | leave
+mc: I || "You might try..." starts || a suggestion | a strength | a grade | a complaint
+mc: I || Clarifying questions help you || understand what to change | avoid feedback | argue | finish faster
+mc: C || To choose feedback to act on, || compare with criteria | pick the nicest | ignore all | pick randomly
+mc: C || A next step tells the maker || how to improve | the grade | the price | who is better
+sa: B || What is constructive feedback? || Helpful feedback aimed at improvement.
+sa: B || What is two stars and a wish? || Two strengths and one suggestion.
+sa: B || What is peer review? || Feedback from classmates.
+sa: I || Why use criteria when giving feedback? || It focuses comments on the standards.
+sa: I || How should you respond when receiving feedback? || Listen, ask clarifying questions and thank the reviewer.
+sa: I || Rewrite "Good job" as specific feedback. || Sample: "The cuts are straight and within 1 mm of the plan."
+sa: C || How do you decide which feedback to act on? || Compare it with the criteria and your goals.
+sa: C || Why should feedback include a next step? || So the maker knows how to improve.
+=== CTS10.C1 2
+hook: Feedback is only useful if it changes what you do next. An improvement plan turns comments into concrete actions.
+sc: I can analyze feedback and self-assessment | I can set improvement goals | I can create an action plan for my next project
+v: self-assessment :: Evaluating your own work.
+v: improvement plan :: A plan of actions to get better.
+v: SMART goal :: A goal that is Specific, Measurable, Achievable, Relevant and Time-bound.
+v: action step :: A specific task toward a goal.
+v: growth mindset :: The belief that skills improve with effort and strategy.
+v: reflection :: Thinking about experiences to learn from them.
+ts: Plan to Improve || Reflection and planning || How do I plan improvements?
+tx: Steps: ¶ 1) Gather evidence: peer feedback, teacher feedback, your quality checklist, photos of your project. ¶ 2) Find patterns: which comments came up more than once? ¶ 3) Self-assess: rate yourself on each criterion (1–4). ¶ 4) Choose two priorities: the biggest gaps or skills most important for future projects. ¶ 5) Write SMART goals: "By my next project, I will cut within ±1 mm by marking with a knife line and checking with a square." ¶ 6) Action steps: practise, watch a demo, ask for help, use a checklist. ¶ 7) Review: check progress after the next project. ¶ Growth mindset language: "I can't do it yet" rather than "I can't do it." ¶ Activity: complete an improvement plan using your CTS10 project evidence, then share one goal with a partner.
+src: Original activity written for this lesson.
+st: Gather all feedback and evidence | Find patterns | Self-assess on criteria | Choose two priorities | Write SMART goals and action steps
+org: Criterion | Self score | Feedback pattern | Goal | Action steps
+an: What patterns did you find in your feedback? | Why did you choose these two priorities? | How are your goals measurable? | How will you know you've improved?
+pr: Submit an improvement plan with self-assessment, two SMART goals, action steps and a review date.
+ex: Pattern || Three reviewers mention rough edges. Priority? || Repeated feedback || Yes; it's a pattern worth acting on || What goal fits?
+ex: SMART || Rewrite "Be neater." || Specific and measurable || "On my next project, I will sand all edges to 220-grit with no visible scratches." || How is it measurable?
+ex: Action steps || Goal: cut more accurately. Steps? || Concrete tasks || Use a knife line, clamp a straight edge and check with a square || What else?
+ex: Growth mindset || Rewrite "I'm bad at sewing." || Yet || "I'm not confident with sewing yet, but I'm practising straight seams." || Why does wording matter?
+p: B || What is self-assessment? || Evaluating your own work.
+p: B || What is an improvement plan? || A plan of actions to get better.
+p: B || What is a SMART goal? || Specific, Measurable, Achievable, Relevant, Time-bound.
+p: B || What is an action step? || A specific task toward a goal.
+p: B || What is a growth mindset? || Belief that skills improve with effort.
+p: I || Why look for patterns in feedback? || Repeated comments show priorities.
+p: I || How many priorities should you choose? || About two.
+p: I || Rewrite "Get better at cooking." || "By next lab, I'll dice onions evenly to about 1 cm."
+p: I || Why set a review date? || To check progress.
+p: I || What evidence can you use? || Feedback, checklists and photos.
+p: I || What growth mindset word helps? || "Yet."
+p: C || Why limit goals to two? || Focus makes progress more likely.
+p: C || How do you make a goal measurable? || Include a number or clear standard.
+p: C || How can an action step include help from others? || Ask the teacher for a demonstration.
+p: C || Write a SMART goal for your CTS area. || Answers vary.
+mis: Setting vague goals | Choosing too many goals | Ignoring repeated feedback
+et: State one SMART goal. | Name one action step.
+mc: B || Self-assessment is || evaluating your own work | grading others | skipping review | a test
+mc: B || An improvement plan || lists actions to improve | is a grade | is a tool | is a project
+mc: B || SMART goals are || specific and measurable | vague | secret | long-term only
+mc: B || An action step is || a specific task | a vague wish | a grade | a criterion
+mc: B || Growth mindset believes || skills improve with effort | talent is fixed | effort is useless | luck decides
+mc: B || The word that shows growth is || yet | never | can't | impossible
+mc: I || Patterns in feedback show || priorities | nothing | mistakes in feedback | grades
+mc: I || Choose about || two priorities | ten priorities | none | every criterion
+mc: I || A review date helps || check progress | avoid goals | end the plan | skip reflection
+mc: I || Evidence includes || feedback and photos | rumours | guesses | grades only
+mc: C || Limiting goals helps || focus | confusion | speed only | nothing
+mc: C || A goal is measurable when it || includes a number or clear standard | is vague | is long | is secret
+sa: B || What is an improvement plan? || A plan of actions to get better.
+sa: B || What is a SMART goal? || A goal that is Specific, Measurable, Achievable, Relevant and Time-bound.
+sa: B || What is a growth mindset? || The belief that skills improve with effort and strategy.
+sa: I || Why look for patterns in feedback? || Repeated comments show what to prioritize.
+sa: I || Rewrite "Be faster" as a SMART goal. || "By my next lab, I will finish set-up in under 10 minutes using a checklist."
+sa: I || Why set a review date? || To check whether you've made progress.
+sa: C || Why focus on only two goals? || Focus makes progress more likely.
+sa: C || How can you make a goal measurable? || Include a number or clear standard to check.
+=== CTS10.D1 1
+hook: The skills you learn in CTS lead somewhere: chefs, electricians, designers, programmers, hairstylists and mechanics all started with courses like these.
+sc: I can connect CTS courses to careers | I can research a career's tasks, training and pathways | I can identify my interests and strengths
+v: career cluster :: A group of related careers, such as Health or Trades.
+v: pathway :: A route from school to a career.
+v: apprenticeship :: Paid on-the-job training combined with technical school, leading to journeyperson certification.
+v: post-secondary :: Education after high school, such as college, university or technical institute.
+v: alis :: Alberta's career, learning and employment information website.
+v: transferable skill :: A skill useful in many jobs, such as communication.
+ts: CTS to Careers || Career research || How do CTS courses connect to careers?
+tx: Alberta CTS is organized into clusters: ¶ • Business, Administration, Finance & IT (e.g. computing science, financial management). ¶ • Health, Recreation & Human Services (foods, cosmetology, health care). ¶ • Media, Design & Communication Arts (communication technology, design studies, fashion). ¶ • Natural Resources (agriculture, wildlife, energy). ¶ • Trades, Manufacturing & Transportation (construction, fabrication, mechanics, electro-technologies). ¶ Pathways: apprenticeship (e.g. electrician, carpenter, cook, hairstylist); college diploma; university degree; direct entry jobs. ¶ Research sources: alis.alberta.ca (occupation profiles, wages, outlook); post-secondary program pages; interviews with workers. ¶ Activity: 1) Complete an interest inventory. 2) Choose two careers linked to CTS courses you're taking. 3) Research each: tasks, work environment, training, typical wage range, outlook. 4) Compare in a table.
+src: Original activity written for this lesson; check alis.alberta.ca for current career information.
+st: Learn the CTS clusters | Complete an interest inventory | Choose two linked careers | Research tasks, training and outlook | Compare in a table
+org: Career | Cluster | Tasks | Training | Wage range | Outlook
+an: Which CTS courses link to your chosen careers? | What surprised you in your research? | Which pathway fits you best? | Which transferable skills are you building now?
+pr: Create a comparison table of two careers linked to CTS courses, with sources, and write a paragraph on which fits you and why.
+ex: Cluster || Which cluster includes cosmetology? || Clusters || Health, Recreation & Human Services || Which includes fashion?
+ex: Apprenticeship || How does an apprenticeship work? || Work + school || Paid on-the-job training plus technical training periods, leading to certification || Name an apprenticeable trade.
+ex: Source || Where can you find Alberta wage and outlook data? || Official source || alis.alberta.ca || Why use official sources?
+ex: Transferable || Name two transferable skills from CTS. || Many jobs || Problem-solving and teamwork || Where else are they useful?
+p: B || What is a career cluster? || A group of related careers.
+p: B || What is a pathway? || A route from school to a career.
+p: B || What is an apprenticeship? || Paid on-the-job training plus technical school.
+p: B || What is post-secondary education? || Education after high school.
+p: B || What is alis? || Alberta's career and learning information site.
+p: I || Which cluster includes construction? || Trades, Manufacturing & Transportation.
+p: I || Which cluster includes communication technology? || Media, Design & Communication Arts.
+p: I || Name an apprenticeable trade. || Electrician (also carpenter, cook, hairstylist).
+p: I || What is a transferable skill? || A skill useful in many jobs.
+p: I || Name a research source for careers. || alis.alberta.ca.
+p: I || What is job outlook? || The expected demand for a job.
+p: C || Why compare two careers? || To make an informed choice.
+p: C || How can CTS credits help pathways? || They build skills and can count toward programs.
+p: C || Why interview a worker? || To learn what the job is really like.
+p: C || Which career fits you best, and why? || Answers vary.
+mis: Thinking CTS only leads to trades | Using unreliable sources for wages | Choosing careers without researching training
+et: Name a career linked to one of your CTS courses. | Describe its training pathway.
+mc: B || A career cluster is || related careers grouped | one job | a school | a course
+mc: B || A pathway is || a route to a career | a hallway | a tool | a test
+mc: B || An apprenticeship combines || work and technical school | only school | only work unpaid | travel
+mc: B || Post-secondary means || after high school | before high school | during Grade 9 | elementary
+mc: B || alis is || Alberta's career info site | a tool | a trade | a college
+mc: B || A transferable skill is || useful in many jobs | useful in one job | a tool | a certificate
+mc: I || Construction is in || Trades, Manufacturing & Transportation | Health | Media | Business
+mc: I || Communication technology is in || Media, Design & Communication Arts | Trades | Natural Resources | Health
+mc: I || An apprenticeable trade is || electrician | lawyer | doctor | accountant
+mc: I || Job outlook describes || expected demand | wages only | location | uniform
+mc: C || Comparing careers helps || informed choices | confusion | nothing | speed
+mc: C || Interviewing a worker shows || what the job is really like | the exact wage | the outlook only | nothing
+sa: B || What is an apprenticeship? || Paid on-the-job training combined with technical school.
+sa: B || What is a career cluster? || A group of related careers.
+sa: B || What is alis? || Alberta's career, learning and employment information website.
+sa: I || Which cluster includes foods and cosmetology? || Health, Recreation & Human Services.
+sa: I || Name a transferable skill. || Communication (also teamwork or problem-solving).
+sa: I || Name an apprenticeable trade. || Carpenter.
+sa: C || Why research training pathways before choosing a career? || To understand the time, cost and steps involved.
+sa: C || Why interview someone in a career? || To learn what the job is really like day to day.
+=== CTS10.D1 2
+hook: High school is a great time to test career interests. A CTS pathway plan lets you choose courses that build toward your goals, while keeping options open.
+sc: I can plan a sequence of CTS courses | I can connect course choices to a career goal | I can identify credits and opportunities like dual credit or RAP
+v: credit :: A unit earned for completing a high school course.
+v: prerequisite :: A course required before another.
+v: dual credit :: Courses earning both high school and post-secondary credit.
+v: RAP :: Registered Apprenticeship Program, which lets students start an apprenticeship in high school.
+v: course sequence :: The order of courses over several years.
+v: Alberta High School Diploma :: The diploma requiring 100 credits, including specific courses.
+ts: My CTS Pathway || Course planning || How do I plan my CTS pathway?
+tx: Alberta context: the Alberta High School Diploma requires at least 100 credits, including 10 credits from CTS, fine arts, second languages, physical education 20/30, knowledge and employability or locally developed options (check current requirements with your counsellor). ¶ CTS courses are usually 1-credit modules at Introductory (10), Intermediate (20) and Advanced (30) levels. Many have prerequisites. ¶ Opportunities: ¶ • Dual credit: earn high school and college credit together. ¶ • RAP: work as a paid apprentice while in high school; hours count toward your apprenticeship. ¶ • Work experience courses. ¶ • Industry certifications (e.g. food safety, first aid). ¶ Planning steps: ¶ 1) Choose a career goal (or two). ¶ 2) List CTS courses that connect to it. ¶ 3) Check prerequisites and sequence across Grades 10–12. ¶ 4) Add opportunities (RAP, dual credit, certifications). ¶ 5) Keep options open: include a backup. ¶ Activity: draft a three-year CTS pathway plan using your school's course guide and share it with a counsellor or teacher.
+src: Original activity written for this lesson; confirm current Alberta diploma requirements with your school counsellor and Alberta Education.
+st: Choose a career goal | List linked CTS courses | Check prerequisites and sequence | Add RAP, dual credit or certifications | Draft a three-year plan with a backup
+org: Grade | CTS courses | Credits | Opportunities | Backup option
+an: How do your CTS courses build toward your goal? | Which prerequisites shaped your plan? | Which opportunity (RAP, dual credit) interests you? | What's your backup plan, and why?
+pr: Submit a three-year CTS pathway plan with courses, credits, prerequisites, opportunities and a backup, reviewed by a counsellor or teacher.
+ex: Credits || You take 5 one-credit CTS modules each year for 3 years. Total? || 5 × 3 || 15 credits || Does it meet the 10-credit requirement?
+ex: Prerequisite || Why can't you take a 30-level module first? || Sequence || It requires skills from the 10- and 20-level modules || How do you check?
+ex: RAP || What is the benefit of RAP? || Head start || Paid work and apprenticeship hours while still in high school || Which trades offer it?
+ex: Backup || Why include a backup? || Flexibility || Interests and opportunities can change || Give an example.
+p: B || What is a credit? || A unit earned for completing a course.
+p: B || What is a prerequisite? || A course required first.
+p: B || What is dual credit? || Courses earning high school and post-secondary credit.
+p: B || What is RAP? || Registered Apprenticeship Program.
+p: B || How many credits does the Alberta High School Diploma require? || At least 100.
+p: I || What are the three CTS levels? || Introductory, Intermediate and Advanced.
+p: I || How many credits is a typical CTS module? || One.
+p: I || 4 modules a year for 3 years. Total credits? || 12.
+p: I || Why check prerequisites? || To plan the right sequence.
+p: I || Name an industry certification. || Food safety (also first aid).
+p: I || Who can review your pathway plan? || A counsellor or teacher.
+p: C || Why keep a backup plan? || Interests and opportunities change.
+p: C || How does RAP benefit students? || They earn wages and apprenticeship hours in high school.
+p: C || How can CTS help with a university goal? || It builds skills and can explore career interests.
+p: C || Plan Grade 10 CTS courses for your goal. || Answers vary.
+mis: Ignoring prerequisites | Thinking CTS credits don't count toward the diploma | Planning with no backup
+et: Name two CTS courses in your plan. | Explain one opportunity like RAP or dual credit.
+mc: B || A credit is || a unit for completing a course | money | a grade | a tool
+mc: B || A prerequisite is || a course required first | an optional course | a test | a job
+mc: B || Dual credit earns || high school and post-secondary credit | two diplomas | double grades | no credit
+mc: B || RAP stands for || Registered Apprenticeship Program | Regional Arts Program | Required Academic Plan | Rapid Assessment Process
+mc: B || The Alberta diploma needs at least || 100 credits | 50 credits | 200 credits | 10 credits
+mc: B || CTS levels are || Introductory, Intermediate, Advanced | Easy, Medium, Hard | A, B, C | 1, 2, 3 only
+mc: I || A typical CTS module is || 1 credit | 5 credits | 10 credits | 0 credits
+mc: I || 4 modules a year for 3 years gives || 12 credits | 7 credits | 4 credits | 43 credits
+mc: I || Check prerequisites to || plan the right sequence | skip courses | avoid CTS | change schools
+mc: I || A pathway plan can be reviewed by || a counsellor | nobody | a stranger | a website only
+mc: C || Keep a backup because || interests change | it's required by law | it's easier | it's random
+mc: C || RAP lets students || earn wages and hours | skip high school | avoid work | take only exams
+sa: B || What is a prerequisite? || A course required before another.
+sa: B || What is RAP? || The Registered Apprenticeship Program, letting students start an apprenticeship in high school.
+sa: B || What is dual credit? || Courses that earn both high school and post-secondary credit.
+sa: I || What are the three levels of CTS courses? || Introductory (10), Intermediate (20) and Advanced (30).
+sa: I || You take 3 one-credit CTS modules each semester for 6 semesters. Total credits? || 18.
+sa: I || Why check prerequisites when planning? || To take courses in the right order.
+sa: C || Why include a backup option in your pathway? || Interests and opportunities can change.
+sa: C || How does RAP benefit a student? || They earn wages and apprenticeship hours while still in high school.

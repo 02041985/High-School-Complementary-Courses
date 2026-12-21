@@ -1,0 +1,456 @@
+=== CTS20.A1 1
+hook: A dull knife slips, a clogged nozzle ruins a print, a sewing machine without oil jams. Maintaining tools keeps them safe, accurate and long-lasting.
+sc: I can follow maintenance routines for tools and equipment | I can recognize signs that equipment needs maintenance | I can record maintenance in a log
+v: maintenance :: Regular care that keeps tools working properly.
+v: preventive maintenance :: Scheduled care done before problems occur.
+v: maintenance log :: A record of when and how equipment was maintained.
+v: lubrication :: Applying oil or grease to reduce friction.
+v: calibration :: Adjusting equipment so it measures or works accurately.
+v: lockout :: Isolating a machine from its power source before servicing.
+ts: Keep It Running || Maintenance workshop || How do I maintain tools and equipment?
+tx: Types: ¶ • Daily (operator) maintenance: clean, inspect, wipe down, store properly. ¶ • Preventive (scheduled): sharpen, lubricate, replace filters, calibrate. ¶ • Corrective: repair after a breakdown (often by a qualified technician). ¶ Examples by area: ¶ • Foods: hone knives before use; sharpen regularly; descale kettles; clean oven and fryer filters. ¶ • Construction/fabrication: clean saw blades; check guards; lubricate moving parts; empty dust collectors. ¶ • Fashion: oil sewing machines (per manual); change needles every 8 hours of sewing or each new project; clean lint from the bobbin area. ¶ • Communication tech: clean lenses with a blower then microfibre; charge and rotate batteries; format memory cards in camera. ¶ • 3D printers: clean the bed; level and calibrate; check the nozzle. ¶ Safety: unplug or lock out before servicing; follow the manufacturer's manual; never remove guards. ¶ Activity: choose two pieces of equipment in your area; follow their manuals to complete maintenance; record it in a log (date, task, condition, next due).
+src: Original activity written for this lesson; always follow manufacturer manuals and school procedures.
+st: Learn types of maintenance | Read the manual for two pieces of equipment | Unplug or lock out safely | Complete maintenance tasks | Record in a maintenance log
+org: Equipment | Task | Date | Condition | Next due
+an: What signs tell you a tool needs maintenance? | Why is preventive maintenance cheaper than corrective? | What did the manual tell you that you didn't know? | How does a log help a shared workshop?
+pr: Complete maintenance on two pieces of equipment and submit a log with tasks, conditions and next-due dates.
+ex: Needle || How often should you change a sewing machine needle? || Guideline || About every 8 hours of sewing or each new project || What signs show it's dull?
+ex: Lockout || Why unplug before cleaning a saw? || Safety || To prevent accidental start-up || What is lockout?
+ex: Cost || A blade costs $40 and lasts 2 years with care, 1 year without. Yearly saving? || $40/1 − $40/2 || $20 per year || What else is saved?
+ex: Lens || How do you clean a camera lens? || Order || Blower first to remove dust, then microfibre cloth || Why not a T-shirt?
+p: B || What is maintenance? || Regular care that keeps tools working.
+p: B || What is preventive maintenance? || Scheduled care before problems occur.
+p: B || What is a maintenance log? || A record of maintenance.
+p: B || What is lubrication? || Applying oil or grease to reduce friction.
+p: B || What is calibration? || Adjusting equipment for accuracy.
+p: I || What is corrective maintenance? || Repair after a breakdown.
+p: I || Why unplug before servicing? || To prevent accidental start-up.
+p: I || What should you follow for maintenance steps? || The manufacturer's manual.
+p: I || Name one sign a tool needs maintenance. || Unusual noise (also dullness or vibration).
+p: I || What is honing a knife? || Realigning the edge before use.
+p: I || Why rotate camera batteries? || To keep them healthy and charged.
+p: C || Why is preventive maintenance cheaper? || It avoids breakdowns and costly repairs.
+p: C || A $60 filter lasts 6 months with cleaning, 3 without. Yearly saving? || $120.
+p: C || Why should guards never be removed? || They protect users from moving parts.
+p: C || How does a log help shared equipment? || Everyone knows the condition and what's due.
+mis: Skipping maintenance until something breaks | Servicing equipment while plugged in | Ignoring manufacturer manuals
+et: Name one preventive task for a tool in your area. | Explain lockout.
+mc: B || Maintenance is || regular care | a breakdown | a project | a tool
+mc: B || Preventive maintenance happens || before problems | after breakdowns | never | randomly
+mc: B || A maintenance log || records care | is a tool | is a project | is a grade
+mc: B || Lubrication reduces || friction | colour | weight | cost always
+mc: B || Calibration improves || accuracy | colour | speed only | noise
+mc: B || Before servicing, || unplug or lock out | keep it running | add water | remove guards
+mc: I || Corrective maintenance is || repair after breakdown | daily cleaning | sharpening | logging
+mc: I || Follow the || manufacturer's manual | internet comments | guesses | friends
+mc: I || A sign of needed maintenance is || unusual noise | quiet running | clean surfaces | sharp edges
+mc: I || Clean a lens with || blower then microfibre | a T-shirt | water | fingers
+mc: C || $60 filter: 6 months vs 3 months saves per year || $120 | $60 | $30 | $240
+mc: C || Guards should || never be removed | be removed for speed | be optional | be painted
+sa: B || What is preventive maintenance? || Scheduled care done before problems occur.
+sa: B || What is calibration? || Adjusting equipment so it works or measures accurately.
+sa: B || What is a maintenance log? || A record of when and how equipment was maintained.
+sa: I || Why unplug a machine before servicing? || To prevent accidental start-up.
+sa: I || Name one sign that a tool needs maintenance. || Dullness, unusual noise or vibration.
+sa: I || What should you follow for maintenance steps? || The manufacturer's manual.
+sa: C || Why is preventive maintenance cheaper than corrective? || It prevents costly breakdowns and repairs.
+sa: C || How does a log help in a shared workshop? || Everyone can see equipment condition and what's due.
+=== CTS20.A1 2
+hook: The cake didn't rise, the video won't export, the circuit doesn't light up. Troubleshooting turns "it doesn't work" into a step-by-step search for the cause.
+sc: I can use a systematic troubleshooting process | I can identify likely causes of common problems | I can test solutions and document results
+v: troubleshooting :: Finding and fixing the cause of a problem.
+v: symptom :: What you observe when something is wrong.
+v: root cause :: The underlying reason for a problem.
+v: hypothesis :: A testable guess about the cause.
+v: variable :: A factor that can change and affect results.
+v: five whys :: Asking "why" repeatedly to find a root cause.
+ts: Find the Fault || Troubleshooting lab || How do I troubleshoot problems?
+tx: Troubleshooting process: ¶ 1) Define the symptom precisely ("The cookies spread flat"). ¶ 2) Gather information: what changed? when does it happen? ¶ 3) List possible causes (hypotheses). ¶ 4) Test the most likely and easiest first, changing one variable at a time. ¶ 5) Fix and verify. ¶ 6) Document what worked. ¶ Five whys example: Cookies spread → butter too soft → left out too long → oven wasn't preheated in time → no timeline in the plan. Root cause: planning. ¶ Common checks: ¶ • Electrical/electronics: power, connections, settings, then components. ¶ • Software/video: save, restart, check settings and file formats, update. ¶ • Foods: measurements, temperatures, ingredient freshness, timing. ¶ • Mechanical: alignment, wear, lubrication, fasteners. ¶ Activity: troubleshooting stations with planted problems (e.g. a sewing machine with a wrongly threaded bobbin, a video with wrong export settings, a recipe with a measurement error, a circuit with a loose wire). Use the process and record each step.
+src: Original activity written for this lesson.
+st: Define the symptom | Gather information | List hypotheses | Test one variable at a time | Fix, verify and document
+org: Symptom | Hypothesis | Test | Result | Fix
+an: Why change one variable at a time? | Which station was hardest to diagnose? | How did the five whys reveal a root cause? | Why document your fix?
+pr: Complete four troubleshooting stations and submit a log for each showing the symptom, hypotheses, tests and the verified fix.
+ex: One variable || Why not change three things at once? || Fair test || You won't know which change fixed it || What if two changes are needed?
+ex: Five whys || A video file won't play. Ask why. || Repeated why || Wrong format → export setting → default not checked → no export checklist || Root cause?
+ex: Easiest first || A lamp doesn't work. What's the first test? || Simple checks || Check it's plugged in and the switch is on || Then what?
+ex: Verify || Why test again after fixing? || Confirm || To make sure the problem is truly solved || What if it returns?
+p: B || What is troubleshooting? || Finding and fixing the cause of a problem.
+p: B || What is a symptom? || What you observe when something is wrong.
+p: B || What is a root cause? || The underlying reason for a problem.
+p: B || What is a hypothesis? || A testable guess about the cause.
+p: B || What is the five whys? || Asking why repeatedly to find a root cause.
+p: I || Why test one variable at a time? || To know which change made the difference.
+p: I || Which causes should you test first? || The most likely and easiest.
+p: I || What is the first electrical check? || Power.
+p: I || Why document fixes? || So the solution can be repeated.
+p: I || What does "verify" mean? || Confirm the fix works.
+p: I || Name a common foods cause. || Incorrect measurements (also temperature).
+p: C || Why fix the root cause, not just the symptom? || Otherwise the problem returns.
+p: C || How can a checklist prevent problems? || It ensures steps aren't missed.
+p: C || A cake sinks. List two hypotheses. || Oven opened too early; too much leavening.
+p: C || How does gathering information narrow causes? || It shows what changed or when the problem happens.
+mis: Changing many things at once | Fixing the symptom but not the cause | Skipping simple checks
+et: Describe the troubleshooting steps. | Give a five whys example.
+mc: B || Troubleshooting is || finding and fixing causes | ignoring problems | buying new tools | guessing
+mc: B || A symptom is || what you observe | the cause | the fix | a tool
+mc: B || A root cause is || the underlying reason | the first symptom | a tool | a fix
+mc: B || A hypothesis is || a testable guess | a fact | a fix | a tool
+mc: B || The five whys asks || why repeatedly | five questions about tools | five fixes | who did it
+mc: B || First electrical check is || power | components | colour | price
+mc: I || Test one variable to || know what fixed it | go faster | avoid testing | confuse results
+mc: I || Test first the || most likely and easiest | hardest | most expensive | least likely
+mc: I || Document fixes so || they can be repeated | you forget | nobody knows | it's longer
+mc: I || Verify means || confirm the fix works | guess | ignore | start over
+mc: C || Fix the root cause because || otherwise the problem returns | it's faster | it's cheaper always | it's required by law
+mc: C || A checklist prevents problems by || ensuring steps aren't missed | adding steps | slowing down | replacing tools
+sa: B || What is a root cause? || The underlying reason for a problem.
+sa: B || What is a hypothesis in troubleshooting? || A testable guess about the cause.
+sa: B || What is the five whys method? || Asking "why" repeatedly to find the root cause.
+sa: I || Why change only one variable at a time? || So you know which change fixed the problem.
+sa: I || Which causes should you test first? || The most likely and easiest to check.
+sa: I || Why document your fix? || So the solution can be repeated by you or others.
+sa: C || Why fix the root cause rather than the symptom? || Otherwise the problem will come back.
+sa: C || Give two hypotheses for a sewing machine skipping stitches. || A dull or bent needle; incorrect threading.
+=== CTS20.B1 1
+hook: Real projects have budgets and deadlines. Planning time, materials and cost before you start is what separates a hobby from professional work.
+sc: I can create a project plan with time, materials and cost | I can calculate costs including waste and tax | I can build a realistic schedule
+v: bill of materials :: A list of all materials, quantities and costs for a project.
+v: budget :: The amount of money available for a project.
+v: unit cost :: The cost of one item or unit.
+v: waste allowance :: Extra material added to cover cuts, mistakes or spoilage.
+v: Gantt chart :: A bar chart showing tasks over time.
+v: contingency :: Extra time or money set aside for problems.
+ts: Plan the Project || Project planning || How do I plan time, materials and cost?
+tx: Bill of materials (BOM): item, quantity, unit cost, total. ¶ Example (wooden shelf): pine board 2 m at $8.50/m = $17.00; screws 12 at $0.15 = $1.80; finish 1 can $12.00 (uses 1/4 = $3.00 project cost); sandpaper 3 sheets at $0.80 = $2.40. ¶ Waste allowance: add about 10–15% for wood and fabric; foods may need extra for trimming. ¶ Tax: in Alberta, GST is 5% (no provincial sales tax). ¶ Total cost = (materials + waste) × 1.05 if tax applies. ¶ Scheduling: list tasks; estimate time; order them; draw a Gantt chart. Add a 10–20% contingency for time. ¶ Activity: choose your CTS20 project (from the course options); write the BOM with waste and tax; draw a Gantt chart for the class periods available; check the plan against your budget (e.g. $40).
+src: Original activity written for this lesson; GST rate should be confirmed with the Canada Revenue Agency.
+st: Choose the project | List materials in a BOM | Calculate waste and tax | Estimate and schedule tasks | Draw a Gantt chart with contingency
+org: Item | Quantity | Unit cost | Total | Notes
+an: What is your total cost, and does it fit the budget? | Why add a waste allowance? | Which task will take the longest? | Where did you put contingency time?
+pr: Submit a full project plan: BOM with waste and GST, a Gantt chart with contingency, and a budget check.
+ex: Waste || Board needed: 1.8 m. Add 15% waste. Buy? || 1.8 × 1.15 || 2.07 m, so buy 2.1 m (or the next available length) || Why round up?
+ex: Tax || Materials cost $32.00. Add 5% GST. || × 1.05 || $33.60 || Is it under $40?
+ex: Unit cost || 100 screws for $9.00. Unit cost? || ÷ 100 || $0.09 each || Cost of 12?
+ex: Contingency || Tasks total 8 hours. Add 20% contingency. || × 1.2 || 9.6 hours || Why add it?
+p: B || What is a bill of materials? || A list of materials, quantities and costs.
+p: B || What is a budget? || Money available for a project.
+p: B || What is unit cost? || The cost of one item.
+p: B || What is a waste allowance? || Extra material for cuts and mistakes.
+p: B || What is a Gantt chart? || A bar chart of tasks over time.
+p: I || What is GST in Alberta? || 5%.
+p: I || $20 of materials plus 5% GST? || $21.00.
+p: I || 2 m at $8.50/m? || $17.00.
+p: I || 12 screws at $0.15? || $1.80.
+p: I || What is contingency? || Extra time or money for problems.
+p: I || Add 10% waste to 3 m of fabric. || 3.3 m.
+p: C || Materials $36.40 plus 5% GST? || $38.22.
+p: C || 50 bolts for $7.50. Cost of 18? || $2.70.
+p: C || Tasks total 6 hours. Add 15% contingency. || 6.9 hours.
+p: C || Why use only 1/4 of a finish can in the project cost? || Only the portion used is charged to the project.
+mis: Forgetting waste allowance | Forgetting tax | Scheduling with no contingency
+et: Calculate one item's total cost. | Explain why contingency matters.
+mc: B || A BOM lists || materials and costs | tools only | grades | names
+mc: B || A budget is || money available | a tool | a material | a plan step
+mc: B || Unit cost is || cost of one item | total cost | tax | profit
+mc: B || Waste allowance covers || cuts and mistakes | tax | profit | time
+mc: B || A Gantt chart shows || tasks over time | costs only | materials | grades
+mc: B || Alberta GST is || 5% | 13% | 0% | 15%
+mc: I || $20 plus 5% GST is || $21.00 | $25.00 | $20.50 | $22.00
+mc: I || 2 m at $8.50/m is || $17.00 | $8.50 | $10.50 | $16.00
+mc: I || Contingency is || extra time or money | a tool | waste | profit
+mc: I || 3 m plus 10% is || 3.3 m | 3.1 m | 4 m | 3.03 m
+mc: C || $36.40 plus 5% GST is || $38.22 | $38.40 | $36.58 | $41.40
+mc: C || 6 hours plus 15% is || 6.9 hours | 7.5 hours | 6.15 hours | 9 hours
+sa: B || What is a bill of materials? || A list of all materials, quantities and costs for a project.
+sa: B || What is a waste allowance? || Extra material added to cover cuts, mistakes or spoilage.
+sa: B || What is a Gantt chart? || A bar chart showing tasks over time.
+sa: I || A project needs $28.00 of materials. What is the total with 5% GST? || $29.40.
+sa: I || 100 screws cost $9.00. How much do 20 cost? || $1.80.
+sa: I || Why add contingency to a schedule? || To allow for unexpected problems.
+sa: C || You need 2.4 m of fabric with 15% waste. How much should you buy? || 2.76 m (buy about 2.8 m).
+sa: C || Tasks total 10 hours. What is the schedule with 20% contingency? || 12 hours.
+=== CTS20.B1 2
+hook: No plan survives first contact with reality perfectly. Building the project means following your plan and adjusting smartly when things change.
+sc: I can build a project following my plan | I can track progress against my schedule and budget | I can make and document adjustments
+v: progress tracking :: Comparing actual work with the plan.
+v: variance :: The difference between planned and actual time or cost.
+v: adjustment :: A change made to the plan to keep the project on track.
+v: scope :: What a project includes.
+v: change log :: A record of changes made during a project.
+v: milestone :: An important point in a project, such as finishing assembly.
+ts: Build and Adjust || Project build || How do I build and adjust a project?
+tx: During the build: ¶ • Start each class by checking the Gantt chart: what's today's milestone? ¶ • End each class by updating progress (% complete) and actual time. ¶ • Track materials used and any extra purchases. ¶ Variance: planned 3 hours, actual 4 hours → +1 hour (33% over). Budget planned $35, actual $38.50 → +$3.50 (10% over). ¶ When behind or over budget: ¶ • Use contingency time. ¶ • Simplify scope (e.g. one shelf instead of two, a simpler finish), with teacher approval. ¶ • Reorder tasks to work efficiently (e.g. finish one part while glue dries). ¶ • Ask for help with skill bottlenecks. ¶ Change log: date, change, reason, effect on time/cost/quality. ¶ Activity: build your project over the scheduled classes, keep a progress tracker and change log, and present a short status update at each milestone.
+src: Original activity written for this lesson.
+st: Check today's milestone | Build following the plan | Update progress and actual time | Calculate variance | Adjust and log changes
+org: Date | Task | Planned | Actual | Variance | Change
+an: Where was your biggest variance, and why? | What adjustments did you make? | How did the change log help? | What would you plan differently next time?
+pr: Complete your project and submit a progress tracker, change log and final variance report for time and cost.
+ex: Variance || Planned 5 hours; actual 6 hours. Variance? || Actual − planned || +1 hour, 20% over || How did you use contingency?
+ex: Budget || Planned $40; actual $36. Variance? || Actual − planned || −$4, 10% under || What will you do with the savings?
+ex: Scope || You're two periods behind. Options? || Adjust || Use contingency, simplify scope or reorder tasks || Which needs teacher approval?
+ex: Parallel || Glue needs 1 hour to dry. Use the time? || Reorder || Sand or finish another part meanwhile || Why helps?
+p: B || What is progress tracking? || Comparing actual work with the plan.
+p: B || What is variance? || The difference between planned and actual.
+p: B || What is an adjustment? || A change to keep the project on track.
+p: B || What is scope? || What a project includes.
+p: B || What is a milestone? || An important point in a project.
+p: I || Planned 4 hours, actual 5. Variance? || +1 hour (25% over).
+p: I || Planned $30, actual $33. Variance? || +$3 (10% over).
+p: I || What is a change log? || A record of changes.
+p: I || Name one way to catch up. || Use contingency time.
+p: I || What should you do at the end of each class? || Update progress and time.
+p: I || Why reorder tasks? || To work during waiting times.
+p: C || Planned 8 hours, actual 10. Percent over? || 25%.
+p: C || Planned $50, actual $46. Percent under? || 8%.
+p: C || Why get approval to change scope? || It affects requirements and assessment.
+p: C || How does tracking help future projects? || It improves estimates.
+mis: Not updating the plan when things change | Cutting quality instead of scope | Forgetting to log extra purchases
+et: Calculate one variance. | Describe one adjustment you made.
+mc: B || Progress tracking compares || actual with plan | two projects | tools | grades
+mc: B || Variance is || planned vs actual difference | profit | a tool | a material
+mc: B || An adjustment || keeps the project on track | ends it | is a tool | is waste
+mc: B || Scope is || what the project includes | the budget | the tools | the grade
+mc: B || A milestone is || an important project point | a stone | a tool | a budget
+mc: B || A change log || records changes | is a tool | is a grade | is a material
+mc: I || Planned 4 h, actual 5 h is || 25% over | 20% over | 1% over | 5% over
+mc: I || Planned $30, actual $33 is || 10% over | 3% over | 30% over | 33% over
+mc: I || To catch up, || use contingency | skip safety | stop tracking | add scope
+mc: I || During glue drying, || work on another part | wait idle | leave | start over
+mc: C || Planned 8 h, actual 10 h is || 25% over | 20% over | 2% over | 80% over
+mc: C || Scope changes need approval because || they affect requirements | they're illegal | they're free | they're faster
+sa: B || What is variance? || The difference between planned and actual time or cost.
+sa: B || What is a milestone? || An important point in a project, such as finishing assembly.
+sa: B || What is a change log? || A record of changes made during a project.
+sa: I || Planned time was 6 hours and actual was 7.5 hours. What is the variance? || +1.5 hours, 25% over.
+sa: I || Name two ways to get back on schedule. || Use contingency time and reorder tasks.
+sa: I || Why update progress at the end of each class? || To see if you're on track and adjust early.
+sa: C || Planned cost $40, actual $44. What percentage over budget? || 10%.
+sa: C || How does tracking variance help future projects? || It makes future estimates more accurate.
+=== CTS20.C1 1
+hook: In industry, work is checked against standards before it reaches the customer. A structured peer review builds that professional habit.
+sc: I can conduct a peer review using industry-style standards | I can measure and record evidence of quality | I can give feedback tied to standards
+v: standard :: An agreed level of quality.
+v: inspection :: Careful examination of work against standards.
+v: rubric :: A scoring guide with criteria and levels.
+v: evidence :: Measurements, photos or observations that support a judgment.
+v: defect :: A flaw that fails a standard.
+v: quality assurance :: Processes that ensure work meets standards.
+ts: Inspect and Review || Peer review || How do I conduct a peer review to a standard?
+tx: Industry examples: food safety inspections; building code inspections; textile quality checks (seam allowance, stitch length); broadcast standards (audio levels, colour). ¶ Review process: ¶ 1) Agree on standards (from the course rubric or industry checklist). ¶ 2) Inspect: measure, test function, look closely. ¶ 3) Record evidence: measurement, photo, note. ¶ 4) Classify: meets, minor defect, major defect. ¶ 5) Feedback: specific, tied to the standard, with a suggestion. ¶ Example standards: ¶ • Construction: joints square within 1°; dimensions ±2 mm; no visible glue. ¶ • Foods: internal temperature of chicken at least 74°C; consistent cut size; plating clean. ¶ • Fashion: seam allowance 1.5 cm ± 2 mm; stitch length consistent; no loose threads. ¶ • Media: audio peaks around −6 dBFS, no clipping; correct aspect ratio. ¶ Activity: swap projects with a partner; inspect using the checklist; record evidence; classify defects; meet to discuss.
+src: Original activity written for this lesson; food safety temperature from Health Canada guidance.
+st: Agree on standards | Inspect the project | Record evidence | Classify defects | Give standard-based feedback
+org: Standard | Evidence | Meets / minor / major | Suggestion
+an: Which standards were easiest and hardest to measure? | What major defects did you find? | How did evidence make feedback more convincing? | How does this compare to real industry inspections?
+pr: Complete an inspection report for a peer's project with standards, evidence, defect classifications and suggestions.
+ex: Measure || Seam spec 1.5 cm ± 2 mm; measured 1.8 cm. Meets? || Range 1.3–1.7 || No; minor defect (3 mm over the limit of 1.7) || Suggestion?
+ex: Food || Chicken measures 68°C. Meets? || Standard 74°C || No; major safety defect || What must happen?
+ex: Square || Joint is 92°. Spec 90° ± 1°. Meets? || Range 89–91 || No; 1° over the limit || How to fix?
+ex: Evidence || Why include a photo? || Proof || It shows the defect clearly to the maker || What else counts as evidence?
+p: B || What is a standard? || An agreed level of quality.
+p: B || What is an inspection? || Careful examination against standards.
+p: B || What is a defect? || A flaw that fails a standard.
+p: B || What is evidence? || Measurements, photos or observations.
+p: B || What is quality assurance? || Processes that ensure standards are met.
+p: I || What internal temperature must chicken reach? || At least 74°C.
+p: I || Spec 300 mm ± 2 mm; measured 301 mm. Meets? || Yes.
+p: I || Spec 90° ± 1°; measured 89.5°. Meets? || Yes.
+p: I || What is a major defect? || A flaw affecting safety or function.
+p: I || Why tie feedback to standards? || It's objective and clear.
+p: I || Name a media standard. || No audio clipping.
+p: C || Spec 1.5 cm ± 2 mm; measured 1.25 cm. Meets? || No; below 1.3 cm.
+p: C || Why classify defects as minor or major? || To prioritize fixes.
+p: C || Why are industry inspections important? || They protect customers and safety.
+p: C || Write a standard for your project. || Answers vary.
+mis: Reviewing by opinion instead of standards | Not recording evidence | Treating all defects as equally serious
+et: State one standard and its evidence. | Classify one defect.
+mc: B || A standard is || an agreed quality level | a tool | an opinion | a grade
+mc: B || An inspection || examines work against standards | builds work | buys materials | cleans up
+mc: B || A defect || fails a standard | meets a standard | is a tool | is evidence
+mc: B || Evidence includes || measurements and photos | opinions | rumours | guesses
+mc: B || QA stands for || quality assurance | quick action | question answer | quantity added
+mc: B || Chicken must reach || 74°C | 54°C | 64°C | 100°C
+mc: I || 300 ± 2 mm: 301 mm || meets | fails | is major | is minor
+mc: I || 90° ± 1°: 89.5° || meets | fails | is major | needs rework
+mc: I || A major defect affects || safety or function | colour only | nothing | price only
+mc: I || Tie feedback to standards because it's || objective | personal | vague | longer
+mc: C || 1.5 cm ± 2 mm: 1.25 cm || fails | meets | is exact | is ideal
+mc: C || Classify defects to || prioritize fixes | ignore them | grade harder | finish faster
+sa: B || What is a defect? || A flaw that fails a standard.
+sa: B || What is quality assurance? || Processes that ensure work meets standards.
+sa: B || What internal temperature must chicken reach? || At least 74°C.
+sa: I || Spec 450 mm ± 2 mm; measured 452 mm. Does it meet the standard? || Yes, it's at the upper limit.
+sa: I || Why record evidence in an inspection? || It supports judgments and shows the maker exactly what to fix.
+sa: I || Name one media production standard. || Audio with no clipping (also correct aspect ratio).
+sa: C || Spec 90° ± 1°; measured 91.5°. What is the result? || Does not meet; 0.5° over the limit.
+sa: C || Why classify defects as minor or major? || To prioritize the most important fixes.
+=== CTS20.C1 2
+hook: A defect found is an opportunity. Revising to meet the standard shows the persistence employers look for.
+sc: I can prioritize defects to revise | I can apply fixes to meet standards | I can re-inspect and document improvement
+v: revision :: Changing work to improve it.
+v: rework :: Correcting a defect in a product.
+v: re-inspection :: Checking work again after fixing.
+v: priority :: What needs attention first.
+v: before-and-after :: Evidence comparing work before and after changes.
+v: continuous improvement :: Ongoing efforts to make things better.
+ts: Revise to Standard || Revision workshop || How do I revise my project to meet the standard?
+tx: Steps: ¶ 1) Read your inspection report. ¶ 2) Prioritize: major (safety/function) defects first, then minor ones that are quick to fix, then appearance. ¶ 3) Plan fixes: what tool or technique? how long? ¶ 4) Rework carefully; don't create new defects (e.g. over-sanding). ¶ 5) Re-inspect with the same standard; record new evidence. ¶ 6) Document before-and-after (photos, measurements). ¶ When you can't fix a defect: explain why and how you'd prevent it next time (e.g. a cut too short can't be lengthened; plan a knife line next time). ¶ Continuous improvement: update your procedures (e.g. add a checkpoint to measure seam allowance before stitching). ¶ Activity: rework your project using the peer inspection report, re-inspect with a partner and write a revision report.
+src: Original activity written for this lesson.
+st: Read the inspection report | Prioritize defects | Plan and apply fixes | Re-inspect with the same standard | Document before-and-after
+org: Defect | Priority | Fix | Before | After | Meets now?
+an: Which defect did you fix first, and why? | Did any fix create a new problem? | What couldn't be fixed, and how would you prevent it? | What procedure will you change?
+pr: Submit a revision report with prioritized defects, fixes, before-and-after evidence, re-inspection results and one procedure improvement.
+ex: Priority || Defects: wobbly leg, small scratch, uneven paint. Order? || Function first || Wobbly leg, then uneven paint, then scratch || Why?
+ex: Re-inspect || Seam was 1.8 cm; after fix 1.6 cm. Spec 1.5 ± 0.2. Meets? || Range 1.3–1.7 || Yes || What evidence will you record?
+ex: Unfixable || A board is 5 mm too short. Can you fix it? || Prevention || Not easily; next time mark with a knife line and measure twice || Could you redesign?
+ex: Improvement || How can you prevent a recurring defect? || Update procedure || Add a checkpoint to the procedure || Give an example.
+p: B || What is revision? || Changing work to improve it.
+p: B || What is rework? || Correcting a defect.
+p: B || What is re-inspection? || Checking again after fixing.
+p: B || What is priority? || What needs attention first.
+p: B || What is continuous improvement? || Ongoing efforts to improve.
+p: I || Which defects should be fixed first? || Safety and function defects.
+p: I || Why re-inspect with the same standard? || For a fair comparison.
+p: I || What is before-and-after evidence? || Records comparing work before and after changes.
+p: I || How can rework create new defects? || Over-sanding or damaging nearby areas.
+p: I || What if a defect can't be fixed? || Explain it and plan prevention.
+p: I || How do you update a procedure? || Add a checkpoint or step.
+p: C || Seam 1.8 cm fixed to 1.65 cm; spec 1.5 ± 0.2. Meets? || Yes.
+p: C || Why fix quick minor defects before appearance? || They improve quality with little time.
+p: C || How does revision show employability? || It shows persistence and quality focus.
+p: C || Write a procedure improvement. || Answers vary.
+mis: Fixing appearance before function | Not re-inspecting | Hiding defects instead of explaining them
+et: Explain your fix priority. | Show one before-and-after measurement.
+mc: B || Revision means || improving work | starting over always | grading | buying new
+mc: B || Rework || corrects a defect | creates a defect | is cleaning | is planning
+mc: B || Re-inspection || checks after fixing | is skipped | is the first check | is a grade
+mc: B || Priority is || what to fix first | the last step | a tool | a defect
+mc: B || Continuous improvement is || ongoing improvement | one-time | stopping | ignoring
+mc: B || Fix first || safety and function | appearance | scratches | colour
+mc: I || Re-inspect with || the same standard | a new easier standard | no standard | opinions
+mc: I || Before-and-after evidence || compares changes | is one photo | is a grade | is a plan
+mc: I || Over-sanding can || create new defects | fix everything | improve function | save time
+mc: I || If unfixable, || explain and plan prevention | hide it | ignore it | blame others
+mc: C || 1.65 cm with spec 1.5 ± 0.2 || meets | fails | is major | is exact
+mc: C || Revision shows employers || persistence | laziness | speed only | luck
+sa: B || What is rework? || Correcting a defect in a product.
+sa: B || What is re-inspection? || Checking work again after fixing.
+sa: B || What is continuous improvement? || Ongoing efforts to make things better.
+sa: I || Which defects should you fix first? || Safety and function defects.
+sa: I || Why re-inspect using the same standard? || To compare fairly and confirm the fix.
+sa: I || What should you do if a defect can't be fixed? || Explain why and plan how to prevent it next time.
+sa: C || A seam was 1.9 cm; after rework it is 1.6 cm. The spec is 1.5 cm ± 2 mm. Does it now meet? || Yes; the range is 1.3–1.7 cm.
+sa: C || How can you prevent a defect from recurring? || Update the procedure with a new checkpoint.
+=== CTS20.D1 1
+hook: You can start an apprenticeship and earn a paycheque while still in high school. RAP and work experience turn CTS skills into real jobs and credits.
+sc: I can explain how RAP and work experience work in Alberta | I can identify eligibility and steps to join | I can evaluate the benefits and responsibilities
+v: RAP :: Registered Apprenticeship Program, letting high school students start an apprenticeship.
+v: work experience :: Off-campus courses where students learn on a real job site.
+v: journeyperson :: A certified tradesperson who has completed an apprenticeship.
+v: apprenticeship hours :: Work hours required for each period of an apprenticeship.
+v: employer sponsor :: The employer who hires and trains an apprentice.
+v: Alberta Apprenticeship and Industry Training :: The provincial system overseeing apprenticeships (Apprenticeship and Industry Training, AIT).
+ts: Learn While You Earn || Pathway research || How do RAP and work experience work?
+tx: RAP (Registered Apprenticeship Program): ¶ • Students (generally 15+) work as registered apprentices with an employer while in high school. ¶ • Earn wages, high school credits, and apprenticeship hours that count toward certification. ¶ • Trades include carpenter, electrician, cook, hairstylist, automotive service technician, welder and many more. ¶ • RAP scholarships are available in Alberta (check current details). ¶ Work experience (WRK 15/25/35): ¶ • Unpaid or paid placements arranged with the school; credits based on hours. ¶ • Students must complete safety training (HCS 3000 is commonly required). ¶ Steps: talk to your school's RAP or off-campus coordinator; find an employer (networking, job boards, family contacts); complete paperwork and safety training; sign agreements; keep a log of hours. ¶ Responsibilities: punctuality, safety, professional behaviour, balancing school and work. ¶ Activity: research one trade on alis.alberta.ca and the provincial apprenticeship site: period hours, technical training, wages; then outline the steps to join RAP in that trade.
+src: Original activity written for this lesson; details change, so check Alberta Apprenticeship and Industry Training and alis.alberta.ca.
+st: Learn how RAP and work experience work | Research one trade | Identify steps to join | List benefits and responsibilities | Present findings
+org: Trade | Periods | Hours per period | Technical training | Wage info | Steps to join
+an: What are the benefits of RAP? | What responsibilities come with it? | Which trade did you research, and what did you learn? | What would you need to balance school and work?
+pr: Create a fact sheet about RAP or work experience in one trade, including requirements, benefits, responsibilities and steps to join, with sources.
+ex: Credits || In WRK courses, credits depend on? || Hours || Hours completed on the job || Why track them?
+ex: Hours || An apprentice works 20 hours a week for 30 weeks. Total? || 20 × 30 || 600 hours || How might that count?
+ex: Wage || An apprentice earns $17/hour for 600 hours. Gross pay? || × || $10,200 || What's deducted?
+ex: Steps || First step to join RAP? || School contact || Talk to your school's RAP coordinator || What comes next?
+p: B || What is RAP? || Registered Apprenticeship Program.
+p: B || What is work experience? || Learning on a real job site for credit.
+p: B || What is a journeyperson? || A certified tradesperson.
+p: B || What is an employer sponsor? || The employer who hires and trains an apprentice.
+p: B || What are apprenticeship hours? || Work hours required for each period.
+p: I || Name three RAP trades. || Carpenter, electrician and cook.
+p: I || What do RAP students earn? || Wages, credits and apprenticeship hours.
+p: I || Who should you talk to first? || The school's RAP or off-campus coordinator.
+p: I || 15 hours a week for 20 weeks. Total? || 300 hours.
+p: I || What safety course is often required? || HCS 3000.
+p: I || Name one RAP responsibility. || Punctuality (also safety and professionalism).
+p: C || $16.50/hour for 400 hours. Gross pay? || $6,600.
+p: C || Why are RAP hours valuable? || They count toward certification.
+p: C || How can students find RAP employers? || Networking, job boards and family contacts.
+p: C || What challenge might RAP students face? || Balancing school and work.
+mis: Thinking RAP is only for students leaving school | Thinking work experience needs no safety training | Assuming every trade is the same length
+et: Explain how RAP benefits a student. | Name the first step to join.
+mc: B || RAP is || Registered Apprenticeship Program | a music genre | a test | a club
+mc: B || Work experience is || learning on a job site | a field trip | a lecture | homework
+mc: B || A journeyperson is || a certified tradesperson | a traveller | a student | a manager only
+mc: B || An employer sponsor || hires and trains an apprentice | sells tools | runs the school | grades tests
+mc: B || RAP students earn || wages and credits | nothing | only grades | only certificates
+mc: B || A RAP trade is || electrician | lawyer | dentist | pilot
+mc: I || First, talk to || the RAP coordinator | a stranger | nobody | a website only
+mc: I || 15 h/week × 20 weeks is || 300 hours | 35 hours | 150 hours | 3,000 hours
+mc: I || A common safety course is || HCS 3000 | CALM 20 | ELA 10 | PE 10
+mc: I || WRK credits depend on || hours completed | wages | grades | distance
+mc: C || $16.50 × 400 hours is || $6,600 | $660 | $4,000 | $16,500
+mc: C || RAP hours are valuable because they || count toward certification | are unpaid | replace school | are optional
+sa: B || What is RAP? || The Registered Apprenticeship Program for high school students.
+sa: B || What is a journeyperson? || A certified tradesperson who has completed an apprenticeship.
+sa: B || What is work experience in high school? || Courses where students learn on a real job site for credit.
+sa: I || What three things can RAP students earn? || Wages, high school credits and apprenticeship hours.
+sa: I || Who should you contact first to join RAP? || Your school's RAP or off-campus coordinator.
+sa: I || A student works 25 hours a week for 16 weeks. Total hours? || 400 hours.
+sa: C || An apprentice earns $18 per hour for 350 hours. What is the gross pay? || $6,300.
+sa: C || What is one challenge of RAP, and how can students manage it? || Balancing school and work; use a schedule and communicate with teachers and the employer.
+=== CTS20.D1 2
+hook: Employers often decide in 30 seconds whether to read a résumé. A focused résumé for a CTS area shows your skills, safety training and projects clearly.
+sc: I can write a résumé targeted to a CTS area | I can describe skills and projects with action verbs | I can format a résumé professionally
+v: résumé :: A document summarizing your skills, education and experience.
+v: cover letter :: A letter introducing you and explaining your interest in a job.
+v: action verb :: A verb that describes what you did, such as built, prepared or designed.
+v: certification :: Official proof of a skill, such as First Aid or Food Safety.
+v: reference :: A person who can speak about your work or character.
+v: targeted résumé :: A résumé tailored to a specific job or field.
+ts: Résumé Ready || Career document workshop || How do I write a résumé for a CTS area?
+tx: Sections: ¶ 1) Contact information: name, phone, professional email, city. ¶ 2) Profile (2–3 lines): who you are and what you offer ("Grade 11 student with CTS foods training and Food Safety certification, seeking a kitchen assistant role"). ¶ 3) Skills: technical (knife skills, mitre cuts, video editing) and transferable (teamwork, punctuality). ¶ 4) Education: school, expected graduation, relevant CTS courses. ¶ 5) Certifications: First Aid/CPR, Food Safety, WHMIS, HCS 3000. ¶ 6) Experience: jobs, volunteering, school projects; use action verbs and results ("Prepared 40 plated lunches for a school event"). ¶ 7) References: "Available upon request" or list with permission. ¶ Format: one page; clear headings; consistent fonts; no spelling errors; PDF for sending. ¶ Avoid: personal details like age, photo or SIN (social insurance number). ¶ Activity: draft a targeted résumé for a CTS-related job posting; peer-edit for action verbs and formatting; finalize as a PDF.
+src: Original activity written for this lesson; never include your SIN on a résumé.
+st: Find a CTS-related job posting | Write a profile and skills section | List education and certifications | Describe experience with action verbs | Peer-edit and format as PDF
+org: Section | What I included | Action verbs | Links to job posting
+an: How did you tailor your résumé to the posting? | Which action verbs best describe your work? | What certifications could you add? | What did peer editing improve?
+pr: Submit a one-page targeted résumé (PDF) for a CTS-related job posting, with a short note explaining how you tailored it.
+ex: Action verb || Rewrite "Was responsible for cleaning." || Strong verb || "Maintained a clean, safe kitchen station following food safety standards." || Why better?
+ex: Results || Rewrite "Helped with a school event." || Add numbers || "Prepared and served 60 meals at a school fundraiser." || Why add numbers?
+ex: Profile || Write a profile for a construction helper role. || 2–3 lines || "Grade 11 student with CTS construction training and HCS 3000 safety certification, seeking a construction helper position." || What else?
+ex: Privacy || Should you include your SIN? || Privacy || No; never put your social insurance number on a résumé || What else to leave out?
+p: B || What is a résumé? || A summary of skills, education and experience.
+p: B || What is a cover letter? || A letter introducing you and your interest.
+p: B || What is an action verb? || A verb describing what you did.
+p: B || What is a certification? || Official proof of a skill.
+p: B || What is a reference? || Someone who can speak about your work.
+p: I || How long should a student résumé be? || One page.
+p: I || Name two action verbs. || Built and designed.
+p: I || Name two certifications useful in CTS. || First Aid and Food Safety.
+p: I || What file format should you send? || PDF.
+p: I || What is a targeted résumé? || One tailored to a specific job.
+p: I || What should you never include? || Your SIN.
+p: C || Why add numbers to experience? || They show scale and results.
+p: C || How do you tailor a résumé? || Match skills and words to the job posting.
+p: C || Why ask permission before listing references? || So they're prepared and willing.
+p: C || Write one experience line with an action verb and result. || Answers vary.
+mis: Using one generic résumé for every job | Writing duties instead of results | Including private information like SIN or age
+et: Write one experience line with an action verb. | Name one certification for your area.
+mc: B || A résumé summarizes || skills and experience | grades only | hobbies only | your family
+mc: B || A cover letter || introduces you | lists grades | replaces a résumé | is a reference
+mc: B || An action verb example is || built | was | had | is
+mc: B || A certification is || proof of a skill | a hobby | a grade | a reference
+mc: B || A reference is || someone who vouches for you | a book | a résumé section only | a job
+mc: B || A student résumé is usually || one page | five pages | one line | ten pages
+mc: I || Send a résumé as a || PDF | photo | handwritten note | text message
+mc: I || A targeted résumé is || tailored to a job | generic | long | handwritten
+mc: I || Never include your || SIN | skills | education | certifications
+mc: I || Useful CTS certifications include || First Aid and Food Safety | a driver's photo | a library card | a bus pass
+mc: C || Numbers in experience show || scale and results | your age | your address | nothing
+mc: C || Tailor a résumé by || matching the job posting | adding a photo | lengthening it | using one for all
+sa: B || What is a résumé? || A document summarizing your skills, education and experience.
+sa: B || What is an action verb? || A verb that describes what you did, such as built or prepared.
+sa: B || What is a targeted résumé? || A résumé tailored to a specific job or field.
+sa: I || Name two certifications useful for CTS jobs. || First Aid/CPR and Food Safety.
+sa: I || What format should you use when sending a résumé? || PDF.
+sa: I || What private information should never be on a résumé? || Your social insurance number (SIN).
+sa: C || Rewrite "Helped at the bake sale" with an action verb and result. || "Baked and sold 120 cookies, raising $180 for the school."
+sa: C || How do you tailor a résumé to a job posting? || Match your skills and wording to the posting's requirements.
