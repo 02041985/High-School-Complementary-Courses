@@ -1,0 +1,456 @@
+=== MU20.A1 1
+hook: C major and A minor use exactly the same notes, yet one sounds bright and the other darker. The difference is where the music feels at home.
+sc: I can build natural minor scales | I can find the relative minor of a major key | I can hear and describe differences between major and minor
+v: minor scale :: A scale whose natural form follows W H W W H W W.
+v: relative minor :: The minor key that shares a key signature with a major key.
+v: tonic :: The first note of a scale and the "home" note of a key.
+v: key :: The scale and tonic a piece is based on.
+v: harmonic minor :: A minor scale with a raised 7th note.
+v: modulation :: Changing from one key to another within a piece.
+ts: Major vs Minor || Theory and listening || How do major and minor keys compare?
+tx: Natural minor pattern: W H W W H W W. ¶ A natural minor: A B C D E F G A (no sharps or flats, same as C major). ¶ Relative minor: count down 3 half steps (a minor third) from the major tonic, or use the 6th note of the major scale. ¶ • C major → A minor (no sharps/flats). ¶ • G major → E minor (1 sharp, F♯): E F♯ G A B C D E. ¶ • F major → D minor (1 flat, B♭): D E F G A B♭ C D. ¶ • D major → B minor (2 sharps). ¶ Harmonic minor raises the 7th: A harmonic minor = A B C D E F G♯ A. This creates a strong pull to the tonic. ¶ How to tell the key of a piece: look at the key signature, then check which note feels like home (often the last note and the bass note at the end). ¶ Listening: compare pairs of excerpts in major and minor (teacher playlist). Describe mood using words like bright, open, tense, melancholy, but note that minor music can be energetic and major music can be sad; tempo and rhythm matter too.
+src: Original activity written for this lesson; scale theory is standard.
+st: Learn the natural minor pattern | Find relative minors | Build E minor and D minor | Learn harmonic minor | Identify keys by ear and on the page
+org: Major key | Relative minor | Key signature | Minor scale notes
+an: How are C major and A minor related? | How do you find the relative minor? | What does the raised 7th do in harmonic minor? | Can minor music sound happy? Give an example.
+pr: Write the relative minor scale for C, G, F and D major, and describe how two listening excerpts use major or minor to create mood.
+ex: Relative minor || Find the relative minor of G major. || 6th note of G major || E minor || What's its key signature?
+ex: Build || Write D natural minor. || W H W W H W W from D || D E F G A B♭ C D || Which major key shares it?
+ex: Harmonic || Write A harmonic minor. || Raise the 7th || A B C D E F G♯ A || Why raise G?
+ex: Identify || Key signature has 1 sharp; the piece ends on E. Key? || Tonic || E minor || What if it ended on G?
+p: B || What is the natural minor pattern? || W H W W H W W.
+p: B || What is the tonic? || The first, home note of a key.
+p: B || What is a relative minor? || The minor key sharing a major key's signature.
+p: B || Write A natural minor. || A B C D E F G A.
+p: B || What is the relative minor of C major? || A minor.
+p: I || What is the relative minor of G major? || E minor.
+p: I || What is the relative minor of F major? || D minor.
+p: I || Write E natural minor. || E F♯ G A B C D E.
+p: I || What changes in harmonic minor? || The 7th note is raised.
+p: I || Write A harmonic minor. || A B C D E F G♯ A.
+p: I || How many half steps below the major tonic is the relative minor? || Three.
+p: C || What is the relative minor of D major? || B minor.
+p: C || How can you tell if a piece is in C major or A minor? || Check which note feels like home, often the final bass note.
+p: C || Write D harmonic minor. || D E F G A B♭ C♯ D.
+p: C || Why isn't minor always sad? || Tempo, rhythm and style also shape mood.
+mis: Thinking relative major and minor have different key signatures | Assuming minor always means sad | Forgetting the raised 7th in harmonic minor
+et: Find the relative minor of a major key. | Write one natural minor scale.
+mc: B || Natural minor pattern is || W H W W H W W | W W H W W W H | H W W H W W W | W W W H W W H
+mc: B || The tonic is || the home note | the last chord only | the loudest note | a rest
+mc: B || A natural minor has || no sharps or flats | one sharp | one flat | two sharps
+mc: B || C major's relative minor is || A minor | E minor | D minor | C minor
+mc: B || A relative minor shares || the key signature | the tonic | the tempo | the melody
+mc: B || A key is || the scale and tonic of a piece | a tempo | a rhythm | a form
+mc: I || G major's relative minor is || E minor | A minor | B minor | D minor
+mc: I || F major's relative minor is || D minor | A minor | G minor | E minor
+mc: I || Harmonic minor raises || the 7th | the 3rd | the 5th | the 2nd
+mc: I || A harmonic minor's 7th is || G♯ | G | F♯ | A♯
+mc: C || D major's relative minor is || B minor | F♯ minor | E minor | A minor
+mc: C || D harmonic minor's 7th is || C♯ | C | B♭ | D♯
+sa: B || What is the natural minor scale pattern? || W H W W H W W.
+sa: B || What is the relative minor of C major? || A minor.
+sa: B || What is the tonic? || The first note of the scale and the home note of the key.
+sa: I || What is the relative minor of G major? || E minor.
+sa: I || Write E natural minor. || E F♯ G A B C D E.
+sa: I || What does harmonic minor change? || It raises the 7th note.
+sa: C || How do you tell C major from A minor in a piece? || Find the note that feels like home, often the final bass note.
+sa: C || Write D harmonic minor. || D E F G A B♭ C♯ D.
+=== MU20.A1 2
+hook: Hundreds of hit songs use the same four chords. Roman numerals let musicians describe progressions in any key, so you can see the pattern behind the songs.
+sc: I can build triads on each degree of a major scale | I can label chords with Roman numerals | I can analyze common chord progressions
+v: chord progression :: A sequence of chords.
+v: Roman numeral :: A symbol showing a chord's position in the key (I, IV, V).
+v: diatonic :: Using only notes from the key.
+v: dominant :: The chord built on the 5th degree (V).
+v: subdominant :: The chord built on the 4th degree (IV).
+v: cadence :: A chord progression that ends a phrase.
+ts: Progressions || Harmony analysis || How do chord progressions work?
+tx: Triads in a major key: uppercase for major, lowercase for minor, ° for diminished. ¶ In C major: I = C, ii = Dm, iii = Em, IV = F, V = G, vi = Am, vii° = B°. ¶ In G major: I = G, ii = Am, iii = Bm, IV = C, V = D, vi = Em, vii° = F♯°. ¶ Common progressions: ¶ • I–V–vi–IV (C–G–Am–F): very common in pop. ¶ • I–IV–V–I: folk, rock, hymns. ¶ • ii–V–I (Dm–G–C): jazz. ¶ • 12-bar blues: I I I I | IV IV I I | V IV I I. ¶ Cadences: perfect/authentic (V–I) sounds finished; plagal (IV–I, the "Amen" cadence); half (ends on V) sounds unfinished. ¶ Activity: 1) Build all seven triads in C and G. 2) Convert chord charts of three teacher-chosen songs into Roman numerals. 3) Transpose I–V–vi–IV into D major (D–A–Bm–G). 4) Play or sequence one progression and identify its cadence.
+src: Original activity written for this lesson; harmony is standard music theory.
+st: Build triads on each scale degree | Label with Roman numerals | Analyze song chord charts | Transpose a progression | Identify cadences
+org: Song | Chords | Roman numerals | Key | Cadence
+an: Why do so many songs share I–V–vi–IV? | How do Roman numerals help with transposing? | Which cadence sounds most finished? | Which progression did you find in more than one song?
+pr: Analyze three songs' chord progressions in Roman numerals, transpose one into another key and identify its cadences.
+ex: Label || Label C–Am–F–G in C major. || Degrees || I–vi–IV–V || What genre uses it?
+ex: Transpose || Transpose I–V–vi–IV into G major. || Build in G || G–D–Em–C || Into D major?
+ex: Cadence || A phrase ends G–C in C major. Cadence? || V–I || Perfect (authentic) cadence || What is IV–I?
+ex: Blues || Write a 12-bar blues in A. || I = A, IV = D, V = E || A A A A | D D A A | E D A A || Try it in E.
+p: B || What is a chord progression? || A sequence of chords.
+p: B || What does an uppercase Roman numeral show? || A major chord.
+p: B || What does lowercase show? || A minor chord.
+p: B || What is the dominant? || The chord on the 5th degree (V).
+p: B || What is the subdominant? || The chord on the 4th degree (IV).
+p: I || In C major, what is vi? || A minor.
+p: I || In C major, what is ii? || D minor.
+p: I || In G major, what is V? || D major.
+p: I || In G major, what is vi? || E minor.
+p: I || What is a perfect cadence? || V–I.
+p: I || What is a plagal cadence? || IV–I.
+p: C || Transpose I–V–vi–IV into D major. || D–A–Bm–G.
+p: C || What is vii° in C major? || B diminished.
+p: C || Write a 12-bar blues in G. || G G G G | C C G G | D C G G.
+p: C || Why does a half cadence sound unfinished? || It ends on V, not the tonic.
+mis: Using uppercase for minor chords | Forgetting that vii° is diminished | Confusing plagal and perfect cadences
+et: Label a progression with Roman numerals. | Name the cadence V–I.
+mc: B || A progression is || a sequence of chords | one note | a scale | a rest
+mc: B || Uppercase numerals show || major chords | minor chords | rests | keys
+mc: B || Lowercase numerals show || minor chords | major chords | tempos | dynamics
+mc: B || V is the || dominant | subdominant | tonic | mediant
+mc: B || IV is the || subdominant | dominant | tonic | leading tone
+mc: B || A V–I cadence is || perfect | plagal | half | deceptive
+mc: I || In C major, vi is || A minor | E minor | D minor | F major
+mc: I || In C major, ii is || D minor | E minor | G major | B diminished
+mc: I || In G major, V is || D major | C major | E minor | A minor
+mc: I || IV–I is a || plagal cadence | perfect cadence | half cadence | modulation
+mc: C || I–V–vi–IV in D major is || D–A–Bm–G | D–G–A–Bm | D–E–F♯–G | D–A–Em–G
+mc: C || vii° in C major is || B diminished | B major | G major | A minor
+sa: B || What does a lowercase Roman numeral mean? || A minor chord.
+sa: B || What is the dominant chord? || The chord built on the 5th degree (V).
+sa: B || What is a perfect cadence? || V to I.
+sa: I || Label C–G–Am–F in C major. || I–V–vi–IV.
+sa: I || What is vi in G major? || E minor.
+sa: I || What is a plagal cadence? || IV to I.
+sa: C || Transpose I–V–vi–IV into G major. || G–D–Em–C.
+sa: C || Write a 12-bar blues progression in Roman numerals. || I I I I | IV IV I I | V IV I I.
+=== MU20.B1 1
+hook: Music changed dramatically between 1820 and 2000: from Chopin's emotional piano pieces to Stravinsky's riot-causing ballet and minimalist patterns that repeat for minutes.
+sc: I can describe features of Romantic music | I can describe features of several 20th-century styles | I can identify styles by listening
+v: Romantic period :: Roughly 1820–1900, music emphasizing emotion, expression and nationalism.
+v: rubato :: Flexible tempo for expression.
+v: nationalism :: Using folk music and themes from a composer's homeland.
+v: impressionism :: A style creating atmosphere and colour, associated with Debussy.
+v: atonal :: Music without a key centre.
+v: minimalism :: Music built from short repeated patterns that change slowly.
+ts: Romantic to Modern || Listening and history || How did music change from the Romantic period to the 20th century?
+tx: Romantic (about 1820–1900): ¶ • Emotion and expression; big dynamic contrasts; rubato. ¶ • Larger orchestras; virtuoso soloists (Liszt on piano, Paganini on violin). ¶ • Programme music that tells a story; nationalism (Dvořák, Grieg, Tchaikovsky). ¶ • Composers: Chopin, Schumann, Brahms, Tchaikovsky, Wagner. ¶ 20th century (many styles): ¶ • Impressionism: Debussy, Ravel; blurred harmonies, whole-tone scales, colour (Debussy's "Clair de lune", about 1905 publication). ¶ • Primitivism: Stravinsky's The Rite of Spring (1913), with pounding rhythms and dissonance; its premiere in Paris caused an uproar. ¶ • Atonality and twelve-tone (serialism): Schoenberg. ¶ • Jazz and its influence: Gershwin's Rhapsody in Blue (1924). ¶ • Minimalism: Steve Reich, Philip Glass (from the 1960s), with repeating patterns. ¶ Activity: listen to six excerpts; for each note instruments, dynamics, tempo, harmony and mood; match each to a style; complete a timeline.
+src: Original activity written for this lesson; dates and facts from standard music-history sources.
+st: Learn features of Romantic music | Learn several 20th-century styles | Listen to six excerpts | Match excerpts to styles | Build a timeline
+org: Style | Dates | Composers | Features | Excerpt
+an: How did Romantic composers express emotion? | Why did The Rite of Spring shock its audience? | How does minimalism differ from Romantic music? | Which style surprised you most?
+pr: Create an illustrated timeline from Romantic to minimalism with features, composers and one listening example per style.
+ex: Rubato || What is rubato? || Flexible tempo || Speeding up and slowing down for expression || Which composer used it often?
+ex: Rite || When did The Rite of Spring premiere? || Date || 1913, in Paris || What made it shocking?
+ex: Impressionism || Describe impressionist music. || Features || Blurred harmonies, colour and atmosphere || Name a composer.
+ex: Minimalism || Name two minimalist composers. || 1960s onward || Steve Reich and Philip Glass || What is phasing?
+p: B || When was the Romantic period? || About 1820–1900.
+p: B || What is rubato? || Flexible tempo for expression.
+p: B || What is nationalism in music? || Using folk music from a composer's homeland.
+p: B || Who is associated with impressionism? || Debussy (also Ravel).
+p: B || What is minimalism? || Music from repeated, slowly changing patterns.
+p: I || Name two Romantic composers. || Chopin and Tchaikovsky.
+p: I || What is programme music? || Music that tells a story or describes a scene.
+p: I || Who composed The Rite of Spring? || Igor Stravinsky.
+p: I || In what year did The Rite of Spring premiere? || 1913.
+p: I || What is atonal music? || Music without a key centre.
+p: I || Who developed twelve-tone technique? || Arnold Schoenberg.
+p: C || How did orchestras change in the Romantic period? || They grew larger.
+p: C || Why did The Rite of Spring cause an uproar? || Its dissonance, rhythms and dance shocked the audience.
+p: C || How did jazz influence 20th-century classical music? || Composers like Gershwin used jazz rhythms and harmonies.
+p: C || Compare Romantic and minimalist music. || Romantic is emotional and dramatic; minimalism is repetitive with gradual change.
+mis: Thinking all classical music is the same style | Thinking 20th-century music has only one style | Confusing impressionism with Romanticism
+et: Name two features of Romantic music. | Identify one 20th-century style and its composer.
+mc: B || The Romantic period was about || 1820–1900 | 1600–1750 | 1950–2000 | 1400–1500
+mc: B || Rubato means || flexible tempo | loud | short | silent
+mc: B || Nationalism uses || folk music from the homeland | only electronics | silence | jazz only
+mc: B || Impressionism is linked with || Debussy | Bach | Beethoven | Vivaldi
+mc: B || Minimalism uses || repeated patterns | huge contrasts only | no rhythm | improvised solos only
+mc: B || Programme music || tells a story | has no title | is only for dance | is silent
+mc: I || The Rite of Spring was composed by || Stravinsky | Debussy | Chopin | Glass
+mc: I || The Rite of Spring premiered in || 1913 | 1813 | 1963 | 1999
+mc: I || Twelve-tone technique was developed by || Schoenberg | Reich | Wagner | Grieg
+mc: I || Atonal music has || no key centre | one key | only major chords | only drums
+mc: C || Romantic orchestras became || larger | smaller | electronic | silent
+mc: C || Gershwin's Rhapsody in Blue blends || classical and jazz | rock and opera | folk and minimalism | hip-hop and baroque
+sa: B || What is rubato? || Flexible tempo used for expression.
+sa: B || What is minimalism? || Music built from short repeated patterns that change slowly.
+sa: B || Name a Romantic composer. || Chopin (also Tchaikovsky, Brahms or Wagner).
+sa: I || Who composed The Rite of Spring, and when did it premiere? || Igor Stravinsky, 1913.
+sa: I || What is atonal music? || Music without a key centre.
+sa: I || What is programme music? || Music that tells a story or describes a scene.
+sa: C || Why did The Rite of Spring shock its audience? || Its dissonance, pounding rhythms and choreography were new and startling.
+sa: C || Compare Romantic music with minimalism. || Romantic is dramatic and emotional; minimalism is repetitive with gradual change.
+=== MU20.B1 2
+hook: That swelling film score, the shimmering chords in jazz and the looping patterns in electronic dance music all have roots in music written over a century ago.
+sc: I can identify historical influences in modern music | I can compare a historical piece with a modern one | I can explain how styles evolve and borrow
+v: leitmotif :: A short musical idea linked to a character or idea, developed by Wagner.
+v: film score :: Music written to accompany a film.
+v: extended chord :: A chord with added notes beyond the triad, such as 7ths and 9ths.
+v: sample :: A piece of an existing recording reused in a new one.
+v: ostinato :: A short pattern that repeats persistently.
+v: evolution of style :: The way musical styles change and develop over time.
+ts: Then and Now || Comparative listening || How do historical styles connect to modern music?
+tx: Connections: ¶ • Wagner's leitmotif → film scores: John Williams uses themes for characters (for example the "Imperial March" for Darth Vader in Star Wars). ¶ • Romantic orchestration → epic film and video game music: big brass, strings and dynamic swells. ¶ • Debussy and Ravel's extended chords → jazz harmony (7ths, 9ths) and lo-fi music. ¶ • Minimalism (Reich, Glass) → electronic dance music and ambient music built on loops and gradual change. ¶ • Classical melodies in pop: sampling and interpolation (many songs reuse classical themes; for example, Pachelbel's Canon chord progression appears in many pop songs). ¶ • Ostinato: from Ravel's Boléro (1928) to riffs in rock and hip-hop. ¶ Activity: listen to three pairs (historical + modern). For each pair, complete a Venn diagram: shared features, differences, and the likely influence. Then find your own pair (teacher-approved) and present it in a 2-minute "musical family tree" talk.
+src: Original activity written for this lesson; examples from standard music-history sources.
+st: Learn key connections | Listen to three historical–modern pairs | Complete Venn diagrams | Find your own pair | Present a musical family tree
+org: Historical piece | Modern piece | Shared feature | Difference | Influence
+an: Which connection surprised you most? | How do film composers use leitmotifs? | How did minimalism influence electronic music? | Why do musicians borrow from the past?
+pr: Present a 2-minute "musical family tree" connecting a historical piece to a modern one, with listening evidence for at least two shared features.
+ex: Leitmotif || How does a film use a leitmotif? || Theme for a character || A theme plays whenever a character appears, changing with their situation || Name an example.
+ex: Ostinato || What is the ostinato in Boléro? || Repeated rhythm || A snare-drum rhythm repeated throughout the piece || Where do you hear ostinatos in pop?
+ex: Extended chords || Which composers' chords influenced jazz? || Impressionists || Debussy and Ravel || What chords did they use?
+ex: Minimalism to EDM || What do minimalism and EDM share? || Loops || Repetition with gradual change || What differs?
+p: B || What is a leitmotif? || A musical idea linked to a character or idea.
+p: B || Who developed the leitmotif? || Richard Wagner.
+p: B || What is a film score? || Music written for a film.
+p: B || What is an ostinato? || A short repeating pattern.
+p: B || What is a sample? || Part of an existing recording reused.
+p: I || Name a film composer who uses leitmotifs. || John Williams.
+p: I || What is an extended chord? || A chord with added notes like 7ths or 9ths.
+p: I || Which minimalist ideas appear in EDM? || Loops and gradual change.
+p: I || Which piece is famous for one long ostinato and crescendo? || Ravel's Boléro.
+p: I || When was Boléro composed? || 1928.
+p: I || Which Baroque piece's progression appears in many pop songs? || Pachelbel's Canon.
+p: C || Why do modern composers borrow historical techniques? || They work well and connect with listeners.
+p: C || How is a sample different from an influence? || A sample reuses a recording; an influence borrows ideas.
+p: C || How did Romantic orchestration shape game music? || Big orchestral sound creates drama and scale.
+p: C || Explain one historical–modern pair. || Answers vary.
+mis: Thinking modern music has no connection to classical music | Confusing sampling with influence | Thinking influence means copying
+et: Name one historical influence in modern music. | Describe a leitmotif.
+mc: B || A leitmotif is || a theme linked to a character | a rhythm | a key | a dance
+mc: B || The leitmotif was developed by || Wagner | Reich | Chopin | Debussy
+mc: B || A film score is || music for a film | a review | a ticket | a script
+mc: B || An ostinato || repeats | never repeats | is silent | is a key
+mc: B || A sample || reuses part of a recording | is a new instrument | is a tempo | is a lyric
+mc: B || Boléro was composed by || Ravel | Wagner | Glass | Bach
+mc: I || John Williams uses || leitmotifs | twelve-tone only | no themes | silence
+mc: I || An extended chord adds || 7ths or 9ths | rests | drums | lyrics
+mc: I || EDM borrows from minimalism || loops and gradual change | twelve-tone rows | rubato only | opera
+mc: I || Boléro was composed in || 1928 | 1828 | 1728 | 1998
+mc: C || A sample differs from an influence because it || reuses a recording | borrows ideas only | is always classical | is illegal always
+mc: C || Pachelbel's Canon is from the || Baroque period | Romantic period | 20th century | Middle Ages
+sa: B || What is a leitmotif? || A short musical idea linked to a character or idea.
+sa: B || What is an ostinato? || A short pattern that repeats persistently.
+sa: B || What is a film score? || Music written to accompany a film.
+sa: I || Name a film composer who uses leitmotifs. || John Williams.
+sa: I || What is an extended chord? || A chord with added notes such as 7ths or 9ths.
+sa: I || How did minimalism influence electronic music? || Through loops and gradual change.
+sa: C || What's the difference between a sample and an influence? || A sample reuses a recording; an influence borrows ideas or techniques.
+sa: C || Why do modern musicians borrow from the past? || The techniques work and connect with listeners.
+=== MU20.C1 1
+hook: Taking a song and making it work for your ensemble — a string quartet version of a pop hit, a ukulele cover of a film theme — is arranging. It's a creative skill professionals use daily.
+sc: I can write an arrangement for a small ensemble | I can assign melody, harmony, bass and rhythm parts | I can rehearse my arrangement with others
+v: arrangement :: A version of a piece adapted for particular instruments or voices.
+v: lead sheet :: A score showing melody, lyrics and chord symbols.
+v: voicing :: How the notes of a chord are spread among instruments.
+v: countermelody :: A secondary melody played against the main melody.
+v: range :: The lowest to highest notes an instrument or voice can play comfortably.
+v: transposition :: Writing music in a different key.
+ts: Arrange It || Arranging project || How do I write and rehearse an arrangement?
+tx: Steps: ¶ 1) Choose a song (public domain or teacher-approved) and get a lead sheet. ¶ 2) List your ensemble (e.g. voice, ukulele, keyboard, bass, cajón). Check each instrument's range. ¶ 3) Assign roles: melody (voice or lead instrument); harmony (chords on ukulele or keyboard); bass (root notes); rhythm (percussion groove); optional countermelody. ¶ 4) Plan form and contrast: intro (just chords), verse (thin texture), chorus (everyone), bridge (new texture), outro. ¶ 5) Write parts: notation software (e.g. MuseScore) or clear chord charts with rhythm notes. ¶ 6) Check key: choose a key that suits the singer's range; transpose if needed. ¶ 7) Rehearse: run sections, fix balance, revise parts. ¶ Example: in C major, a bass part for C–G–Am–F plays C, G, A, F on beat 1 of each bar. ¶ Activity: draft your arrangement plan and first section today; rehearse it with your group.
+src: Original activity written for this lesson.
+st: Choose a song and get the lead sheet | List instruments and ranges | Assign melody, harmony, bass and rhythm | Plan form and contrast | Write and rehearse the first section
+org: Section | Melody | Harmony | Bass | Rhythm | Texture
+an: How did instrument ranges shape your choices? | Where does texture change, and why? | Did you need to transpose? | What did the first rehearsal reveal?
+pr: Submit an arrangement plan and written parts for at least one full section, plus notes from your first rehearsal.
+ex: Bass line || Chords: G–D–Em–C. Bass notes? || Roots || G, D, E, C || How could you add movement?
+ex: Range || The singer can't reach the high notes. Fix? || Transpose || Move the song to a lower key || How far?
+ex: Contrast || How do you make the chorus bigger? || Texture || Add all instruments and a fuller rhythm || How could the verse be thinner?
+ex: Transpose || Transpose C–G–Am–F down a whole step. || Down 2 half steps || B♭–F–Gm–E♭ || Why might you do this?
+p: B || What is an arrangement? || A version adapted for particular instruments.
+p: B || What is a lead sheet? || Melody, lyrics and chord symbols.
+p: B || What is a countermelody? || A secondary melody against the main one.
+p: B || What is range? || The lowest to highest comfortable notes.
+p: B || What is transposition? || Writing music in a different key.
+p: I || What does the bass usually play? || Chord roots.
+p: I || Bass notes for C–G–Am–F? || C, G, A, F.
+p: I || Why check instrument ranges? || So parts are playable.
+p: I || How can you create contrast? || Change texture between sections.
+p: I || What is voicing? || How chord notes are spread among instruments.
+p: I || Why choose a key for the singer? || So the melody fits their range.
+p: C || Transpose G–D–Em–C up a whole step. || A–E–F♯m–D.
+p: C || How does a countermelody add interest? || It creates a second line that complements the melody.
+p: C || Why keep the verse texture thinner? || So the chorus feels bigger.
+p: C || Transpose C–G–Am–F down a whole step. || B♭–F–Gm–E♭.
+mis: Giving every instrument the melody | Ignoring ranges | Keeping the same texture all song
+et: Describe your ensemble's roles. | Explain one contrast choice.
+mc: B || An arrangement is || a version for particular instruments | the original recording | a lyric sheet | a tempo
+mc: B || A lead sheet shows || melody, lyrics and chords | only drums | only bass | the full orchestra
+mc: B || A countermelody is || a secondary melody | the bass line | the beat | the lyrics
+mc: B || Range is || lowest to highest notes | tempo | volume | key
+mc: B || Transposition || changes key | changes tempo | changes lyrics | changes form
+mc: B || The bass usually plays || chord roots | the melody | the lyrics | the drums
+mc: I || Bass notes for C–G–Am–F are || C, G, A, F | C, E, G, A | E, B, C, A | G, D, E, C
+mc: I || Check ranges so parts are || playable | louder | faster | shorter
+mc: I || Contrast comes from || changing texture | identical sections | no chorus | one instrument
+mc: I || Voicing means || spreading chord notes | singing loudly | tuning | lyrics
+mc: C || G–D–Em–C up a whole step is || A–E–F♯m–D | A–D–Em–C | F–C–Dm–B♭ | G♯–D♯–Fm–C♯
+mc: C || A thin verse makes the chorus feel || bigger | smaller | slower | identical
+sa: B || What is an arrangement? || A version of a piece adapted for particular instruments or voices.
+sa: B || What is a lead sheet? || A score showing melody, lyrics and chord symbols.
+sa: B || What is a countermelody? || A secondary melody played against the main melody.
+sa: I || What are the bass notes for G–D–Em–C? || G, D, E, C.
+sa: I || Why check instrument ranges? || So every part is playable.
+sa: I || How can you make a chorus feel bigger? || Add instruments and a fuller rhythm.
+sa: C || Transpose C–G–Am–F up a whole step. || D–A–Bm–G.
+sa: C || Why might you transpose a song? || To fit the singer's range.
+=== MU20.C1 2
+hook: Your arrangement only truly exists when it's played. Performing it shows whether your choices work, and gives you the satisfaction of hearing your ideas come alive.
+sc: I can perform my arrangement accurately with an ensemble | I can make musical adjustments during rehearsal | I can evaluate the arrangement and performance
+v: run-through :: Playing the whole piece without stopping.
+v: intonation :: Playing or singing in tune.
+v: ensemble precision :: Starting, stopping and changing together.
+v: dynamics :: Loudness and softness.
+v: feedback :: Comments that help improve a performance.
+v: revision :: Changing parts to improve the arrangement.
+ts: Perform the Arrangement || Ensemble performance || How do we perform and evaluate our arrangement?
+tx: Final rehearsal (25 minutes): ¶ 1) Tune all instruments. ¶ 2) Run-through; note problems. ¶ 3) Fix: precision (count-ins, cues for endings), balance (melody clear), dynamics (verse softer, chorus louder), intonation. ¶ 4) Revise parts if something doesn't work (simplify a hard rhythm, move a part to a different octave). ¶ 5) Final run and recording. ¶ Performance (class concert): introduce your arrangement (title, original artist, your changes). ¶ Evaluation rubric (each 1–4): accuracy, ensemble precision, balance, dynamics and contrast, creativity of arrangement. ¶ Self and peer evaluation: listen to your recording; write two strengths and two improvements; compare with peer feedback.
+src: Original activity written for this lesson.
+st: Tune and run through | Fix precision, balance and dynamics | Revise parts where needed | Perform and introduce the arrangement | Evaluate with rubric and recording
+org: Criterion | Self score | Peer score | Evidence | Next step
+an: Which revision improved the arrangement most? | How did the recording compare with how it felt to play? | Where was balance strongest? | What would you change in a second version?
+pr: Perform your arrangement for the class and submit a recording with a rubric-based self-evaluation and peer feedback summary.
+ex: Simplify || The bassist can't play a fast rhythm. Fix? || Revise || Simplify to root notes on beats 1 and 3 || Does the song still work?
+ex: Intonation || The ukulele sounds out of tune. Fix? || Tune || Use a tuner before playing || When else should you check?
+ex: Dynamics || The whole song is loud. Fix? || Contrast || Play the verse softer and save full volume for the chorus || Why?
+ex: Rubric || You scored 3 on balance. Next step? || Specific action || Lower accompaniment volume in verses so the melody is clearer || How will you check?
+p: B || What is a run-through? || Playing the whole piece without stopping.
+p: B || What is intonation? || Playing or singing in tune.
+p: B || What is ensemble precision? || Starting, stopping and changing together.
+p: B || What is revision? || Changing parts to improve the arrangement.
+p: B || What is feedback? || Comments that help improve a performance.
+p: I || Why tune before playing? || So the ensemble plays in tune.
+p: I || How can you fix a part that's too hard? || Simplify it.
+p: I || Why record the performance? || To hear it objectively.
+p: I || How can dynamics improve an arrangement? || They create contrast and shape.
+p: I || What should you say when introducing your arrangement? || Title, original artist and your changes.
+p: I || How do you improve endings? || Agree on a cue.
+p: C || Why compare self and peer evaluation? || To see your performance from more than one view.
+p: C || How can moving a part to another octave help? || It can fix range problems or clashes.
+p: C || What makes an arrangement creative? || New textures, voicings or rhythms that suit the ensemble.
+p: C || Write one strength and one improvement for your performance. || Answers vary.
+mis: Never revising parts after rehearsal | Skipping tuning | Playing everything at the same volume
+et: Name one revision you made. | Give one rubric-based next step.
+mc: B || A run-through is || playing without stopping | tuning only | a warm-up | a review
+mc: B || Intonation is || playing in tune | playing loudly | playing fast | reading music
+mc: B || Ensemble precision is || changing together | playing alone | playing loudly | improvising
+mc: B || Revision means || improving parts | deleting the song | performing | tuning
+mc: B || Feedback helps || improve performance | end rehearsal | change instruments | skip practice
+mc: B || Tune instruments || before playing | after the concert | never | only at home
+mc: I || A part that's too hard can be || simplified | ignored | played faster | deleted always
+mc: I || Recording helps you || hear the performance objectively | skip practice | change keys | add members
+mc: I || Dynamics create || contrast | intonation | tuning | form
+mc: I || Introduce an arrangement with || title, artist and changes | your address | the price | nothing
+mc: C || Moving a part to another octave can || fix range problems | ruin it always | change the key | add lyrics
+mc: C || Self and peer evaluation together give || more than one view | the same view | no view | a grade only
+sa: B || What is intonation? || Playing or singing in tune.
+sa: B || What is ensemble precision? || Starting, stopping and changing together.
+sa: B || What is revision? || Changing parts to improve the arrangement.
+sa: I || How can you fix a part that is too hard? || Simplify the rhythm or notes.
+sa: I || Why record your performance? || To hear it objectively and find improvements.
+sa: I || How can dynamics improve an arrangement? || Contrast between soft and loud sections shapes the song.
+sa: C || Why compare self and peer evaluation? || To see the performance from more than one view.
+sa: C || What makes an arrangement creative? || New textures, voicings or rhythms that suit the ensemble.
+=== MU20.D1 1
+hook: A MIDI performance played by hand is never perfectly in time, and every note may hit at the same loudness. Quantize and velocity editing let you tighten a part or make it sound more human.
+sc: I can record or enter MIDI notes in a DAW | I can quantize notes to the grid | I can edit velocity for expression
+v: MIDI :: Musical Instrument Digital Interface, data describing notes rather than sound.
+v: piano roll :: A DAW editor showing MIDI notes as bars on a grid.
+v: quantize :: Moving notes to the nearest grid position.
+v: velocity :: How hard a note is played, from 0 to 127 in MIDI.
+v: grid resolution :: The size of grid divisions, such as 1/8 or 1/16 notes.
+v: humanize :: Adding small variations so MIDI sounds less mechanical.
+ts: MIDI Editing || DAW workshop || How do I edit MIDI with quantize and velocity?
+tx: MIDI records which note, when, how long and how hard (velocity), not the sound itself, so you can change the instrument afterwards. ¶ Quantize: ¶ • Choose a grid resolution matching the part: 1/8 for simple parts, 1/16 for fast hi-hats. ¶ • Full quantize snaps notes exactly; partial (e.g. 50% strength) moves them halfway for a natural feel. ¶ • Swing quantize delays every second 8th or 16th note for a swung groove. ¶ Velocity (0–127): ¶ • Accent important beats (e.g. kick on beat 1 at 110, ghost snare notes at 40). ¶ • Shape melodic phrases: rise toward the peak, fall at the end. ¶ • Hi-hats with all velocities at 127 sound robotic; vary between about 70 and 100. ¶ Timing maths: at 120 BPM, a quarter note is 0.5 s, an 8th is 0.25 s and a 16th is 0.125 s. ¶ Activity: record a drum part and a melody with a MIDI keyboard (or draw them in the piano roll). Quantize the drums at 1/16; quantize the melody at 50% strength. Edit velocities for accents and phrasing, then compare before and after.
+src: Original activity written for this lesson.
+st: Record or draw MIDI parts | Choose a grid resolution | Quantize drums and melody | Edit velocities | Compare before and after
+org: Part | Grid | Quantize strength | Velocity range | Result
+an: How did quantizing change the feel? | Why use partial quantize on the melody? | How did velocity editing add expression? | When might you not want to quantize?
+pr: Submit before-and-after versions of a MIDI drum part and melody, with notes on your quantize settings and velocity choices.
+ex: 16th note || At 120 BPM, how long is a 16th note? || Quarter = 0.5 s || 0.5 ÷ 4 = 0.125 s || How long is an 8th?
+ex: Velocity || Set a ghost note velocity. || Low velocity || About 30–50 || Why so low?
+ex: Partial quantize || A note is 20 ms late. 50% quantize moves it to? || Halfway || 10 ms late || Why keep some lateness?
+ex: Change instrument || You recorded piano MIDI but want strings. Re-record? || MIDI is data || No; change the instrument plugin || Why can MIDI do this?
+p: B || What is MIDI? || Data describing notes, not sound.
+p: B || What is a piano roll? || A grid editor showing MIDI notes.
+p: B || What is quantize? || Moving notes to the nearest grid position.
+p: B || What is velocity? || How hard a note is played.
+p: B || What is the MIDI velocity range? || 0 to 127.
+p: I || At 120 BPM, how long is a quarter note? || 0.5 seconds.
+p: I || At 120 BPM, how long is an 8th note? || 0.25 seconds.
+p: I || What grid suits fast hi-hats? || 1/16.
+p: I || What is partial quantize? || Moving notes only part way to the grid.
+p: I || What is swing quantize? || Delaying every second subdivision for a swung feel.
+p: I || Why vary hi-hat velocity? || To avoid a robotic sound.
+p: C || At 90 BPM, how long is a 16th note? || About 0.167 seconds.
+p: C || A note is 30 ms early. Where does 50% quantize move it? || 15 ms early.
+p: C || When might you avoid quantizing? || When a loose, human feel is wanted.
+p: C || How can velocity shape a melodic phrase? || Rise toward the peak and fall at the end.
+mis: Thinking MIDI is recorded sound | Quantizing everything at 100% always | Leaving all velocities at maximum
+et: Explain what quantize does. | Describe one velocity choice.
+mc: B || MIDI is || note data | recorded audio | a microphone | a speaker
+mc: B || A piano roll || shows MIDI notes on a grid | is a real piano | is sheet music only | is a mixer
+mc: B || Quantize || moves notes to the grid | changes key | adds reverb | exports
+mc: B || Velocity is || how hard a note is played | the tempo | the pitch | the length only
+mc: B || MIDI velocity ranges from || 0 to 127 | 0 to 100 | 1 to 10 | 0 to 255
+mc: B || Ghost notes have || low velocity | maximum velocity | no timing | high pitch
+mc: I || At 120 BPM, an 8th note is || 0.25 s | 0.5 s | 0.125 s | 1 s
+mc: I || At 120 BPM, a 16th note is || 0.125 s | 0.25 s | 0.5 s | 0.0625 s
+mc: I || Partial quantize || moves notes part way | moves them fully | deletes notes | doubles them
+mc: I || Swing quantize || delays every second subdivision | speeds up everything | removes notes | changes key
+mc: C || A note 30 ms early at 50% quantize ends up || 15 ms early | on the grid | 30 ms late | 60 ms early
+mc: C || Avoid quantizing when you want || a loose, human feel | perfect timing | electronic precision | a click track
+sa: B || What is MIDI? || Data describing which notes are played, when and how hard.
+sa: B || What does quantize do? || Moves notes to the nearest grid position.
+sa: B || What is velocity? || How hard a note is played, from 0 to 127.
+sa: I || At 120 BPM, how long is a 16th note? || 0.125 seconds.
+sa: I || What is partial quantize? || Moving notes only part of the way to the grid for a natural feel.
+sa: I || Why vary hi-hat velocity? || To make the part sound less robotic.
+sa: C || A note is 20 ms late. Where does 50% quantize put it? || 10 ms late.
+sa: C || Why can you change a MIDI part's instrument after recording? || MIDI stores note data, not sound.
+=== MU20.D1 2
+hook: You've got all your parts. Now, mixing makes sure the kick punches, the bass is felt, the vocals sit on top and nothing fights for space.
+sc: I can balance levels in a MIDI arrangement | I can use panning, EQ and reverb | I can export a clean, balanced mix
+v: mix :: Balancing and shaping all tracks into a final stereo track.
+v: fader :: A slider controlling a track's volume.
+v: pan :: Placing a sound left or right in the stereo field.
+v: EQ :: Equalization, boosting or cutting frequency ranges.
+v: reverb :: An effect that adds a sense of space.
+v: headroom :: Space between the loudest peaks and clipping (0 dBFS).
+ts: Mix It || Mixing workshop || How do I mix a MIDI arrangement?
+tx: Mixing process: ¶ 1) Levels: start with all faders down; bring up the kick and bass, then add other parts around them. Aim for master peaks around −6 dBFS for headroom. ¶ 2) Panning: keep kick, bass, snare and lead vocal or melody in the centre; pan hi-hats, guitars, keys and backing parts left or right (e.g. 30% L, 30% R). ¶ 3) EQ: cut low frequencies (below about 100 Hz) from parts that don't need them (pads, hi-hats) so bass and kick have room; cut harsh frequencies rather than boosting lots. ¶ 4) Reverb: use a little on melody and pads for space; keep kick and bass mostly dry. ¶ 5) Check: listen on headphones and speakers; compare with a reference track; check mono to ensure nothing disappears. ¶ Frequency guide: sub-bass 20–60 Hz; bass 60–250 Hz; mids 250 Hz–4 kHz; highs 4–20 kHz. Human hearing is about 20 Hz–20 kHz. ¶ Activity: mix your MIDI arrangement from last lesson using these steps, then export a WAV with no clipping.
+src: Original activity written for this lesson.
+st: Set levels starting with kick and bass | Pan parts across the stereo field | EQ to make space | Add reverb carefully | Check and export
+org: Track | Level | Pan | EQ change | Reverb
+an: Which tracks did you keep centred, and why? | How did EQ cuts clear up the mix? | How much reverb was too much? | How did your mix compare with the reference track?
+pr: Export a balanced mix with no clipping and submit a mix sheet listing level, pan, EQ and reverb choices for each track.
+ex: Pan || Where should the kick and bass go? || Centre || Centre, because they carry the low end and foundation || Where could hi-hats go?
+ex: EQ cut || A pad muddies the bass. Fix? || High-pass || Cut frequencies below about 100–150 Hz on the pad || Why cut rather than boost?
+ex: Headroom || The master peaks at 0 dBFS. Problem? || No headroom || Risk of clipping; lower levels to peak around −6 dBFS || How?
+ex: Frequency || Which range holds the bass guitar's fundamental notes? || Guide || About 60–250 Hz || Where is cymbal sizzle?
+p: B || What is a mix? || Balancing tracks into a final stereo track.
+p: B || What is a fader? || A slider controlling track volume.
+p: B || What does pan do? || Places sound left or right.
+p: B || What is EQ? || Boosting or cutting frequency ranges.
+p: B || What does reverb add? || A sense of space.
+p: I || Which parts usually stay centred? || Kick, bass, snare and lead.
+p: I || What is headroom? || Space between peaks and clipping.
+p: I || What is the range of human hearing? || About 20 Hz to 20 kHz.
+p: I || Why cut lows from hi-hats and pads? || To make room for kick and bass.
+p: I || What frequency range is bass? || About 60–250 Hz.
+p: I || Why check a mix in mono? || To make sure nothing disappears.
+p: C || Why cut frequencies rather than boost? || It clears space without adding harshness or clipping.
+p: C || Why keep bass mostly dry of reverb? || Reverb on low end makes the mix muddy.
+p: C || Why compare with a reference track? || To check balance and tone against a professional mix.
+p: C || What range is 4–20 kHz? || Highs.
+mis: Turning everything up instead of balancing | Panning bass and kick to one side | Drenching every track in reverb
+et: Explain one EQ choice. | Name what you kept in the centre and why.
+mc: B || A mix || balances tracks | records audio | writes lyrics | tunes
+mc: B || A fader controls || volume | pitch | tempo | key
+mc: B || Panning places sound || left or right | higher or lower | faster or slower | louder only
+mc: B || EQ adjusts || frequency ranges | tempo | lyrics | form
+mc: B || Reverb adds || space | pitch | tempo | lyrics
+mc: B || Kick and bass are usually || centred | hard left | hard right | muted
+mc: I || Headroom is || space before clipping | a studio room | a reverb | a pan setting
+mc: I || Human hearing spans about || 20 Hz–20 kHz | 2 Hz–2 kHz | 200 Hz–200 kHz | 50–500 Hz
+mc: I || Bass sits around || 60–250 Hz | 4–20 kHz | 20–60 kHz | 1–2 Hz
+mc: I || Cutting lows from pads || makes room for bass | adds bass | adds reverb | changes key
+mc: C || Cutting is often better than boosting because it || avoids harshness and clipping | is louder | adds bass | is required
+mc: C || Reverb on bass can || make the mix muddy | clarify it | add punch | tune it
+sa: B || What does pan do? || Places a sound left or right in the stereo field.
+sa: B || What is EQ? || Boosting or cutting frequency ranges.
+sa: B || What is headroom? || Space between the loudest peaks and clipping.
+sa: I || Which tracks usually stay centred? || Kick, bass, snare and the lead.
+sa: I || What is the approximate range of human hearing? || 20 Hz to 20 kHz.
+sa: I || Why cut low frequencies from pads? || To make room for the kick and bass.
+sa: C || Why keep the bass mostly dry of reverb? || Reverb on low frequencies makes the mix muddy.
+sa: C || Why check your mix in mono? || To make sure no parts disappear.
