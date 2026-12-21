@@ -1,0 +1,456 @@
+=== CHI30.A1 1
+hook: Mandarin is the most spoken first language in the world. Knowing it can open careers in business, diplomacy, tourism, translation, education and technology.
+sc: I can describe careers that use Mandarin | I can use career and workplace vocabulary | I can explain how Mandarin skills are valuable using 对…有帮助 and 能
+v: 职业 (zhíyè) :: career, occupation
+v: 工作 (gōngzuò) :: work, job
+v: 翻译 (fānyì) :: translator; to translate
+v: 外交官 (wàijiāoguān) :: diplomat
+v: 对…有帮助 (duì… yǒu bāngzhù) :: to be helpful for
+v: 机会 (jīhuì) :: opportunity
+ts: 用中文的职业 || Career exploration || Which careers use Mandarin?
+tx: Careers: 翻译 (translator/interpreter), 外交官 (diplomat), 老师 (teacher), 导游 (dǎoyóu, tour guide), 商人 (shāngrén, businessperson), 记者 (jìzhě, journalist), 律师 (lǜshī, lawyer), 医生 (yīshēng, doctor), 工程师 (gōngchéngshī, engineer), 程序员 (chéngxùyuán, programmer). ¶ Contexts: Canada–China trade; tourism; international companies; healthcare for Mandarin-speaking patients; government and diplomacy; education. ¶ Facts: Mandarin is spoken as a first language by roughly 900+ million people; in Canada, Mandarin and Cantonese are among the most common non-official languages spoken at home (check Statistics Canada for current figures). ¶ Phrases: ¶ • 会说中文对找工作有帮助。(Speaking Chinese is helpful for finding a job.) ¶ • 如果你会说中文，你能跟更多的人交流。(If you speak Chinese, you can communicate with more people.) ¶ • 我对…感兴趣。(Wǒ duì… gǎn xìngqù, I'm interested in...) ¶ • 我想当一名… (Wǒ xiǎng dāng yì míng…, I want to be a...) ¶ • 这个工作需要… (This job requires...) ¶ Activity: research one career that uses Mandarin: duties (工作内容), skills (需要什么能力), education, and how Mandarin helps; present in a short talk.
+src: Original activity written for this lesson; check Statistics Canada and other reliable sources for current language data.
+st: Learn career vocabulary | Learn phrases for interests and goals | Research a career using Mandarin | Explain how Mandarin helps | Present your findings
+org: 职业 | 工作内容 | 需要的能力 | 中文怎么有帮助
+an: Which career interests you most, and why? | How does Mandarin create opportunities in Canada? | What skills besides language does the career need? | How might AI translation change these careers?
+pr: Give a 2-minute talk in Mandarin about a career that uses Mandarin, including duties, skills, education and how Mandarin helps.
+ex: Want to be || "I want to be a translator." || 当一名 || 我想当一名翻译。 || "a doctor"?
+ex: Helpful || "Speaking Chinese helps with business." || 对…有帮助 || 会说中文对做生意有帮助。 || Another field?
+ex: Interest || "I'm interested in diplomacy." || 对…感兴趣 || 我对外交感兴趣。 || Add a reason.
+ex: Requires || "This job requires good communication skills." || 需要 || 这个工作需要很好的沟通能力。 || Add another skill.
+p: B || What is 职业? || Career.
+p: B || What is 翻译? || Translator; to translate.
+p: B || What is 外交官? || Diplomat.
+p: B || What is 导游? || Tour guide.
+p: B || What does 机会 mean? || Opportunity.
+p: I || Translate: "I want to be a teacher." || 我想当一名老师。
+p: I || Translate: "Speaking Chinese is helpful for finding a job." || 会说中文对找工作有帮助。
+p: I || Translate: "I'm interested in business." || 我对商业感兴趣。
+p: I || What is 工程师? || Engineer.
+p: I || What does 需要 mean? || To need, require.
+p: I || What is 记者? || Journalist.
+p: C || Translate: "If you speak Chinese, you can communicate with more people." || 如果你会说中文，你就能跟更多的人交流。
+p: C || How might AI translation affect language careers? || It may change tasks, but human skills like cultural understanding remain valuable.
+p: C || Translate: "This job requires creativity and teamwork." || 这个工作需要创造力和团队合作。
+p: C || Describe a career and how Mandarin helps. || Answers vary.
+mis: Thinking Mandarin is useful only for translators | Saying 我想是 instead of 我想当 | Forgetting 对 in 对…感兴趣
+et: Name two careers that use Mandarin. | Explain how Mandarin helps in one.
+mc: B || 职业 is || career | school | salary | company
+mc: B || 翻译 is || translator | teacher | tourist | doctor
+mc: B || 外交官 is || diplomat | foreigner | police officer | pilot
+mc: B || 导游 is || tour guide | driver | waiter | singer
+mc: B || 机会 is || opportunity | machine | meeting | plan
+mc: B || 工程师 is || engineer | programmer | nurse | lawyer
+mc: I || "I want to be a teacher" is || 我想当一名老师。 | 我想是一名老师。 | 我当想老师。 | 我要是老师了。
+mc: I || "Helpful for finding a job" is || 对找工作有帮助 | 有帮助找工作对 | 找工作对帮助有 | 帮助对找工作
+mc: I || "I'm interested in business" is || 我对商业感兴趣。 | 我感兴趣商业。 | 我商业对感兴趣。 | 我对感兴趣商业。
+mc: I || 需要 means || require | want only | know | have
+mc: C || "If you speak Chinese, you can..." is || 如果你会说中文，你就能… | 因为你会说中文，所以… | 虽然你会说中文，但是… | 你说中文如果能…
+mc: C || Human translators remain valuable for || cultural understanding | nothing | speed only | typing
+sa: B || What does 职业 mean? || Career, occupation.
+sa: B || How do you say "I want to be a doctor"? || 我想当一名医生。
+sa: B || What does 机会 mean? || Opportunity.
+sa: I || Translate: "Chinese is helpful for working in tourism." || 中文对在旅游业工作有帮助。
+sa: I || Translate: "I'm interested in technology." || 我对科技感兴趣。
+sa: I || Name three careers that can use Mandarin. || Translator, diplomat and businessperson.
+sa: C || Translate: "This job requires good Chinese and English." || 这个工作需要很好的中文和英文。
+sa: C || Why are human language skills still valuable with AI translation? || People bring cultural understanding, judgment and relationships that machines can't fully replace.
+=== CHI30.A1 2
+hook: 我的计划是先上大学学商业，然后去中国工作两年。(Wǒ de jìhuà shì xiān shàng dàxué xué shāngyè, ránhòu qù Zhōngguó gōngzuò liǎng nián.) Presenting your future plan in Mandarin combines everything: sequence, reasons, conditions and goals.
+sc: I can present a future plan with sequence, reasons and goals | I can use 打算, 希望, 将来 and 以后 | I can deliver a structured presentation and answer questions
+v: 计划 (jìhuà) :: plan
+v: 将来 (jiānglái) :: in the future
+v: 希望 (xīwàng) :: to hope
+v: 目标 (mùbiāo) :: goal
+v: 毕业 (bìyè) :: to graduate
+v: 大学 (dàxué) :: university
+ts: 我的将来 || Presentation || How do I present my future plan in Mandarin?
+tx: Structure (2–3 minutes): ¶ 1) 开头 (opening): 大家好！今天我想介绍一下我的将来计划。¶ 2) 目标: 我的目标是当一名… ¶ 3) 计划 (sequence): 高中毕业以后，我打算先…，然后…，最后… ¶ 4) 原因: 因为我对…感兴趣，所以… ¶ 5) 中文的作用: 会说中文对我的计划有帮助，因为… ¶ 6) 困难与解决: 虽然…很难，但是我会… ¶ 7) 结尾: 总之，我希望… 谢谢大家！¶ Time expressions: 明年 (next year), 高中毕业以后 (after graduating from high school), 三年以后 (three years later), 将来 (in the future), 十年后 (in ten years). ¶ Duration: 我打算在中国工作两年。(Duration after the verb phrase.) ¶ Answering questions: 这是个好问题。我觉得… / 我还不太确定，不过… ¶ Activity: complete a planning chart; write a script with notes; rehearse with a partner; present; answer two questions.
+src: Original activity written for this lesson.
+st: Set a goal | Plan the sequence | Explain reasons with 因为…所以… | Address challenges with 虽然…但是… | Present and answer questions
+org: 部分 | 内容 | 用的语法
+an: What is your main goal? | How did you sequence your plan? | What challenges might you face? | How will Mandarin help your plan?
+pr: Give a 2–3 minute presentation in Mandarin about your future plan with a goal, sequence, reasons, challenges and how Mandarin helps, then answer two questions.
+ex: Opening || Start your presentation. || Greeting || 大家好！今天我想介绍一下我的将来计划。 || How would you end?
+ex: Sequence || "After graduating, I'll first go to university, then work." || 以后 + 先…然后… || 高中毕业以后，我打算先上大学，然后工作。 || Add 最后.
+ex: Duration || "I plan to work in China for two years." || Duration after verb || 我打算在中国工作两年。 || "study for four years"?
+ex: Challenge || "Although it's hard, I will keep trying." || 虽然…但是… || 虽然很难，但是我会继续努力。 || Name a specific challenge.
+p: B || What is 计划? || Plan.
+p: B || What does 将来 mean? || In the future.
+p: B || What does 希望 mean? || To hope.
+p: B || What is 目标? || Goal.
+p: B || What does 毕业 mean? || To graduate.
+p: I || Translate: "My goal is to become an engineer." || 我的目标是当一名工程师。
+p: I || Translate: "After graduating from high school..." || 高中毕业以后…
+p: I || Translate: "I hope to work in Shanghai." || 我希望在上海工作。
+p: I || Translate: "I plan to study for four years." || 我打算学习四年。
+p: I || How do you open a presentation? || 大家好！
+p: I || How do you thank the audience? || 谢谢大家！
+p: C || Translate: "Because I'm interested in medicine, I want to study biology." || 因为我对医学感兴趣，所以我想学生物。
+p: C || Translate: "Although university is expensive, I will apply for scholarships." || 虽然上大学很贵，但是我会申请奖学金。
+p: C || Translate: "That's a good question; I'm not sure yet, but..." || 这是个好问题，我还不太确定，不过…
+p: C || Write your goal and first step. || Answers vary.
+mis: Putting duration before the verb | Forgetting 以后 after a time clause | Reading the script instead of presenting
+et: State your goal. | Describe two steps in order.
+mc: B || 计划 means || plan | goal | future | university
+mc: B || 将来 means || in the future | in the past | now | soon only
+mc: B || 希望 means || hope | wish only for others | rest | plan
+mc: B || 目标 means || goal | eye | target only in sport | wood
+mc: B || 毕业 means || graduate | begin | study | finish work
+mc: B || 大学 is || university | high school | big school | college only
+mc: I || "My goal is to be an engineer" is || 我的目标是当一名工程师。 | 我的目标当是工程师。 | 我目标工程师是。 | 我是目标工程师。
+mc: I || "After graduating from high school" is || 高中毕业以后 | 以后高中毕业 | 毕业高中以后 | 高中以后毕业
+mc: I || "I plan to study for four years" is || 我打算学习四年。 | 我打算四年学习。 | 我四年打算学习。 | 我打算学四习年。
+mc: I || To thank the audience, say || 谢谢大家！ | 大家好！ | 再见大家！ | 不客气！
+mc: C || "Although university is expensive, I'll apply for scholarships" is || 虽然上大学很贵，但是我会申请奖学金。 | 因为上大学很贵，所以我会申请奖学金。 | 上大学很贵但是虽然申请。 | 虽然我申请奖学金，但是上大学很贵。
+mc: C || "I'm not sure yet, but" is || 我还不太确定，不过 | 我已经确定，所以 | 我不确定还，但 | 我确定不太还
+sa: B || What does 目标 mean? || Goal.
+sa: B || How do you say "university"? || 大学 (dàxué).
+sa: B || How do you open a presentation in Mandarin? || 大家好！
+sa: I || Translate: "After graduating, I plan to travel for one year." || 毕业以后，我打算旅行一年。
+sa: I || Translate: "I hope to become a doctor in the future." || 我希望将来当一名医生。
+sa: I || Where does duration go in a sentence like "work for two years"? || After the verb: 工作两年.
+sa: C || Translate: "Because I like languages, I want to be a translator; Chinese will help me." || 因为我喜欢语言，所以我想当翻译；中文会对我有帮助。
+sa: C || Translate: "In short, I hope to use Chinese in my future job." || 总之，我希望在将来的工作中用中文。
+=== CHI30.B1 1
+hook: 如果明天下雨，我们就不去爬山了。(Rúguǒ míngtiān xià yǔ, wǒmen jiù bú qù pá shān le.) "If it rains tomorrow, we won't go hiking." The pair 如果…就… expresses conditions.
+sc: I can use 如果…就… for conditions | I can use 要是 and 的话 as alternatives | I can describe consequences and hypothetical situations
+v: 如果 (rúguǒ) :: if
+v: 就 (jiù) :: then (in the result clause)
+v: 要是 (yàoshi) :: if (spoken)
+v: …的话 (… de huà) :: if (added after the condition)
+v: 会 (huì) :: will, would (likely)
+v: 条件 (tiáojiàn) :: condition
+ts: 如果…就… || Grammar workshop || How do I express conditions in Mandarin?
+tx: Pattern: 如果 + condition，(subject) 就 + result. ¶ • 如果你有时间，我们就去看电影。(If you have time, we'll go see a movie.) ¶ • 就 comes after the subject in the second clause and before the verb: 如果下雨，我们就在家。✗ 就我们在家. ¶ Alternatives: ¶ • 要是 (spoken): 要是你累了，就休息吧。¶ • 的话: 如果你喜欢的话，可以试试。/ 你喜欢的话，可以试试。(的话 can replace or join 如果.) ¶ Using 会 for likely results: 如果你每天练习，你的中文会进步。(If you practise daily, your Chinese will improve.) ¶ Hypothetical: 如果我是校长，我就会让学生晚一点儿上学。(If I were the principal, I would let students start school later.) Mandarin has no special verb form for hypotheticals; context and 会 carry meaning. ¶ Negative conditions: 如果你不努力，就不会成功。¶ Activity: complete condition chains (如果…就…); "If I were..." (如果我是…) game; write rules for a club using 如果…就….
+src: Original activity written for this lesson.
+st: Learn 如果…就… | Place 就 correctly | Use 要是 and 的话 | Use 会 for likely results | Create hypothetical sentences
+org: 如果… (条件) | 就… (结果)
+an: Where does 就 go in the result clause? | How do 要是 and 的话 differ from 如果? | How does Mandarin express hypotheticals without verb changes? | What would you do if you were the principal?
+pr: Write ten conditional sentences using 如果…就…, 要是, 的话 and 会, including three hypothetical "如果我是…" sentences.
+ex: Condition || "If you have time, we'll go to the movies." || 如果…就… || 如果你有时间，我们就去看电影。 || Use 要是.
+ex: Placement || Fix: 如果下雨，就我们在家。 || 就 after subject || 如果下雨，我们就在家。 || Why?
+ex: 的话 || "If you like it, you can try it." || 的话 || 你喜欢的话，可以试试。 || Add 如果.
+ex: Hypothetical || "If I were the principal, I would cancel homework." || 如果我是…就会 || 如果我是校长，我就会取消作业。 || Another idea?
+p: B || What does 如果 mean? || If.
+p: B || What does 就 mean in a condition? || Then.
+p: B || What does 要是 mean? || If (spoken).
+p: B || What does 的话 do? || Marks a condition ("if").
+p: B || What does 条件 mean? || Condition.
+p: I || Translate: "If it rains, we'll stay home." || 如果下雨，我们就在家。
+p: I || Where does 就 go? || After the subject, before the verb.
+p: I || Translate: "If you're tired, rest." || 要是你累了，就休息吧。
+p: I || Translate: "If you practise every day, your Chinese will improve." || 如果你每天练习，你的中文会进步。
+p: I || Translate: "If you like it, buy it." || 你喜欢的话，就买吧。
+p: I || What does 会 add? || A likely future result.
+p: C || Translate: "If I were the principal, I would let students start later." || 如果我是校长，我就会让学生晚一点儿上学。
+p: C || Translate: "If you don't work hard, you won't succeed." || 如果你不努力，就不会成功。
+p: C || How does Mandarin show hypotheticals? || Through context and words like 如果 and 会, not verb changes.
+p: C || Write one hypothetical sentence. || Answers vary.
+mis: Putting 就 before the subject | Forgetting 就 in the result clause | Trying to change verb forms for hypotheticals
+et: Make one 如果…就… sentence. | Make one sentence with 的话.
+mc: B || 如果 means || if | because | although | when only
+mc: B || 就 in conditions means || then | just only | already | also
+mc: B || 要是 means || if | want to be | is | must
+mc: B || 的话 marks || a condition | a question | a possession only | the past
+mc: B || 条件 means || condition | item | rule only | result
+mc: B || 会 here means || will/likely | can swim | meeting | know
+mc: I || "If it rains, we'll stay home" is || 如果下雨，我们就在家。 | 如果下雨，就我们在家。 | 我们就如果下雨在家。 | 下雨如果我们在家就。
+mc: I || 就 goes || after the subject | before the subject | at the end | at the start
+mc: I || "If you like it, buy it" is || 你喜欢的话，就买吧。 | 的话你喜欢，买吧。 | 你喜欢买的话。 | 就你喜欢买吧。
+mc: I || "If you practise daily, your Chinese will improve" is || 如果你每天练习，你的中文会进步。 | 如果你的中文会进步，你每天练习。 | 你每天练习如果会进步。 | 如果每天你练习进步会。
+mc: C || "If I were the principal, I would..." is || 如果我是校长，我就会… | 如果我会是校长… | 我是校长如果就… | 要是校长我会是…
+mc: C || Mandarin hypotheticals rely on || context and words like 如果 and 会 | special verb endings | tones | measure words
+sa: B || What does 如果…就… express? || A condition and its result.
+sa: B || What does 要是 mean? || If (spoken).
+sa: B || Where does 就 go in the result clause? || After the subject and before the verb.
+sa: I || Translate: "If you have questions, ask the teacher." || 如果你有问题，就问老师。
+sa: I || Translate: "If I have money, I will travel to China." || 如果我有钱，我就去中国旅游。
+sa: I || Translate: "If it's cold tomorrow, I won't go out." || 如果明天很冷，我就不出去了。
+sa: C || Translate: "If I were rich, I would help poor people." || 如果我很有钱，我就会帮助穷人。
+sa: C || How does Mandarin express "If I were..." without changing verb forms? || It uses 如果 and context, often with 会 in the result.
+=== CHI30.B1 2
+hook: 如果每个人都少用塑料袋，我们的环境就会更好。(Rúguǒ měi gè rén dōu shǎo yòng sùliàodài, wǒmen de huánjìng jiù huì gèng hǎo.) Proposing solutions in Mandarin combines problems, conditions and recommendations.
+sc: I can describe a problem and propose solutions in Mandarin | I can use 如果…就…, 应该 and 建议 | I can present a persuasive proposal with data
+v: 问题 (wèntí) :: problem
+v: 解决 (jiějué) :: to solve
+v: 办法 (bànfǎ) :: method, solution
+v: 应该 (yīnggāi) :: should
+v: 建议 (jiànyì) :: to suggest; suggestion
+v: 环境 (huánjìng) :: environment
+ts: 解决问题 || Proposal project || How do I propose solutions in Mandarin?
+tx: Proposal structure: ¶ 1) 问题: 现在很多学生…(describe the problem, with data). ¶ 2) 原因: 因为… ¶ 3) 办法: 我们建议…/ 学校应该…/ 大家可以… ¶ 4) 结果: 如果我们…，就会… ¶ 5) 结论: 总之，… ¶ Useful phrases: ¶ • 我们建议学校+verb: 我们建议学校多种树。(We suggest the school plant more trees.) ¶ • 应该 / 不应该: 学生应该少用一次性筷子。(Students should use fewer disposable chopsticks.) ¶ • 可以 (can): 我们可以骑自行车上学。¶ • 越来越 (more and more): 问题越来越严重。(The problem is getting more and more serious.) ¶ • 减少 (jiǎnshǎo, reduce), 节约 (jiéyuē, save, conserve), 保护 (bǎohù, protect), 回收 (huíshōu, recycle), 浪费 (làngfèi, waste). ¶ Data example: 学校每天用三百个塑料瓶。一年上课一百八十天，一共用五万四千个。如果一半的学生用自己的水瓶，就能减少两万七千个。¶ Topics: 塑料垃圾, 浪费食物, 学生压力, 手机上瘾, 空气污染, 交通. ¶ Activity: groups choose a problem, write a proposal with at least six target structures and a calculation, and present to a mock student council.
+src: Original activity written for this lesson; figures are illustrative.
+st: Choose a problem with data | Explain causes | Suggest solutions with 建议 and 应该 | Show results with 如果…就… | Present to a mock council
+org: 问题 | 原因 | 办法 | 结果
+an: Why is your problem important? | Which solution is most realistic? | How did data strengthen your proposal? | What did the council ask?
+pr: Present a group proposal in Mandarin for a school or community problem with data, causes, at least three solutions (建议, 应该, 可以), results (如果…就…) and a conclusion.
+ex: Suggest || "We suggest the school plant more trees." || 建议 + subject + verb || 我们建议学校多种树。 || Another suggestion?
+ex: Should || "Students should waste less food." || 应该 || 学生应该少浪费食物。 || Make it negative.
+ex: Result || "If everyone recycles, there will be less garbage." || 如果…就会 || 如果大家都回收，垃圾就会减少。 || Another result?
+ex: Data || 300 bottles × 180 days, half saved? || Multiply then halve || 54 000; save 27 000 (两万七千) || Say 54 000 in Chinese.
+p: B || What is 问题? || Problem.
+p: B || What does 解决 mean? || To solve.
+p: B || What is 办法? || Method, solution.
+p: B || What does 应该 mean? || Should.
+p: B || What does 建议 mean? || To suggest.
+p: I || Translate: "We suggest students ride bikes to school." || 我们建议学生骑自行车上学。
+p: I || Translate: "We should protect the environment." || 我们应该保护环境。
+p: I || What does 越来越 mean? || More and more.
+p: I || What does 减少 mean? || To reduce.
+p: I || What does 回收 mean? || To recycle.
+p: I || How do you say 54,000 in Chinese? || 五万四千.
+p: C || Translate: "If half the students bring their own bottles, we can reduce 27,000 bottles." || 如果一半的学生带自己的水瓶，就能减少两万七千个塑料瓶。
+p: C || Translate: "The problem is getting more and more serious." || 这个问题越来越严重。
+p: C || 200 meals wasted × 5 days? || 1,000 meals (一千份).
+p: C || Write one proposal sentence. || Answers vary.
+mis: Forgetting the subject after 建议 | Placing 就 before the subject | Reading large numbers in English groupings (Chinese uses 万 = 10,000)
+et: Suggest one solution with 建议. | State one result with 如果…就….
+mc: B || 问题 means || problem | question only | answer | solution
+mc: B || 解决 means || solve | explain | decide | begin
+mc: B || 办法 means || method | office | law | handle
+mc: B || 应该 means || should | must not | can | want
+mc: B || 建议 means || suggest | build | establish | agree
+mc: B || 环境 means || environment | ring | mirror | hall
+mc: I || "We suggest students ride bikes" is || 我们建议学生骑自行车上学。 | 我们建议骑自行车学生。 | 学生建议我们骑车。 | 建议我们学生骑。
+mc: I || "We should protect the environment" is || 我们应该保护环境。 | 我们保护应该环境。 | 应该我们环境保护。 | 我们环境应该保。
+mc: I || 越来越 means || more and more | less and less | the most | again
+mc: I || 五万四千 is || 54,000 | 5,400 | 540,000 | 504,000
+mc: C || "If everyone recycles, garbage will decrease" is || 如果大家都回收，垃圾就会减少。 | 如果垃圾减少，大家就回收。 | 大家回收如果减少垃圾。 | 就如果大家回收垃圾减少。
+mc: C || 万 equals || 10,000 | 1,000 | 100,000 | 1,000,000
+sa: B || What does 建议 mean? || To suggest.
+sa: B || What does 保护 mean? || To protect.
+sa: B || What does 浪费 mean? || To waste.
+sa: I || Translate: "We suggest the school use less paper." || 我们建议学校少用纸。
+sa: I || Translate: "If we save water, the environment will be better." || 如果我们节约用水，环境就会更好。
+sa: I || How do you say 27,000 in Chinese? || 两万七千.
+sa: C || Translate: "Air pollution is getting more and more serious, so we should take the bus more." || 空气污染越来越严重，所以我们应该多坐公共汽车。
+sa: C || Why is 万 important for reading large numbers in Chinese? || Chinese groups numbers by ten-thousands (万) rather than thousands.
+=== CHI30.C1 1
+hook: 熟能生巧 (shú néng shēng qiǎo) — "practice makes perfect." Chinese idioms (成语), usually four characters, pack stories and wisdom into a few words.
+sc: I can explain the meanings of common 成语 | I can use 成语 correctly in sentences | I can explain the stories or images behind some 成语
+v: 成语 (chéngyǔ) :: four-character idiom
+v: 意思 (yìsi) :: meaning
+v: 比喻 (bǐyù) :: metaphor
+v: 故事 (gùshi) :: story
+v: 用法 (yòngfǎ) :: usage
+v: 来源 (láiyuán) :: origin, source
+ts: 学成语 || Idiom workshop || How do I use Chinese idioms in sentences?
+tx: Common 成语: ¶ • 熟能生巧 (shú néng shēng qiǎo): practice makes perfect. 学中文要多练习，熟能生巧。¶ • 一举两得 (yì jǔ liǎng dé): kill two birds with one stone. 骑自行车上学既锻炼身体又保护环境，真是一举两得。¶ • 入乡随俗 (rù xiāng suí sú): when in Rome, do as the Romans do. ¶ • 半途而废 (bàn tú ér fèi): give up halfway. 学习不能半途而废。¶ • 画蛇添足 (huà shé tiān zú): draw legs on a snake — ruin something by adding unnecessary details. ¶ • 对牛弹琴 (duì niú tán qín): play the lute to a cow — talk to the wrong audience. ¶ • 守株待兔 (shǒu zhū dài tù): guard a tree stump waiting for rabbits — wait for luck instead of working. ¶ • 自相矛盾 (zì xiāng máodùn): contradict oneself (from the story of the spear and shield seller). ¶ • 马到成功 (mǎ dào chénggōng): instant success (a good wish). ¶ • 一心一意 (yì xīn yí yì): wholeheartedly. ¶ Usage tips: 成语 are often used as predicates or comments (真是一举两得); they sound formal or literary; don't overuse them. ¶ Activity: match 成语 to pictures; explain meanings; write a sentence for each of six 成语; quiz a partner.
+src: Original activity written for this lesson; idiom meanings from standard Chinese dictionaries.
+st: Learn ten common 成语 | Match idioms to images | Learn their stories | Write sentences with idioms | Quiz a partner
+org: 成语 | 拼音 | 意思 | 例句
+an: Which 成语 has the most memorable image? | Which idioms have English equivalents? | How do you use a 成语 naturally in a sentence? | Why might overusing 成语 sound strange?
+pr: Write a sentence for each of six 成语 showing correct usage, and explain the image or story behind two of them.
+ex: Meaning || What does 熟能生巧 mean? || Literal: familiarity produces skill || Practice makes perfect || Use it in a sentence.
+ex: Usage || Biking to school is exercise and green. Idiom? || Two benefits || 一举两得 || Write the sentence.
+ex: Image || What image is in 画蛇添足? || Literal || Drawing feet on a snake || What lesson does it teach?
+ex: Equivalent || English equivalent of 入乡随俗? || Compare || When in Rome, do as the Romans do || Another pair?
+p: B || What is a 成语? || A four-character idiom.
+p: B || What does 熟能生巧 mean? || Practice makes perfect.
+p: B || What does 一举两得 mean? || Two gains with one action.
+p: B || What does 半途而废 mean? || Give up halfway.
+p: B || What does 一心一意 mean? || Wholeheartedly.
+p: I || What does 入乡随俗 mean? || When in Rome, do as the Romans do.
+p: I || What does 画蛇添足 mean? || Ruin something by adding the unnecessary.
+p: I || What does 对牛弹琴 mean? || Talk to the wrong audience.
+p: I || What does 守株待兔 mean? || Wait for luck instead of working.
+p: I || Translate: "Learning shouldn't be given up halfway." || 学习不能半途而废。
+p: I || What does 马到成功 express? || A wish for quick success.
+p: C || What story is behind 自相矛盾? || A seller claimed his spear could pierce anything and his shield could stop anything.
+p: C || Use 一举两得 in a sentence. || 骑自行车上学既锻炼身体又保护环境，真是一举两得。
+p: C || Why shouldn't you overuse 成语? || They can sound overly formal or unnatural.
+p: C || Write a sentence with 熟能生巧. || Answers vary.
+mis: Translating 成语 word for word | Using 成语 in the wrong context | Overusing idioms in casual speech
+et: Explain one 成语 and its image. | Use one 成语 in a sentence.
+mc: B || A 成语 usually has || four characters | two characters | ten characters | one character
+mc: B || 熟能生巧 means || practice makes perfect | cooked food is tasty | life is short | slow and steady
+mc: B || 一举两得 means || two gains from one action | lift two things | one step two stops | give and take
+mc: B || 半途而废 means || give up halfway | halfway point | waste half | half price
+mc: B || 一心一意 means || wholeheartedly | one mind only alone | one idea | heartbroken
+mc: B || 故事 means || story | history | event | old thing
+mc: I || 入乡随俗 means || when in Rome, do as the Romans do | go home early | follow the crowd blindly | enter a village
+mc: I || 画蛇添足 means || ruin by adding the unnecessary | draw well | snake year | add strength
+mc: I || 对牛弹琴 means || talk to the wrong audience | play for animals | farm music | cow song
+mc: I || 守株待兔 means || wait for luck instead of working | protect rabbits | hunt well | guard a tree
+mc: C || 自相矛盾 means || contradict oneself | self-defence | spear and shield shop | mutual help
+mc: C || 马到成功 expresses || a wish for quick success | horse racing | arrival | failure
+sa: B || What is a 成语? || A Chinese idiom, usually four characters.
+sa: B || What does 熟能生巧 mean? || Practice makes perfect.
+sa: B || What does 半途而废 mean? || To give up halfway.
+sa: I || What English idiom matches 一举两得? || Kill two birds with one stone.
+sa: I || What does 守株待兔 teach? || Don't wait for luck; work for results.
+sa: I || Use 入乡随俗 in a sentence. || 去中国旅游的时候，我们应该入乡随俗。
+sa: C || Explain the story of 画蛇添足. || In a snake-drawing contest, a man added feet to his snake and lost, because snakes don't have feet.
+sa: C || Why can 成语 be hard to translate? || Their meanings come from stories and images, not word-for-word sense.
+=== CHI30.C1 2
+hook: A farmer saw a rabbit crash into a tree stump and die. He stopped farming and waited every day for another rabbit... Retelling a classic story in Mandarin uses narrative structure, sequence words and 了.
+sc: I can retell a classic Chinese story in Mandarin | I can use sequence words, 了 and 过 in a narrative | I can explain the lesson of the story
+v: 从前 (cóngqián) :: once upon a time
+v: 有一天 (yǒu yì tiān) :: one day
+v: 突然 (tūrán) :: suddenly
+v: 后来 (hòulái) :: later, afterwards
+v: 结果 (jiéguǒ) :: as a result, in the end
+v: 道理 (dàolǐ) :: lesson, moral
+ts: 讲故事 || Storytelling || How do I retell a classic story in Mandarin?
+tx: Story: 守株待兔 (shǒu zhū dài tù) — from the Hanfeizi (韩非子). ¶ Model retelling: 从前，宋国有一个农民。有一天，他在田里干活的时候，突然看见一只兔子跑过来，撞在一棵树桩上死了。农民很高兴，把兔子带回家吃了。后来，他不想干活了，每天都坐在树桩旁边等兔子。结果，他再也没等到兔子，他的田也荒了。¶ Lesson: 这个故事告诉我们，不能只靠运气，要努力工作。¶ Narrative tools: ¶ • Opening: 从前… / 很久以前… ¶ • Sequence: 有一天, 突然, 然后, 后来, 最后, 结果. ¶ • 了 for completed events: 撞死了, 带回家了. ¶ • 的时候 (when): 他在田里干活的时候… ¶ • 把 sentences (advanced): 把兔子带回家 (took the rabbit home). ¶ • Lesson: 这个故事告诉我们… / 这个故事的道理是… ¶ Other stories: 愚公移山 (Yúgōng yí shān, the Foolish Old Man moves the mountains — perseverance); 自相矛盾 (the spear and shield); 画蛇添足. ¶ Activity: read the model; storyboard another story (愚公移山 or 画蛇添足); retell it in 8–12 sentences; perform it with props or a comic strip.
+src: Original activity written for this lesson; stories are classical Chinese fables.
+st: Read a model retelling | Learn narrative tools | Storyboard another story | Write an 8–12 sentence retelling | Perform and explain the lesson
+org: 开头 | 发生了什么 | 突然… | 结果 | 道理
+an: What is the lesson of 守株待兔? | Which sequence words helped your story flow? | How did 了 show completed events? | Which story's lesson matters most today?
+pr: Retell a classic Chinese story (守株待兔, 愚公移山 or 画蛇添足) in 8–12 Mandarin sentences with sequence words and 了, then explain its lesson.
+ex: Opening || How do you begin a classic story? || Story opener || 从前… or 很久以前… || Continue the first sentence.
+ex: Sudden || "Suddenly he saw a rabbit." || 突然 + 了 || 突然，他看见了一只兔子。 || What happened next?
+ex: Result || "In the end, he never got another rabbit." || 结果 || 结果，他再也没等到兔子。 || Why 再也没?
+ex: Lesson || State the lesson of 愚公移山. || 告诉我们 || 这个故事告诉我们，只要坚持，就能成功。 || Lesson of 画蛇添足?
+p: B || What does 从前 mean? || Once upon a time.
+p: B || What does 有一天 mean? || One day.
+p: B || What does 突然 mean? || Suddenly.
+p: B || What does 后来 mean? || Later.
+p: B || What does 道理 mean? || Lesson, moral.
+p: I || What is the lesson of 守株待兔? || Don't rely on luck; work hard.
+p: I || Translate: "One day, he was working in the field." || 有一天，他在田里干活。
+p: I || What does 的时候 mean? || When.
+p: I || What is 愚公移山 about? || An old man determined to move mountains; perseverance.
+p: I || Translate: "This story tells us..." || 这个故事告诉我们…
+p: I || What does 结果 mean in a story? || As a result, in the end.
+p: C || Translate: "The farmer took the rabbit home and ate it." || 农民把兔子带回家吃了。
+p: C || What is the lesson of 愚公移山? || With perseverance, you can achieve the impossible.
+p: C || Translate: "He never again caught a rabbit, and his field became overgrown." || 他再也没等到兔子，他的田也荒了。
+p: C || Retell the first three events of a story. || Answers vary.
+mis: Listing events without sequence words | Forgetting 了 for completed events | Telling the story without stating the lesson
+et: Retell three events with sequence words. | State the story's lesson.
+mc: B || 从前 means || once upon a time | in front | from now | later
+mc: B || 有一天 means || one day | every day | today | yesterday
+mc: B || 突然 means || suddenly | slowly | finally | again
+mc: B || 后来 means || later | before | behind | come back
+mc: B || 道理 means || lesson/moral | road | reason only | rule
+mc: B || 结果 means || in the end | fruit | reason | start
+mc: I || The lesson of 守株待兔 is || don't rely on luck | protect animals | farm well | be patient always
+mc: I || 的时候 means || when | the time is | o'clock | while only in past
+mc: I || 愚公移山 teaches || perseverance | foolishness | laziness | luck
+mc: I || "This story tells us" is || 这个故事告诉我们 | 这个故事说我们 | 我们告诉这个故事 | 故事这个告诉
+mc: C || "He took the rabbit home" (把) is || 他把兔子带回家了。 | 他带兔子把回家。 | 把他兔子带回家。 | 他兔子把带回家。
+mc: C || 再也没 means || never again | again and again | not yet | already
+sa: B || How do you begin a classic story in Mandarin? || 从前… (or 很久以前…).
+sa: B || What does 突然 mean? || Suddenly.
+sa: B || What is the moral of 守株待兔? || Don't wait for luck; you must work hard.
+sa: I || Translate: "Suddenly, a rabbit ran over and hit the tree stump." || 突然，一只兔子跑过来，撞在了树桩上。
+sa: I || What is 愚公移山 about? || An old man who keeps digging to move mountains, showing perseverance.
+sa: I || Translate: "Later, he didn't want to work anymore." || 后来，他不想干活了。
+sa: C || Explain the lesson of 画蛇添足. || Adding unnecessary things can ruin something good.
+sa: C || Translate: "This story tells us that if we persevere, we can succeed." || 这个故事告诉我们，只要坚持，就能成功。
+=== CHI30.D1 1
+hook: 尊敬的各位老师，亲爱的同学们，大家好！(Zūnjìng de gèwèi lǎoshī, qīn'ài de tóngxuémen, dàjiā hǎo!) Formal Mandarin uses respectful forms of address, polite words and structured expressions.
+sc: I can use formal and respectful expressions in Mandarin | I can open and close a formal speech | I can use formal connectors in speaking and writing
+v: 您 (nín) :: you (respectful)
+v: 尊敬的 (zūnjìng de) :: respected (formal address)
+v: 各位 (gèwèi) :: everyone (polite)
+v: 请问 (qǐngwèn) :: may I ask
+v: 此外 (cǐwài) :: in addition (formal)
+v: 因此 (yīncǐ) :: therefore (formal)
+ts: 正式表达 || Formal language || How do I use formal expressions in Mandarin?
+tx: Respectful forms: ¶ • 您 instead of 你 for elders, teachers, customers, officials: 您好！您贵姓？(Nín guì xìng? May I ask your surname?) ¶ • 请 (please): 请坐, 请进, 请问… ¶ • 麻烦您… (máfan nín, may I trouble you...) ¶ • 不好意思 (excuse me, sorry). ¶ Formal openings: 尊敬的各位老师，亲爱的同学们，大家好！/ 各位来宾 (distinguished guests). ¶ Formal connectors (written/spoken formal): 首先 (first), 其次 (secondly), 此外 (in addition), 因此 (therefore), 然而 (rán'ér, however), 总而言之 (zǒng ér yán zhī, in summary). ¶ Formal closings: 谢谢大家！/ 谢谢各位的聆听。(xièxie gèwèi de língtīng, thank you all for listening.) / 祝大家… (wish everyone...). ¶ Formal email: 尊敬的王老师：您好！… 此致敬礼 (cǐ zhì jìnglǐ, a traditional respectful closing) … 学生：李明 ¶ Register contrast: 你好 vs 您好; 但是 vs 然而; 所以 vs 因此; 很多 vs 许多 (xǔduō). ¶ Activity: rewrite informal sentences formally; write a formal email to a teacher; draft the opening and closing of a speech.
+src: Original activity written for this lesson.
+st: Learn respectful forms | Learn formal openings and closings | Learn formal connectors | Rewrite informal sentences | Write a formal email
+org: 非正式 (informal) | 正式 (formal)
+an: When should you use 您 instead of 你? | How do formal connectors change the tone? | How does a formal speech open and close? | How is a formal Chinese email structured?
+pr: Write a formal email in Mandarin to a teacher (80–120 characters) and draft the opening and closing of a formal speech, using respectful forms and formal connectors.
+ex: Respectful || "Hello" to a teacher. || 您 || 您好！ || Ask their surname politely.
+ex: Formal || Rewrite "所以我们要努力。" || 因此 || 因此，我们应该努力。 || Rewrite 但是 formally.
+ex: Opening || Open a speech to teachers and students. || Formal address || 尊敬的各位老师，亲爱的同学们，大家好！ || How would you close?
+ex: Request || "May I trouble you to help me?" || 麻烦您 || 麻烦您帮我一下。 || Another polite request?
+p: B || What is 您? || Respectful "you."
+p: B || What does 请问 mean? || May I ask.
+p: B || What does 各位 mean? || Everyone (polite).
+p: B || What does 尊敬的 mean? || Respected.
+p: B || What does 此外 mean? || In addition.
+p: I || What does 因此 mean? || Therefore.
+p: I || What does 然而 mean? || However.
+p: I || Ask "What is your surname?" politely. || 您贵姓？
+p: I || What does 麻烦您 mean? || May I trouble you.
+p: I || What does 总而言之 mean? || In summary.
+p: I || How do you thank listeners formally? || 谢谢各位的聆听。
+p: C || Rewrite formally: "很多学生觉得考试很难，但是…" || 许多学生认为考试很难，然而…
+p: C || What is 此致敬礼? || A traditional respectful letter closing.
+p: C || Translate: "Respected Principal Wang, hello!" || 尊敬的王校长，您好！
+p: C || Write a formal opening for a speech. || Answers vary.
+mis: Using 你 with teachers and elders in formal settings | Mixing informal and formal connectors | Forgetting the formal greeting in emails
+et: Use 您 in a polite question. | Name three formal connectors.
+mc: B || 您 is || respectful "you" | plural "you" | "they" | "we"
+mc: B || 请问 means || may I ask | please answer | I ask you to | question mark
+mc: B || 各位 means || everyone (polite) | each place | all positions | several
+mc: B || 尊敬的 means || respected | dear friend | honest | expensive
+mc: B || 此外 means || in addition | outside | therefore | except
+mc: B || 因此 means || therefore | because | although | in addition
+mc: I || 然而 means || however | so | and | then
+mc: I || "What is your surname?" (polite) is || 您贵姓？ | 你叫什么？ | 你姓什么吗？ | 您名字？
+mc: I || 麻烦您 means || may I trouble you | you're troublesome | no trouble | trouble me
+mc: I || 总而言之 means || in summary | always | in total price | at first
+mc: C || Formal "many students think" is || 许多学生认为 | 很多学生觉得 | 好多学生想 | 学生多觉得
+mc: C || 此致敬礼 is || a respectful letter closing | a greeting | a thank-you only | an apology
+sa: B || When should you use 您? || With elders, teachers, customers and in formal situations.
+sa: B || What does 请问 mean? || May I ask.
+sa: B || What does 因此 mean? || Therefore.
+sa: I || Rewrite formally: "但是这个问题很难。" || 然而，这个问题很难。
+sa: I || How do you open a formal speech to teachers and students? || 尊敬的各位老师，亲爱的同学们，大家好！
+sa: I || Translate: "May I trouble you to explain once more?" || 麻烦您再解释一下。
+sa: C || Write the greeting and closing of a formal email to Teacher Li. || 尊敬的李老师：您好！… 此致敬礼 + your name.
+sa: C || Why are 许多 and 认为 more formal than 很多 and 觉得? || They're more common in written and formal registers.
+=== CHI30.D1 2
+hook: 谢谢大家的问题。这是一个很好的问题…(Xièxie dàjiā de wèntí. Zhè shì yí ge hěn hǎo de wèntí…) A formal presentation in Mandarin ends with questions, and handling them well shows real fluency.
+sc: I can deliver a formal presentation in Mandarin | I can understand and answer audience questions | I can use strategies to clarify and respond politely
+v: 演讲 (yǎnjiǎng) :: speech, presentation
+v: 回答 (huídá) :: to answer
+v: 提问 (tíwèn) :: to ask a question
+v: 再说一遍 (zài shuō yí biàn) :: say it again
+v: 我的理解是 (wǒ de lǐjiě shì) :: my understanding is
+v: 补充 (bǔchōng) :: to add, supplement
+ts: 演讲与回答 || Final presentation || How do I present and answer questions in Mandarin?
+tx: Presentation (4–5 minutes) on a course topic (环境, 科技, 文化, 职业, 教育): ¶ 1) 开场: 尊敬的各位老师，亲爱的同学们，大家好！今天我演讲的题目是… ¶ 2) 内容: 首先…其次…此外… (with data and examples). ¶ 3) 观点: 我认为…；虽然…但是… ¶ 4) 建议: 我建议…；如果…就… ¶ 5) 结尾: 总而言之…谢谢各位的聆听！现在欢迎大家提问。¶ Answering questions: ¶ • Thank: 谢谢你的问题。/ 这是一个很好的问题。¶ • Clarify: 不好意思，请您再说一遍。/ 您的意思是…吗？¶ • Rephrase: 我的理解是，你问的是… ¶ • Answer briefly with a reason or example. ¶ • If unsure: 这个问题我不太确定，不过我觉得… / 我需要再查一下。¶ • Check: 我回答了你的问题吗？¶ Audience: ask at least one question: 请问，你为什么认为…？你能举个例子吗？我想补充一点… ¶ Delivery: eye contact; clear tones; pace; note cards with key words; slides with images and few characters. ¶ Rubric: 内容, 组织, 语法, 词汇, 声调和发音, 表达, 回答问题.
+src: Original activity written for this lesson.
+st: Prepare your presentation structure | Practise tones and delivery | Prepare for likely questions | Present formally | Answer questions and evaluate
+org: 评价标准 | 自我评价 | 同学评价 | 目标
+an: Which part of your presentation was strongest? | How did you handle a difficult question? | Which clarifying phrase helped most? | What have you achieved in three years of Mandarin?
+pr: Deliver a 4–5 minute formal presentation in Mandarin, answer at least two audience questions using clarifying strategies, and complete a self-evaluation with the rubric.
+ex: Clarify || You didn't hear the question. || Polite request || 不好意思，请您再说一遍。 || Rephrase to check.
+ex: Rephrase || Check understanding. || 我的理解是 || 我的理解是，你问的是为什么这个办法最好，对吗？ || Then answer.
+ex: Unsure || Respond when unsure. || Honest + attempt || 这个问题我不太确定，不过我觉得… || Offer to check.
+ex: Audience || Ask for an example. || Polite question || 请问，你能举个例子吗？ || Add a point with 补充.
+p: B || What is 演讲? || A speech or presentation.
+p: B || What does 回答 mean? || To answer.
+p: B || What does 提问 mean? || To ask a question.
+p: B || What does 再说一遍 mean? || Say it again.
+p: B || What does 补充 mean? || To add.
+p: I || Translate: "That's a very good question." || 这是一个很好的问题。
+p: I || Translate: "Sorry, could you please say it again?" || 不好意思，请您再说一遍。
+p: I || Translate: "My understanding is that you're asking..." || 我的理解是，你问的是…
+p: I || Translate: "Can you give an example?" || 你能举个例子吗？
+p: I || Translate: "Now everyone is welcome to ask questions." || 现在欢迎大家提问。
+p: I || Name two delivery tips. || Clear tones and eye contact.
+p: C || Translate: "I'm not quite sure about this question, but I think..." || 这个问题我不太确定，不过我觉得…
+p: C || Translate: "Did I answer your question?" || 我回答了你的问题吗？
+p: C || Translate: "I'd like to add one point." || 我想补充一点。
+p: C || Prepare an answer to a likely question. || Answers vary.
+mis: Answering before understanding the question | Switching to English when stuck | Reading slides instead of speaking
+et: Use one clarifying phrase. | Answer one question with a reason.
+mc: B || 演讲 is || a speech | an exam | an actor | a lecture hall
+mc: B || 回答 means || to answer | to return | to ask | to repeat
+mc: B || 提问 means || to ask a question | to raise | to answer | to type
+mc: B || 再说一遍 means || say it again | goodbye | speak later | say once
+mc: B || 补充 means || to add | to charge only | to fill up a car | to replace
+mc: B || "That's a good question" is || 这是一个很好的问题。 | 这是好问。 | 好问题是这。 | 问题很好这。
+mc: I || "Could you say it again?" (polite) is || 请您再说一遍。 | 你说再一遍。 | 再说你一遍。 | 说一遍再请。
+mc: I || "My understanding is" is || 我的理解是 | 我理解的是不 | 理解我是 | 我是理解
+mc: I || "Can you give an example?" is || 你能举个例子吗？ | 你例子能举吗？ | 能你举例子吗？ | 你举能个例子？
+mc: I || "Everyone is welcome to ask questions" is || 欢迎大家提问 | 大家欢迎提问 | 提问欢迎大家 | 欢迎提问大家吗
+mc: C || "I'm not sure, but I think" is || 我不太确定，不过我觉得 | 我很确定，所以 | 不过我确定不 | 我觉得确定不太
+mc: C || "Did I answer your question?" is || 我回答了你的问题吗？ | 我回答你的问题了吗没？ | 你的问题回答我了吗？ | 我了回答你的问题吗？
+sa: B || What does 提问 mean? || To ask a question.
+sa: B || How do you thank someone for a question? || 谢谢你的问题。
+sa: B || How do you ask someone to repeat? || 请您再说一遍。
+sa: I || Translate: "Sorry, do you mean...?" || 不好意思，您的意思是…吗？
+sa: I || Translate: "I need to check this again." || 我需要再查一下。
+sa: I || Name two strategies for answering difficult questions. || Rephrase the question to check, and answer honestly if unsure.
+sa: C || Translate: "In summary, I believe protecting the environment is everyone's responsibility. Thank you all for listening!" || 总而言之，我认为保护环境是每个人的责任。谢谢各位的聆听！
+sa: C || Why rephrase a question before answering? || To make sure you understood it correctly.
