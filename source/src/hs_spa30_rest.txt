@@ -1,0 +1,456 @@
+=== SPA30.A1 1
+hook: "Te recomiendo que duermas más." "Es importante que todos reciclemos." After verbs of recommendation and impersonal expressions, Spanish uses the subjunctive.
+sc: I can form the present subjunctive of regular and common irregular verbs | I can use the subjunctive after recommendations and impersonal expressions | I can give advice with recomendar que, sugerir que and es importante que
+v: el subjuntivo :: the subjunctive mood
+v: recomendar que :: to recommend that
+v: sugerir que :: to suggest that
+v: es importante que :: it's important that
+v: es necesario que :: it's necessary that
+v: aconsejar que :: to advise that
+ts: Te recomiendo que... || Grammar workshop || How do I use the subjunctive after recommendations?
+tx: Formation: take the yo present, drop -o, add opposite endings. ¶ • -ar → -e: hablar → hable, hables, hable, hablemos, habléis, hablen. ¶ • -er/-ir → -a: comer → coma, comas...; vivir → viva. ¶ • Irregular yo carries over: tener → tenga; hacer → haga; salir → salga; decir → diga; venir → venga; poner → ponga. ¶ • Stem changes: dormir → duerma, durmamos; pedir → pida. ¶ • Spelling: buscar → busque; llegar → llegue; empezar → empiece. ¶ • Irregular (DISHES): dar (dé), ir (vaya), ser (sea), haber (haya), estar (esté), saber (sepa). ¶ Structure: subject 1 + recommendation verb + que + subject 2 + subjunctive. ¶ • Te recomiendo que comas más verduras. ¶ • Sugiero que vayamos al museo. ¶ • Es importante que los jóvenes duerman ocho horas. ¶ Same subject or general → infinitive: Es importante dormir. Quiero estudiar. ¶ Activity: conjugation chart; transform advice ("Debes dormir" → "Te recomiendo que duermas"); write advice for three scenarios.
+src: Original activity written for this lesson.
+st: Learn subjunctive formation | Learn irregular forms (DISHES) | Learn recommendation triggers | Contrast with the infinitive | Write advice for scenarios
+org: Disparador | Sujeto 2 | Verbo en subjuntivo | Frase
+an: How does the yo form help you form the subjunctive? | Which irregular forms are most common? | When do you use the infinitive instead of que + subjunctive? | Which advice did you give?
+pr: Write advice for three scenarios (health, study, environment) with at least eight subjunctive sentences using four different triggers and three irregular verbs.
+ex: Form || Subjunctive of tener for tú? || yo tengo → teng- + as || tengas || For nosotros?
+ex: Irregular || Subjunctive of ir for nosotros? || DISHES || vayamos || Of ser for ellos?
+ex: Advice || "I recommend that you sleep more." || recomendar que + subjunctive || Te recomiendo que duermas más. || Why duermas?
+ex: Infinitive || "It's important to recycle." (general) || No second subject || Es importante reciclar. || Make it specific to nosotros.
+p: B || What is el subjuntivo? || The subjunctive mood.
+p: B || Subjunctive of hablar for yo? || Hable.
+p: B || Subjunctive of comer for tú? || Comas.
+p: B || What does recomendar que mean? || To recommend that.
+p: B || What does es importante que mean? || It's important that.
+p: I || Subjunctive of tener for él? || Tenga.
+p: I || Subjunctive of hacer for nosotros? || Hagamos.
+p: I || Subjunctive of ir for tú? || Vayas.
+p: I || Subjunctive of ser for ellos? || Sean.
+p: I || Subjunctive of dormir for nosotros? || Durmamos.
+p: I || Translate: "I suggest that you (tú) study." || Sugiero que estudies.
+p: C || Subjunctive of buscar for yo? || Busque.
+p: C || Translate: "It's necessary that we arrive early." || Es necesario que lleguemos temprano.
+p: C || When do you use the infinitive instead? || When there is no change of subject or it's general.
+p: C || Translate: "The doctor advises that I drink more water." || El médico me aconseja que beba más agua.
+mis: Using the indicative after recomendar que | Forgetting irregular yo stems (tenga) | Using que + subjunctive when there's no change of subject
+et: Give one recommendation with the subjunctive. | Conjugate one irregular verb in the subjunctive.
+mc: B || El subjuntivo is || a mood | a tense only | a noun | a subject
+mc: B || Hablar (yo) subjunctive is || hable | hablo | hablé | hablaré
+mc: B || Comer (tú) subjunctive is || comas | comes | comiste | comerás
+mc: B || Recomendar que means || to recommend that | to remember that | to command | to recommend to eat
+mc: B || Es importante que is followed by || the subjunctive | the preterite | the future | the infinitive always
+mc: B || Es necesario que means || it's necessary that | it's not necessary | it's possible | it's true
+mc: I || Tener (él) subjunctive is || tenga | tiene | tenía | tendrá
+mc: I || Hacer (nosotros) subjunctive is || hagamos | hacemos | hicimos | haremos
+mc: I || Ir (tú) subjunctive is || vayas | vas | ibas | irás
+mc: I || Ser (ellos) subjunctive is || sean | son | eran | serán
+mc: C || Buscar (yo) subjunctive is || busque | busce | busco | buscé
+mc: C || "It's important to sleep" (general) is || Es importante dormir | Es importante que duerma | Es importante que duermes | Es importante durmiendo
+sa: B || How do you form the present subjunctive of regular verbs? || Take the yo form, drop -o and add the opposite endings.
+sa: B || Name three subjunctive triggers for advice. || Recomendar que, sugerir que and es importante que.
+sa: B || What is the subjunctive of hablar for tú? || Hables.
+sa: I || Translate: "I recommend that you (usted) rest." || Le recomiendo que descanse.
+sa: I || What does DISHES stand for? || Dar, Ir, Ser, Haber, Estar, Saber.
+sa: I || Translate: "It's important that students eat breakfast." || Es importante que los estudiantes desayunen.
+sa: C || Translate: "I suggest that we go to the museum on Saturday." || Sugiero que vayamos al museo el sábado.
+sa: C || Explain the difference: "Quiero estudiar" vs "Quiero que estudies." || The first has one subject (infinitive); the second has a change of subject (subjunctive).
+=== SPA30.A1 2
+hook: "Proponemos que la escuela instale estaciones de agua para que los estudiantes usen menos plástico." Proposing solutions to real problems uses the subjunctive, data and persuasive structure.
+sc: I can identify a school or community problem | I can propose solutions using the subjunctive | I can present a persuasive proposal in Spanish
+v: proponer que :: to propose that
+v: para que :: so that (+ subjunctive)
+v: la propuesta :: proposal
+v: el problema :: problem
+v: la solución :: solution
+v: los recursos :: resources
+ts: Nuestra propuesta || Problem-solving project || How do I propose solutions in Spanish?
+tx: Structures: ¶ • Proponemos que + subjunctive: Proponemos que la escuela organice un mercado de segunda mano. ¶ • Para que + subjunctive (purpose with different subject): ...para que los estudiantes reutilicen la ropa. ¶ • Es urgente/esencial que + subjunctive. ¶ • Si + present, future: Si reciclamos más, habrá menos basura. ¶ Proposal structure: ¶ 1) El problema (con datos): "Cada día, la cafetería usa unas 300 botellas de plástico." ¶ 2) Las causas. ¶ 3) La solución (proponemos que...). ¶ 4) Los beneficios (para que..., si...). ¶ 5) Los recursos y el costo. ¶ 6) Conclusión y llamado a la acción. ¶ Calculation example: 300 botellas al día × 180 días escolares = 54 000 botellas al año. Si la mitad de los estudiantes usa botellas reutilizables, ahorraremos unas 27 000 botellas. ¶ Problem ideas: residuos de plástico, desperdicio de comida, falta de actividad física, estrés antes de exámenes, acoso escolar, transporte. ¶ Activity: in groups, research a problem, write a proposal with at least six subjunctive sentences, present it to a "student council," and answer questions.
+src: Original activity written for this lesson; figures are illustrative.
+st: Identify a problem with data | Analyze causes | Propose solutions with the subjunctive | Calculate benefits and costs | Present and answer questions
+org: Problema | Datos | Solución | Beneficio | Costo
+an: Why is your problem important? | How did data strengthen your proposal? | Which subjunctive structures did you use? | What questions did the council ask?
+pr: Present a group proposal in Spanish for a school or community problem with data, solutions using at least six subjunctive sentences, benefits, costs and a call to action.
+ex: Propose || "We propose that the school install water stations." || proponer que + subjunctive || Proponemos que la escuela instale estaciones de agua. || Add para que.
+ex: Purpose || "...so that students use less plastic." || para que + subjunctive || ...para que los estudiantes usen menos plástico. || Why subjunctive?
+ex: Calculation || 300 bottles × 180 days? || Multiply || 54 000 botellas || Half of that?
+ex: Urgent || "It's urgent that we act." || es urgente que || Es urgente que actuemos. || Use esencial.
+p: B || What does proponer que mean? || To propose that.
+p: B || What does para que mean? || So that.
+p: B || What is la propuesta? || The proposal.
+p: B || What is la solución? || The solution.
+p: B || What are los recursos? || Resources.
+p: I || Translate: "We propose that the school create a garden." || Proponemos que la escuela cree un jardín.
+p: I || Translate: "...so that students eat healthier." || ...para que los estudiantes coman más sano.
+p: I || Translate: "It's urgent that we act." || Es urgente que actuemos.
+p: I || 200 meals wasted × 5 days? || 1,000 meals.
+p: I || What tense follows si in a real condition? || Present.
+p: I || Translate: "If we recycle, there will be less garbage." || Si reciclamos, habrá menos basura.
+p: C || 54,000 bottles; half saved? || 27,000.
+p: C || Translate: "It's essential that everyone participate." || Es esencial que todos participen.
+p: C || Why does para que take the subjunctive? || It expresses purpose with a different subject.
+p: C || Write one proposal sentence. || Answers vary.
+mis: Using the indicative after proponer que | Using para que without a change of subject (should be para + infinitive) | Solutions without data or costs
+et: Propose one solution with the subjunctive. | State one benefit with para que.
+mc: B || Proponer que means || to propose that | to suppose | to postpone | to promise
+mc: B || Para que means || so that | for that only | because | although
+mc: B || La propuesta is || the proposal | the prop | the purpose | the promise
+mc: B || Los recursos are || resources | courses | records | recourses only
+mc: B || El problema is || the problem | the program | the probe | the poem
+mc: B || La solución is || the solution | the sun | the soul | the soldier
+mc: I || "We propose that the school create" is || Proponemos que la escuela cree | Proponemos que la escuela crea | Proponemos la escuela crear | Proponemos que la escuela creará
+mc: I || "So that students eat" is || para que los estudiantes coman | para que los estudiantes comen | para los estudiantes comer que | para que coman los estudiantes comieron
+mc: I || "It's urgent that we act" is || Es urgente que actuemos | Es urgente que actuamos | Es urgente actuamos | Es urgente que actuaremos
+mc: I || 200 × 5 is || 1,000 | 205 | 400 | 2,000
+mc: C || Half of 54,000 is || 27,000 | 24,000 | 54 | 108,000
+mc: C || Para que takes the subjunctive because || it expresses purpose with a new subject | it's past | it's certain | it's a question
+sa: B || What does para que mean? || So that.
+sa: B || What does la propuesta mean? || The proposal.
+sa: B || Which mood follows proponer que? || The subjunctive.
+sa: I || Translate: "We propose that the cafeteria offer more vegetarian options." || Proponemos que la cafetería ofrezca más opciones vegetarianas.
+sa: I || Translate: "It's important that we reduce food waste." || Es importante que reduzcamos el desperdicio de comida.
+sa: I || Calculate: 250 bottles per day for 180 school days. || 45,000 bottles.
+sa: C || Translate: "We will create a club so that students learn about the environment." || Crearemos un club para que los estudiantes aprendan sobre el medio ambiente.
+sa: C || When do you use para + infinitive instead of para que? || When there's no change of subject.
+=== SPA30.B1 1
+hook: "Buenos días, señora Martínez. ¿Podría ayudarme, por favor?" Formal register in Spanish uses usted, polite conditional forms and professional vocabulary.
+sc: I can use usted and ustedes forms correctly | I can use the conditional for polite requests | I can write a formal email or letter in Spanish
+v: usted / ustedes :: you (formal singular / plural)
+v: el registro formal :: formal register
+v: ¿Podría...? :: Could you...? (formal)
+v: Le agradecería... :: I would be grateful...
+v: Estimado/a señor/a :: Dear Sir/Madam
+v: Atentamente :: Sincerely
+ts: Registro formal || Formal communication || How do I use formal register in Spanish?
+tx: Usted uses third-person verb forms: ¿Cómo está usted? ¿Habla usted inglés? Pronouns: le (to you), lo/la (you), su (your). ¶ Ustedes (plural you): used for both formal and informal in Latin America; in Spain, vosotros is informal plural. ¶ Conditional for politeness: infinitive + -ía, -ías, -ía, -íamos, -íais, -ían; irregular stems as in the future (podría, querría, tendría, haría, diría). ¶ • ¿Podría decirme...? ¶ • Me gustaría solicitar... ¶ • Le agradecería si... ¶ Formal email structure: ¶ • Asunto: Solicitud de información ¶ • Saludo: Estimado señor García: / Estimada señora López: / A quien corresponda: ¶ • Introducción: Me dirijo a usted para... ¶ • Cuerpo: details. ¶ • Cierre: Quedo a la espera de su respuesta. Le agradezco de antemano su atención. ¶ • Despedida: Atentamente, / Cordialmente, + full name. ¶ Avoid: tú forms, slang, emojis, abbreviations. ¶ Activity: convert informal sentences to formal; write a formal email requesting information about a summer program or volunteer position.
+src: Original activity written for this lesson.
+st: Learn usted forms and pronouns | Learn the polite conditional | Learn formal email structure | Convert informal to formal | Write a formal email
+org: Informal | Formal
+an: When should you use usted? | How does the conditional make requests polite? | How is a formal email structured? | What differences are there between Spain and Latin America?
+pr: Write a formal email in Spanish (120–150 words) requesting information about a program or job, using usted forms, the polite conditional and correct structure.
+ex: Formal || Convert "¿Puedes ayudarme?" || usted + conditional || ¿Podría ayudarme? || Convert "¿Tienes tiempo?"
+ex: Pronoun || "I'm writing to you to..." || formal || Me dirijo a usted para... || Why "usted"?
+ex: Conditional || "I would like to apply for..." || me gustaría || Me gustaría solicitar el puesto de... || Use le agradecería.
+ex: Closing || Formal email closing? || Despedida || Atentamente, + name || Another option?
+p: B || What is usted? || Formal "you."
+p: B || What does ¿Podría...? mean? || Could you...?
+p: B || What does Atentamente mean? || Sincerely.
+p: B || What does Estimado señor mean? || Dear Sir.
+p: B || What is the possessive "your" for usted? || Su.
+p: I || Convert "¿Cómo estás?" to formal. || ¿Cómo está usted?
+p: I || Conditional of poder for usted? || Podría.
+p: I || Translate: "I would be grateful if..." || Le agradecería si...
+p: I || Translate: "I would like to request information." || Me gustaría solicitar información.
+p: I || What is ustedes in Latin America? || Plural "you" (formal and informal).
+p: I || What does Asunto mean? || Subject (of an email).
+p: C || Translate: "Could you tell me the price, please?" || ¿Podría decirme el precio, por favor?
+p: C || Translate: "I look forward to your reply." || Quedo a la espera de su respuesta.
+p: C || Why avoid tú in a formal email? || It's too informal for the context.
+p: C || Write a formal opening sentence. || Answers vary.
+mis: Mixing tú and usted in the same message | Using "tu" instead of "su" for formal "your" | Using emojis or abbreviations in formal writing
+et: Make one polite request with podría. | Name the parts of a formal email.
+mc: B || Usted is || formal you | informal you | we | they only
+mc: B || ¿Podría...? means || Could you...? | Can I...? | Did you...? | Will you...?
+mc: B || Atentamente means || Sincerely | Attention | Attentive | Carefully only
+mc: B || Estimado señor means || Dear Sir | Esteemed only | Mister | Estimated sir
+mc: B || Formal "your" is || su | tu | vuestro | mi
+mc: B || Asunto means || subject | issue only | answer | address
+mc: I || Formal "How are you?" is || ¿Cómo está usted? | ¿Cómo estás usted? | ¿Cómo está tú? | ¿Qué tal tú?
+mc: I || Poder conditional for usted is || podría | puede | pudo | podrá
+mc: I || "I would be grateful" is || Le agradecería | Te agradezco | Agradecí | Agradeceré
+mc: I || In Latin America, ustedes is || formal and informal plural | only formal | only informal | singular
+mc: C || "Could you tell me the price?" is || ¿Podría decirme el precio? | ¿Puedes decirme el precio usted? | ¿Podrías decirme precio? | ¿Dime el precio?
+mc: C || "I look forward to your reply" is || Quedo a la espera de su respuesta | Espero tu respuesta ya | Espero respuesta tuya | Quedo esperando tú
+sa: B || When do you use usted? || With people you don't know well, elders, or in professional situations.
+sa: B || How do you say "Sincerely" to close a formal email? || Atentamente.
+sa: B || What does ¿Podría...? mean? || Could you...? (formal).
+sa: I || Convert to formal: "¿Puedes enviarme la información?" || ¿Podría enviarme la información?
+sa: I || Translate: "Dear Mrs. López:" || Estimada señora López:
+sa: I || What is the formal possessive for "your"? || Su.
+sa: C || Translate: "I am writing to you to request information about the summer program." || Me dirijo a usted para solicitar información sobre el programa de verano.
+sa: C || Why is the conditional used in polite requests? || It softens the request and sounds more courteous.
+=== SPA30.B1 2
+hook: "Cuénteme un poco sobre usted." "¿Por qué quiere trabajar con nosotros?" A job interview in Spanish combines formal register, past experience and future goals.
+sc: I can answer common interview questions in Spanish | I can describe skills, experience and goals | I can conduct a role-play job interview using formal register
+v: la entrevista :: interview
+v: el puesto :: position, job
+v: la experiencia :: experience
+v: las habilidades :: skills
+v: el currículum :: résumé, CV
+v: el/la candidato/a :: candidate
+ts: La entrevista de trabajo || Role-play || How do I do a job interview in Spanish?
+tx: Common questions (formal): ¶ • Cuénteme sobre usted. ¶ • ¿Por qué le interesa este puesto? ¶ • ¿Qué experiencia tiene? ¶ • ¿Cuáles son sus puntos fuertes y débiles? ¶ • ¿Cómo trabaja en equipo? ¶ • ¿Dónde se ve dentro de cinco años? ¶ • ¿Tiene alguna pregunta? ¶ Answering: ¶ • About you: Me llamo..., estudio en..., soy responsable y organizado/a. ¶ • Experience (preterite/imperfect): Trabajé como voluntario/a en..., Cuidaba a niños... ¶ • Skills: Sé usar..., Hablo tres idiomas, Tengo experiencia en atención al cliente. ¶ • Weakness (honest + improvement): A veces soy perfeccionista, pero estoy aprendiendo a... ¶ • Goals (future): Dentro de cinco años, espero... ¶ • Questions for them: ¿Cuál sería el horario? ¿Qué oportunidades de formación ofrecen? ¶ Etiquette: greet formally (Buenos días, mucho gusto), use usted, thank at the end (Muchas gracias por su tiempo). ¶ Activity: choose a job posting (summer camp counsellor, tour guide, café, translator assistant); prepare answers; role-play interviews in pairs (interviewer/candidate) and switch; peer evaluation.
+src: Original activity written for this lesson.
+st: Learn common interview questions | Prepare answers with past and future tenses | Prepare questions to ask | Practise etiquette | Role-play and evaluate
+org: Pregunta | Mi respuesta | Tiempo verbal
+an: Which question was hardest to answer? | How did you describe your experience? | How did you present a weakness positively? | What did you learn from being the interviewer?
+pr: Perform a 4–5 minute role-play job interview in Spanish as the candidate, answering at least six questions in formal register and asking two questions.
+ex: About you || Answer "Cuénteme sobre usted." || Present + traits || Me llamo Omar, estudio en 12.º grado y soy responsable y trabajador. || Add an interest.
+ex: Experience || "I volunteered at a library." || preterite || Trabajé como voluntario en una biblioteca. || Add what you did there.
+ex: Weakness || Turn a weakness into growth. || Honest + plan || A veces soy tímida, pero estoy practicando hablar en público. || Why include the plan?
+ex: Question || Ask about the schedule. || Conditional || ¿Cuál sería el horario de trabajo? || Ask about training.
+p: B || What is la entrevista? || The interview.
+p: B || What is el puesto? || The position.
+p: B || What are las habilidades? || Skills.
+p: B || What is el currículum? || Résumé or CV.
+p: B || What does Mucho gusto mean? || Nice to meet you.
+p: I || Translate: "Why are you interested in this position?" (formal) || ¿Por qué le interesa este puesto?
+p: I || Translate: "I have experience in customer service." || Tengo experiencia en atención al cliente.
+p: I || Translate: "I know how to use Excel." || Sé usar Excel.
+p: I || Translate: "I speak three languages." || Hablo tres idiomas.
+p: I || Translate: "Thank you very much for your time." || Muchas gracias por su tiempo.
+p: I || Which tense describes past jobs? || Preterite (or imperfect for ongoing duties).
+p: C || Translate: "In five years, I hope to be studying at university." || Dentro de cinco años, espero estar estudiando en la universidad.
+p: C || Translate: "What training opportunities do you offer?" || ¿Qué oportunidades de formación ofrecen?
+p: C || How should you present a weakness? || Honestly, with a plan to improve.
+p: C || Write an answer about teamwork. || Answers vary.
+mis: Using tú with the interviewer | Giving one-word answers | Not asking any questions at the end
+et: Answer one interview question fully. | Ask one question to the interviewer.
+mc: B || La entrevista is || the interview | the entry | the view | the internship
+mc: B || El puesto is || the position | the post office | the place only | the price
+mc: B || Las habilidades are || skills | habits | abilities only physical | hobbies
+mc: B || El currículum is || a résumé | a curriculum only | a course | a letter
+mc: B || Mucho gusto means || nice to meet you | much taste | I like it | thank you
+mc: B || El/la candidato/a is || the candidate | the candy | the cashier | the boss
+mc: I || "Why are you interested?" (formal) is || ¿Por qué le interesa? | ¿Por qué te interesa? | ¿Por qué interesas? | ¿Por qué interesa tú?
+mc: I || "I know how to use" is || Sé usar | Conozco usar | Sabo usar | Sé usando
+mc: I || "Thank you for your time" (formal) is || Muchas gracias por su tiempo | Gracias por tu tiempo usted | Gracias para su tiempo | Gracias su tiempo
+mc: I || Past job duties often use || the imperfect | the future | the subjunctive | the conditional
+mc: C || "What training do you offer?" is || ¿Qué oportunidades de formación ofrecen? | ¿Qué formación ofreces tú? | ¿Qué ofrecen formaciones? | ¿Qué formación ofrecía?
+mc: C || Present a weakness || with a plan to improve | as a strength only | never | angrily
+sa: B || What is el puesto? || The position or job.
+sa: B || How do you say "Nice to meet you"? || Mucho gusto.
+sa: B || What does el currículum mean? || Résumé or CV.
+sa: I || Translate: "I worked as a volunteer at a summer camp." || Trabajé como voluntario/a en un campamento de verano.
+sa: I || Translate: "My strengths are responsibility and teamwork." || Mis puntos fuertes son la responsabilidad y el trabajo en equipo.
+sa: I || Why should you use usted in an interview? || It's a formal, professional situation.
+sa: C || Answer: "¿Dónde se ve dentro de cinco años?" || Dentro de cinco años, me veo estudiando ingeniería y trabajando en un proyecto internacional.
+sa: C || Translate: "Sometimes I'm a perfectionist, but I'm learning to manage my time." || A veces soy perfeccionista, pero estoy aprendiendo a organizar mi tiempo.
+=== SPA30.C1 1
+hook: Frida Kahlo painted her pain and identity. Pablo Picasso reinvented art. Rosalía blends flamenco with pop. Analyzing a Spanish-speaking artist reveals culture, history and personal expression.
+sc: I can research a Spanish-speaking artist's life and context | I can analyze themes and techniques in their work | I can use analytical vocabulary in Spanish
+v: el/la artista :: artist
+v: la obra :: work (of art)
+v: el tema :: theme
+v: la técnica :: technique
+v: el contexto :: context
+v: el estilo :: style
+ts: Analizar a un artista || Art analysis || How do I analyze a Spanish-speaking artist?
+tx: Artists (examples): ¶ • Frida Kahlo (México, 1907–1954): self-portraits; themes of identity, pain, Mexican culture; e.g. "Las dos Fridas" (1939). ¶ • Diego Rivera (México, 1886–1957): murals about Mexican history and workers. ¶ • Pablo Picasso (España, 1881–1973): co-founder of Cubism; "Guernica" (1937) protests the bombing of Guernica during the Spanish Civil War. ¶ • Salvador Dalí (España, 1904–1989): Surrealism; "La persistencia de la memoria" (1931). ¶ • Fernando Botero (Colombia, 1932–2023): exaggerated, voluminous figures. ¶ • Music: Rosalía (España), Shakira (Colombia), Juanes (Colombia), Natalia Lafourcade (México). ¶ • Literature: Gabriel García Márquez (Colombia), Isabel Allende (Chile). ¶ Analysis framework: contexto (época, país, eventos); temas; técnica y estilo (colores, formas, materiales, ritmo, instrumentos); símbolos; mensaje; impacto. ¶ Phrases: La obra representa... ; El artista utiliza... para expresar... ; Los colores transmiten... ; Se puede interpretar como... ; Refleja el contexto de... ¶ Activity: gallery walk of works; choose one artist; complete an analysis chart for two works.
+src: Original activity written for this lesson; dates from standard art-history sources.
+st: Learn analytical vocabulary | View works in a gallery walk | Research one artist's context | Analyze two works | Share findings
+org: Obra | Año | Tema | Técnica | Símbolos | Mensaje
+an: How does the artist's context shape their work? | What themes repeat? | Which technique is most distinctive? | What message do you see?
+pr: Complete an analysis chart for two works by one Spanish-speaking artist, with context, themes, techniques, symbols and message, written in Spanish.
+ex: Context || What event does "Guernica" protest? || History || The 1937 bombing of Guernica in the Spanish Civil War || How does the style show it?
+ex: Theme || A main theme in Frida Kahlo's work? || Identity || Identity and pain (also Mexican culture) || Give an example.
+ex: Phrase || "The artist uses bright colours to express joy." || Analytical phrase || El artista utiliza colores vivos para expresar alegría. || Add a symbol.
+ex: Style || What style is Dalí known for? || Movement || Surrealism || What is surrealism?
+p: B || What is la obra? || The work of art.
+p: B || What is el tema? || The theme.
+p: B || What is la técnica? || The technique.
+p: B || What is el estilo? || The style.
+p: B || Where was Frida Kahlo from? || Mexico.
+p: I || When was "Guernica" painted? || 1937.
+p: I || Which movement did Picasso co-found? || Cubism.
+p: I || What is Diego Rivera known for? || Murals.
+p: I || What is Botero known for? || Exaggerated, voluminous figures.
+p: I || Translate: "The work represents..." || La obra representa...
+p: I || Name a Colombian musician. || Shakira (also Juanes).
+p: C || Translate: "The colours transmit sadness." || Los colores transmiten tristeza.
+p: C || How does context shape art? || Events and culture influence themes and style.
+p: C || Translate: "It can be interpreted as a protest." || Se puede interpretar como una protesta.
+p: C || Analyze one symbol in a work. || Answers vary.
+mis: Describing a work without analyzing it | Ignoring historical context | Confusing style and theme
+et: State one artist's theme and technique. | Explain the context of one work.
+mc: B || La obra is || the work | the worker | the opera only | the hour
+mc: B || El tema is || the theme | the team | the time | the topic only
+mc: B || La técnica is || the technique | the technician | the technology | the tactic
+mc: B || El estilo is || the style | the steel | the stylus | the star
+mc: B || Frida Kahlo was from || Mexico | Spain | Colombia | Chile
+mc: B || El contexto is || the context | the content | the contest | the text
+mc: I || "Guernica" was painted in || 1937 | 1907 | 1957 | 1897
+mc: I || Picasso co-founded || Cubism | Surrealism | Impressionism | Muralism
+mc: I || Diego Rivera is known for || murals | sculpture only | photography | film
+mc: I || Dalí is linked with || Surrealism | Cubism | Realism | Baroque
+mc: C || "The colours transmit sadness" is || Los colores transmiten tristeza | Los colores transmite triste | Los colores son tristeza | Colores tristes transmitir
+mc: C || "It can be interpreted as" is || Se puede interpretar como | Puede interpretar se | Se interpreta puede | Se puedes interpretar
+sa: B || What does la obra mean? || The work (of art).
+sa: B || Where was Pablo Picasso from? || Spain.
+sa: B || What is el estilo? || The style.
+sa: I || What does "Guernica" protest? || The 1937 bombing of Guernica during the Spanish Civil War.
+sa: I || Name two themes in Frida Kahlo's work. || Identity and pain.
+sa: I || Translate: "The artist uses symbols to express identity." || El artista utiliza símbolos para expresar la identidad.
+sa: C || Translate: "This work reflects the context of the Mexican Revolution." || Esta obra refleja el contexto de la Revolución mexicana.
+sa: C || Why is context important when analyzing art? || Events and culture shape the artist's themes and choices.
+=== SPA30.C1 2
+hook: Now write your own critical response: a formal essay that analyzes and evaluates a Spanish-speaking artist's work with evidence and advanced grammar.
+sc: I can write a structured critical response in Spanish | I can support analysis with specific evidence | I can use advanced structures (subjunctive, conditional, connectors)
+v: el ensayo :: essay
+v: la respuesta crítica :: critical response
+v: la evidencia :: evidence
+v: impactante :: striking
+v: conmovedor/a :: moving
+v: en conclusión :: in conclusion
+ts: Mi respuesta crítica || Essay writing || How do I write a response to an artist's work?
+tx: Structure (350–450 words): ¶ 1) Introducción: artist, work(s), year, context, thesis (your interpretation and evaluation). ¶ 2) Análisis 1: theme + evidence (specific details: colours, symbols, lyrics, lines). ¶ 3) Análisis 2: technique/style + evidence. ¶ 4) Evaluación: impact, strengths, personal response. ¶ 5) Conclusión: restate thesis; final reflection. ¶ Advanced structures: ¶ • Subjunctive: Es impresionante que la artista exprese... ; Aunque algunos critiquen..., ... ; Es importante que los jóvenes conozcan... ¶ • Conditional: Si pudiera hablar con ella, le preguntaría... ; Recomendaría esta obra a... ¶ • Connectors: además, sin embargo, por lo tanto, en primer lugar, por un lado... por otro lado, en conclusión. ¶ • Passive se: Se puede observar..., Se nota... ¶ Evidence example: "En 'Las dos Fridas', se pueden ver dos corazones conectados por una vena, lo cual simboliza..." ¶ Activity: outline; draft; peer-edit with a checklist (thesis, evidence, structures, accuracy, register); revise; publish to a class gallery.
+src: Original activity written for this lesson.
+st: Outline five paragraphs | Write a thesis | Draft with specific evidence | Add advanced structures | Peer-edit and revise
+org: Párrafo | Idea | Evidencia | Estructura avanzada
+an: What is your thesis? | What evidence best supports it? | Which advanced structures did you use? | How did peer feedback improve your essay?
+pr: Write a 350–450 word critical response in Spanish on a Spanish-speaking artist's work with a thesis, specific evidence and at least two subjunctive, two conditional and five connectors.
+ex: Thesis || Write a thesis on Frida Kahlo. || Interpretation + evaluation || Las obras de Frida Kahlo son conmovedoras porque transforman su dolor en arte y celebran la identidad mexicana. || Is it arguable?
+ex: Subjunctive || "Although some criticize the style, ..." || aunque + subjunctive || Aunque algunos critiquen su estilo, su mensaje es poderoso. || Use es impresionante que.
+ex: Conditional || "If I could talk to the artist, I would ask..." || si + imperfect subjunctive, conditional || Si pudiera hablar con el artista, le preguntaría... || Finish it.
+ex: Evidence || Describe a detail as evidence. || se + verb || Se puede observar un fondo oscuro, lo cual crea tensión. || Why specific?
+p: B || What is el ensayo? || An essay.
+p: B || What is la evidencia? || Evidence.
+p: B || What does conmovedor mean? || Moving.
+p: B || What does impactante mean? || Striking.
+p: B || What does en conclusión mean? || In conclusion.
+p: I || Translate: "In the first place..." || En primer lugar...
+p: I || Translate: "It's impressive that the artist expresses..." || Es impresionante que el artista exprese...
+p: I || Translate: "I would recommend this work to..." || Recomendaría esta obra a...
+p: I || Translate: "One can observe..." || Se puede observar...
+p: I || Translate: "On one hand... on the other hand..." || Por un lado... por otro lado...
+p: I || What goes in the introduction? || Artist, work, context and thesis.
+p: C || Translate: "If I could see the painting in person, I would feel its power." || Si pudiera ver el cuadro en persona, sentiría su poder.
+p: C || Translate: "Although some people don't understand it, it is important." || Aunque algunas personas no lo entiendan, es importante.
+p: C || Why use specific evidence? || To support your interpretation convincingly.
+p: C || Write your thesis. || Answers vary.
+mis: Summarizing instead of analyzing | Using the indicative after es impresionante que | A thesis that is only a fact
+et: State your thesis. | Give one piece of specific evidence.
+mc: B || El ensayo is || an essay | a test | a rehearsal only | an assay
+mc: B || La evidencia is || evidence | evident | a view | a video
+mc: B || Conmovedor means || moving | commoving | common | confusing
+mc: B || Impactante means || striking | impact only | impatient | important
+mc: B || En conclusión means || in conclusion | including | in addition | concluded
+mc: B || En primer lugar means || in the first place | first prize | first place only in sport | at first sight
+mc: I || "It's impressive that the artist expresses" is || Es impresionante que el artista exprese | Es impresionante que el artista expresa | Es impresionante el artista expresar | Es impresionante que expresará
+mc: I || "I would recommend" is || recomendaría | recomendaré | recomendé | recomiendo
+mc: I || "One can observe" is || Se puede observar | Se puedes observar | Puede se observar | Observar se puede
+mc: I || "On one hand" is || Por un lado | En una mano | Por una mano | De un lado
+mc: C || "If I could see it, I would feel" is || Si pudiera verlo, sentiría | Si puedo verlo, sentiría | Si podría verlo, sentiré | Si pudiera verlo, siento
+mc: C || "Although some don't understand it" is || Aunque algunos no lo entiendan | Aunque algunos no lo entienden certainly | Aunque no entender | Aunque algunos no entenderán
+sa: B || What does conmovedor mean? || Moving.
+sa: B || What is la evidencia? || Evidence.
+sa: B || Name two connectors for an essay. || Además and sin embargo.
+sa: I || Translate: "It's important that young people know this artist." || Es importante que los jóvenes conozcan a este artista.
+sa: I || Translate: "I would recommend this song to anyone who likes flamenco." || Recomendaría esta canción a cualquier persona a quien le guste el flamenco.
+sa: I || What should the introduction of a critical response include? || The artist, the work, its context and a thesis.
+sa: C || Translate: "If I could talk to Frida Kahlo, I would ask her about her inspiration." || Si pudiera hablar con Frida Kahlo, le preguntaría sobre su inspiración.
+sa: C || Why does "aunque" sometimes take the subjunctive? || When it expresses a hypothetical or unconfirmed idea ("even if").
+=== SPA30.D1 1
+hook: "Dudo que sea verdad." "No creo que llueva mañana." "Es posible que lleguen tarde." When you express doubt or uncertainty, Spanish uses the subjunctive.
+sc: I can use the subjunctive after expressions of doubt and uncertainty | I can contrast certainty (indicative) and doubt (subjunctive) | I can express nuanced opinions
+v: dudar que :: to doubt that
+v: no creo que :: I don't think that
+v: es posible que :: it's possible that
+v: no es cierto que :: it's not true that
+v: es cierto que :: it's true that (+ indicative)
+v: quizás / tal vez :: maybe
+ts: Dudo que... || Grammar workshop || How do I use the subjunctive with doubt?
+tx: Doubt/uncertainty → subjunctive: ¶ • Dudo que + subjunctive: Dudo que él venga. ¶ • No creo que / No pienso que + subjunctive: No creo que sea fácil. ¶ • Es posible / probable que: Es posible que llueva. ¶ • No es cierto / verdad que: No es verdad que los videojuegos siempre sean malos. ¶ • Quizás / tal vez + subjunctive (when uncertain): Quizás vayamos mañana. ¶ Certainty → indicative: ¶ • Creo que / Pienso que: Creo que es fácil. ¶ • Es cierto / verdad / obvio que: Es cierto que la tecnología cambia rápido. ¶ • No dudo que: No dudo que tienes razón. ¶ • Estoy seguro/a de que: Estoy seguro de que vendrán. ¶ Contrast pairs: Creo que viene (certain) vs No creo que venga (doubt). ¶ Uses in debate: expressing nuanced views ("Es posible que las redes sociales ayuden, pero dudo que sean siempre positivas"). ¶ Activity: sort sentences (certainty vs doubt); complete with the correct mood; react to "noticias sorprendentes" with doubt or certainty phrases.
+src: Original activity written for this lesson.
+st: Learn doubt triggers | Learn certainty expressions | Contrast pairs | Sort and complete sentences | React to surprising claims
+org: Expresión | Certeza o duda | Modo | Ejemplo
+an: Why does no creo que take the subjunctive but creo que doesn't? | How does no dudo que differ from dudo que? | When does quizás take the subjunctive? | How can these structures make your opinions more nuanced?
+pr: React to six surprising claims in Spanish using at least three doubt expressions (subjunctive) and three certainty expressions (indicative), with reasons.
+ex: Doubt || "I doubt that he is coming." || dudar que + subjunctive || Dudo que él venga. || "I don't doubt he's coming"?
+ex: Contrast || Creo que ___ (ser) fácil / No creo que ___ (ser) fácil. || Certainty vs doubt || es / sea || Explain.
+ex: Possible || "It's possible that it will rain." || es posible que || Es posible que llueva. || Use probable.
+ex: React || Claim: "Los perros pueden leer." React. || Doubt + reason || Dudo que los perros puedan leer porque no entienden letras. || React with certainty to another claim.
+p: B || What does dudar que mean? || To doubt that.
+p: B || What does es posible que mean? || It's possible that.
+p: B || Which mood follows dudo que? || Subjunctive.
+p: B || Which mood follows creo que? || Indicative.
+p: B || What does quizás mean? || Maybe.
+p: I || Translate: "I don't think it's true." || No creo que sea verdad.
+p: I || Translate: "It's true that technology changes quickly." || Es cierto que la tecnología cambia rápido.
+p: I || Translate: "It's possible that they will arrive late." || Es posible que lleguen tarde.
+p: I || Which mood follows no dudo que? || Indicative.
+p: I || Translate: "I'm sure they will come." || Estoy seguro de que vendrán.
+p: I || Translate: "Maybe we'll go tomorrow." (uncertain) || Quizás vayamos mañana.
+p: C || Translate: "It's not true that video games are always bad." || No es verdad que los videojuegos siempre sean malos.
+p: C || Why does no creo que take the subjunctive? || It expresses doubt.
+p: C || Translate: "I doubt that the government will lower taxes." || Dudo que el gobierno baje los impuestos.
+p: C || Write a nuanced opinion with both moods. || Answers vary.
+mis: Using the subjunctive after creo que | Using the indicative after dudo que | Forgetting that no dudo que takes the indicative
+et: Give one doubt sentence and one certainty sentence. | Explain why the moods differ.
+mc: B || Dudar que means || to doubt that | to give | to owe | to be sure
+mc: B || Es posible que means || it's possible that | it's certain | it's impossible | it's past
+mc: B || After dudo que, use || subjunctive | indicative | infinitive | future only
+mc: B || After creo que, use || indicative | subjunctive | infinitive | gerund
+mc: B || Quizás means || maybe | quiz | quickly | always
+mc: B || Es cierto que means || it's true that | it's certain? | it's close | it's closed
+mc: I || "I don't think it's true" is || No creo que sea verdad | No creo que es verdad | No creo ser verdad | Creo no es verdad
+mc: I || "It's possible they'll arrive late" is || Es posible que lleguen tarde | Es posible que llegan tarde | Es posible llegar tarde ellos | Es posible que llegarán
+mc: I || After no dudo que, use || indicative | subjunctive | infinitive | nothing
+mc: I || "I'm sure they'll come" is || Estoy seguro de que vendrán | Estoy seguro que vengan | Soy seguro vendrán | Estoy seguro venir
+mc: C || "It's not true that games are always bad" is || No es verdad que los videojuegos siempre sean malos | No es verdad que los videojuegos siempre son malos | No es verdad los videojuegos ser malos | Es verdad que no son
+mc: C || No creo que takes subjunctive because it || expresses doubt | expresses certainty | is past | is a command
+sa: B || Which mood follows dudo que? || The subjunctive.
+sa: B || Which mood follows es cierto que? || The indicative.
+sa: B || What does tal vez mean? || Maybe.
+sa: I || Translate: "I doubt that the test is easy." || Dudo que el examen sea fácil.
+sa: I || Translate: "I think that the test is easy." || Creo que el examen es fácil.
+sa: I || Translate: "It's probable that it will snow tomorrow." || Es probable que nieve mañana.
+sa: C || Explain why we say "No dudo que tienes razón" with the indicative. || "No dudo" expresses certainty, so it takes the indicative.
+sa: C || Translate: "It's possible that social media helps, but I doubt that it's always positive." || Es posible que las redes sociales ayuden, pero dudo que sean siempre positivas.
+=== SPA30.D1 2
+hook: A formal presentation in Spanish is your chance to show everything you've learned: advanced grammar, formal register, research and confident delivery.
+sc: I can plan and deliver a formal presentation in Spanish | I can use advanced structures and formal register | I can answer audience questions
+v: la presentación :: presentation
+v: la diapositiva :: slide
+v: en primer lugar :: first of all
+v: a continuación :: next
+v: para concluir :: to conclude
+v: gracias por su atención :: thank you for your attention
+ts: Presentación formal || Final presentation || How do I give a formal presentation in Spanish?
+tx: Topic: choose a topic connected to the course (an environmental or social problem, a Spanish-speaking artist, a cultural practice, a career that uses Spanish, technology and society). ¶ Structure (5 minutes): ¶ 1) Saludo: Buenos días a todos. Hoy voy a hablarles de... ¶ 2) Plan: En primer lugar..., a continuación..., finalmente... ¶ 3) Body with data and examples (cite sources: según...). ¶ 4) Opinion with nuance: Creo que..., aunque dudo que...; Es importante que... ¶ 5) Conclusion and call to action: Para concluir..., les recomiendo que... ¶ 6) Gracias por su atención. ¿Tienen alguna pregunta? ¶ Advanced grammar checklist: preterite and imperfect; future/conditional; subjunctive (recommendations, doubt, purpose); si clauses; formal ustedes commands. ¶ Delivery: eye contact; speak slowly; notes with keywords; slides with images and few words. ¶ Answering questions: Buena pregunta. Si entiendo bien, usted pregunta... No estoy seguro/a, pero creo que... ¶ Activity: prepare, rehearse and deliver; peers ask questions; evaluate with a rubric (content, organization, grammar, vocabulary, register, delivery, questions).
+src: Original activity written for this lesson.
+st: Choose a topic and research | Plan the structure | Include advanced grammar | Rehearse with notes and slides | Present and answer questions
+org: Sección | Contenido | Estructura gramatical
+an: Which advanced structures did you include? | How did you make your presentation engaging? | How did you handle questions? | What are you most proud of after three years of Spanish?
+pr: Deliver a 5-minute formal presentation in Spanish on a course-related topic using advanced structures from the grammar checklist, then answer audience questions.
+ex: Greeting || Open formally. || ustedes || Buenos días a todos. Hoy voy a hablarles del cambio climático. || Announce the plan.
+ex: Plan || Announce three parts. || Connectors || En primer lugar, explicaré las causas; a continuación, las consecuencias; finalmente, las soluciones. || Why use the future?
+ex: Recommendation || End with a call to action. || recomendar que + subjunctive || Les recomiendo que usen menos plástico. || Add para que.
+ex: Question || Respond to a question you're unsure about. || Honest + attempt || Buena pregunta. No estoy seguro, pero creo que... || Offer to check.
+p: B || What is la diapositiva? || A slide.
+p: B || What does a continuación mean? || Next.
+p: B || What does para concluir mean? || To conclude.
+p: B || Translate: "Thank you for your attention." || Gracias por su atención.
+p: B || What does en primer lugar mean? || First of all.
+p: I || Translate: "Today I'm going to talk to you about..." || Hoy voy a hablarles de...
+p: I || Translate: "According to the data..." || Según los datos...
+p: I || Translate: "I recommend that you all recycle." || Les recomiendo que reciclen.
+p: I || Translate: "Do you have any questions?" || ¿Tienen alguna pregunta?
+p: I || Name two advanced structures to include. || Subjunctive and si clauses.
+p: I || What should notes contain? || Keywords.
+p: C || Translate: "If we don't act now, the situation will get worse." || Si no actuamos ahora, la situación empeorará.
+p: C || Translate: "Although some doubt it, the data show that..." || Aunque algunos lo duden, los datos muestran que...
+p: C || Translate: "If I understand correctly, you are asking..." || Si entiendo bien, usted pregunta...
+p: C || Write your opening and plan. || Answers vary.
+mis: Reading slides word for word | Mixing tú and ustedes with the audience | Using only present tense throughout
+et: Give your opening and plan. | Use one subjunctive in a recommendation.
+mc: B || La diapositiva is || a slide | a diary | a disk | a diagram
+mc: B || A continuación means || next | continued only | always | finally
+mc: B || Para concluir means || to conclude | to include | for example | to begin
+mc: B || "Thank you for your attention" is || Gracias por su atención | Gracias para su atención | Gracias su atención tú | Gracias atención
+mc: B || En primer lugar means || first of all | in first place only in race | at last | finally
+mc: B || Notes should have || keywords | full scripts | nothing | only images
+mc: I || "Today I'm going to talk to you all about" is || Hoy voy a hablarles de | Hoy voy a hablarte de ustedes | Hoy hablé de | Hoy hablaré a ti
+mc: I || "According to the data" is || Según los datos | Sobre los datos | Por datos | Con datos según
+mc: I || "I recommend that you all recycle" is || Les recomiendo que reciclen | Les recomiendo que reciclan | Te recomiendo reciclar ustedes | Les recomiendo reciclarán
+mc: I || "Do you have any questions?" (all) is || ¿Tienen alguna pregunta? | ¿Tienes alguna pregunta ustedes? | ¿Tiene preguntas tú? | ¿Hay preguntaste?
+mc: C || "If we don't act now, it will get worse" is || Si no actuamos ahora, la situación empeorará | Si no actuaremos ahora, empeora | Si no actuáramos, empeorará | Si no actuamos, empeoraría ahora
+mc: C || "Although some doubt it" is || Aunque algunos lo duden | Aunque algunos lo dudan always | Aunque dudar | Aunque lo dudarán
+sa: B || What does a continuación mean? || Next.
+sa: B || How do you thank the audience at the end? || Gracias por su atención.
+sa: B || What should slides contain? || Images and few words.
+sa: I || Translate: "First of all, I will explain the problem." || En primer lugar, explicaré el problema.
+sa: I || Translate: "I recommend that you (all) visit Peru." || Les recomiendo que visiten Perú.
+sa: I || How do you respond if you don't know an answer? || Buena pregunta; no estoy seguro/a, pero creo que...
+sa: C || Translate: "If we used less plastic, the oceans would be cleaner." || Si usáramos menos plástico, los océanos estarían más limpios.
+sa: C || Name four advanced grammar structures to include in a final presentation. || Preterite/imperfect, future/conditional, subjunctive and si clauses.
