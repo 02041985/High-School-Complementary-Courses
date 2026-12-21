@@ -1,0 +1,456 @@
+=== SPA10.A1 1
+hook: "Estoy cansado" means "I'm tired," but "Soy cansado" sounds like "I'm a tiring person." Spanish has two verbs for "to be," and estar is used for states and locations.
+sc: I can conjugate estar | I can use estar for location and temporary states | I can distinguish estar from ser in basic contexts
+v: estar :: to be (location, temporary states)
+v: ser :: to be (identity, characteristics, origin)
+v: cansado/a :: tired
+v: contento/a :: happy
+v: nervioso/a :: nervous
+v: ¿Dónde está...? :: Where is...?
+ts: ¿Cómo estás? || Grammar practice || When do I use estar?
+tx: Conjugation of estar: yo estoy, tú estás, él/ella/usted está, nosotros/as estamos, vosotros/as estáis, ellos/ellas/ustedes están. ¶ Uses of estar (memory aid PLACE): Position, Location, Action (estar + -ando/-iendo), Condition, Emotion. ¶ • Location: El libro está en la mesa. Calgary está en Alberta. ¶ • Feelings and conditions: Estoy cansado. Ella está enferma. Estamos contentos. ¶ • Present progressive: Estoy estudiando. ¶ Uses of ser (DOCTOR): Description, Occupation, Characteristic, Time, Origin, Relationship. Soy alto. Es profesora. Son las tres. Soy de Canadá. ¶ Adjective agreement: cansado (m.), cansada (f.), cansados/as (pl.). ¶ Prepositions of location: en, encima de, debajo de, al lado de, cerca de, lejos de, delante de, detrás de. ¶ Activity: conjugation drill; "¿Dónde está...?" classroom hunt; emotions charades (Estoy nervioso/a...); ser vs estar sorting.
+src: Original activity written for this lesson.
+st: Conjugate estar | Use estar for location | Use estar for feelings | Compare with ser | Practise with games
+org: Frase | Ser o estar | ¿Por qué?
+an: How does PLACE help you remember estar? | Why is "Soy cansado" odd? | How do adjectives agree with the subject? | What's the difference between "Es aburrido" and "Está aburrido"?
+pr: Write 10 sentences: five using estar (location, feelings, progressive) and five using ser, explaining each choice.
+ex: Conjugate || Estar for nosotros? || Irregular endings || estamos || For ellos?
+ex: Location || "The school is near the park." || estar + cerca de || La escuela está cerca del parque. || Why del?
+ex: Emotion || "We (f.) are happy." || estar + agreement || Estamos contentas. || "They are nervous"?
+ex: Ser vs estar || "She is a teacher" or "She is tired"? || DOCTOR vs PLACE || Es profesora; está cansada || Explain.
+p: B || Conjugate estar for yo. || Estoy.
+p: B || Conjugate estar for tú. || Estás.
+p: B || What does cansado mean? || Tired.
+p: B || What does ¿Dónde está...? mean? || Where is...?
+p: B || Does estar describe location? || Yes.
+p: I || Conjugate estar for ellos. || Están.
+p: I || Translate: "The book is on the table." || El libro está en la mesa.
+p: I || Translate: "I am nervous." (f.) || Estoy nerviosa.
+p: I || Which verb for origin? || Ser.
+p: I || Translate: "Calgary is in Alberta." || Calgary está en Alberta.
+p: I || Translate: "I'm studying." || Estoy estudiando.
+p: C || What's the difference between "es aburrido" and "está aburrido"? || Es aburrido = is boring; está aburrido = is bored.
+p: C || Translate: "My friends are next to the library." || Mis amigos están al lado de la biblioteca.
+p: C || Why do we say "Son las tres" with ser? || Time uses ser.
+p: C || Write two sentences contrasting ser and estar. || Answers vary.
+mis: Using ser for feelings | Forgetting the accent on está/estás | Using estar for origin or profession
+et: Say how you feel today with estar. | Say where something is.
+mc: B || Yo + estar is || estoy | soy | esto | está
+mc: B || Tú + estar is || estás | eres | estas | está
+mc: B || Cansado means || tired | happy | sick | bored
+mc: B || Estar is used for || location | origin | profession | time
+mc: B || ¿Dónde está? means || Where is? | How are you? | Who is? | What is?
+mc: B || Contento means || happy | tired | sad | angry
+mc: I || Ellos + estar is || están | son | estan | estamos
+mc: I || "The book is on the table" is || El libro está en la mesa | El libro es en la mesa | El libro estoy en la mesa | El libro son en la mesa
+mc: I || Origin uses || ser | estar | tener | ir
+mc: I || "I'm studying" is || Estoy estudiando | Soy estudiando | Estoy estudio | Estudio estando
+mc: C || "Está aburrido" means || he is bored | he is boring | he was bored | he is busy
+mc: C || Time uses || ser | estar | hacer | tener
+sa: B || Conjugate estar for yo. || Estoy.
+sa: B || What does contento mean? || Happy.
+sa: B || Which verb do you use for location? || Estar.
+sa: I || Translate: "We are tired." || Estamos cansados.
+sa: I || Translate: "The bank is near the school." || El banco está cerca de la escuela.
+sa: I || Which verb do you use for profession? || Ser.
+sa: C || Explain the difference between "Ella es aburrida" and "Ella está aburrida." || The first means she is boring; the second means she is bored.
+sa: C || Translate: "My parents are from Mexico, but now they are in Edmonton." || Mis padres son de México, pero ahora están en Edmonton.
+=== SPA10.A1 2
+hook: "Me llamo Ana. Soy de Canadá, pero mi familia es de Colombia. Tengo quince años y estoy muy contenta de estar aquí." Presenting yourself in Spanish brings together ser, estar and tener.
+sc: I can introduce myself with name, age, origin and personality | I can use ser, estar and tener correctly | I can describe my family, interests and identity
+v: me llamo :: my name is
+v: tengo ... años :: I am ... years old
+v: soy de :: I am from
+v: mi familia :: my family
+v: me gusta(n) :: I like
+v: mi identidad :: my identity
+ts: ¿Quién soy? || Identity presentation || How do I present my identity in Spanish?
+tx: Building blocks: ¶ • Name: Me llamo... / Mi nombre es... ¶ • Age (tener): Tengo dieciséis años. ¶ • Origin (ser de): Soy de Calgary. Mi familia es de Filipinas. ¶ • Nationality: Soy canadiense / mexicano/a / filipino/a. ¶ • Languages: Hablo inglés, tagalo y un poco de español. ¶ • Personality (ser): Soy simpático/a, creativo/a, trabajador/a, tímido/a. ¶ • Today's mood (estar): Hoy estoy nervioso/a pero contento/a. ¶ • Family: Tengo dos hermanos. Mi madre es enfermera. ¶ • Likes (gustar): Me gusta la música. Me gustan los deportes. (gusta + singular/infinitive; gustan + plural) ¶ • Identity: Para mí, mi cultura es importante porque... ¶ Numbers 13–20: trece, catorce, quince, dieciséis, diecisiete, dieciocho, diecinueve, veinte. ¶ Activity: create an "identity map" (name, origin, languages, family, traits, interests, values); write and present a 1-minute introduction; ask a partner three questions (¿Cómo te llamas? ¿De dónde eres? ¿Qué te gusta hacer?).
+src: Original activity written for this lesson.
+st: Learn self-introduction phrases | Use ser, estar and tener | Use gustar | Create an identity map | Present and ask questions
+org: Tema | Frase | Verbo usado
+an: Which verbs did you use for age, origin and mood? | How did you describe your personality? | When do you use gusta vs gustan? | What parts of your identity are most important to you?
+pr: Present a 1-minute introduction in Spanish with name, age, origin, languages, family, personality, mood, likes and one identity statement.
+ex: Age || "I'm 15 years old." || tener + años || Tengo quince años. || Why not "soy"?
+ex: Origin || "My family is from Lebanon." || ser de || Mi familia es de Líbano. || "I'm from Calgary"?
+ex: Gustar || "I like sports." || plural → gustan || Me gustan los deportes. || "I like to read"?
+ex: Mood || "Today I'm nervous but happy." (f.) || estar || Hoy estoy nerviosa pero contenta. || Why estar?
+p: B || How do you say "My name is"? || Me llamo.
+p: B || How do you say "I am 16"? || Tengo dieciséis años.
+p: B || How do you say "I'm from Canada"? || Soy de Canadá.
+p: B || What does simpático mean? || Nice, friendly.
+p: B || How do you say "I like music"? || Me gusta la música.
+p: I || Why use tener for age? || Spanish expresses age as "having years."
+p: I || Translate: "I speak English and French." || Hablo inglés y francés.
+p: I || Translate: "I have two sisters." || Tengo dos hermanas.
+p: I || Translate: "I like animals." || Me gustan los animales.
+p: I || Ask: "Where are you from?" || ¿De dónde eres?
+p: I || Say 17 in Spanish. || Diecisiete.
+p: C || Translate: "I am creative and hardworking, but today I'm tired." (m.) || Soy creativo y trabajador, pero hoy estoy cansado.
+p: C || Translate: "For me, my culture is important because..." || Para mí, mi cultura es importante porque...
+p: C || Translate: "My father is a nurse." || Mi padre es enfermero.
+p: C || Write two sentences about your identity. || Answers vary.
+mis: Saying "soy quince años" instead of "tengo quince años" | Using gusta with plural nouns | Using estar for personality traits
+et: Give your name, age and origin in Spanish. | Use gusta and gustan correctly.
+mc: B || "My name is" is || Me llamo | Yo llamo | Mi llamo | Me llama
+mc: B || "I am 16" is || Tengo dieciséis años | Soy dieciséis años | Estoy dieciséis | Tengo dieciséis
+mc: B || "I'm from Canada" is || Soy de Canadá | Estoy de Canadá | Tengo Canadá | Soy en Canadá
+mc: B || Simpático means || nice | sympathetic only | shy | tired
+mc: B || "I like music" is || Me gusta la música | Me gustan la música | Yo gusto música | Me gusto la música
+mc: B || Dieciséis is || 16 | 15 | 17 | 6
+mc: I || "I like animals" is || Me gustan los animales | Me gusta los animales | Yo gusto animales | Me gustas animales
+mc: I || "Where are you from?" is || ¿De dónde eres? | ¿Dónde estás? | ¿De dónde estás? | ¿Quién eres?
+mc: I || Age uses || tener | ser | estar | hacer
+mc: I || Personality uses || ser | estar | tener | ir
+mc: C || "Today I'm tired" uses || estar | ser | tener | gustar
+mc: C || "My father is a nurse" is || Mi padre es enfermero | Mi padre está enfermero | Mi padre tiene enfermero | Mi padre es enfermera
+sa: B || How do you say "I am 15 years old"? || Tengo quince años.
+sa: B || How do you ask "What's your name?" (informal) || ¿Cómo te llamas?
+sa: B || How do you say "I'm from Edmonton"? || Soy de Edmonton.
+sa: I || When do you use me gustan instead of me gusta? || With plural nouns.
+sa: I || Translate: "I speak Arabic, English and a little Spanish." || Hablo árabe, inglés y un poco de español.
+sa: I || Translate: "I am shy but friendly." (f.) || Soy tímida pero simpática.
+sa: C || Translate: "My family is from India, and today we are in Calgary." || Mi familia es de India, y hoy estamos en Calgary.
+sa: C || Why do we say "estoy nervioso" but "soy tímido"? || Nervous is a temporary state (estar); shy is a characteristic (ser).
+=== SPA10.B1 1
+hook: "Los fines de semana, siempre juego al fútbol y a veces voy al cine." Talking about free time uses present-tense verbs and frequency expressions.
+sc: I can describe free-time activities in the present tense | I can use frequency expressions | I can use stem-changing verbs like jugar and preferir
+v: el tiempo libre :: free time
+v: siempre / a menudo / a veces / nunca :: always / often / sometimes / never
+v: los fines de semana :: on weekends
+v: jugar (u→ue) :: to play (sports, games)
+v: preferir (e→ie) :: to prefer
+v: una vez a la semana :: once a week
+ts: Mi tiempo libre || Conversation practice || How do I describe my free time in Spanish?
+tx: Regular present tense: -ar (hablar: hablo, hablas, habla, hablamos, habláis, hablan); -er (leer: leo, lees, lee...); -ir (escribir: escribo, escribes, escribe...). ¶ Stem-changers (not in nosotros/vosotros): ¶ • jugar (u→ue): juego, juegas, juega, jugamos, jugáis, juegan. Jugar al fútbol / a los videojuegos. ¶ • preferir (e→ie): prefiero, prefieres, prefiere, preferimos, preferís, prefieren. ¶ • poder (o→ue): puedo, puedes, puede... ¶ Irregular yo: hacer → hago; salir → salgo; ir → voy (voy al cine, vamos a la playa). ¶ Frequency: siempre, todos los días, a menudo, a veces, de vez en cuando, casi nunca, nunca; una vez/dos veces a la semana. Nunca goes before the verb: Nunca veo la tele. ¶ Activities: escuchar música, leer, ver series, jugar videojuegos, hacer deporte, salir con amigos, tocar la guitarra, ir al centro comercial. ¶ Activity: survey 5 classmates (¿Con qué frecuencia...?), graph results and write a paragraph about your free time.
+src: Original activity written for this lesson.
+st: Review regular present tense | Learn stem-changing verbs | Learn irregular yo forms | Use frequency expressions | Survey and graph results
+org: Actividad | Yo | Compañero 1 | Compañero 2 | Frecuencia
+an: Which activities are most popular in your class? | Which stem-changing verbs did you use? | Where does nunca go in a sentence? | How often do you do your favourite activity?
+pr: Survey five classmates on free-time activities, graph the results and write a 10-sentence paragraph about your own free time with frequency expressions.
+ex: Stem change || Jugar for yo? || u→ue || juego || For nosotros?
+ex: Frequency || "I sometimes go to the cinema." || a veces + ir || A veces voy al cine. || Use nunca.
+ex: Irregular || "I go out with friends on weekends." || salir → salgo || Los fines de semana salgo con mis amigos. || "I do sports"?
+ex: Survey || 3 of 5 classmates play video games. Percentage? || 3 ÷ 5 || 60% || How would you say it?
+p: B || What is el tiempo libre? || Free time.
+p: B || What does siempre mean? || Always.
+p: B || What does nunca mean? || Never.
+p: B || Conjugate jugar for yo. || Juego.
+p: B || What does a veces mean? || Sometimes.
+p: I || Conjugate jugar for nosotros. || Jugamos.
+p: I || Conjugate preferir for ella. || Prefiere.
+p: I || Translate: "I never watch TV." || Nunca veo la tele.
+p: I || Translate: "I play soccer twice a week." || Juego al fútbol dos veces a la semana.
+p: I || Conjugate hacer for yo. || Hago.
+p: I || Conjugate ir for nosotros. || Vamos.
+p: C || Translate: "My friends prefer to listen to music." || Mis amigos prefieren escuchar música.
+p: C || Translate: "On weekends, I often go out with my family." || Los fines de semana, a menudo salgo con mi familia.
+p: C || 4 of 20 students read every day. Percentage? || 20%.
+p: C || Write two sentences with different frequency expressions. || Answers vary.
+mis: Changing the stem in nosotros (juegamos) | Forgetting "al" after jugar | Saying "no nunca" incorrectly before the verb
+et: Say one activity with a frequency expression. | Conjugate jugar for two subjects.
+mc: B || El tiempo libre is || free time | weather | free ticket | time zone
+mc: B || Siempre means || always | never | sometimes | often
+mc: B || Nunca means || never | always | sometimes | now
+mc: B || Jugar for yo is || juego | jugo | jugamos | juegas
+mc: B || A veces means || sometimes | always | never | at times only daily
+mc: B || "On weekends" is || los fines de semana | el fin de la semana | las semanas | los domingos
+mc: I || Jugar for nosotros is || jugamos | juegamos | juegan | jugáis
+mc: I || Preferir for ella is || prefiere | prefere | prefiero | preferimos
+mc: I || "I never watch TV" is || Nunca veo la tele | No veo nunca la tele only | Veo nunca la tele | Nunca miro tele yo no
+mc: I || Hacer for yo is || hago | haco | hace | hacemos
+mc: C || "My friends prefer to listen" is || Mis amigos prefieren escuchar | Mis amigos prefieran escuchar | Mis amigos preferen escuchar | Mis amigos prefiere escuchar
+mc: C || 4 of 20 is || 20% | 4% | 25% | 40%
+sa: B || What does a menudo mean? || Often.
+sa: B || Conjugate jugar for tú. || Juegas.
+sa: B || How do you say "free time"? || El tiempo libre.
+sa: I || Translate: "I sometimes play the guitar." || A veces toco la guitarra.
+sa: I || Translate: "We go to the mall once a week." || Vamos al centro comercial una vez a la semana.
+sa: I || Conjugate salir for yo. || Salgo.
+sa: C || Translate: "My brother never reads, but he always plays video games." || Mi hermano nunca lee, pero siempre juega videojuegos.
+sa: C || Why don't jugar and preferir change their stem in nosotros? || Stem changes don't occur in nosotros and vosotros forms.
+=== SPA10.B1 2
+hook: In Spain, teens often eat dinner at 9 or 10 p.m. In Mexico, la quinceañera is a big celebration. Comparing teen life across cultures builds language skills and cultural understanding.
+sc: I can compare teen life in Canada and a Spanish-speaking country | I can use comparatives más ... que, menos ... que, tan ... como | I can describe cultural practices respectfully
+v: más ... que :: more ... than
+v: menos ... que :: less ... than
+v: tan ... como :: as ... as
+v: la cultura :: culture
+v: la costumbre :: custom
+v: los jóvenes :: young people
+ts: Jóvenes del mundo || Cultural comparison || How does teen life compare across cultures?
+tx: Comparatives: ¶ • más + adjective/noun + que: Los jóvenes españoles cenan más tarde que los canadienses. ¶ • menos + adjective + que: Hace menos frío en México que en Alberta. ¶ • tan + adjective + como: El fútbol es tan popular en Argentina como el hockey en Canadá. ¶ • Irregular: mejor (better), peor (worse), mayor (older), menor (younger). ¶ Cultural examples (generalizations vary by region and family): ¶ • Spain: lunch is often the main meal around 2 p.m.; dinner is late (around 9–10 p.m.). ¶ • Mexico: the quinceañera marks a girl's 15th birthday; many families gather on weekends. ¶ • Argentina: fútbol is extremely popular; mate is a common shared drink. ¶ • Many Latin American countries: school uniforms are common. ¶ • School calendars: in southern-hemisphere countries like Chile and Argentina, the school year often starts in March. ¶ Respectful language: "En muchas familias..." "Algunos jóvenes..." to avoid stereotypes. ¶ Activity: read short profiles of teens from Spain, Mexico and Argentina; complete a Venn diagram with your life; write six comparison sentences.
+src: Original activity written for this lesson; cultural information is general and varies by region and family.
+st: Learn comparatives | Read teen profiles | Complete a Venn diagram | Write comparison sentences | Discuss respectfully
+org: Tema | Canadá | País hispanohablante | Comparación
+an: What similarities did you find? | Which difference surprised you? | How can you avoid stereotypes when comparing cultures? | Which custom would you like to experience?
+pr: Write a 10-sentence comparison of teen life in Canada and a Spanish-speaking country using at least five comparatives and respectful language.
+ex: More || "Spanish teens eat dinner later than Canadians." || más tarde que || Los jóvenes españoles cenan más tarde que los canadienses. || Use menos.
+ex: Equal || "Soccer is as popular as hockey." || tan ... como || El fútbol es tan popular como el hockey. || Why "como"?
+ex: Irregular || "My brother is older than me." || mayor || Mi hermano es mayor que yo. || "younger"?
+ex: Respect || Rewrite "All Mexicans celebrate quinceañeras." || Avoid generalization || Muchas familias mexicanas celebran la quinceañera. || Why better?
+p: B || What does más ... que mean? || More ... than.
+p: B || What does menos ... que mean? || Less ... than.
+p: B || What does tan ... como mean? || As ... as.
+p: B || What is la costumbre? || A custom.
+p: B || What is a quinceañera? || A 15th birthday celebration.
+p: I || Translate: "Mexico is warmer than Canada." || México es más caluroso que Canadá.
+p: I || Translate: "My school is as big as yours." || Mi escuela es tan grande como la tuya.
+p: I || What is the comparative of bueno? || Mejor.
+p: I || When is lunch often the main meal in Spain? || Around 2 p.m.
+p: I || When does the school year often start in Argentina? || March.
+p: I || Translate: "Some young people..." || Algunos jóvenes...
+p: C || Translate: "Spanish teens have dinner later than us." || Los jóvenes españoles cenan más tarde que nosotros.
+p: C || Why does the school year start in March in Chile? || It's in the southern hemisphere, so seasons are reversed.
+p: C || Translate: "Hockey is less popular in Spain than in Canada." || El hockey es menos popular en España que en Canadá.
+p: C || Write a respectful comparison sentence. || Answers vary.
+mis: Saying "más bueno" instead of "mejor" | Using "que" with tan instead of "como" | Generalizing about whole countries
+et: Make one comparison with más ... que. | Make one with tan ... como.
+mc: B || Más ... que means || more than | less than | as as | never
+mc: B || Menos ... que means || less than | more than | as as | always
+mc: B || Tan ... como means || as ... as | more than | less than | so that
+mc: B || La costumbre is || custom | costume | cost | coast
+mc: B || A quinceañera celebrates || a 15th birthday | a wedding | graduation | a holiday
+mc: B || Los jóvenes are || young people | the elderly | children only | teachers
+mc: I || The comparative of bueno is || mejor | más bueno | bueníssimo | peor
+mc: I || Spain's main meal is often || lunch around 2 p.m. | breakfast | dinner at 5 p.m. | a snack
+mc: I || Argentina's school year often starts in || March | September | January | June
+mc: I || "Some young people" is || Algunos jóvenes | Todos los jóvenes | Ningún joven | Los viejos
+mc: C || "Hockey is less popular in Spain" is || El hockey es menos popular en España | El hockey es más popular en España | El hockey es tan popular en España | El hockey no es en España
+mc: C || With tan, use || como | que | de | por
+sa: B || What does tan ... como mean? || As ... as.
+sa: B || What is a quinceañera? || A celebration of a girl's 15th birthday.
+sa: B || What does la cultura mean? || Culture.
+sa: I || Translate: "My sister is younger than me." || Mi hermana es menor que yo.
+sa: I || Translate: "In Spain, many families eat dinner at ten." || En España, muchas familias cenan a las diez.
+sa: I || Why does the school year start in March in Argentina? || Argentina is in the southern hemisphere, so summer is December to February.
+sa: C || Translate: "Soccer is as important in Mexico as hockey in Canada." || El fútbol es tan importante en México como el hockey en Canadá.
+sa: C || Why use phrases like "muchas familias" when comparing cultures? || To avoid stereotypes and overgeneralizing.
+=== SPA10.C1 1
+hook: "Ayer fui al cine, hice mis tareas y tuve un examen." Many of the most common Spanish verbs are irregular in the preterite, and you'll use them all the time.
+sc: I can conjugate common irregular preterite verbs | I can recognize that ser and ir share preterite forms | I can use the preterite to describe completed past actions
+v: el pretérito :: the preterite (simple past)
+v: ayer :: yesterday
+v: anoche :: last night
+v: la semana pasada :: last week
+v: fui :: I went / I was
+v: hice :: I did, I made
+ts: ¿Qué hiciste? || Grammar workshop || How do I use irregular preterite verbs?
+tx: Ser and ir (identical): fui, fuiste, fue, fuimos, fuisteis, fueron. Context tells you which: Fui al parque (went); Fue increíble (was). ¶ "U-stem" and "I-stem" verbs take special endings: -e, -iste, -o, -imos, -isteis, -ieron (no accents): ¶ • tener → tuv-: tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron. ¶ • estar → estuv-: estuve. ¶ • poder → pud-: pude. ¶ • poner → pus-: puse. ¶ • saber → sup-: supe. ¶ • hacer → hic-: hice, hiciste, hizo (z!), hicimos, hicisteis, hicieron. ¶ • venir → vin-: vine. ¶ • querer → quis-: quise. ¶ • "J-stem": decir → dij-: dije, dijiste, dijo, dijimos, dijisteis, dijeron (-eron, not -ieron); traer → traje. ¶ • dar: di, diste, dio, dimos, disteis, dieron. ¶ • ver: vi, viste, vio, vimos, visteis, vieron. ¶ Time expressions: ayer, anoche, anteayer, la semana pasada, el año pasado, hace dos días. ¶ Activity: conjugation bingo; "¿Qué hiciste el fin de semana?" interviews; write five sentences about last weekend using five irregular verbs.
+src: Original activity written for this lesson.
+st: Learn ser/ir preterite | Learn u-stem and i-stem verbs | Learn j-stem verbs | Learn dar and ver | Practise with interviews
+org: Verbo | Raíz | Yo | Él/Ella | Ellos
+an: How can you tell fui (ser) from fui (ir)? | Why does hizo have a z? | How are irregular preterite endings different from regular ones? | What did you do last weekend?
+pr: Write a paragraph about last weekend (8+ sentences) using at least six different irregular preterite verbs and three time expressions.
+ex: Ser/ir || "It was fun" or "I went to the park"? || Context || Fue divertido (ser); Fui al parque (ir) || Write one of each.
+ex: Hacer || Conjugate hacer for él. || Spelling change || hizo || For nosotros?
+ex: Tener || "I had a test yesterday." || tuv- + e || Ayer tuve un examen. || "We had"?
+ex: Decir || Conjugate decir for ellos. || j-stem → -eron || dijeron || For yo?
+p: B || What is the preterite of ir for yo? || Fui.
+p: B || What does ayer mean? || Yesterday.
+p: B || What does anoche mean? || Last night.
+p: B || Preterite of hacer for yo? || Hice.
+p: B || Preterite of tener for yo? || Tuve.
+p: I || Preterite of hacer for él? || Hizo.
+p: I || Preterite of estar for nosotros? || Estuvimos.
+p: I || Preterite of poder for ella? || Pudo.
+p: I || Preterite of ir for ellos? || Fueron.
+p: I || Preterite of dar for yo? || Di.
+p: I || Translate: "Last night I saw a movie." || Anoche vi una película.
+p: C || Preterite of decir for ellos? || Dijeron.
+p: C || Translate: "Last week we went to Banff and it was incredible." || La semana pasada fuimos a Banff y fue increíble.
+p: C || Preterite of venir for tú? || Viniste.
+p: C || Translate: "They couldn't come." || No pudieron venir.
+mis: Adding accents to irregular preterite forms (tuvó) | Writing hico instead of hizo | Writing dijieron instead of dijeron
+et: Conjugate two irregular verbs in the preterite. | Say one thing you did yesterday.
+mc: B || Ir for yo (preterite) is || fui | fue | iba | voy
+mc: B || Ayer means || yesterday | today | tomorrow | always
+mc: B || Anoche means || last night | tonight | tomorrow night | at night always
+mc: B || Hacer for yo is || hice | hizo | hací | hago
+mc: B || Tener for yo is || tuve | tení | tuvo | tengo
+mc: B || Ser and ir share || the same preterite forms | no forms | only yo | only él
+mc: I || Hacer for él is || hizo | hico | hació | hice
+mc: I || Estar for nosotros is || estuvimos | estamos | estábamos | estuvemos
+mc: I || Ir for ellos is || fueron | fuieron | iban | van
+mc: I || Dar for yo is || di | dé | daba | doy
+mc: C || Decir for ellos is || dijeron | dijieron | decieron | dicieron
+mc: C || Venir for tú is || viniste | veniste | vinistes | vienes
+sa: B || What are the preterite forms of ser and ir? || Fui, fuiste, fue, fuimos, fuisteis, fueron.
+sa: B || What does la semana pasada mean? || Last week.
+sa: B || What is the preterite of tener for yo? || Tuve.
+sa: I || Translate: "Yesterday I did my homework." || Ayer hice mi tarea.
+sa: I || Conjugate poder in the preterite for ellos. || Pudieron.
+sa: I || How do you know whether fue means "went" or "was"? || From the context of the sentence.
+sa: C || Translate: "My friends said that the concert was fantastic." || Mis amigos dijeron que el concierto fue fantástico.
+sa: C || Why don't irregular preterite verbs like tuve have accents? || The stress falls naturally on the stem (TU-ve), so no written accent is needed.
+=== SPA10.C1 2
+hook: "El verano pasado, mi familia y yo fuimos a México. Primero, visitamos Ciudad de México. Luego..." Telling a story about a past event uses the preterite and sequencing words.
+sc: I can sequence events in a past narrative | I can use regular and irregular preterite verbs in a story | I can tell a story orally and in writing
+v: primero :: first
+v: luego / después :: then / afterwards
+v: más tarde :: later
+v: finalmente / al final :: finally / in the end
+v: de repente :: suddenly
+v: un viaje :: a trip
+ts: Mi historia || Storytelling || How do I tell a story about a past event?
+tx: Regular preterite: ¶ • -ar: hablé, hablaste, habló, hablamos, hablasteis, hablaron. ¶ • -er/-ir: comí, comiste, comió, comimos, comisteis, comieron. ¶ • Spelling changes in yo: llegar → llegué, buscar → busqué, empezar → empecé. ¶ • Third-person y: leer → leyó, leyeron. ¶ Story structure: ¶ 1) Introduction: when and where (El verano pasado, fui a...). ¶ 2) Sequence of events: primero, luego, después, más tarde. ¶ 3) Problem or surprise: de repente... ¶ 4) Ending: al final, finalmente. ¶ 5) Reaction: Fue un día increíble / horrible. Me gustó mucho. ¶ Model: "El sábado pasado fui al lago con mis amigos. Primero, nadamos y comimos. Luego, jugamos al voleibol. De repente, empezó a llover. Corrimos al coche. Al final, fue un día divertido." ¶ Activity: plan a story using a storyboard (5 pictures); write the story (10–12 sentences); tell it to a partner without reading; partner asks two follow-up questions (¿Qué pasó después? ¿Cómo te sentiste?).
+src: Original activity written for this lesson.
+st: Review regular preterite and spelling changes | Learn sequencing words | Plan a storyboard | Write the story | Tell it and answer questions
+org: Escena | Qué pasó | Verbo en pretérito | Conector
+an: Which sequencing words made your story clear? | Which irregular verbs did you use? | What was the surprise in your story? | How did telling it without reading feel?
+pr: Write and tell a 10–12 sentence story about a past event using sequencing words, at least five regular and four irregular preterite verbs.
+ex: Spelling || Preterite of llegar for yo? || g → gu || llegué || Buscar for yo?
+ex: Sequence || Order: luego, primero, al final. || Logical order || primero, luego, al final || Add de repente.
+ex: Story line || "Suddenly, it started to rain." || de repente + preterite || De repente, empezó a llover. || "We ran to the car"?
+ex: Leer || Preterite of leer for ella? || i → y || leyó || For ellos?
+p: B || What does primero mean? || First.
+p: B || What does luego mean? || Then.
+p: B || What does de repente mean? || Suddenly.
+p: B || Preterite of hablar for yo? || Hablé.
+p: B || Preterite of comer for yo? || Comí.
+p: I || Preterite of llegar for yo? || Llegué.
+p: I || Preterite of buscar for yo? || Busqué.
+p: I || Preterite of leer for él? || Leyó.
+p: I || Translate: "We swam and we ate." || Nadamos y comimos.
+p: I || Translate: "It was an incredible day." || Fue un día increíble.
+p: I || Preterite of empezar for yo? || Empecé.
+p: C || Translate: "Last summer, my family and I went to Mexico." || El verano pasado, mi familia y yo fuimos a México.
+p: C || Translate: "Then, we visited a museum and we bought souvenirs." || Luego, visitamos un museo y compramos recuerdos.
+p: C || Preterite of leer for ellos? || Leyeron.
+p: C || Write a sentence with de repente. || Answers vary.
+mis: Forgetting the accent on hablé or comió | Missing yo spelling changes (llegé) | Listing events without sequencing words
+et: Tell three events in order. | Use one irregular and one regular preterite verb.
+mc: B || Primero means || first | finally | then | suddenly
+mc: B || Luego means || then | first | never | before
+mc: B || De repente means || suddenly | slowly | finally | often
+mc: B || Hablar for yo is || hablé | hablo | habló | hablaba
+mc: B || Comer for yo is || comí | comió | como | comé
+mc: B || Un viaje is || a trip | a city | a bus | a story
+mc: I || Llegar for yo is || llegué | llegé | llegó | llego
+mc: I || Buscar for yo is || busqué | buscé | buscó | busco
+mc: I || Leer for él is || leyó | leió | leó | lee
+mc: I || "It was an incredible day" is || Fue un día increíble | Era un día increíble always | Es un día increíble | Fui un día increíble
+mc: C || "We went to Mexico" is || Fuimos a México | Fueron a México | Vamos a México | Íbamos México
+mc: C || Leer for ellos is || leyeron | leieron | leyieron | leeron
+sa: B || What does finalmente mean? || Finally.
+sa: B || What is the preterite of comer for él? || Comió.
+sa: B || What does de repente mean? || Suddenly.
+sa: I || Translate: "First, I arrived at the airport." || Primero, llegué al aeropuerto.
+sa: I || Why does buscar become busqué in the yo form? || To keep the hard "k" sound before e.
+sa: I || Translate: "Later, we played volleyball." || Más tarde, jugamos al voleibol.
+sa: C || Translate: "Suddenly, my brother fell and we went to the hospital." || De repente, mi hermano se cayó y fuimos al hospital.
+sa: C || Translate: "In the end, it was a fun day and I liked it a lot." || Al final, fue un día divertido y me gustó mucho.
+=== SPA10.D1 1
+hook: Día de Muertos in Mexico, La Tomatina in Spain, Inti Raymi in Peru: cultural practices reveal values and history. Comparing them with your own traditions builds understanding.
+sc: I can describe cultural celebrations in Spanish-speaking countries | I can compare them with celebrations I know | I can use se + verb and present tense to describe customs
+v: una celebración / una fiesta :: a celebration
+v: una tradición :: a tradition
+v: se celebra :: is celebrated
+v: el Día de Muertos :: the Day of the Dead
+v: la ofrenda :: the offering (altar)
+v: parecido/a a :: similar to
+ts: Celebraciones || Cultural comparison || How do cultural practices compare?
+tx: Describing customs with se: Se celebra en noviembre. Se come pan de muerto. Se decoran las calles. (Impersonal se = "people do / is done.") ¶ Celebrations: ¶ • Día de Muertos (Mexico, November 1–2): families honour loved ones who have died with ofrendas (altars) with photos, marigolds (cempasúchil), food and calaveras de azúcar (sugar skulls). It's a celebration of remembrance, not a sad Halloween. Recognized by UNESCO as Intangible Cultural Heritage (2008). ¶ • La Tomatina (Buñol, Spain, last Wednesday of August): a tomato-throwing festival. ¶ • Las Fallas (Valencia, Spain, March): giant figures (fallas) are built and burned. ¶ • Inti Raymi (Cusco, Peru, June 24): the Inca Festival of the Sun. ¶ • Las Posadas (Mexico, December 16–24): processions re-enacting Mary and Joseph's search for shelter. ¶ Comparing: Es parecido a... porque... ; Es diferente de... porque... ; En Canadá, celebramos... ¶ Activity: jigsaw reading (each group reads about one celebration); share with others; complete a comparison chart with a Canadian or family celebration.
+src: Original activity written for this lesson; facts from cultural and UNESCO sources.
+st: Learn impersonal se | Read about one celebration | Share in jigsaw groups | Compare with a celebration you know | Discuss values behind traditions
+org: Celebración | País | Fecha | Qué se hace | Comparación
+an: What values does Día de Muertos show? | Which celebration is most similar to one you know? | How does impersonal se help describe customs? | Why is it important to describe traditions respectfully?
+pr: Write a 10-sentence comparison of a Spanish-speaking celebration and one you celebrate, using impersonal se and comparison phrases.
+ex: Se || "Sugar skulls are made." || se + verb || Se hacen calaveras de azúcar. || "Marigolds are used"?
+ex: Date || When is Día de Muertos? || Dates || November 1–2 || When is Inti Raymi?
+ex: Compare || Compare Día de Muertos and Halloween. || Similar/different || Es diferente de Halloween porque honra a los seres queridos que han muerto. || How are they similar?
+ex: Place || Where is La Tomatina? || Location || Buñol, Spain || When?
+p: B || What does una tradición mean? || A tradition.
+p: B || What does se celebra mean? || It is celebrated.
+p: B || What is la ofrenda? || An altar offering.
+p: B || When is Día de Muertos? || November 1–2.
+p: B || What country celebrates Día de Muertos? || Mexico.
+p: I || Translate: "Pan de muerto is eaten." || Se come pan de muerto.
+p: I || Where is La Tomatina? || Buñol, Spain.
+p: I || What is Inti Raymi? || The Inca Festival of the Sun.
+p: I || When is Inti Raymi? || June 24.
+p: I || What are cempasúchil? || Marigolds.
+p: I || What happens at Las Fallas? || Giant figures are built and burned.
+p: C || Why is Día de Muertos not "Mexican Halloween"? || It honours and remembers loved ones who have died.
+p: C || Translate: "It's similar to Thanksgiving because families eat together." || Es parecido al Día de Acción de Gracias porque las familias comen juntas.
+p: C || When did UNESCO recognize Día de Muertos? || 2008.
+p: C || Compare a celebration with one you know. || Answers vary.
+mis: Calling Día de Muertos "Mexican Halloween" | Forgetting impersonal se | Describing traditions as strange instead of explaining them
+et: Describe one custom with se. | Compare two celebrations.
+mc: B || Una tradición is || a tradition | a translation | a trade | a train
+mc: B || Se celebra means || it is celebrated | he celebrates himself | celebrate! | celebrated yesterday
+mc: B || La ofrenda is || an altar offering | an offer to buy | a flower | a song
+mc: B || Día de Muertos is in || November | October only | June | March
+mc: B || Día de Muertos is from || Mexico | Spain | Peru | Argentina
+mc: B || Parecido a means || similar to | different from | appeared | parent
+mc: I || "Pan de muerto is eaten" is || Se come pan de muerto | Come pan de muerto se | Se comen pan | Comen se pan
+mc: I || La Tomatina is in || Buñol, Spain | Cusco, Peru | Mexico City | Valencia, Venezuela
+mc: I || Inti Raymi is the || Festival of the Sun | Day of the Dead | Tomato Festival | Christmas procession
+mc: I || Cempasúchil are || marigolds | sugar skulls | candles | tortillas
+mc: C || Día de Muertos differs from Halloween because it || honours loved ones who died | is about costumes only | is in October | is scary
+mc: C || UNESCO recognized Día de Muertos in || 2008 | 1998 | 2018 | 1988
+sa: B || What does se celebra mean? || It is celebrated.
+sa: B || What is la ofrenda in Día de Muertos? || An altar with photos, flowers and food for loved ones who have died.
+sa: B || When is Día de Muertos? || November 1–2.
+sa: I || Translate: "The streets are decorated." || Se decoran las calles.
+sa: I || What is La Tomatina? || A tomato-throwing festival in Buñol, Spain.
+sa: I || What is Inti Raymi? || The Inca Festival of the Sun in Cusco, Peru.
+sa: C || Why is Día de Muertos different from Halloween? || It is a celebration of remembrance honouring loved ones who have died.
+sa: C || Translate: "In Canada, we celebrate Canada Day on July 1." || En Canadá, celebramos el Día de Canadá el primero de julio.
+=== SPA10.D1 2
+hook: Spanish is an official language in about 20 countries plus Puerto Rico, each with its own geography, foods, music and history. Presenting one country lets you share what makes it unique.
+sc: I can research a Spanish-speaking country | I can present its geography, culture and interesting facts | I can use ser, estar, hay and se in a presentation
+v: el país :: the country
+v: la capital :: the capital
+v: hay :: there is / there are
+v: la comida típica :: typical food
+v: la población :: population
+v: la moneda :: currency
+ts: Un país hispanohablante || Research presentation || How do I present a Spanish-speaking country?
+tx: Spanish is an official language in Spain, Mexico, the countries of Central and South America (e.g. Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica, Panamá, Colombia, Venezuela, Ecuador, Perú, Bolivia, Chile, Argentina, Uruguay, Paraguay), the Caribbean (Cuba, República Dominicana, Puerto Rico) and Equatorial Guinea in Africa. ¶ Presentation structure (2 minutes): ¶ 1) Introducción: Voy a presentar... ¶ 2) Geografía: está en... (estar for location); la capital es... (ser); hay montañas, playas, volcanes... (hay). ¶ 3) Datos: la población es de unos ... millones; la moneda es el peso/el euro/el sol... ¶ 4) Cultura: se come... (comida típica); se baila... (música y baile); se celebra... ¶ 5) Dato interesante. ¶ 6) Conclusión: Me gustaría visitar... porque... ¶ Examples: Perú: capital Lima; moneda el sol; Machu Picchu; se come ceviche. Colombia: capital Bogotá; moneda el peso colombiano; se baila cumbia. Costa Rica: capital San José; moneda el colón; "pura vida." ¶ Activity: research with reliable sources, create slides and present; classmates complete a fact sheet.
+src: Original activity written for this lesson; students should verify population and other figures with reliable, current sources.
+st: Choose a country | Research geography, facts and culture | Prepare slides with ser, estar, hay and se | Rehearse | Present and complete fact sheets
+org: Geografía | Datos | Cultura | Dato interesante
+an: Where is your country, and what is its geography like? | What is a typical food or dance? | Which verbs did you use for each section? | Why would you like to visit?
+pr: Give a 2-minute presentation on a Spanish-speaking country covering geography, key facts, culture and an interesting fact, using ser, estar, hay and se.
+ex: Location || "Peru is in South America." || estar || Perú está en América del Sur. || Why estar?
+ex: Capital || "The capital is Lima." || ser || La capital es Lima. || Why ser?
+ex: Hay || "There are mountains and beaches." || hay || Hay montañas y playas. || "There is a volcano"?
+ex: Food || "Ceviche is eaten." || se + verb || Se come ceviche. || "Cumbia is danced"?
+p: B || What does la capital mean? || The capital.
+p: B || What does hay mean? || There is / there are.
+p: B || What does la moneda mean? || Currency.
+p: B || What is the capital of Peru? || Lima.
+p: B || What is the capital of Colombia? || Bogotá.
+p: I || Translate: "Mexico is in North America." || México está en América del Norte.
+p: I || What is Peru's currency? || El sol.
+p: I || What is Costa Rica's currency? || El colón.
+p: I || Translate: "There are many volcanoes." || Hay muchos volcanes.
+p: I || Name the African country where Spanish is official. || Equatorial Guinea.
+p: I || Translate: "Ceviche is eaten in Peru." || Se come ceviche en Perú.
+p: C || In about how many countries is Spanish an official language? || About 20, plus Puerto Rico.
+p: C || Translate: "I would like to visit Chile because there are mountains and deserts." || Me gustaría visitar Chile porque hay montañas y desiertos.
+p: C || What is the capital of Argentina? || Buenos Aires.
+p: C || Present one fact about your country. || Answers vary.
+mis: Using ser for location | Using "están" instead of "hay" for "there are" | Not checking facts with reliable sources
+et: Say where your country is and its capital. | Use hay in a sentence.
+mc: B || La capital means || the capital | the capital letter only | the money | the country
+mc: B || Hay means || there is/are | I have | he has | there was only
+mc: B || La moneda is || currency | coin only | money bag | moon
+mc: B || Peru's capital is || Lima | Bogotá | Quito | Santiago
+mc: B || Colombia's capital is || Bogotá | Caracas | Lima | Medellín
+mc: B || "I'm going to present" is || Voy a presentar | Presenté | Presentaba | Presentaré ayer
+mc: I || "Mexico is in North America" is || México está en América del Norte | México es en América del Norte | México hay en América | México tiene América
+mc: I || Peru's currency is || el sol | el peso | el euro | el colón
+mc: I || Costa Rica's currency is || el colón | el sol | el dólar only | el bolívar
+mc: I || Spanish is official in this African country || Equatorial Guinea | Nigeria | Kenya | Morocco
+mc: C || Spanish is official in about || 21 countries | 5 countries | 50 countries | 2 countries
+mc: C || Argentina's capital is || Buenos Aires | Córdoba | Montevideo | Santiago
+sa: B || What does hay mean? || There is or there are.
+sa: B || What is the capital of Mexico? || Ciudad de México.
+sa: B || What does la comida típica mean? || Typical food.
+sa: I || Translate: "Colombia is in South America and the capital is Bogotá." || Colombia está en América del Sur y la capital es Bogotá.
+sa: I || What is the currency of Peru? || El sol.
+sa: I || Translate: "Cumbia is danced in Colombia." || Se baila cumbia en Colombia.
+sa: C || Why do we use estar for location but ser for the capital? || Location uses estar; identity (what the capital is) uses ser.
+sa: C || Translate: "There are beaches, mountains and many volcanoes in Costa Rica." || Hay playas, montañas y muchos volcanes en Costa Rica.

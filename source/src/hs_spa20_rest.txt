@@ -1,0 +1,456 @@
+=== SPA20.A1 1
+hook: "Hacía sol cuando llegamos a Barcelona. Visitamos la Sagrada Familia y comimos paella." Describing a past trip uses two past tenses: the imperfect for description and the preterite for events.
+sc: I can form the imperfect tense | I can choose between the preterite and the imperfect | I can describe a past trip with description and events
+v: el imperfecto :: the imperfect tense (descriptions, habits, ongoing actions)
+v: el pretérito :: the preterite (completed events)
+v: hacía sol / hacía frío :: it was sunny / it was cold
+v: había :: there was / there were
+v: mientras :: while
+v: el viaje :: the trip
+ts: Mi viaje || Narrative writing || How do I describe a past trip in Spanish?
+tx: Imperfect formation: ¶ • -ar: hablaba, hablabas, hablaba, hablábamos, hablabais, hablaban. ¶ • -er/-ir: comía, comías, comía, comíamos, comíais, comían. ¶ • Only three irregulars: ser (era, eras, era, éramos, erais, eran); ir (iba, ibas, iba, íbamos, ibais, iban); ver (veía...). ¶ Use the imperfect for: weather (Hacía calor), descriptions (El hotel era grande), age/time (Eran las ocho; Tenía quince años), feelings (Estaba emocionado), ongoing actions (Mientras caminábamos...), habits (Todos los días íbamos a la playa). ¶ Use the preterite for: completed events (Visitamos el museo), sequences (Llegamos, comimos y salimos), interruptions (Mientras caminábamos, empezó a llover). ¶ Había = there was/were (description): Había mucha gente. ¶ Activity: sort sentences; complete a trip story with the correct tense; write about a real or imagined trip (12 sentences) using at least five imperfect and five preterite verbs.
+src: Original activity written for this lesson.
+st: Learn imperfect formation | Learn the three irregulars | Learn when to use each tense | Sort and complete sentences | Write a trip narrative
+org: Imperfecto (descripción) | Pretérito (eventos)
+an: How did you decide which tense to use? | Which descriptions set the scene? | Where did an event interrupt an ongoing action? | Which tense was harder for you?
+pr: Write a 12-sentence narrative about a past trip using at least five imperfect and five preterite verbs, including one interruption with mientras.
+ex: Weather || "It was cold when we arrived." || imperfect + preterite || Hacía frío cuando llegamos. || Why each tense?
+ex: Interruption || "While we were walking, it started to rain." || mientras + imperfect, preterite || Mientras caminábamos, empezó a llover. || Which is ongoing?
+ex: Irregular || Imperfect of ir for nosotros? || iba- || íbamos || Of ser?
+ex: Había || "There were many tourists." || había || Había muchos turistas. || Why not "habían"?
+p: B || What does the imperfect describe? || Descriptions, habits and ongoing actions.
+p: B || Imperfect of hablar for yo? || Hablaba.
+p: B || Imperfect of comer for yo? || Comía.
+p: B || What does hacía sol mean? || It was sunny.
+p: B || What does mientras mean? || While.
+p: I || Imperfect of ser for yo? || Era.
+p: I || Imperfect of ir for ellos? || Iban.
+p: I || Translate: "The hotel was big." || El hotel era grande.
+p: I || Translate: "We visited the museum." || Visitamos el museo.
+p: I || Translate: "There were many people." || Había mucha gente.
+p: I || Which tense for a sequence of events? || Preterite.
+p: C || Translate: "While I was sleeping, my phone rang." || Mientras dormía, sonó mi teléfono.
+p: C || Translate: "Every day we went to the beach." || Todos los días íbamos a la playa.
+p: C || Translate: "I was 12 when I went to Mexico." || Tenía doce años cuando fui a México.
+p: C || Write one sentence with both tenses. || Answers vary.
+mis: Using the preterite for weather and descriptions | Saying "habían" for "there were" | Forgetting accents on -ía and -ábamos forms
+et: Give one imperfect and one preterite sentence about a trip. | Explain why you chose each tense.
+mc: B || The imperfect describes || ongoing actions and descriptions | single completed events | commands | future plans
+mc: B || Hablar imperfect for yo is || hablaba | hablé | hablo | hablaré
+mc: B || Comer imperfect for yo is || comía | comí | como | comeré
+mc: B || Hacía sol means || it was sunny | it's sunny | it will be sunny | the sun did
+mc: B || Mientras means || while | when | then | because
+mc: B || Había means || there was/were | he had only | has | there will be
+mc: I || Ser imperfect for yo is || era | fui | soy | sería
+mc: I || Ir imperfect for ellos is || iban | fueron | van | irían
+mc: I || "We visited the museum" is || Visitamos el museo | Visitábamos el museo once | Visitamos al museo | Visitaremos el museo
+mc: I || Sequences of events use || the preterite | the imperfect | the future | the infinitive
+mc: C || "While I was sleeping, my phone rang" is || Mientras dormía, sonó mi teléfono | Mientras dormí, sonaba mi teléfono | Mientras duermo, suena | Mientras dormía, sonaba once
+mc: C || "I was 12 when I went to Mexico" is || Tenía doce años cuando fui a México | Tuve doce años cuando iba | Era doce años cuando fui | Tengo doce cuando voy
+sa: B || How is the imperfect of -ar verbs formed? || Stem + -aba, -abas, -aba, -ábamos, -abais, -aban.
+sa: B || What are the three irregular verbs in the imperfect? || Ser, ir and ver.
+sa: B || What does hacía calor mean? || It was hot.
+sa: I || When do you use the imperfect in a story? || For weather, descriptions, feelings, age, time and ongoing actions.
+sa: I || Translate: "The city was beautiful and there were many parks." || La ciudad era bonita y había muchos parques.
+sa: I || Translate: "We arrived at noon and ate lunch." || Llegamos al mediodía y almorzamos.
+sa: C || Translate: "While we were visiting the castle, my sister got lost." || Mientras visitábamos el castillo, mi hermana se perdió.
+sa: C || Why do we say "había muchos turistas" and not "habían"? || Haber meaning "there was/were" is always singular.
+=== SPA20.A1 2
+hook: "El próximo verano, voy a viajar a Perú. Visitaré Machu Picchu y probaré la comida típica." Planning a cultural trip uses future expressions and travel vocabulary.
+sc: I can use ir a + infinitive and the simple future | I can plan a cultural itinerary with activities, places and costs | I can explain the cultural value of my trip
+v: ir a + infinitivo :: going to + verb
+v: el futuro :: the simple future tense
+v: el itinerario :: the itinerary
+v: el alojamiento :: accommodation
+v: probar :: to try (food)
+v: el patrimonio :: heritage
+ts: Un viaje cultural || Planning project || How do I plan a cultural trip in Spanish?
+tx: Ir a + infinitive (near future): voy a visitar, vas a comer, vamos a ver. ¶ Simple future: infinitive + -é, -ás, -á, -emos, -éis, -án: visitaré, visitarás, visitará, visitaremos, visitaréis, visitarán. Irregular stems: tener → tendr-, hacer → har-, salir → saldr-, poder → podr-, venir → vendr-, decir → dir-, poner → pondr-, saber → sabr-, querer → querr-, haber → habr-. ¶ Cultural destinations: Machu Picchu (Perú, UNESCO World Heritage Site); la Alhambra (Granada, España); Chichén Itzá (México); Cartagena (Colombia); la Patagonia (Argentina/Chile); Antigua (Guatemala). ¶ Itinerary format: Día 1 — por la mañana, por la tarde, por la noche. ¶ Budget example: 4 noches en un hostal a 30 dólares por noche = 120 dólares; tour 60 dólares; comida 20 dólares por día × 5 = 100 dólares; total 280 dólares (plus flights). ¶ Explaining value: Este viaje es importante porque aprenderé sobre la historia inca... ¶ Activity: plan a 5-day cultural trip to a Spanish-speaking destination with itinerary, budget and a paragraph explaining what you'll learn.
+src: Original activity written for this lesson; prices are illustrative.
+st: Review ir a + infinitive | Learn the simple future | Choose a cultural destination | Write an itinerary and budget | Explain the trip's cultural value
+org: Día | Mañana | Tarde | Noche | Costo
+an: Why did you choose this destination? | When do you use ir a vs the simple future? | Which irregular future verbs did you use? | What cultural knowledge will you gain?
+pr: Write a 5-day cultural itinerary for a Spanish-speaking destination with a budget, using ir a + infinitive and the simple future, plus a paragraph on its cultural value.
+ex: Near future || "I'm going to visit Machu Picchu." || ir a + infinitive || Voy a visitar Machu Picchu. || Use the simple future.
+ex: Future || Conjugate tener for yo. || tendr- + é || tendré || For nosotros?
+ex: Budget || 5 nights at 35 dollars? || Multiply || 175 dólares || Add 15 dollars a day food for 6 days.
+ex: Value || "I will learn about Inca history." || future || Aprenderé sobre la historia inca. || Add another reason.
+p: B || What is ir a + infinitive? || Going to + verb.
+p: B || Conjugate visitar in the future for yo. || Visitaré.
+p: B || What is el alojamiento? || Accommodation.
+p: B || What does probar mean? || To try.
+p: B || Where is Machu Picchu? || Peru.
+p: I || Future of hacer for yo? || Haré.
+p: I || Future of salir for ellos? || Saldrán.
+p: I || Future of poder for nosotros? || Podremos.
+p: I || Translate: "We're going to try paella." || Vamos a probar la paella.
+p: I || Where is the Alhambra? || Granada, Spain.
+p: I || 4 nights at 30 dollars? || 120 dollars.
+p: C || Future of decir for tú? || Dirás.
+p: C || Translate: "I will visit Chichén Itzá and I will learn about the Maya." || Visitaré Chichén Itzá y aprenderé sobre los mayas.
+p: C || 120 + 60 + (20 × 5)? || 280 dollars.
+p: C || Explain your trip's cultural value. || Answers vary.
+mis: Forgetting "a" in ir a + infinitive | Forgetting accents on future endings | Using regular stems for irregular future verbs
+et: Say one plan with ir a and one with the future. | Name a cultural site and its country.
+mc: B || Ir a + infinitive means || going to | went | was going | would go
+mc: B || Visitar future for yo is || visitaré | visitaba | visité | visitaría
+mc: B || El alojamiento is || accommodation | food | transport | ticket
+mc: B || Probar means || to try | to prove only | to probe | to provide
+mc: B || Machu Picchu is in || Peru | Mexico | Chile | Spain
+mc: B || El patrimonio is || heritage | money | a pattern | a parent
+mc: I || Hacer future for yo is || haré | haceré | hice | hacía
+mc: I || Salir future for ellos is || saldrán | salirán | salieron | salían
+mc: I || Poder future for nosotros is || podremos | poderemos | pudimos | podíamos
+mc: I || The Alhambra is in || Granada | Madrid | Lima | Bogotá
+mc: C || Decir future for tú is || dirás | decirás | dijiste | decías
+mc: C || 120 + 60 + 20 × 5 is || 280 | 900 | 200 | 380
+sa: B || How do you form ir a + infinitive? || Conjugated ir + a + infinitive.
+sa: B || What does probar mean? || To try (food).
+sa: B || Where is Chichén Itzá? || Mexico.
+sa: I || Conjugate tener in the future for ellos. || Tendrán.
+sa: I || Translate: "We're going to visit the Alhambra." || Vamos a visitar la Alhambra.
+sa: I || Calculate: 6 nights at 40 dollars per night. || 240 dollars.
+sa: C || Translate: "I will be able to learn about Inca culture." || Podré aprender sobre la cultura inca.
+sa: C || When might you use the simple future instead of ir a? || For more distant or formal future plans and predictions.
+=== SPA20.B1 1
+hook: "¡Bebe agua! ¡Duerme ocho horas! ¡No comas tanta comida chatarra!" Commands let you give direct advice, perfect for health and well-being.
+sc: I can form affirmative and negative tú commands | I can use irregular tú commands | I can give health advice with commands
+v: el mandato :: command (imperative)
+v: bebe :: drink! (tú)
+v: no comas :: don't eat! (tú)
+v: haz :: do/make! (tú)
+v: la salud :: health
+v: el bienestar :: well-being
+ts: ¡Cuídate! || Grammar workshop || How do I give advice with commands?
+tx: Affirmative tú commands = él/ella present form: habla, come, escribe, bebe, duerme, juega. ¶ Irregular affirmative tú: di (decir), haz (hacer), ve (ir), pon (poner), sal (salir), sé (ser), ten (tener), ven (venir). ("Vin Diesel has ten weapons": ven, di, sal, haz, ten, ve, pon, sé.) ¶ Negative tú commands = yo form, drop -o, add opposite ending: -ar → -es (no hables), -er/-ir → -as (no comas, no escribas). Irregular: no vayas (ir), no seas (ser), no hagas (hacer), no tengas (tener). Spelling: no juegues, no busques, no empieces. ¶ Usted commands (formal): hable, coma, escriba; no hable. ¶ Pronouns: attach to affirmative (cuídate, acuéstate), place before negative (no te acuestes tarde). ¶ Health advice: Come frutas y verduras. Haz ejercicio. Duerme bien. No uses el teléfono antes de dormir. Bebe agua. Habla con alguien si estás estresado/a. ¶ Activity: "Simón dice" with commands; convert advice into commands; write 10 health tips (5 affirmative, 5 negative).
+src: Original activity written for this lesson.
+st: Learn affirmative tú commands | Learn irregular commands | Learn negative tú commands | Attach pronouns correctly | Write health tips
+org: Infinitivo | Afirmativo (tú) | Negativo (tú) | Consejo
+an: How are negative commands formed differently from affirmative ones? | Which irregular commands are hardest? | Where do pronouns go in commands? | Which health tip is most important for teens?
+pr: Write 10 health and well-being tips in Spanish using five affirmative and five negative tú commands, including at least three irregular forms.
+ex: Affirmative || Command for "Drink water!" || él form || ¡Bebe agua! || "Eat vegetables!"?
+ex: Irregular || Command for "Do exercise!" || hacer → haz || ¡Haz ejercicio! || "Go to bed!"?
+ex: Negative || "Don't eat junk food!" || yo form − o + as || ¡No comas comida chatarra! || "Don't drink pop!"?
+ex: Pronoun || "Take care of yourself!" vs "Don't go to bed late!" || attach vs before || ¡Cuídate! / ¡No te acuestes tarde! || Why the accent on cuídate?
+p: B || What is un mandato? || A command.
+p: B || Affirmative tú command of hablar? || Habla.
+p: B || Affirmative tú command of comer? || Come.
+p: B || Affirmative tú command of hacer? || Haz.
+p: B || What is la salud? || Health.
+p: I || Affirmative tú command of ir? || Ve.
+p: I || Affirmative tú command of tener? || Ten.
+p: I || Negative tú command of hablar? || No hables.
+p: I || Negative tú command of comer? || No comas.
+p: I || Negative tú command of ir? || No vayas.
+p: I || Translate: "Sleep eight hours!" || ¡Duerme ocho horas!
+p: C || Negative tú command of jugar? || No juegues.
+p: C || Translate: "Don't use your phone before sleeping!" || ¡No uses el teléfono antes de dormir!
+p: C || Translate: "Go to bed early!" || ¡Acuéstate temprano!
+p: C || Usted command of comer? || Coma.
+mis: Using the affirmative form for negative commands (no come) | Putting pronouns after negative commands | Forgetting spelling changes (no jueges)
+et: Give one affirmative and one negative command. | Use one irregular command.
+mc: B || Un mandato is || a command | a question | a mandate only | a meal
+mc: B || Hablar (tú, affirmative) is || habla | hables | hablo | hablas
+mc: B || Comer (tú, affirmative) is || come | comas | como | comes
+mc: B || Hacer (tú, affirmative) is || haz | hace | hagas | hacé
+mc: B || La salud is || health | salad | salute | salt
+mc: B || El bienestar is || well-being | welcome | wellness centre | a bean
+mc: I || Ir (tú, affirmative) is || ve | va | vas | vayas
+mc: I || Tener (tú, affirmative) is || ten | tiene | tengas | tienes
+mc: I || Hablar (tú, negative) is || no hables | no habla | no hablas | no hablo
+mc: I || Comer (tú, negative) is || no comas | no come | no comes | no comer
+mc: C || Jugar (tú, negative) is || no juegues | no jueges | no juegas | no juega
+mc: C || "Go to bed early!" is || ¡Acuéstate temprano! | ¡Te acuesta temprano! | ¡No te acuestas! | ¡Acuesta te!
+sa: B || How do you form an affirmative tú command for regular verbs? || Use the él/ella present form.
+sa: B || What is the affirmative tú command of decir? || Di.
+sa: B || What does el bienestar mean? || Well-being.
+sa: I || How do you form a negative tú command? || Take the yo form, drop -o and add the opposite ending (-es or -as).
+sa: I || Translate: "Don't drink too much coffee!" || ¡No bebas demasiado café!
+sa: I || Translate: "Do exercise every day!" || ¡Haz ejercicio todos los días!
+sa: C || Where do pronouns go in affirmative and negative commands? || Attached to affirmative commands; before negative commands.
+sa: C || Translate: "Talk to someone if you are stressed; don't keep it inside!" || ¡Habla con alguien si estás estresado; no lo guardes dentro!
+=== SPA20.B1 2
+hook: "¡Muévete! ¡Desconéctate! ¡Cuida tu mente!" Public health campaigns use commands, slogans and images to persuade. Today you design one in Spanish.
+sc: I can design a persuasive well-being campaign in Spanish | I can use commands and persuasive language | I can present a campaign to an audience
+v: la campaña :: campaign
+v: el eslogan :: slogan
+v: el cartel :: poster
+v: el público objetivo :: target audience
+v: persuadir :: to persuade
+v: la salud mental :: mental health
+ts: Campaña de bienestar || Project || How do I create a well-being campaign?
+tx: Choose a topic: dormir más, menos tiempo de pantalla, alimentación saludable, actividad física, salud mental, hidratación, uso seguro de las redes sociales. ¶ Campaign elements: ¶ 1) Público objetivo: ¿Para quién? (estudiantes de 9.º grado...). ¶ 2) Eslogan: short, memorable, with a command: «¡Duerme más, vive mejor!» «¡Apaga la pantalla, enciende tu vida!» ¶ 3) Cartel: image + slogan + 3–5 tips with commands + a statistic with source. ¶ 4) Short video or radio ad (30 seconds) script. ¶ Persuasive techniques: imperativos, preguntas retóricas («¿Estás cansado todo el tiempo?»), datos («Los adolescentes necesitan de 8 a 10 horas de sueño»), testimonios, humor. ¶ Formal (ustedes) commands for groups: ¡Coman bien! ¡Hagan ejercicio! ¶ Activity: in groups, design a campaign (poster + 30-second script); present to the class; classmates vote on the most persuasive campaign using a rubric (language, persuasion, design, accuracy).
+src: Original activity written for this lesson; sleep recommendation from health organizations such as the Canadian Paediatric Society.
+st: Choose a well-being topic and audience | Write a slogan with a command | Design a poster with tips and data | Write a 30-second script | Present and vote
+org: Elemento | Nuestro contenido | Técnica persuasiva
+an: Who is your target audience, and why? | What makes your slogan memorable? | Which persuasive techniques did you use? | Which campaign was most persuasive, and why?
+pr: Create and present a well-being campaign in Spanish with a slogan, poster (tips with commands and a statistic) and a 30-second script.
+ex: Slogan || Write a slogan about screen time. || command + benefit || ¡Apaga la pantalla, enciende tu vida! || Try one for sleep.
+ex: Ustedes || "Eat well!" to a group. || ustedes command || ¡Coman bien! || "Do exercise!" to a group?
+ex: Rhetorical || Write a rhetorical question for a sleep campaign. || Hook || ¿Te duermes en clase? || Why use questions?
+ex: Statistic || 8–10 hours recommended; teen sleeps 6. Shortfall? || Subtract || 2 to 4 hours per night || Per week?
+p: B || What is la campaña? || A campaign.
+p: B || What is el eslogan? || A slogan.
+p: B || What is el cartel? || A poster.
+p: B || What does persuadir mean? || To persuade.
+p: B || What is la salud mental? || Mental health.
+p: I || Translate: "Move!" (tú) || ¡Muévete!
+p: I || Ustedes command of hacer? || Hagan.
+p: I || Ustedes command of comer? || Coman.
+p: I || What is a rhetorical question? || A question asked for effect.
+p: I || What is el público objetivo? || The target audience.
+p: I || Name two persuasive techniques. || Commands and statistics.
+p: C || Translate: "Disconnect from your phone and connect with your friends!" || ¡Desconéctate del teléfono y conéctate con tus amigos!
+p: C || Teens need 8–10 hours; one sleeps 6.5. Minimum shortfall? || 1.5 hours.
+p: C || Why cite sources on a poster? || To make claims credible.
+p: C || Write a slogan for your campaign. || Answers vary.
+mis: Long, forgettable slogans | Statistics without sources | Using tú commands when addressing a group
+et: Share your slogan. | Name the target audience and one technique.
+mc: B || La campaña is || a campaign | a camp | a bell | a field
+mc: B || El eslogan is || a slogan | a song | a dance | a poster
+mc: B || El cartel is || a poster | a cartel only | a card | a car
+mc: B || Persuadir means || to persuade | to pursue | to perceive | to pass
+mc: B || La salud mental is || mental health | mental math | a salad | a mind game
+mc: B || El público objetivo is || target audience | public objective | the public | an object
+mc: I || "Move!" (tú) is || ¡Muévete! | ¡Muévase! | ¡Mueves! | ¡Te mueve!
+mc: I || Hacer (ustedes) is || hagan | hacen | hagas | haced
+mc: I || Comer (ustedes) is || coman | comen | comas | coma
+mc: I || A rhetorical question is || asked for effect | a test question | a survey | an answer
+mc: C || 8 minus 6.5 hours is || 1.5 hours | 2.5 hours | 1 hour | 14.5 hours
+mc: C || Cite sources to || add credibility | fill space | confuse | decorate
+sa: B || What is un eslogan? || A short, memorable phrase for a campaign.
+sa: B || What is el público objetivo? || The target audience.
+sa: B || What does persuadir mean? || To persuade.
+sa: I || Write a slogan with a command for drinking water. || ¡Bebe agua, siente la energía!
+sa: I || What is the ustedes command of dormir? || Duerman.
+sa: I || Name three persuasive techniques. || Commands, rhetorical questions and statistics.
+sa: C || Translate: "Turn off the screen one hour before sleeping!" (tú) || ¡Apaga la pantalla una hora antes de dormir!
+sa: C || Why should a campaign include a statistic with a source? || It makes the message credible and convincing.
+=== SPA20.C1 1
+hook: News stories inform; ads persuade. Analyzing Spanish-language media helps you understand both the language and the messages behind it.
+sc: I can identify the main idea and key details in a Spanish news story or ad | I can analyze persuasive techniques | I can use media vocabulary in Spanish
+v: la noticia :: news story
+v: el titular :: headline
+v: el anuncio :: advertisement
+v: la fuente :: source
+v: el propósito :: purpose
+v: la técnica persuasiva :: persuasive technique
+ts: Analizar los medios || Media literacy || How do I analyze a news story or ad in Spanish?
+tx: News story (noticia): the "5 W's" in Spanish: ¿Qué? ¿Quién? ¿Cuándo? ¿Dónde? ¿Por qué? (+ ¿Cómo?). ¶ • Titular (headline), entradilla (lead paragraph), cuerpo (body), fuentes (sources, quotes). ¶ • Check reliability: ¿Quién lo publica? ¿Hay fuentes? ¿Es reciente? ¿Hay datos? ¶ Ad (anuncio): ¶ • Propósito: vender, informar, persuadir. ¶ • Techniques: imperativos (¡Compra ya!), emociones, celebridades, humor, comparaciones (más rápido que...), datos, colores y música. ¶ • Público objetivo. ¶ Reading strategies: cognates (información, problema, importante), context clues, skim for main idea, scan for details. ¶ Useful analysis phrases: La noticia trata de... ; El anuncio intenta... ; Usa ... para ... ; El público objetivo es... ¶ Sources: Spanish-language news sites for learners or major outlets (e.g. BBC Mundo, El País, CNN en Español), and teacher-selected ads. ¶ Activity: read a short news story and answer the 5 W's; analyze an ad's purpose, audience and techniques; compare how a news story and ad present the same topic (e.g. healthy drinks).
+src: Original activity written for this lesson; teachers should select age-appropriate articles and ads.
+st: Learn news and ad vocabulary | Answer the 5 W's for a news story | Check reliability | Analyze an ad's techniques | Compare news and ad on one topic
+org: Pregunta | Noticia | Anuncio
+an: What is the main idea of the news story? | How reliable is the source? | Which persuasive techniques did the ad use? | How do news and ads present the same topic differently?
+pr: Analyze one Spanish news story (5 W's, reliability) and one ad (purpose, audience, techniques) in a written report in Spanish.
+ex: 5 W's || Which question asks "where?" || Question words || ¿Dónde? || Which asks "why?"
+ex: Cognate || What does "problema" mean? || Cognate || Problem || Find two more cognates.
+ex: Technique || "¡Más rápido que nunca!" Technique? || Comparison || Comparison/exaggeration || What's the purpose?
+ex: Phrase || "The ad tries to sell a drink." || intentar || El anuncio intenta vender una bebida. || Add the audience.
+p: B || What is la noticia? || A news story.
+p: B || What is el titular? || The headline.
+p: B || What is el anuncio? || An advertisement.
+p: B || What is la fuente? || The source.
+p: B || What is el propósito? || The purpose.
+p: I || Name the 5 W's in Spanish. || ¿Qué?, ¿Quién?, ¿Cuándo?, ¿Dónde?, ¿Por qué?
+p: I || Name two persuasive techniques. || Commands and celebrities.
+p: I || What is a cognate? || A word similar in two languages.
+p: I || Translate: "The news story is about..." || La noticia trata de...
+p: I || Name a reliable Spanish-language news source. || BBC Mundo (also El País).
+p: I || What is the purpose of most ads? || To persuade or sell.
+p: C || How can you check a news story's reliability? || Check the publisher, sources, date and data.
+p: C || Translate: "The target audience is young people." || El público objetivo son los jóvenes.
+p: C || How does a news story differ from an ad? || News informs; ads persuade.
+p: C || Analyze an ad's technique. || Answers vary.
+mis: Trusting a source without checking it | Translating word by word instead of using context | Confusing information with persuasion
+et: Answer the 5 W's for a news story. | Name one ad technique and its effect.
+mc: B || La noticia is || a news story | a notice only | a note | a night
+mc: B || El titular is || the headline | the title of a book only | the owner | the author
+mc: B || El anuncio is || an ad | an announcer | a year | an answer
+mc: B || La fuente is || the source | the fountain only | the font | the front
+mc: B || El propósito is || the purpose | the proposal | the prop | the profit
+mc: B || ¿Dónde? means || where? | when? | why? | who?
+mc: I || ¿Por qué? means || why? | for what? only | how? | which?
+mc: I || A persuasive technique is || using a celebrity | a headline | a source | a date
+mc: I || A cognate is || a similar word in two languages | a false friend only | a verb | a slang word
+mc: I || "The news is about" is || La noticia trata de | La noticia es sobre de | La noticia hace | La noticia tiene
+mc: C || Check reliability by || checking sources and date | trusting headlines | counting words | reading ads
+mc: C || News informs while ads || persuade | inform only | entertain only | report facts only
+sa: B || What does el titular mean? || The headline.
+sa: B || What is the purpose of most ads? || To persuade or sell.
+sa: B || What are the 5 W's in Spanish? || ¿Qué?, ¿Quién?, ¿Cuándo?, ¿Dónde?, ¿Por qué?
+sa: I || Translate: "The ad uses humour to attract young people." || El anuncio usa el humor para atraer a los jóvenes.
+sa: I || Name two ways to check a news story's reliability. || Check the source and look for quotes or data.
+sa: I || What is a cognate? Give an example. || A word similar in two languages, such as "importante."
+sa: C || How do news stories and ads differ in purpose? || News stories inform; ads persuade.
+sa: C || Translate: "In my opinion, the ad is effective because it uses emotions." || En mi opinión, el anuncio es eficaz porque usa las emociones.
+=== SPA20.C1 2
+hook: "Creo que las redes sociales son útiles, pero no creo que sean siempre buenas." Expressing and supporting opinions in Spanish means giving reasons, examples and evidence.
+sc: I can express opinions with creo que, pienso que and en mi opinión | I can support opinions with reasons and examples | I can agree and disagree respectfully
+v: en mi opinión :: in my opinion
+v: creo que / pienso que :: I think that
+v: estoy de acuerdo :: I agree
+v: no estoy de acuerdo :: I disagree
+v: por ejemplo :: for example
+v: sin embargo :: however
+ts: Mi opinión || Discussion || How do I express and support opinions in Spanish?
+tx: Opinion phrases: En mi opinión..., Creo que..., Pienso que..., Me parece que..., Para mí... ¶ Note: creo que / pienso que + indicative; no creo que / no pienso que + subjunctive (advanced): Creo que es importante. No creo que sea importante. ¶ Supporting: porque, ya que (since), por ejemplo, según (according to), los datos muestran que... ¶ Contrast: pero, sin embargo, aunque, por otro lado. ¶ Concluding: por eso, por lo tanto, en conclusión. ¶ Agreeing/disagreeing: Estoy de acuerdo contigo. Tienes razón. No estoy de acuerdo porque... Entiendo tu punto de vista, pero... ¶ Topics: las redes sociales, los uniformes, la comida rápida, los videojuegos, el trabajo para adolescentes, el cambio climático. ¶ Structure (OREO): Opinion → Reason → Example → Opinion restated. ¶ Activity: opinion line (agree/disagree with statements); OREO paragraphs; small-group discussions with role cards (moderator, for, against).
+src: Original activity written for this lesson.
+st: Learn opinion phrases | Learn supporting and contrast connectors | Use the OREO structure | Practise agreeing and disagreeing | Discuss in groups
+org: Opinión | Razón | Ejemplo | Opinión otra vez
+an: Which opinion phrases did you use? | How did examples make your opinion stronger? | How did you disagree respectfully? | Did anyone change your mind?
+pr: Write two OREO paragraphs on different topics and take part in a group discussion using opinion, support and agreement/disagreement phrases.
+ex: OREO || Opinion on uniforms. || O-R-E-O || En mi opinión, los uniformes son buenos porque son prácticos. Por ejemplo, no pierdes tiempo eligiendo ropa. Por eso, creo que son útiles. || Try the opposite view.
+ex: Disagree || Respond: "Video games are a waste of time." || Disagree + reason || No estoy de acuerdo porque algunos videojuegos desarrollan la estrategia. || Add an example.
+ex: Contrast || "Social media is useful; however, it can be addictive." || sin embargo || Las redes sociales son útiles; sin embargo, pueden ser adictivas. || Use aunque.
+ex: Subjunctive || "I don't think it's true." || no creo que + subjunctive || No creo que sea verdad. || "I think it's true"?
+p: B || What does en mi opinión mean? || In my opinion.
+p: B || What does estoy de acuerdo mean? || I agree.
+p: B || What does por ejemplo mean? || For example.
+p: B || What does sin embargo mean? || However.
+p: B || What does creo que mean? || I think that.
+p: I || Translate: "I disagree because..." || No estoy de acuerdo porque...
+p: I || Translate: "You're right." || Tienes razón.
+p: I || What does OREO stand for? || Opinion, Reason, Example, Opinion.
+p: I || Translate: "According to the data..." || Según los datos...
+p: I || What does por eso mean? || That's why.
+p: I || Translate: "I understand your point of view, but..." || Entiendo tu punto de vista, pero...
+p: C || Translate: "I don't think social media is always bad." || No creo que las redes sociales sean siempre malas.
+p: C || Why does no creo que take the subjunctive? || It expresses doubt.
+p: C || Translate: "Although fast food is cheap, it isn't healthy." || Aunque la comida rápida es barata, no es saludable.
+p: C || Write an OREO paragraph. || Answers vary.
+mis: Giving opinions without reasons | Using the indicative after no creo que | Saying "estoy de acuerdo con tú" instead of "contigo"
+et: Give one OREO paragraph orally. | Disagree respectfully with a reason.
+mc: B || En mi opinión means || in my opinion | in my option | I agree | I think not
+mc: B || Estoy de acuerdo means || I agree | I disagree | I'm tired | I'm ready
+mc: B || Por ejemplo means || for example | for exam | therefore | because
+mc: B || Sin embargo means || however | without | for example | so
+mc: B || Creo que means || I think that | I create that | I believe not | I know
+mc: B || Tienes razón means || you're right | you have a reason only | you're wrong | you agree
+mc: I || "I disagree" is || No estoy de acuerdo | No soy de acuerdo | Estoy no acuerdo | No acuerdo
+mc: I || OREO is || Opinion, Reason, Example, Opinion | Order, Read, Explain, Organize | Opinion, Rule, End, Opinion | Open, Reason, End, Out
+mc: I || "According to" is || según | sin | sobre | siempre
+mc: I || Por eso means || that's why | for this only | however | for example
+mc: C || "I don't think it's true" is || No creo que sea verdad | No creo que es verdad | No pienso es verdad | Creo no verdad
+mc: C || "With you" (agree) is || contigo | con tú | con ti | contú
+sa: B || What does sin embargo mean? || However.
+sa: B || How do you say "I agree with you"? || Estoy de acuerdo contigo.
+sa: B || What does OREO stand for? || Opinion, Reason, Example, Opinion restated.
+sa: I || Translate: "In my opinion, homework is necessary because it helps us practise." || En mi opinión, la tarea es necesaria porque nos ayuda a practicar.
+sa: I || Translate: "I understand your point of view, but I disagree." || Entiendo tu punto de vista, pero no estoy de acuerdo.
+sa: I || What does ya que mean? || Since, because.
+sa: C || Translate: "I don't think teenagers should work during the school year." || No creo que los adolescentes deban trabajar durante el año escolar.
+sa: C || Why does "no creo que" take the subjunctive? || It expresses doubt rather than certainty.
+=== SPA20.D1 1
+hook: "En el año 2050, los coches volarán y trabajaremos desde casa." Making predictions in Spanish uses the simple future tense.
+sc: I can form the simple future of regular and irregular verbs | I can make predictions about the future | I can express probability with future expressions
+v: el futuro simple :: simple future tense
+v: la predicción :: prediction
+v: en el futuro :: in the future
+v: dentro de diez años :: in ten years
+v: probablemente :: probably
+v: es posible que :: it's possible that (+ subjunctive)
+ts: El futuro || Predictions || How do I make predictions in Spanish?
+tx: Formation: infinitive + -é, -ás, -á, -emos, -éis, -án (same endings for -ar, -er, -ir): hablaré, comeré, viviré. ¶ Irregular stems (same endings): ¶ • Drop vowel: poder → podr-, saber → sabr-, querer → querr-, haber → habr-. ¶ • Replace vowel with d: tener → tendr-, poner → pondr-, salir → saldr-, venir → vendr-. ¶ • Unique: hacer → har-, decir → dir-. ¶ • Habrá = there will be. ¶ Time expressions: mañana, el próximo año, dentro de cinco años, en 2050, algún día, en el futuro. ¶ Probability: probablemente, seguramente, quizás, tal vez. ¶ Example predictions: "Dentro de diez años, viviré en Vancouver y tendré un trabajo en tecnología." "En 2050, habrá más coches eléctricos." "Los robots harán muchos trabajos." ¶ Activity: conjugation race; fortune-teller game (Serás famoso/a...); write 5 personal predictions and 5 world predictions; class vote on most likely and least likely.
+src: Original activity written for this lesson.
+st: Learn future endings | Learn irregular stems | Learn time and probability expressions | Make personal predictions | Make world predictions
+org: Verbo | Raíz | Yo | Nosotros | Predicción
+an: Which irregular stems are easiest to remember? | What do you predict for yourself in 10 years? | What will the world be like in 2050? | How do probability words change your predictions?
+pr: Write 10 predictions (five personal, five global) using at least eight different future verbs including five irregular, and two probability expressions.
+ex: Regular || Conjugate vivir for nosotros. || viviremos || viviremos || For ellos?
+ex: Irregular || Conjugate tener for yo. || tendr- || tendré || For ella?
+ex: Habrá || "There will be more electric cars." || haber → habrá || Habrá más coches eléctricos. || "There will be robots"?
+ex: Prediction || "In ten years, I will work in medicine." || future || Dentro de diez años, trabajaré en medicina. || Add a probability word.
+p: B || What are the future endings? || -é, -ás, -á, -emos, -éis, -án.
+p: B || Future of hablar for yo? || Hablaré.
+p: B || Future of comer for tú? || Comerás.
+p: B || What does dentro de diez años mean? || In ten years.
+p: B || What does probablemente mean? || Probably.
+p: I || Future of tener for yo? || Tendré.
+p: I || Future of hacer for ellos? || Harán.
+p: I || Future of decir for él? || Dirá.
+p: I || Future of poder for nosotros? || Podremos.
+p: I || What does habrá mean? || There will be.
+p: I || Future of salir for tú? || Saldrás.
+p: C || Future of saber for vosotros? || Sabréis.
+p: C || Translate: "Robots will do many jobs." || Los robots harán muchos trabajos.
+p: C || Translate: "Maybe we will live on Mars." || Quizás viviremos en Marte.
+p: C || Write a prediction for 2050. || Answers vary.
+mis: Forgetting accents (hablare) | Using regular stems for irregulars (teneré) | Using "habrán" for "there will be" plural
+et: Make one personal prediction. | Conjugate an irregular future verb.
+mc: B || Future endings are || -é, -ás, -á, -emos, -éis, -án | -aba, -abas | -o, -as, -a | -ía, -ías
+mc: B || Hablar future for yo is || hablaré | hablaba | hablé | hablo
+mc: B || Comer future for tú is || comerás | comías | comiste | comes
+mc: B || Dentro de diez años means || in ten years | ten years ago | for ten years | every ten years
+mc: B || Probablemente means || probably | probable | problem | never
+mc: B || Habrá means || there will be | there was | there is | he has
+mc: I || Tener future for yo is || tendré | teneré | tuve | tenía
+mc: I || Hacer future for ellos is || harán | hacerán | hicieron | hacían
+mc: I || Decir future for él is || dirá | decirá | dijo | decía
+mc: I || Poder future for nosotros is || podremos | poderemos | pudimos | podemos
+mc: C || Saber future for vosotros is || sabréis | saberéis | supisteis | sabéis
+mc: C || "There will be robots" is || Habrá robots | Habrán robots | Hay robots | Había robots
+sa: B || What are the simple future endings? || -é, -ás, -á, -emos, -éis, -án.
+sa: B || What does probablemente mean? || Probably.
+sa: B || What does habrá mean? || There will be.
+sa: I || Conjugate venir in the future for yo. || Vendré.
+sa: I || Translate: "Next year, I will study more." || El próximo año, estudiaré más.
+sa: I || Conjugate poner in the future for ellos. || Pondrán.
+sa: C || Translate: "In 2050, there will be more people in cities." || En 2050, habrá más gente en las ciudades.
+sa: C || Why is it "habrá" and not "habrán" for "there will be many cars"? || Haber meaning "there is/will be" is always singular.
+=== SPA20.D1 2
+hook: "Después de graduarme, pienso estudiar ingeniería. Espero viajar a Chile y quiero aprender a bucear." Describing future plans uses a variety of structures beyond the future tense.
+sc: I can describe future plans using pensar, esperar, querer and ir a + infinitive | I can sequence future plans with time expressions | I can present my future plans in Spanish
+v: pensar + infinitivo :: to plan to
+v: esperar + infinitivo :: to hope to
+v: querer + infinitivo :: to want to
+v: después de + infinitivo :: after (doing)
+v: graduarse :: to graduate
+v: la carrera :: degree program, career
+ts: Mis planes || Presentation || How do I describe my future plans in Spanish?
+tx: Structures for plans: ¶ • ir a + infinitivo: Voy a trabajar este verano. ¶ • pensar (e→ie) + infinitivo: Pienso estudiar en Calgary. ¶ • esperar + infinitivo: Espero ser médico/a. ¶ • querer (e→ie) + infinitivo: Quiero viajar por América Latina. ¶ • tener ganas de + infinitivo: Tengo ganas de aprender a tocar el piano. ¶ • me gustaría + infinitivo: Me gustaría vivir en España. ¶ • future tense: Estudiaré, trabajaré... ¶ Sequencing: primero, después de graduarme, luego, dentro de cinco años, algún día, al final. ¶ Note: después de + infinitive: después de terminar la escuela. ¶ Careers: médico/a, ingeniero/a, profesor/a, enfermero/a, abogado/a, programador/a, diseñador/a, electricista, cocinero/a, empresario/a. ¶ Activity: create a "life timeline" (next year, after graduation, in 5 years, in 10 years); write and present a 1–2 minute talk about your plans; classmates ask follow-up questions (¿Por qué? ¿Dónde? ¿Cómo?).
+src: Original activity written for this lesson.
+st: Learn plan structures | Learn career vocabulary | Create a life timeline | Write a presentation | Present and answer questions
+org: Cuándo | Plan | Estructura usada
+an: Which structures did you use for different plans? | What is your biggest goal? | How do después de and dentro de help sequence plans? | How did classmates' plans compare to yours?
+pr: Present a 1–2 minute talk in Spanish about your future plans using at least five different structures (ir a, pensar, esperar, querer, me gustaría, future tense) and time expressions.
+ex: Pensar || "I plan to study engineering." || pensar + infinitive || Pienso estudiar ingeniería. || Why pienso?
+ex: Después de || "After graduating, I will travel." || después de + infinitive || Después de graduarme, viajaré. || Why graduarme?
+ex: Esperar || "I hope to be a nurse." || esperar + infinitive || Espero ser enfermero/a. || Use me gustaría.
+ex: Timeline || Born 2010, graduate at 18. Year? || Add || 2028 || In 5 more years?
+p: B || What does pensar + infinitive mean? || To plan to.
+p: B || What does esperar + infinitive mean? || To hope to.
+p: B || What does querer + infinitive mean? || To want to.
+p: B || What does graduarse mean? || To graduate.
+p: B || What is la carrera? || Degree program or career.
+p: I || Conjugate pensar for yo. || Pienso.
+p: I || Conjugate querer for nosotros. || Queremos.
+p: I || Translate: "I want to travel to Chile." || Quiero viajar a Chile.
+p: I || Translate: "After finishing school..." || Después de terminar la escuela...
+p: I || Translate: "I would like to live in Spain." || Me gustaría vivir en España.
+p: I || What does tener ganas de mean? || To feel like / look forward to.
+p: C || Translate: "In five years, I hope to have my own business." || Dentro de cinco años, espero tener mi propia empresa.
+p: C || Translate: "After graduating, I plan to work and save money." || Después de graduarme, pienso trabajar y ahorrar dinero.
+p: C || Why use the infinitive after después de? || Prepositions are followed by infinitives in Spanish.
+p: C || Describe one future plan. || Answers vary.
+mis: Conjugating the verb after pensar or querer | Forgetting the stem change in pienso/quiero | Using a conjugated verb after después de
+et: Say two plans with different structures. | Use después de + infinitive.
+mc: B || Pensar + infinitive means || to plan to | to think only | to weigh | to remember
+mc: B || Esperar + infinitive means || to hope to | to wait only | to expect | to hold
+mc: B || Querer + infinitive means || to want to | to love only | to ask | to query
+mc: B || Graduarse means || to graduate | to grade | to grow | to gather
+mc: B || La carrera is || a degree program/career | a race only | a car | a road
+mc: B || Me gustaría means || I would like | I like | I liked | I'll like
+mc: I || Pensar for yo is || pienso | penso | piensa | pensamos
+mc: I || Querer for nosotros is || queremos | queiremos | quieremos | quieren
+mc: I || "After finishing school" is || Después de terminar la escuela | Después de termino la escuela | Después terminar escuela | Después de terminé
+mc: I || Tener ganas de means || to look forward to | to win | to have games | to earn
+mc: C || "In five years, I hope to have" is || Dentro de cinco años, espero tener | Hace cinco años, espero tener | En cinco años, espero tengo | Cinco años espero tener
+mc: C || After a preposition, Spanish uses || the infinitive | a conjugated verb | the gerund | the subjunctive always
+sa: B || What does pienso + infinitive mean? || I plan to.
+sa: B || How do you say "I hope to be a doctor"? || Espero ser médico/a.
+sa: B || What does graduarse mean? || To graduate.
+sa: I || Translate: "After graduating, I want to study in university." || Después de graduarme, quiero estudiar en la universidad.
+sa: I || Translate: "Someday I would like to live in Argentina." || Algún día me gustaría vivir en Argentina.
+sa: I || Why do we say "quiero viajar" and not "quiero viajo"? || After querer, the second verb stays in the infinitive.
+sa: C || Translate: "In ten years, I will be an engineer and I will live in Calgary." || Dentro de diez años, seré ingeniero/a y viviré en Calgary.
+sa: C || Translate: "I'm looking forward to travelling with my friends next summer." || Tengo ganas de viajar con mis amigos el próximo verano.
