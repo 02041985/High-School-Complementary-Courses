@@ -1,0 +1,456 @@
+=== MU10.A1 1
+hook: Every note on a staff has a name. Once you can read treble and bass clef, you can read music for almost any instrument or voice.
+sc: I can name notes on the treble clef staff | I can name notes on the bass clef staff | I can locate middle C in both clefs
+v: staff :: Five lines and four spaces on which music is written.
+v: treble clef :: A clef used for higher pitches; it circles the G line.
+v: bass clef :: A clef used for lower pitches; its two dots surround the F line.
+v: ledger line :: A short line added above or below the staff.
+v: middle C :: The C near the centre of the piano, written on a ledger line between the clefs.
+v: grand staff :: Treble and bass staves joined together.
+ts: Read the Staff || Notation practice || How do I read notes in treble and bass clef?
+tx: Treble clef (from bottom): lines E G B D F ("Every Good Boy Deserves Fudge"); spaces F A C E ("FACE"). ¶ Bass clef (from bottom): lines G B D F A ("Good Boys Do Fine Always"); spaces A C E G ("All Cows Eat Grass"). ¶ Middle C sits on one ledger line below the treble staff, or one ledger line above the bass staff. ¶ Musical alphabet: A B C D E F G, then it repeats. Moving up one line or space moves up one letter. ¶ Landmark notes: treble G (2nd line), bass F (4th line), middle C. Count from landmarks to read quickly. ¶ Activities: 1) Flashcard races in pairs (30 seconds per clef). 2) Spell words on the staff (CAGE, BADGE, FACE) in both clefs. 3) Find notes on a keyboard diagram from staff notation. 4) Write the note names under a short melody.
+src: Original activity written for this lesson; mnemonics are standard music-teaching aids.
+st: Learn the treble clef lines and spaces | Learn the bass clef lines and spaces | Locate middle C | Use landmark notes | Practise with flashcards and word spelling
+org: Clef | Lines | Spaces | Landmark
+an: Which clef did you find harder, and why? | How did landmarks speed up reading? | Where is middle C in each clef? | How does the musical alphabet repeat?
+pr: Name every note in a short melody written in treble clef and another in bass clef, then spell three words on each staff.
+ex: Treble lines || Name the treble clef lines from the bottom. || Mnemonic || E G B D F || What's the mnemonic?
+ex: Bass spaces || Name the bass clef spaces from the bottom. || Mnemonic || A C E G || What's the mnemonic?
+ex: Middle C || Where is middle C in treble clef? || Ledger line || One ledger line below the staff || Where in bass clef?
+ex: Spell || Spell CAGE in treble clef. || Find each note || C (3rd space), A (2nd space), G (2nd line), E (1st line) || Spell it in bass clef.
+p: B || How many lines does a staff have? || Five.
+p: B || Name the treble clef spaces. || F A C E.
+p: B || Name the treble clef lines. || E G B D F.
+p: B || Name the bass clef lines. || G B D F A.
+p: B || Name the bass clef spaces. || A C E G.
+p: I || Which note is on the 2nd line of treble clef? || G.
+p: I || Which note is on the 4th line of bass clef? || F.
+p: I || Where is middle C in bass clef? || One ledger line above the staff.
+p: I || What comes after G in the musical alphabet? || A.
+p: I || Which note is on the top line of treble clef? || F.
+p: I || Which note is on the bottom line of bass clef? || G.
+p: C || What note is on the first ledger line above the treble staff? || A.
+p: C || What note is in the space just below the treble staff? || D.
+p: C || In bass clef, which word do line 2, space 1, line 3 spell? || BAD.
+p: C || What is a grand staff? || Treble and bass staves joined together.
+mis: Reading bass clef as if it were treble | Forgetting the alphabet repeats after G | Counting ledger lines incorrectly
+et: Name the treble lines and spaces. | Locate middle C in both clefs.
+mc: B || A staff has || five lines | four lines | six lines | three lines
+mc: B || Treble clef spaces spell || FACE | ACEG | EGBDF | GBDFA
+mc: B || Treble clef lines are || E G B D F | G B D F A | F A C E | A C E G
+mc: B || Bass clef lines are || G B D F A | E G B D F | F A C E | A C E G
+mc: B || Bass clef spaces are || A C E G | F A C E | E G B D | G B D F
+mc: B || After G comes || A | H | C | F
+mc: I || The 2nd treble line is || G | B | E | D
+mc: I || The 4th bass line is || F | D | A | G
+mc: I || Middle C in treble is || one ledger line below | on the top line | in the third space | two lines above
+mc: I || The top treble line is || F | E | G | D
+mc: C || The first ledger line above treble is || A | G | B | C
+mc: C || The space below the treble staff is || D | C | E | F
+sa: B || Name the treble clef lines from bottom to top. || E G B D F.
+sa: B || Name the bass clef spaces from bottom to top. || A C E G.
+sa: B || What is a ledger line? || A short line added above or below the staff.
+sa: I || Where is middle C in treble clef? || One ledger line below the staff.
+sa: I || Which note is on the 2nd line of treble clef? || G.
+sa: I || Which note is on the 4th line of bass clef? || F.
+sa: C || What note is on the first ledger line above the treble staff? || A.
+sa: C || What is a grand staff? || The treble and bass staves joined together.
+=== MU10.A1 2
+hook: Do-re-mi-fa-so-la-ti-do. Every major scale follows the same pattern of steps, so if you know the pattern, you can build a major scale from any note.
+sc: I can explain whole steps and half steps | I can build a major scale using W W H W W W H | I can identify the key signatures of C, G, D and F major
+v: half step :: The smallest distance between two notes on a keyboard (semitone).
+v: whole step :: Two half steps (tone).
+v: sharp :: A symbol (♯) that raises a note by a half step.
+v: flat :: A symbol (♭) that lowers a note by a half step.
+v: major scale :: Eight notes following the pattern W W H W W W H.
+v: key signature :: Sharps or flats at the start of a staff showing the key.
+ts: Build a Scale || Theory workshop || How do I build a major scale?
+tx: On a keyboard, a half step is from one key to the very next key (white or black). Natural half steps occur between E–F and B–C. ¶ Major scale pattern: W W H W W W H. ¶ C major: C D E F G A B C (no sharps or flats). ¶ G major: G A B C D E F♯ G. F must be raised to F♯ to keep a whole step from E and a half step to G. Key signature: 1 sharp (F♯). ¶ D major: D E F♯ G A B C♯ D. Key signature: 2 sharps (F♯, C♯). ¶ F major: F G A B♭ C D E F. B is lowered to B♭ so A–B♭ is a half step. Key signature: 1 flat (B♭). ¶ Activities: 1) Play the C major scale on keyboard or app. 2) Build G, D and F major using the pattern on a keyboard diagram. 3) Write each scale on the staff with its key signature. 4) Sing or play each scale with solfège.
+src: Original activity written for this lesson; scale construction is standard music theory.
+st: Find half and whole steps on a keyboard | Learn W W H W W W H | Build C and G major | Build D and F major | Write key signatures
+org: Scale | Notes | Sharps or flats | Key signature
+an: Why does G major need an F♯? | Where are the natural half steps? | How many sharps are in D major? | Why does F major use B♭ instead of A♯?
+pr: Build and write G, D and F major scales on the staff with correct key signatures and mark each whole and half step.
+ex: G major || Build G major. || W W H W W W H from G || G A B C D E F♯ G || Why F♯?
+ex: Half step || What is a half step above E? || Natural half step || F || A half step above B?
+ex: D major || How many sharps in D major? || Build it || D E F♯ G A B C♯ D: 2 sharps || Name them.
+ex: F major || Why B♭ in F major? || 3rd to 4th is a half step || A to B♭ is a half step, so B must be flattened || Why not A♯?
+p: B || What is a half step? || The smallest distance between two notes.
+p: B || How many half steps in a whole step? || Two.
+p: B || What does a sharp do? || Raises a note by a half step.
+p: B || What does a flat do? || Lowers a note by a half step.
+p: B || What is the major scale pattern? || W W H W W W H.
+p: I || Write the C major scale. || C D E F G A B C.
+p: I || Write the G major scale. || G A B C D E F♯ G.
+p: I || What is the key signature of G major? || One sharp, F♯.
+p: I || Where are the natural half steps? || E–F and B–C.
+p: I || Write the F major scale. || F G A B♭ C D E F.
+p: I || What is the key signature of F major? || One flat, B♭.
+p: C || Write the D major scale. || D E F♯ G A B C♯ D.
+p: C || Which sharps are in D major? || F♯ and C♯.
+p: C || Why is A♯ not used in F major? || Each letter is used once; the 4th note must be a B.
+p: C || Write the A major scale. || A B C♯ D E F♯ G♯ A.
+mis: Thinking every pair of white keys is a whole step | Using the same letter twice in a scale | Forgetting to apply the key signature
+et: State the major scale pattern. | Write G major with its key signature.
+mc: B || A half step is || the smallest distance | two whole steps | an octave | a chord
+mc: B || A whole step equals || two half steps | one half step | three half steps | an octave
+mc: B || A sharp || raises a half step | lowers a half step | doubles length | ends a piece
+mc: B || A flat || lowers a half step | raises a half step | ends a piece | repeats
+mc: B || The major pattern is || W W H W W W H | W H W W H W W | H W W W H W W | W W W H W W H
+mc: B || C major has || no sharps or flats | one sharp | one flat | two sharps
+mc: I || G major's key signature is || F♯ | B♭ | C♯ | F♯ and C♯
+mc: I || Natural half steps are || E–F and B–C | C–D and F–G | A–B and D–E | G–A and C–D
+mc: I || F major's key signature is || B♭ | F♯ | E♭ | C♯
+mc: I || The 7th note of G major is || F♯ | F | G | E
+mc: C || D major's sharps are || F♯ and C♯ | F♯ and G♯ | C♯ and G♯ | B♭ and E♭
+mc: C || A major's scale is || A B C♯ D E F♯ G♯ A | A B C D E F G A | A B C♯ D E F G A | A B♭ C D E F G A
+sa: B || What is a half step? || The smallest distance between two notes on a keyboard.
+sa: B || What is the major scale pattern? || W W H W W W H.
+sa: B || What does a flat do? || Lowers a note by a half step.
+sa: I || Write the G major scale. || G A B C D E F♯ G.
+sa: I || What is the key signature of F major? || One flat, B♭.
+sa: I || Where do natural half steps occur? || Between E–F and B–C.
+sa: C || Write the D major scale. || D E F♯ G A B C♯ D.
+sa: C || Why does F major use B♭ and not A♯? || Each letter name appears once, so the 4th note must be a kind of B.
+=== MU10.B1 1
+hook: Blues, hip-hop, country, K-pop, classical: why do they sound so different? Comparing genres means listening closely to instruments, rhythm, harmony and history.
+sc: I can identify features of several music genres | I can compare genres using musical vocabulary | I can connect genres to their cultural origins
+v: genre :: A category of music with shared features.
+v: instrumentation :: The instruments and voices used in a piece.
+v: tempo :: The speed of the music.
+v: timbre :: The tone colour of a sound.
+v: groove :: The rhythmic feel of a piece.
+v: influence :: The effect one style has on another.
+ts: Genre Detectives || Listening comparison || How do music genres compare?
+tx: Listening framework (for each excerpt, about 1 minute): ¶ • Instrumentation: which instruments and voices? acoustic or electronic? ¶ • Rhythm and groove: tempo, beat emphasis (backbeat on 2 and 4? syncopation? swing?). ¶ • Melody and harmony: simple or complex chords? blues notes? ¶ • Form: verse–chorus, 12-bar blues, through-composed? ¶ • Lyrics and voice: storytelling, rap, singing style. ¶ • Origins: where and when did the genre develop? ¶ Genres to compare (sample playlist chosen by teacher): ¶ 1) Blues: 12-bar form, blue notes, African American origins in the southern United States. ¶ 2) Country: acoustic guitar, fiddle, storytelling lyrics; roots in rural folk traditions. ¶ 3) Hip-hop: beats, sampling, rapped vocals; began in the Bronx, New York, in the 1970s. ¶ 4) Classical (orchestral): acoustic orchestra, complex forms. ¶ 5) A global genre, for example Khaleeji, Bollywood film music or K-pop. ¶ Activity: complete a comparison grid for 5 excerpts, then compare two genres in a Venn diagram.
+src: Original activity written for this lesson; genre facts from standard music-history sources.
+st: Learn the listening framework | Listen to five genre excerpts | Fill in the comparison grid | Compare two genres in a Venn diagram | Share findings
+org: Genre | Instruments | Rhythm | Harmony | Form | Origins
+an: Which features most clearly separate two genres? | Where do you hear influence from one genre in another? | Which genre was new to you? | How does culture shape a genre?
+pr: Write a 300-word comparison of two genres using at least five musical vocabulary terms and evidence from listening.
+ex: Backbeat || Where is the backbeat in rock and pop? || Beat emphasis || Beats 2 and 4 || How does it feel?
+ex: Hip-hop origins || Where and when did hip-hop begin? || History || The Bronx, New York, in the 1970s || What elements did it include?
+ex: Blues form || What is the most common blues form? || Structure || 12-bar blues || How many chords does it often use?
+ex: Compare || Compare country and hip-hop instrumentation. || Acoustic vs electronic || Country often uses acoustic guitar and fiddle; hip-hop uses beats and samples || What do they share?
+p: B || What is a genre? || A category of music with shared features.
+p: B || What is instrumentation? || The instruments and voices used.
+p: B || What is tempo? || The speed of the music.
+p: B || What is timbre? || The tone colour of a sound.
+p: B || What is groove? || The rhythmic feel of a piece.
+p: I || Where did hip-hop begin? || The Bronx, New York.
+p: I || What form is common in blues? || 12-bar blues.
+p: I || What instruments are common in country? || Acoustic guitar and fiddle.
+p: I || What is the backbeat? || Emphasis on beats 2 and 4.
+p: I || What is sampling? || Reusing part of an existing recording.
+p: I || What is syncopation? || Accenting off-beats.
+p: C || How did blues influence rock? || Rock borrowed blues form, blue notes and guitar styles.
+p: C || Why is timbre useful for identifying genres? || Instruments and production give each genre a distinct sound.
+p: C || How can a genre reflect its culture? || Lyrics, instruments and rhythms reflect people's lives and traditions.
+p: C || Compare two genres in two sentences. || Answers vary.
+mis: Judging genres as better or worse instead of describing them | Identifying genres only by lyrics | Ignoring cultural origins
+et: Name two features of a genre. | Compare two genres using one musical term.
+mc: B || A genre is || a category of music | a single song | an instrument | a key
+mc: B || Instrumentation is || instruments used | the tempo | the lyrics | the key
+mc: B || Tempo is || speed | volume | pitch | colour
+mc: B || Timbre is || tone colour | speed | loudness | rhythm
+mc: B || Groove is || rhythmic feel | a melody | a chord | a lyric
+mc: B || Hip-hop began in || the Bronx | Nashville | Vienna | Detroit only
+mc: I || A common blues form is || 12-bar | 32-bar | sonata | rondo
+mc: I || Country often uses || fiddle and acoustic guitar | synthesizers only | full orchestra only | turntables only
+mc: I || The backbeat is on || beats 2 and 4 | beats 1 and 3 | beat 1 only | all beats
+mc: I || Sampling means || reusing part of a recording | tuning | composing for orchestra | singing live
+mc: C || Blues influenced rock through || form and blue notes | lyrics only | orchestras | marching bands
+mc: C || Timbre helps identify genres because || instruments and production differ | tempo is always the same | lyrics differ | keys differ
+sa: B || What is a genre? || A category of music with shared features.
+sa: B || What is timbre? || The tone colour of a sound.
+sa: B || What is groove? || The rhythmic feel of a piece.
+sa: I || Where and when did hip-hop begin? || The Bronx, New York, in the 1970s.
+sa: I || What is the backbeat? || Emphasis on beats 2 and 4.
+sa: I || Name a common blues form. || The 12-bar blues.
+sa: C || How did blues influence rock? || Rock borrowed blues form, blue notes and guitar styles.
+sa: C || How can a genre reflect its culture? || Its lyrics, instruments and rhythms reflect people's lives and traditions.
+=== MU10.B1 2
+hook: Why does a chorus feel so satisfying? Why do you want to dance to some songs? Analyzing a song's elements reveals the choices behind music that moves you.
+sc: I can identify a song's form | I can analyze melody, harmony, rhythm and dynamics | I can explain how elements create mood and meaning
+v: form :: The structure of a song, such as verse, chorus and bridge.
+v: verse :: A section with changing lyrics that tells the story.
+v: chorus :: A repeated section with the main hook.
+v: bridge :: A contrasting section, usually before the final chorus.
+v: hook :: A catchy musical idea that grabs attention.
+v: dynamics :: The loudness and softness of music.
+ts: Song Breakdown || Song analysis || How do a song's elements work together?
+tx: Elements of music: ¶ • Melody: shape (stepwise or leaping), range, hook. ¶ • Harmony: chords; major (often bright) vs minor (often darker); repeated chord progressions. ¶ • Rhythm: tempo (BPM), metre (often 4/4), syncopation. ¶ • Dynamics: soft (p) to loud (f); build-ups and drops. ¶ • Timbre and texture: instruments, thin (few layers) vs thick (many layers). ¶ • Form: intro, verse, pre-chorus, chorus, bridge, outro. Label with letters (A = verse, B = chorus, C = bridge). ¶ Tempo maths: at 120 BPM there are 2 beats per second; a 4/4 bar lasts 2 seconds; an 8-bar section lasts 16 seconds. ¶ Activity: choose an appropriate song (teacher-approved). 1) Map the form with timestamps. 2) Describe each element in each section. 3) Find the hook. 4) Explain how the elements build the mood (for example, the chorus adds drums and rises in pitch to feel bigger). Present your analysis in a one-page "song map".
+src: Original activity written for this lesson.
+st: Learn the elements of music | Map the song's form with timestamps | Describe each element section by section | Identify the hook | Explain how elements build mood
+org: Section | Time | Melody | Harmony | Rhythm | Dynamics | Texture
+an: What form does the song follow? | How does the chorus differ from the verse? | What makes the hook catchy? | How do dynamics and texture build energy?
+pr: Create a one-page song map with timestamps, element descriptions for each section and a paragraph explaining how the elements create mood.
+ex: Form letters || Verse, chorus, verse, chorus, bridge, chorus. Letters? || Verse = A | Chorus = B | Bridge = C || A B A B C B || What's the bridge?
+ex: Tempo || A song is 90 BPM. How long is one 4/4 bar? || 60 ÷ 90 × 4 || 4 × (60/90) = 2.67 seconds || How long is 8 bars?
+ex: Texture || The chorus adds drums, bass and backing vocals. Texture change? || More layers || Thin to thick || How does it feel?
+ex: Harmony || A song shifts from major to minor in the bridge. Effect? || Mood change || It often feels darker or more emotional || Give an example.
+p: B || What is form? || The structure of a song.
+p: B || What is a chorus? || A repeated section with the main hook.
+p: B || What is a verse? || A section with changing lyrics.
+p: B || What is a bridge? || A contrasting section.
+p: B || What are dynamics? || Loudness and softness.
+p: I || At 120 BPM, how many beats per second? || 2.
+p: I || At 120 BPM, how long is a 4/4 bar? || 2 seconds.
+p: I || At 120 BPM, how long are 8 bars of 4/4? || 16 seconds.
+p: I || What does texture describe? || How many layers of sound there are.
+p: I || What mood is often linked to minor keys? || Darker or sadder.
+p: I || Label verse, chorus, verse, chorus as letters. || A B A B.
+p: C || At 90 BPM, how long are 8 bars of 4/4? || About 21.3 seconds.
+p: C || How can a pre-chorus build energy? || Rising melody, added layers and building dynamics.
+p: C || Why do songwriters repeat the hook? || To make it memorable.
+p: C || At 100 BPM, how many 4/4 bars fit in 60 seconds? || 25 bars.
+mis: Confusing verse and chorus | Describing lyrics only and not musical elements | Thinking major always means happy and minor always means sad
+et: Map a song's form with letters. | Explain how one element changes in the chorus.
+mc: B || Form is || a song's structure | its volume | its speed | its key
+mc: B || A chorus is || a repeated section with the hook | the intro only | always the ending | spoken
+mc: B || A verse has || changing lyrics | the same lyrics always | no melody | no rhythm
+mc: B || A bridge is || a contrasting section | the first verse | the intro | the title
+mc: B || Dynamics are || loudness and softness | speed | pitch | form
+mc: B || A hook is || a catchy idea | a chord chart | an instrument | a tempo
+mc: I || At 120 BPM, a 4/4 bar lasts || 2 seconds | 4 seconds | 1 second | 0.5 seconds
+mc: I || At 120 BPM, 8 bars last || 16 seconds | 8 seconds | 32 seconds | 4 seconds
+mc: I || Adding layers makes texture || thicker | thinner | quieter | slower
+mc: I || A B A B C B means || verse, chorus, verse, chorus, bridge, chorus | all the same | three verses | no chorus
+mc: C || At 100 BPM, 60 seconds holds || 25 bars of 4/4 | 100 bars | 15 bars | 50 bars
+mc: C || Hooks repeat to be || memorable | longer | quieter | slower
+sa: B || What is a chorus? || A repeated section containing the main hook.
+sa: B || What is a bridge? || A contrasting section, usually before the final chorus.
+sa: B || What are dynamics? || The loudness and softness of music.
+sa: I || At 120 BPM, how long is one bar of 4/4? || 2 seconds.
+sa: I || What does thick texture mean? || Many layers of sound at once.
+sa: I || Write the letters for verse, chorus, verse, chorus, bridge, chorus. || A B A B C B.
+sa: C || At 90 BPM, how long is one bar of 4/4? || About 2.67 seconds.
+sa: C || How can texture build energy in a chorus? || Adding instruments and voices makes it fuller and bigger.
+=== MU10.C1 1
+hook: The hardest part of playing guitar or ukulele isn't the chords; it's switching between them without stopping the beat. Smooth chord changes come from smart practice.
+sc: I can play basic chords on guitar, ukulele or keyboard | I can change chords in time with a steady beat | I can use practice strategies for smoother changes
+v: chord :: Three or more notes played together.
+v: triad :: A three-note chord built from a root, third and fifth.
+v: strumming pattern :: A repeated rhythm of down and up strums.
+v: chord chart :: A diagram or symbol showing which chord to play.
+v: anchor finger :: A finger that stays in place between two chords.
+v: metronome :: A device that keeps a steady beat.
+ts: Change in Time || Instrument workshop || How do I change chords in time?
+tx: Choose your instrument: guitar, ukulele or keyboard. ¶ Chords (keyboard spellings): C major = C E G; G major = G B D; A minor = A C E; F major = F A C. These four chords (C–G–Am–F) appear in many pop songs. ¶ Practice strategies: ¶ 1) Minute changes: switch between two chords as many times as you can in 60 seconds; record your score and try to beat it. ¶ 2) Anchor fingers: keep shared fingers down (on guitar, C to Am keeps two fingers in place). ¶ 3) Look ahead: think of the next chord on beat 4. ¶ 4) Slow first: practise at 60 BPM with a metronome, then raise to 80, then 100. ¶ 5) Keep strumming: if a chord isn't ready, strum open strings rather than stopping. ¶ Strumming pattern (4/4): D D U U D U (down, down, up, up, down, up). ¶ Activity: practise C–G–Am–F, one chord per bar, 4 bars, looping. Partner checks that the beat stays steady.
+src: Original activity written for this lesson; chord spellings are standard music theory.
+st: Learn four chords | Practise minute changes | Use anchor fingers and look ahead | Play with a metronome at increasing tempos | Loop the progression in time
+org: Chord change | Minute-change score | Tempo reached | Strategy used
+an: Which chord change was hardest? | How did your minute-change score improve? | How did anchor fingers help? | Why keep strumming even if a chord isn't ready?
+pr: Play C–G–Am–F in time at 80 BPM for 8 bars and record your minute-change scores with a practice reflection.
+ex: Spell || Spell C major. || Root, 3rd, 5th || C E G || Spell G major.
+ex: Minute change || You scored 18 changes, then 26. Improvement? || Subtract || 8 more changes || Set a new goal.
+ex: Metronome || Why practise at 60 BPM first? || Slow first || Accuracy builds before speed || When do you increase?
+ex: Bar length || At 80 BPM, how long is one 4/4 bar? || 4 × 60/80 || 3 seconds || How long are 4 bars?
+p: B || What is a chord? || Three or more notes played together.
+p: B || What is a triad? || A three-note chord of root, third and fifth.
+p: B || What is a metronome? || A device that keeps a steady beat.
+p: B || What is a strumming pattern? || A repeated rhythm of strums.
+p: B || What is an anchor finger? || A finger that stays in place between chords.
+p: I || Spell G major. || G B D.
+p: I || Spell A minor. || A C E.
+p: I || Spell F major. || F A C.
+p: I || What is a minute change? || Switching between two chords as many times as possible in 60 seconds.
+p: I || What should you do if a chord isn't ready? || Keep strumming open strings.
+p: I || At 60 BPM, how long is a 4/4 bar? || 4 seconds.
+p: C || At 80 BPM, how long are 4 bars of 4/4? || 12 seconds.
+p: C || Why think of the next chord on beat 4? || To prepare the change in time.
+p: C || Which notes do C major and A minor share? || C and E.
+p: C || Why does looking ahead help in a song? || You prepare for changes before they arrive.
+mis: Stopping the beat to fix a chord | Practising only at fast tempos | Lifting all fingers between chords
+et: Play one chord change in time. | Name one practice strategy that helped.
+mc: B || A chord is || three or more notes together | one note | a rest | a tempo
+mc: B || A triad has || three notes | two notes | four notes | one note
+mc: B || A metronome || keeps a steady beat | tunes strings | records sound | changes key
+mc: B || C major is || C E G | C D E | C F G | C E A
+mc: B || An anchor finger || stays in place | lifts first | moves fastest | never plays
+mc: B || If a chord isn't ready, || keep strumming | stop | restart | quit
+mc: I || G major is || G B D | G C E | G A B | G B E
+mc: I || A minor is || A C E | A C# E | A B C | A D E
+mc: I || F major is || F A C | F G A | F A D | F B C
+mc: I || At 60 BPM, a 4/4 bar lasts || 4 seconds | 2 seconds | 1 second | 6 seconds
+mc: C || At 80 BPM, 4 bars of 4/4 last || 12 seconds | 16 seconds | 8 seconds | 20 seconds
+mc: C || C major and A minor share || C and E | G and A | D and F | B and G
+sa: B || What is a triad? || A three-note chord made of a root, third and fifth.
+sa: B || What is a metronome? || A device that keeps a steady beat.
+sa: B || Spell C major. || C E G.
+sa: I || Spell A minor. || A C E.
+sa: I || What is a minute change? || Switching between two chords as many times as possible in 60 seconds.
+sa: I || What should you do if your next chord isn't ready? || Keep the strumming going.
+sa: C || At 80 BPM, how long is one bar of 4/4? || 3 seconds.
+sa: C || Which notes do C major and A minor share? || C and E.
+=== MU10.C1 2
+hook: Playing alone is one thing; playing with others means listening, locking into the same beat and balancing your sound so the whole group shines.
+sc: I can perform my part in a small ensemble | I can listen and stay in time with others | I can balance my volume with the group
+v: ensemble :: A group of musicians performing together.
+v: balance :: How loud each part is compared with others.
+v: count-in :: Counting beats aloud before the music starts.
+v: cue :: A signal, such as a nod, to start, stop or change.
+v: blend :: How well individual sounds combine.
+v: arrangement :: How the parts of a song are organized for an ensemble.
+ts: Play Together || Ensemble performance || How do I perform a song in an ensemble?
+tx: Roles in a small band (4–6 students): rhythm (chords on guitar, ukulele or keyboard), bass line (root notes), percussion (steady beat), melody (voice or instrument). ¶ Ensemble skills: ¶ • Count-in: the leader counts "1, 2, 3, 4" at the song's tempo. ¶ • Lock to the drummer or percussion; listen more than you play. ¶ • Balance: the melody should be clearest; accompaniment supports it. ¶ • Cues: agree on signals for endings and repeats. ¶ • Recovery: if you get lost, stop playing, listen for the start of a section and rejoin. ¶ Rehearsal plan (40 minutes): 1) Assign parts and practise individually (10). 2) Play together slowly (10). 3) Fix tricky sections (10). 4) Run the song at performance tempo; record it (10). ¶ Song: a teacher-approved song using C–G–Am–F or similar chords. ¶ Performance: each group performs for the class; the audience gives feedback on time, balance and blend.
+src: Original activity written for this lesson.
+st: Assign ensemble roles | Practise parts individually | Rehearse together slowly | Fix tricky sections | Perform and get feedback
+org: Role | My part | Challenge | How we fixed it
+an: How did you stay in time with the group? | Was the melody clear above the accompaniment? | How did you recover if you got lost? | What would you improve next time?
+pr: Perform the song with your ensemble and write a reflection on time, balance, cues and your role.
+ex: Count-in || A song is 100 BPM. How fast should the count-in be? || Same tempo || At 100 beats per minute || Why match?
+ex: Balance || The guitar drowns the singer. Fix? || Adjust volume || The guitarist plays softer or uses lighter strumming || What else helps?
+ex: Lost || You lose your place. What do you do? || Listen and rejoin || Stop, listen for the chorus or next section, then come back in || Why not keep playing?
+ex: Bass || The chord is G major. Bass note? || Root || G || What is the bass note for Am?
+p: B || What is an ensemble? || A group of musicians performing together.
+p: B || What is balance? || How loud each part is compared with others.
+p: B || What is a count-in? || Counting beats before the music starts.
+p: B || What is a cue? || A signal to start, stop or change.
+p: B || What is blend? || How well sounds combine.
+p: I || Which part should usually be clearest? || The melody.
+p: I || What does the bass usually play? || The root notes of the chords.
+p: I || What should you do if you get lost? || Stop, listen and rejoin at a new section.
+p: I || Who should you lock in with? || The drummer or percussion.
+p: I || Why agree on cues for endings? || So everyone stops together.
+p: I || What is an arrangement? || How parts are organized for an ensemble.
+p: C || Why listen more than you play? || To stay together and balanced.
+p: C || How can a strummer reduce volume without stopping? || Strum lighter or with fewer strings.
+p: C || Why record a run-through? || To hear balance and timing problems.
+p: C || What is the bass note for F major? || F.
+mis: Playing louder to be heard instead of balancing | Ignoring the drummer's tempo | Stopping the whole group after one mistake
+et: Describe your role in the ensemble. | Explain how you balanced your volume.
+mc: B || An ensemble is || a group of musicians | a solo | a song | an instrument
+mc: B || Balance means || relative loudness of parts | speed | key | form
+mc: B || A count-in || sets the tempo before starting | ends a song | tunes instruments | is a solo
+mc: B || A cue is || a signal | a chord | a lyric | a key
+mc: B || Blend is || how sounds combine | how fast | how high | how long
+mc: B || The bass usually plays || root notes | melody only | drums | lyrics
+mc: I || The clearest part is usually || the melody | the bass | the drums | the count-in
+mc: I || If you get lost, || listen and rejoin | play louder | stop everyone | leave
+mc: I || Lock in with || the percussion | the audience | your phone | the lights
+mc: I || The bass note for Am is || A | C | E | G
+mc: C || Recording a run-through helps you || hear problems | skip rehearsal | change keys | add members
+mc: C || To play softer, a strummer can || strum lighter | strum harder | add distortion | stop the group
+sa: B || What is balance in an ensemble? || How loud each part is compared with the others.
+sa: B || What is a count-in? || Counting beats aloud before the music starts.
+sa: B || What is a cue? || A signal to start, stop or change.
+sa: I || What does the bass usually play? || The root notes of the chords.
+sa: I || What should you do if you get lost? || Stop, listen and rejoin at the start of a section.
+sa: I || Which part should usually be clearest? || The melody.
+sa: C || Why should you listen more than you play? || To stay in time and balanced with the group.
+sa: C || What is the bass note for C major? || C.
+=== MU10.D1 1
+hook: Most modern pop and hip-hop tracks start in a digital audio workstation (DAW), where producers layer loops into a beat. Today you build your own.
+sc: I can use a DAW to arrange loops | I can build a beat with drums, bass and melody layers | I can keep loops in time using tempo and the grid
+v: DAW :: Digital audio workstation, software for recording and producing music.
+v: loop :: A short section of music that repeats.
+v: BPM :: Beats per minute; the tempo of a track.
+v: grid :: The timeline divisions in a DAW that keep parts in time.
+v: track :: A single lane in a DAW holding one instrument or layer.
+v: layer :: One part added on top of others.
+ts: Beat Builder || DAW workshop || How do I build a beat with loops?
+tx: Use a free DAW (for example GarageBand, BandLab or a school-approved program). ¶ Steps: ¶ 1) Set tempo: choose a BPM (hip-hop often 80–100; pop often 100–128). ¶ 2) Drums: drag a drum loop onto track 1; loop it for 8 bars. Check kick and snare pattern (kick often on 1 and 3, snare on 2 and 4). ¶ 3) Bass: add a bass loop in the same key. ¶ 4) Chords or melody: add a keys or synth loop. ¶ 5) Snap to grid: keep loops aligned to bar lines. ¶ 6) Listen and mute: try muting layers to hear what each adds. ¶ Key matching: loops in different keys may clash; filter the loop library by key or let the DAW match it. ¶ Tempo maths: at 100 BPM, one 4/4 bar is 2.4 seconds, so an 8-bar loop lasts 19.2 seconds. ¶ Activity: build an 8-bar beat with at least four layers, then save the project with a clear name.
+src: Original activity written for this lesson.
+st: Open a DAW and set the tempo | Add a drum loop | Add bass and chord loops | Snap loops to the grid | Listen, mute and adjust layers
+org: Track | Loop name | Key | Bars | What it adds
+an: What tempo did you choose, and why? | How did each layer change the sound? | Did any loops clash? How did you fix it? | Which layer is the most important?
+pr: Build and save an 8-bar beat with at least four layers and write a track sheet explaining each layer and your tempo choice.
+ex: Bar length || At 100 BPM, how long is one 4/4 bar? || 4 × 60/100 || 2.4 seconds || How long is 8 bars?
+ex: Drum pattern || Where does the snare usually hit in pop? || Backbeat || Beats 2 and 4 || Where does the kick go?
+ex: Key clash || A bass loop sounds wrong with the keys. Why? || Different keys || The loops are in different keys; choose loops in the same key || How does a DAW help?
+ex: Grid || Why snap loops to the grid? || Timing || Keeps them aligned with bar lines so they stay in time || What if you don't?
+p: B || What is a DAW? || Software for recording and producing music.
+p: B || What is a loop? || A short repeating section of music.
+p: B || What does BPM mean? || Beats per minute.
+p: B || What is a track? || A lane holding one instrument or layer.
+p: B || What is a layer? || One part added on top of others.
+p: I || At 100 BPM, how long is one 4/4 bar? || 2.4 seconds.
+p: I || At 100 BPM, how long are 8 bars? || 19.2 seconds.
+p: I || What tempo range is common in hip-hop? || About 80–100 BPM.
+p: I || Where does the kick often hit? || Beats 1 and 3.
+p: I || Why snap to the grid? || To keep parts in time.
+p: I || Why choose loops in the same key? || So they don't clash.
+p: C || At 120 BPM, how long are 16 bars of 4/4? || 32 seconds.
+p: C || Why mute layers one at a time? || To hear what each adds.
+p: C || How can too many layers hurt a beat? || It can sound cluttered.
+p: C || At 90 BPM, how many seconds is one beat? || About 0.67 seconds.
+mis: Mixing loops in different keys | Placing loops off the grid | Adding layers without listening to what each adds
+et: Name your tempo and why. | Describe what each layer adds.
+mc: B || A DAW is || music production software | a drum | a microphone | a cable
+mc: B || A loop || repeats | plays once | is silent | is a lyric
+mc: B || BPM means || beats per minute | bars per measure | bass per mix | beats per melody
+mc: B || A track is || a lane for one layer | a whole album | a cable | a speaker
+mc: B || The snare often hits || beats 2 and 4 | beats 1 and 3 | every beat | never
+mc: B || The kick often hits || beats 1 and 3 | beats 2 and 4 | only the end | off-beats only
+mc: I || At 100 BPM, a 4/4 bar lasts || 2.4 seconds | 2 seconds | 4 seconds | 1 second
+mc: I || Hip-hop tempos are often || 80–100 BPM | 160–200 BPM | 20–40 BPM | 300 BPM
+mc: I || Snap to the grid to || stay in time | change keys | add effects | export
+mc: I || Loops in different keys may || clash | blend perfectly always | speed up | go silent
+mc: C || At 120 BPM, 16 bars last || 32 seconds | 16 seconds | 64 seconds | 8 seconds
+mc: C || Too many layers can sound || cluttered | empty | slower | quieter
+sa: B || What is a DAW? || Digital audio workstation software for recording and producing music.
+sa: B || What is a loop? || A short section of music that repeats.
+sa: B || What does BPM measure? || The tempo in beats per minute.
+sa: I || At 100 BPM, how long is one bar of 4/4? || 2.4 seconds.
+sa: I || Why choose loops in the same key? || So they don't clash.
+sa: I || Where does the snare usually hit in pop? || Beats 2 and 4.
+sa: C || At 120 BPM, how long are 16 bars of 4/4? || 32 seconds.
+sa: C || Why mute layers one at a time? || To hear what each layer adds.
+=== MU10.D1 2
+hook: A beat is a start. A track has an intro, sections that build, a drop and an ending. Arranging turns your loops into a song someone wants to hear from start to finish.
+sc: I can arrange loops into sections with a clear structure | I can create contrast by adding and removing layers | I can export a finished track in an appropriate format
+v: arrangement :: How sections and layers are organized across a track.
+v: intro :: The opening section of a track.
+v: drop :: A moment where the full beat comes in after a build-up.
+v: outro :: The closing section of a track.
+v: export :: Saving a finished track as an audio file.
+v: WAV :: An uncompressed, high-quality audio file format.
+ts: Arrange and Export || DAW project || How do I arrange and export a short track?
+tx: Sample arrangement (about 1 minute at 100 BPM; 1 bar = 2.4 s): ¶ • Intro (4 bars, 9.6 s): chords only. ¶ • Section A (8 bars, 19.2 s): add drums and bass. ¶ • Build (4 bars, 9.6 s): remove the kick, add a riser or rising filter. ¶ • Drop / Section B (8 bars, 19.2 s): all layers plus a melody. ¶ • Outro (2 bars, 4.8 s): chords fade out. ¶ Total: 26 bars = 62.4 seconds. ¶ Contrast tools: add or remove layers; change drum patterns; filter sweeps; volume automation for fades. ¶ Mixing basics: keep levels from peaking into the red (clipping); balance drums and bass; pan some layers left or right. ¶ Export: WAV (uncompressed, best quality, larger file) or MP3 (compressed, smaller, good for sharing). Name files clearly: "Lastname_Track1.wav". ¶ Activity: arrange your beat into at least four sections, add one fade, check levels and export as WAV and MP3.
+src: Original activity written for this lesson.
+st: Plan an arrangement with sections | Copy and adjust loops into each section | Create contrast with layers and filters | Check levels and add a fade | Export as WAV and MP3
+org: Section | Bars | Seconds | Layers playing | Contrast idea
+an: How does your arrangement build energy? | Where is the biggest contrast? | How did you avoid clipping? | Why export in two formats?
+pr: Export your arranged track (at least four sections, about 1 minute) and submit an arrangement map with bars, timings and layers.
+ex: Timing || At 100 BPM, how long is a 4-bar intro? || 4 × 2.4 || 9.6 seconds || How long is 26 bars?
+ex: Build || How can you build tension before a drop? || Remove and rise || Remove the kick and add a rising filter or riser || Why remove the kick?
+ex: Format || Which format for best quality? || Uncompressed || WAV || When would MP3 be better?
+ex: Clipping || A meter hits red. What do you do? || Lower levels || Turn down the loudest tracks or master volume || Why does clipping matter?
+p: B || What is an arrangement? || How sections and layers are organized.
+p: B || What is an intro? || The opening section.
+p: B || What is a drop? || Where the full beat comes in after a build-up.
+p: B || What is an outro? || The closing section.
+p: B || What does export mean? || Saving the track as an audio file.
+p: I || At 100 BPM, how long are 8 bars? || 19.2 seconds.
+p: I || At 100 BPM, how long is the 26-bar arrangement? || 62.4 seconds.
+p: I || What is WAV? || An uncompressed, high-quality format.
+p: I || What is MP3? || A compressed, smaller audio format.
+p: I || What is clipping? || Distortion when levels are too high.
+p: I || Name one way to create contrast. || Remove or add layers.
+p: C || At 120 BPM, how many bars fit in 60 seconds? || 30 bars.
+p: C || Why remove the kick before a drop? || It makes the drop feel bigger when it returns.
+p: C || Why pan layers left or right? || To create space in the mix.
+p: C || At 100 BPM, how many bars make about 48 seconds? || 20 bars.
+mis: Looping the same 8 bars with no structure | Exporting a clipped, distorted mix | Thinking MP3 is higher quality than WAV
+et: Describe your arrangement's sections. | Explain one contrast choice.
+mc: B || Arrangement is || organizing sections and layers | tuning | recording only | lyrics
+mc: B || An intro is || the opening | the ending | the drop | the bridge
+mc: B || A drop is || the full beat after a build | a silence | an intro | a mistake
+mc: B || An outro is || the ending | the beginning | the drop | a loop
+mc: B || Export means || save as an audio file | delete | record | import
+mc: B || WAV is || uncompressed | compressed | video | text
+mc: I || At 100 BPM, 8 bars last || 19.2 seconds | 16 seconds | 24 seconds | 8 seconds
+mc: I || MP3 is || compressed and smaller | uncompressed | always better | video
+mc: I || Clipping is || distortion from high levels | a fade | a loop | a key change
+mc: I || Removing layers creates || contrast | clipping | silence always | a new key
+mc: C || At 120 BPM, 60 seconds holds || 30 bars | 60 bars | 15 bars | 120 bars
+mc: C || Removing the kick before a drop || makes the drop feel bigger | ends the track | changes key | adds clipping
+sa: B || What is a drop? || A moment where the full beat comes in after a build-up.
+sa: B || What does export mean? || Saving a finished track as an audio file.
+sa: B || What is an outro? || The closing section of a track.
+sa: I || At 100 BPM, how long is a 4-bar intro? || 9.6 seconds.
+sa: I || What is the difference between WAV and MP3? || WAV is uncompressed and higher quality; MP3 is compressed and smaller.
+sa: I || What is clipping? || Distortion when audio levels are too high.
+sa: C || At 120 BPM, how many bars of 4/4 fit in 60 seconds? || 30 bars.
+sa: C || How can you build tension before a drop? || Remove the kick and add a rising filter or riser.
