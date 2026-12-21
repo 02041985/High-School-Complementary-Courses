@@ -1,0 +1,456 @@
+=== CTS30.A1 1
+hook: At the advanced level, you work like a professional: following the same standards, documentation and safety systems used in real workplaces.
+sc: I can follow industry practices in my CTS area | I can use industry documentation such as SOPs and safety data sheets | I can explain why industry standards exist
+v: industry practice :: The accepted way work is done in a profession.
+v: SOP :: Standard operating procedure: written step-by-step instructions for a task.
+v: SDS :: Safety data sheet: information about a product's hazards and safe handling.
+v: WHMIS :: Workplace Hazardous Materials Information System, Canada's hazard communication standard.
+v: code :: A set of official rules, such as a building or electrical code.
+v: OHS :: Occupational health and safety: laws and practices that protect workers.
+ts: Work Like a Pro || Industry simulation || How do I follow industry practices?
+tx: Industry systems: ¶ • SOPs: written steps so everyone does a task the same safe way (e.g. "Opening the kitchen", "Changing a saw blade", "Booking studio equipment"). ¶ • WHMIS 2015: pictograms (flame, corrosion, health hazard, exclamation mark, etc.), supplier labels and SDSs with 16 sections. ¶ • Alberta OHS: workers have the right to know hazards, to participate in safety, and to refuse dangerous work. ¶ • Codes and standards: building code, electrical code, food regulations, broadcasting standards, accessibility guidelines. ¶ • Professional conduct: punctuality, communication, documentation (work orders, logs). ¶ Examples: ¶ • Foods: HACCP-based temperature logs; FIFO (first in, first out) storage. ¶ • Construction: daily hazard assessments before work. ¶ • Cosmetology: sanitation and disinfection procedures between clients. ¶ • Media: release forms before filming people. ¶ Activity: write an SOP for one task in your area; locate the SDS for a product you use and summarize its hazards and PPE; complete a hazard assessment for your workspace.
+src: Original activity written for this lesson; check current Alberta OHS and WHMIS information.
+st: Learn industry systems | Write an SOP for one task | Find and summarize an SDS | Complete a hazard assessment | Review professional conduct
+org: Task or product | Hazard | Control | PPE | Documentation
+an: Why do workplaces use SOPs? | What did the SDS tell you that the label didn't? | What are your three OHS rights? | Which industry practice is most important in your area?
+pr: Submit an SOP for a task in your CTS area, an SDS summary and a workspace hazard assessment.
+ex: FIFO || What does FIFO mean? || Storage || First in, first out: use older stock first || Why?
+ex: SDS || How many sections in an SDS? || WHMIS 2015 || 16 || Which section covers first aid?
+ex: Rights || Name the three basic OHS rights. || Worker rights || Right to know, to participate and to refuse dangerous work || How do you refuse safely?
+ex: SOP || Write step 1 of an SOP for changing a blade. || First step || Disconnect power (unplug or lock out) || Why must it be first?
+p: B || What is an SOP? || Standard operating procedure.
+p: B || What is an SDS? || Safety data sheet.
+p: B || What does WHMIS stand for? || Workplace Hazardous Materials Information System.
+p: B || What is OHS? || Occupational health and safety.
+p: B || What is a code? || A set of official rules.
+p: I || How many sections does an SDS have? || 16.
+p: I || What does FIFO mean? || First in, first out.
+p: I || Name the three OHS rights. || To know, to participate and to refuse.
+p: I || What is a hazard assessment? || Identifying hazards and controls before work.
+p: I || Why get a release form before filming? || For permission to use someone's image.
+p: I || Name a WHMIS pictogram. || Flame (also corrosion or health hazard).
+p: C || Why do SOPs improve safety and quality? || Everyone does the task the same correct way.
+p: C || Why is FIFO important in foods? || It reduces spoilage and food safety risks.
+p: C || What should a worker do if asked to do unsafe work? || Refuse and report it to a supervisor.
+p: C || Write one SOP step for your area. || Answers vary.
+mis: Thinking SOPs are optional suggestions | Ignoring SDSs for familiar products | Not knowing the right to refuse unsafe work
+et: Name one SOP in your area. | State the three OHS rights.
+mc: B || SOP means || standard operating procedure | safety on premises | simple order plan | staff only policy
+mc: B || An SDS gives || product hazard information | prices | recipes | schedules
+mc: B || WHMIS is about || hazardous materials | wages | holidays | music
+mc: B || OHS protects || workers | profits | tools only | customers only
+mc: B || A code is || official rules | a password | a tool | a recipe
+mc: B || FIFO means || first in, first out | fast in, fast out | fix it first | final inspection
+mc: I || An SDS has || 16 sections | 5 sections | 100 sections | 2 sections
+mc: I || OHS rights are || know, participate, refuse | eat, rest, leave | buy, sell, trade | read, write, speak
+mc: I || A hazard assessment || identifies hazards before work | cleans up | buys tools | grades work
+mc: I || A WHMIS pictogram is || a flame symbol | a logo | a signature | a recipe card
+mc: C || SOPs improve quality because || everyone works the same correct way | they're longer | they're optional | they're secret
+mc: C || If asked to do unsafe work, || refuse and report | do it quickly | ignore it | ask a friend
+sa: B || What is an SOP? || A standard operating procedure: written step-by-step instructions for a task.
+sa: B || What is an SDS? || A safety data sheet describing a product's hazards and safe handling.
+sa: B || What does FIFO mean? || First in, first out: use older stock first.
+sa: I || What are the three basic OHS rights? || The right to know, to participate and to refuse dangerous work.
+sa: I || How many sections does a WHMIS 2015 SDS have? || 16.
+sa: I || Why complete a hazard assessment before work? || To identify hazards and put controls in place.
+sa: C || Why do workplaces use SOPs? || So tasks are done the same safe, high-quality way every time.
+sa: C || What should you do if asked to perform unsafe work? || Refuse and report it to a supervisor.
+=== CTS30.A1 2
+hook: The best way to master a skill is to teach it. Mentoring a newer student builds leadership and deepens your own expertise.
+sc: I can mentor a newer student through a task | I can demonstrate and explain skills clearly | I can give supportive feedback and check for understanding
+v: mentor :: An experienced person who guides a less experienced one.
+v: mentee :: The person being mentored.
+v: modelling :: Showing how to do a task.
+v: scaffolding :: Support that is gradually removed as skill grows.
+v: check for understanding :: Asking questions to confirm learning.
+v: I do, we do, you do :: A teaching sequence: demonstrate, practise together, practise alone.
+ts: Pass It On || Mentorship project || How do I mentor a newer student?
+tx: Mentoring sequence (I do, we do, you do): ¶ 1) I do: model the task slowly, explaining each step and the safety reason ("I clamp the board so it can't move when I drill"). ¶ 2) We do: do it together; mentee does steps while you guide. ¶ 3) You do: mentee does it alone; you watch and only step in for safety. ¶ Checking for understanding: ask open questions ("What would happen if...?", "Show me how you'd..."), not just "Got it?" ¶ Feedback: start with what they did well; give one specific improvement; encourage. ¶ Safety: as mentor, you're responsible for modelling safe practice; never let a mentee use equipment they haven't been signed off on by the teacher. ¶ Qualities of good mentors: patience, clear communication, listening, respect, reliability. ¶ Activity: pair with a CTS10 student; plan a 20-minute mentoring session on a basic skill; deliver it; collect the mentee's feedback; reflect.
+src: Original activity written for this lesson.
+st: Choose a skill to teach | Plan the I do, we do, you do sequence | Deliver the session | Check for understanding | Collect feedback and reflect
+org: Stage | What I did | Mentee response | What I'd change
+an: Which stage was hardest to deliver? | How did you check for understanding? | What feedback did your mentee give you? | How did teaching deepen your own skill?
+pr: Plan and deliver a 20-minute mentoring session, and submit the plan, mentee feedback and a reflection.
+ex: Check || Replace "Got it?" with a better question. || Open question || "Show me how you'd set the fence for a 30 cm cut." || Why better?
+ex: Scaffolding || How do you reduce support over time? || Gradual release || Move from showing, to guiding, to watching || When do you step in?
+ex: Feedback || Mentee's cuts are uneven. Feedback? || Strength + improvement || "Your setup was safe. Try marking a clear line and cutting just outside it." || Why start with a strength?
+ex: Safety || Mentee wants to use the table saw untrained. Response? || Rule || No; only the teacher can sign them off || What can they do instead?
+p: B || What is a mentor? || An experienced guide.
+p: B || What is a mentee? || The person being mentored.
+p: B || What is modelling? || Showing how to do a task.
+p: B || What is scaffolding? || Support gradually removed.
+p: B || What does I do, we do, you do mean? || Demonstrate, practise together, practise alone.
+p: I || Why explain safety reasons while modelling? || So the mentee understands why, not just how.
+p: I || Give an open question to check understanding. || "What would happen if you didn't clamp it?"
+p: I || When should a mentor step in during "you do"? || Only for safety.
+p: I || Name two qualities of a good mentor. || Patience and clear communication.
+p: I || Who signs off equipment use? || The teacher.
+p: I || Why collect mentee feedback? || To improve your mentoring.
+p: C || How does teaching deepen your own skill? || You must understand steps and reasons clearly.
+p: C || Why are open questions better than "Got it?" || They show actual understanding.
+p: C || How should feedback be structured? || A strength, one improvement and encouragement.
+p: C || Plan a mentoring session outline. || Answers vary.
+mis: Doing the task for the mentee | Asking only yes/no questions | Letting mentees use unauthorized equipment
+et: Describe the three mentoring stages. | Give one open question you used.
+mc: B || A mentor || guides a less experienced person | is a tool | is a test | is a grade
+mc: B || A mentee || is mentored | mentors | grades | builds
+mc: B || Modelling means || showing how | grading | ignoring | buying
+mc: B || Scaffolding is || support removed gradually | a building only | a test | a punishment
+mc: B || "I do, we do, you do" is || a teaching sequence | a recipe | a code | a song
+mc: B || A good mentor is || patient | impatient | rude | unreliable
+mc: I || During "you do", step in || only for safety | constantly | never | to finish it
+mc: I || Equipment sign-off is by || the teacher | the mentor | the mentee | anyone
+mc: I || A good check question is || "Show me how you'd..." | "Got it?" | "Okay?" | "Done?"
+mc: I || Mentee feedback helps || improve mentoring | nothing | grades only | speed
+mc: C || Teaching deepens skill because || you must explain steps and reasons | it's easier | it's faster | it's optional
+mc: C || Feedback should start with || a strength | a criticism | a grade | silence
+sa: B || What is a mentor? || An experienced person who guides a less experienced one.
+sa: B || What is scaffolding? || Support that is gradually removed as skill grows.
+sa: B || What does "I do, we do, you do" mean? || Demonstrate, practise together, then practise alone.
+sa: I || Why explain the safety reason for each step? || So the mentee understands why, not just how.
+sa: I || When should a mentor step in during "you do"? || Only for safety.
+sa: I || Give an open question to check understanding. || "What would happen if you skipped this step?"
+sa: C || How does mentoring deepen your own skills? || You must understand steps and reasons clearly enough to explain them.
+sa: C || Why are open questions better than "Got it?" || They show whether the mentee actually understands.
+=== CTS30.B1 1
+hook: Real clients have needs, budgets and deadlines. At the advanced level, you plan and produce a project for a real or simulated client.
+sc: I can gather client requirements through a brief | I can plan and produce a project to meet requirements | I can manage communication with a client
+v: client :: The person or organization a project is made for.
+v: design brief :: A document describing the client's needs, budget and deadline.
+v: requirements :: The specific features a project must have.
+v: constraints :: Limits on a project, such as budget, time or materials.
+v: prototype :: An early model used to test ideas.
+v: sign-off :: Client approval of a stage or final product.
+ts: Client Project || Advanced project || How do I plan and produce a client project?
+tx: Possible clients: school departments (a catered event, a set piece, a promo video, a logo), community groups, family businesses, or a teacher-simulated client. ¶ Process: ¶ 1) Client meeting: ask open questions about purpose, audience, must-haves, nice-to-haves, budget, deadline. ¶ 2) Design brief: write it up and get client sign-off. ¶ 3) Concepts: 2–3 options (sketches, mock-ups, sample menus). ¶ 4) Prototype: build a test version; get feedback. ¶ 5) Production: build the final project using SOPs and quality checks. ¶ 6) Communication: weekly updates; record decisions in writing. ¶ Requirements vs constraints: requirement = "serves 30 people, includes a vegetarian option"; constraint = "$150 budget, ready by Friday 11:30". ¶ Activity: hold a client meeting, write and sign off the brief, develop concepts and begin a prototype.
+src: Original activity written for this lesson.
+st: Meet the client | Write the design brief | Get client sign-off | Develop concepts | Build and test a prototype
+org: Requirement | Constraint | Concept idea | Client feedback
+an: What questions gave you the most useful information? | Which requirements are must-haves? | How did the prototype change your plan? | How will you keep the client updated?
+pr: Submit a signed design brief, 2–3 concepts, prototype feedback and a production plan for your client project.
+ex: Requirement vs constraint || "Must fit through a 75 cm door." Which is it? || Limit || Constraint || What's a requirement for the same project?
+ex: Scaling || Catering for 30; recipe serves 8. Multiplier? || 30 ÷ 8 || 3.75 || How much of 500 g pasta?
+ex: Budget || Budget $150 for 30 people. Per person? || ÷ || $5.00 per person || Does your menu fit?
+ex: Open question || Replace "Do you want it blue?" || Open || "What feeling should the design give your audience?" || Why open?
+p: B || What is a client? || The person a project is made for.
+p: B || What is a design brief? || A document of the client's needs, budget and deadline.
+p: B || What are requirements? || Features a project must have.
+p: B || What are constraints? || Limits such as budget or time.
+p: B || What is a prototype? || An early test model.
+p: I || What is sign-off? || Client approval.
+p: I || Why write the brief down? || To confirm agreement.
+p: I || Why offer 2–3 concepts? || To give the client choices.
+p: I || Budget $200 for 40 people. Per person? || $5.00.
+p: I || Recipe for 6; need 30. Multiplier? || 5.
+p: I || Why give weekly updates? || To keep the client informed.
+p: C || Recipe for 8 uses 500 g pasta; need 30. Pasta? || 1,875 g.
+p: C || Why test a prototype? || To find problems before final production.
+p: C || What's the difference between must-haves and nice-to-haves? || Must-haves are required; nice-to-haves are optional extras.
+p: C || Why record decisions in writing? || To prevent misunderstandings.
+mis: Starting production before sign-off | Confusing requirements and constraints | Skipping the prototype
+et: State one requirement and one constraint. | Explain why sign-off matters.
+mc: B || A client is || who the project is for | a tool | a material | a teacher always
+mc: B || A design brief || describes needs, budget and deadline | is a tool | is the final product | is a grade
+mc: B || Requirements are || must-have features | limits | prices | tools
+mc: B || Constraints are || limits | features | bonuses | rewards
+mc: B || A prototype is || an early test model | the final product | a client | a tool
+mc: B || Sign-off is || client approval | a signature on art | a goodbye | a cancellation
+mc: I || $200 for 40 people is || $5 per person | $8 per person | $40 per person | $2 per person
+mc: I || Recipe for 6 scaled to 30 is || × 5 | × 6 | × 3 | × 24
+mc: I || Offer concepts to || give choices | confuse | delay | skip sign-off
+mc: I || Weekly updates || keep the client informed | waste time | replace sign-off | are optional always
+mc: C || 500 g for 8, scaled to 30, is || 1,875 g | 1,500 g | 3,750 g | 2,000 g
+mc: C || Test a prototype to || find problems early | finish faster | avoid feedback | skip planning
+sa: B || What is a design brief? || A document describing the client's needs, budget and deadline.
+sa: B || What is a prototype? || An early model used to test ideas.
+sa: B || What is sign-off? || Client approval of a stage or the final product.
+sa: I || Is "must be ready by Friday" a requirement or a constraint? || A constraint.
+sa: I || A budget is $180 for 36 people. What is the budget per person? || $5.00.
+sa: I || Why write the brief down and get it signed? || To confirm both sides agree on the project.
+sa: C || A recipe for 8 uses 2 L of soup stock. How much for 30? || 7.5 L.
+sa: C || Why build a prototype before final production? || To find and fix problems early.
+=== CTS30.B1 2
+hook: Presenting to the client is the moment your work becomes real. A professional presentation explains how the project meets their needs and invites feedback.
+sc: I can present a finished project to a client professionally | I can explain how the project meets the brief | I can respond to client feedback and questions
+v: presentation :: A structured talk showing your work.
+v: handover :: Delivering the final product to the client.
+v: client feedback :: The client's response to the work.
+v: professionalism :: Behaving in a respectful, reliable and competent way.
+v: deliverable :: A product or result promised to the client.
+v: evaluation :: Judging how well the project met its goals.
+ts: Present to the Client || Client presentation || How do I present a project to a client?
+tx: Presentation structure (5–8 minutes): ¶ 1) Greeting and thanks. ¶ 2) Recap of the brief: purpose, requirements, constraints. ¶ 3) Show the deliverable (or demonstrate it). ¶ 4) Explain how it meets each requirement (use a checklist). ¶ 5) Process highlights: concepts, prototype, key decisions. ¶ 6) Budget and timeline: planned vs actual. ¶ 7) Care instructions or how to use it (handover). ¶ 8) Questions and feedback. ¶ Professionalism: dress appropriately; arrive early; speak clearly; listen without interrupting; thank the client. ¶ Responding to feedback: thank them; ask clarifying questions; note it; if a change is needed, agree on what and when. ¶ After: send a follow-up message with a summary and any care instructions; collect a short client evaluation. ¶ Activity: rehearse your presentation with a peer, then present to the client and collect their evaluation.
+src: Original activity written for this lesson.
+st: Prepare the presentation structure | Rehearse with a peer | Present and demonstrate the deliverable | Respond to questions and feedback | Send a follow-up and collect evaluation
+org: Requirement | How it's met | Evidence | Client response
+an: How well did your project meet the brief? | What feedback did the client give? | How did you handle questions? | What would you do differently with your next client?
+pr: Present your project to the client and submit your presentation notes, the client's evaluation and a written follow-up message.
+ex: Requirement || Requirement: "serves 30 with a vegetarian option." How do you show it's met? || Evidence || Show the menu, count portions and point out the vegetarian dish || What else?
+ex: Budget || Planned $150; actual $142. How do you present it? || Under budget || "We finished $8 under budget" || Why share this?
+ex: Feedback || The client wants a colour change. Response? || Clarify and agree || Thank them, ask which colour, agree on a deadline || Why agree on timing?
+ex: Follow-up || What goes in a follow-up message? || Summary || Thanks, summary of the handover, care instructions and contact info || Why send it?
+p: B || What is a presentation? || A structured talk showing your work.
+p: B || What is a handover? || Delivering the final product.
+p: B || What is client feedback? || The client's response.
+p: B || What is professionalism? || Respectful, reliable, competent behaviour.
+p: B || What is a deliverable? || A product promised to the client.
+p: I || What should you recap first? || The brief.
+p: I || How do you show requirements are met? || Use a checklist with evidence.
+p: I || Planned $150, actual $142. Variance? || $8 under budget.
+p: I || What should you do when receiving feedback? || Thank, clarify and note it.
+p: I || What goes in a follow-up? || Thanks, summary and care instructions.
+p: I || Why rehearse with a peer? || To improve clarity and timing.
+p: C || Why include process highlights? || They show the thinking behind the result.
+p: C || Planned 12 hours, actual 13.5. Percent over? || 12.5%.
+p: C || Why collect a client evaluation? || To measure success and improve.
+p: C || How do you handle a change request? || Agree on what and when, then deliver.
+mis: Only showing the product without linking to the brief | Arguing with client feedback | Skipping the follow-up
+et: Explain how your project meets one requirement. | Describe how you handled feedback.
+mc: B || A presentation is || a structured talk | a tool | a material | a grade
+mc: B || A handover is || delivering the product | starting over | a meeting only | a test
+mc: B || Client feedback is || the client's response | your opinion | a tool | a grade
+mc: B || Professionalism includes || listening respectfully | interrupting | arriving late | arguing
+mc: B || A deliverable is || a promised product | a delivery truck | a tool | a fee
+mc: B || Start by recapping || the brief | the price only | your weekend | nothing
+mc: I || Show requirements are met with || a checklist and evidence | opinions | guesses | nothing
+mc: I || $150 planned, $142 actual is || $8 under | $8 over | $142 over | even
+mc: I || When given feedback, || thank and clarify | argue | ignore | leave
+mc: I || A follow-up includes || thanks and care instructions | a new bill only | nothing | complaints
+mc: C || 12 h planned, 13.5 h actual is || 12.5% over | 1.5% over | 13.5% over | 10% over
+mc: C || Collect a client evaluation to || measure success | end the friendship | skip reflection | raise prices
+sa: B || What is a handover? || Delivering the final product to the client.
+sa: B || What is a deliverable? || A product or result promised to the client.
+sa: B || What is professionalism? || Behaving in a respectful, reliable and competent way.
+sa: I || How should you show that requirements are met? || Use a checklist and point to evidence for each.
+sa: I || The budget was $200 and you spent $185. How do you report it? || "We finished $15 under budget."
+sa: I || What should a follow-up message include? || Thanks, a summary, care instructions and contact information.
+sa: C || How should you respond to a client's change request? || Thank them, clarify the change and agree on what and when.
+sa: C || Why collect a client evaluation? || To measure how well the project met their needs and to improve.
+=== CTS30.C1 1
+hook: A portfolio shows what you can do better than any description. Photos, plans and reflections prove your skills to employers and post-secondary programs.
+sc: I can select work that shows my skills | I can document projects with photos, plans and explanations | I can organize a professional portfolio
+v: portfolio :: A curated collection of work showing skills and growth.
+v: curate :: To carefully select and organize items.
+v: documentation :: Records such as photos, drawings and notes that show how work was made.
+v: artifact :: A piece of evidence in a portfolio.
+v: caption :: A short description of an image or artifact.
+v: digital portfolio :: A portfolio presented online or as a file.
+ts: Show Your Work || Portfolio building || How do I document work for a portfolio?
+tx: What to include (choose 5–8 best artifacts): ¶ • Finished projects (high-quality photos from several angles, good lighting, plain background). ¶ • Process evidence: sketches, plans, BOMs, prototypes, before-and-after. ¶ • Certifications: First Aid, Food Safety, WHMIS. ¶ • Feedback: client or teacher comments. ¶ Each artifact entry: title; date; course; your role; skills used; a 2–3 sentence caption; one challenge and how you solved it. ¶ Photo tips: natural or even light; fill the frame; include scale (a ruler or hand) when size matters; take detail shots of joints, seams, plating or edits. ¶ Formats: digital (website, slide deck, PDF) or physical binder. Name files clearly (Lastname_Project_Date). ¶ Privacy: get permission before including photos of other people; remove personal details. ¶ Activity: choose your artifacts, photograph or scan them, and write entries for at least three.
+src: Original activity written for this lesson.
+st: Choose 5–8 best artifacts | Photograph or scan them well | Write captions and skill descriptions | Add process evidence | Organize in a chosen format
+org: Artifact | Date | Skills shown | Challenge solved | Format
+an: Why did you choose these artifacts? | Which process evidence tells the best story? | How did good photos change how your work looks? | Who is the audience for your portfolio?
+pr: Submit a portfolio draft with at least three complete artifact entries (photos, captions, skills, challenges) and a plan for the rest.
+ex: Caption || Write a caption for a dovetail box. || 2–3 sentences || "Hand-cut dovetail box in maple, 20 × 12 × 8 cm. Joints cut with a dovetail saw and chisel; finished with Danish oil." || What skills does it show?
+ex: Photo || How can you show a project's size? || Scale || Include a ruler or hand in one photo || What else improves photos?
+ex: Curate || You have 15 projects. How many to include? || Best work || About 5–8 strongest, showing range || Why not all?
+ex: Privacy || A photo shows a classmate. What do you do? || Permission || Ask permission or crop them out || Why?
+p: B || What is a portfolio? || A curated collection of work.
+p: B || What does curate mean? || Carefully select and organize.
+p: B || What is documentation? || Records showing how work was made.
+p: B || What is an artifact? || A piece of portfolio evidence.
+p: B || What is a caption? || A short description of an image.
+p: I || How many artifacts should you include? || About 5–8.
+p: I || Name two types of process evidence. || Sketches and prototypes.
+p: I || How can you show scale in photos? || Include a ruler or hand.
+p: I || What should each entry include? || Title, date, skills, caption and a challenge solved.
+p: I || How should you name files? || Lastname_Project_Date.
+p: I || Why include certifications? || They prove safety and skill training.
+p: C || Why not include every project? || Curating shows your best and most relevant work.
+p: C || Why include a challenge you solved? || It shows problem-solving.
+p: C || How should you tailor a portfolio? || Match artifacts to the audience, such as an employer or program.
+p: C || Write a caption for one of your projects. || Answers vary.
+mis: Including every project instead of curating | Poor-quality photos | Using other people's images without permission
+et: Name your strongest artifact and why. | Write a caption for it.
+mc: B || A portfolio is || a curated work collection | a résumé only | a tool | a grade
+mc: B || Curate means || select and organize | delete all | buy | copy
+mc: B || Documentation includes || photos and plans | rumours | grades | guesses
+mc: B || An artifact is || portfolio evidence | an ancient object only | a tool | a client
+mc: B || A caption is || a short description | a hat | a grade | a title only
+mc: B || Include about || 5–8 artifacts | 50 artifacts | 1 artifact | none
+mc: I || Show scale with || a ruler or hand | a filter | darkness | music
+mc: I || Process evidence includes || sketches and prototypes | only final photos | grades | prices
+mc: I || Files should be named || clearly with project and date | randomly | IMG_0001 | untitled
+mc: I || Certifications show || safety and skill training | hobbies | grades | age
+mc: C || Curating shows || your best, relevant work | everything | nothing | random work
+mc: C || A challenge solved shows || problem-solving | weakness only | nothing | luck
+sa: B || What is a portfolio? || A curated collection of work showing skills and growth.
+sa: B || What is documentation? || Records such as photos, plans and notes showing how work was made.
+sa: B || What is a caption? || A short description of an image or artifact.
+sa: I || How many artifacts should a portfolio typically include? || About 5–8 of your best pieces.
+sa: I || How can you show the size of a project in a photo? || Include a ruler or hand for scale.
+sa: I || Name two types of process evidence. || Sketches and prototypes (also BOMs or before-and-after photos).
+sa: C || Why curate instead of including every project? || To show your best and most relevant work.
+sa: C || Why include a challenge you solved in each entry? || It shows problem-solving skills.
+=== CTS30.C1 2
+hook: Looking back at your first CTS project and your latest one shows how far you've come. Reflection turns experience into insight you can use for the future.
+sc: I can reflect on my growth across CTS courses | I can identify strengths and areas for development | I can write a professional reflective statement
+v: reflection :: Thinking carefully about experiences to learn from them.
+v: growth :: Improvement in skills or understanding over time.
+v: reflective statement :: A written summary of what you've learned and how you've grown.
+v: strength :: Something you do well.
+v: area for development :: A skill you want to improve.
+v: evidence :: Examples that support claims about your growth.
+ts: How Far I've Come || Reflection writing || How do I reflect on my growth?
+tx: Reflection framework (What? So what? Now what?): ¶ • What? Describe the experience or project (factual). ¶ • So what? What did you learn? What changed in your skills or thinking? ¶ • Now what? How will you use this? What will you do next? ¶ Growth evidence: compare an early and a recent artifact (e.g. CTS10 cut accuracy ±5 mm vs CTS30 ±1 mm; first video with shaky shots vs latest with a stabilizer and cuts on action). ¶ Reflective statement (300–400 words) for the front of your portfolio: ¶ 1) Introduction: your CTS area and goals. ¶ 2) Growth: two or three skills with evidence. ¶ 3) Strengths and areas for development. ¶ 4) Future goals: next courses, career plans. ¶ Language: first person, specific, honest, professional; avoid vague phrases like "I learned a lot." ¶ Activity: compare early and recent artifacts, complete a What/So what/Now what chart for three projects, and draft your reflective statement.
+src: Original activity written for this lesson.
+st: Compare early and recent artifacts | Use What/So what/Now what | Identify strengths and areas for development | Draft a reflective statement | Peer-review and revise
+org: Project | What? | So what? | Now what?
+an: What is your clearest evidence of growth? | Which strength surprised you? | What will you develop next? | How does reflection help you plan your future?
+pr: Submit a 300–400 word reflective statement with evidence of growth from at least two artifacts, for the front of your portfolio.
+ex: Evidence || Rewrite "I got better at measuring." || Specific evidence || "My cuts improved from ±5 mm in CTS10 to ±1 mm in CTS30." || Why specific?
+ex: So what || What is a "so what" for a failed recipe? || Learning || "I learned to check oven temperature with a thermometer, not just the dial." || What's the "now what"?
+ex: Improvement || Accuracy went from ±5 mm to ±1 mm. Percent reduction in error? || (5 − 1) ÷ 5 || 80% || Why is this meaningful?
+ex: Development || Write an area for development. || Honest, specific || "I want to improve time estimates; my projects ran 20% over schedule." || What will you do?
+p: B || What is reflection? || Thinking about experiences to learn.
+p: B || What is growth? || Improvement over time.
+p: B || What is a reflective statement? || A written summary of learning and growth.
+p: B || What is a strength? || Something you do well.
+p: B || What is an area for development? || A skill to improve.
+p: I || What are the three reflection questions? || What? So what? Now what?
+p: I || Why compare early and recent work? || To show evidence of growth.
+p: I || Why avoid "I learned a lot"? || It's vague.
+p: I || How long should the statement be? || About 300–400 words.
+p: I || What voice should you write in? || First person.
+p: I || What goes in "Now what?" || How you'll use the learning next.
+p: C || Error went from 4 mm to 1 mm. Percent reduction? || 75%.
+p: C || Why include areas for development? || It shows honesty and a growth plan.
+p: C || How does reflection help career planning? || It shows strengths and interests to build on.
+p: C || Write one "so what" for a project. || Answers vary.
+mis: Describing projects without explaining learning | Using vague statements | Leaving out areas for development
+et: Give one piece of growth evidence. | State one future goal.
+mc: B || Reflection means || learning from experience | forgetting | grading others | copying
+mc: B || Growth is || improvement over time | staying the same | a tool | a grade
+mc: B || A strength is || something you do well | a weakness | a tool | a client
+mc: B || An area for development is || a skill to improve | a strength | a project | a tool
+mc: B || The reflection questions are || What? So what? Now what? | Who? When? Where? | Why? Why? Why? | How much? How many?
+mc: B || A reflective statement is about || 300–400 words | 3 words | 3,000 words | one line
+mc: I || Compare early and recent work to || show growth | hide weaknesses | finish faster | skip reflection
+mc: I || "I learned a lot" is || vague | specific | ideal | evidence
+mc: I || "Now what?" asks || how you'll use learning | what happened | who helped | the grade
+mc: I || Reflective writing uses || first person | third person only | no pronouns | slang
+mc: C || Error from 4 mm to 1 mm is || a 75% reduction | 25% | 3% | 400%
+mc: C || Including areas for development shows || honesty and planning | weakness only | nothing | failure
+sa: B || What is a reflective statement? || A written summary of what you've learned and how you've grown.
+sa: B || What are the three reflection questions? || What? So what? Now what?
+sa: B || What is an area for development? || A skill you want to improve.
+sa: I || Why compare early and recent artifacts? || To show clear evidence of growth.
+sa: I || Rewrite "I'm better at video now" with evidence. || "My first video had shaky shots; my latest uses a stabilizer and cuts on action."
+sa: I || Why avoid vague phrases in reflection? || Specific details show real learning.
+sa: C || Your cutting error fell from 6 mm to 1.5 mm. What is the percentage reduction? || 75%.
+sa: C || How can reflection help with career planning? || It reveals strengths and interests to build on.
+=== CTS30.D1 1
+hook: College diploma, university degree, apprenticeship or direct to work: comparing programs carefully helps you pick the right next step for your goals and budget.
+sc: I can research post-secondary programs related to my CTS area | I can compare programs by admission, length, cost and outcomes | I can evaluate which option fits my goals
+v: diploma :: A credential from a college or polytechnic, often 2 years.
+v: degree :: A university credential, often 4 years.
+v: certificate :: A shorter credential, often 1 year or less.
+v: admission requirements :: Courses and grades needed to enter a program.
+v: tuition :: The fee charged for instruction.
+v: polytechnic :: An institution focused on applied, career-based education, such as SAIT or NAIT.
+ts: Compare Programs || Post-secondary research || How do I compare post-secondary programs?
+tx: Alberta options (examples): polytechnics (SAIT in Calgary, NAIT in Edmonton) for trades, technologies and culinary arts; colleges (e.g. Bow Valley College, NorQuest College, Red Deer Polytechnic, Lethbridge Polytechnic); universities (e.g. University of Alberta, University of Calgary, Mount Royal University); apprenticeships with technical training at polytechnics. ¶ Compare: ¶ • Credential (certificate, diploma, degree, journeyperson). ¶ • Length. ¶ • Admission requirements (e.g. English 30-1 or 30-2, Math 20-1 or 30-2). ¶ • Cost: tuition, fees, books, tools, living costs. ¶ • Format: full-time, part-time, co-op, online. ¶ • Outcomes: graduate employment, typical jobs, further study. ¶ Cost comparison: a 2-year diploma at $7,000/year tuition = $14,000 tuition; an apprenticeship pays wages while you learn but has technical training costs per period. ¶ Funding: Alberta student aid, scholarships (e.g. Rutherford Scholarship, RAP scholarship), bursaries. ¶ Activity: choose three programs linked to your CTS area; complete a comparison table using official program websites; rank them for your goals.
+src: Original activity written for this lesson; check official institution websites for current requirements and costs.
+st: List possible programs | Research each on official websites | Compare credential, length, admission and cost | Check outcomes and funding | Rank the options
+org: Program | Institution | Credential | Length | Admission | Cost | Outcomes
+an: Which program best fits your goals, and why? | Which admission requirements do you still need? | How do costs and earnings compare between pathways? | What funding could help?
+pr: Submit a comparison table of three post-secondary programs with sources, a ranking and a paragraph justifying your top choice.
+ex: Cost || Diploma: $7,200/year for 2 years. Tuition? || × 2 || $14,400 || What other costs?
+ex: Degree || Degree: $8,500/year for 4 years. Tuition? || × 4 || $34,000 || How does it compare?
+ex: Apprenticeship || 4 periods of technical training at $1,200 each. Total? || × 4 || $4,800 || What do apprentices earn meanwhile?
+ex: Admission || A program needs Math 30-2 at 60%. You have Math 20-2. Next step? || Plan courses || Take Math 30-2 and aim for at least 60% || Who can help plan?
+p: B || What is a diploma? || A college or polytechnic credential, often 2 years.
+p: B || What is a degree? || A university credential, often 4 years.
+p: B || What is a certificate? || A shorter credential.
+p: B || What are admission requirements? || Courses and grades needed to enter.
+p: B || What is tuition? || The fee for instruction.
+p: I || Name an Alberta polytechnic. || SAIT (also NAIT).
+p: I || $6,500/year for 2 years. Tuition? || $13,000.
+p: I || Name a funding source. || A scholarship (also student aid or bursaries).
+p: I || What is co-op? || Work terms built into a program.
+p: I || Where should you find program info? || Official institution websites.
+p: I || What outcomes should you compare? || Employment rates and typical jobs.
+p: C || $9,000/year for 4 years plus $1,500/year books. Total? || $42,000.
+p: C || Why might an apprenticeship cost less overall? || You earn wages while training.
+p: C || Why compare outcomes, not just cost? || A program's value includes job prospects.
+p: C || Rank three programs for your goals. || Answers vary.
+mis: Choosing a program without checking admission requirements | Comparing only tuition | Using unofficial sources
+et: Name one program and its credential. | State one admission requirement you need.
+mc: B || A diploma is often || 2 years | 4 years | 1 week | 10 years
+mc: B || A degree is often || 4 years | 2 years | 6 months | 1 year
+mc: B || A certificate is || shorter | longer than a degree | a diploma | a job
+mc: B || Admission requirements are || needed courses and grades | tuition | jobs | books
+mc: B || Tuition is || the instruction fee | rent | a scholarship | a grade
+mc: B || SAIT is a || polytechnic | high school | university only | store
+mc: I || $6,500 × 2 years is || $13,000 | $6,500 | $8,500 | $26,000
+mc: I || A funding source is || a scholarship | a textbook | tuition | admission
+mc: I || Co-op means || work terms in a program | a cooperative store | online only | part-time only
+mc: I || Find program info on || official websites | rumours | old flyers | guesses
+mc: C || $9,000 × 4 plus $1,500 × 4 is || $42,000 | $36,000 | $10,500 | $40,500
+mc: C || Apprenticeships may cost less overall because || you earn while training | they're free | they're shorter always | no school
+sa: B || What is a diploma? || A credential from a college or polytechnic, often 2 years.
+sa: B || What is tuition? || The fee charged for instruction.
+sa: B || What is a polytechnic? || An institution focused on applied, career-based education.
+sa: I || A diploma costs $7,500 per year for 2 years. What is the total tuition? || $15,000.
+sa: I || Name two factors to compare between programs. || Admission requirements and cost (also length or outcomes).
+sa: I || Where should you check program requirements? || The institution's official website.
+sa: C || Why might an apprenticeship cost less overall than a diploma? || Apprentices earn wages while training.
+sa: C || Why compare program outcomes, not just cost? || Job prospects and further-study options affect a program's value.
+=== CTS30.D1 2
+hook: A goal without a plan is just a wish. A career action plan maps the steps from today to your first job in your chosen field.
+sc: I can set a career goal with short- and long-term steps | I can identify resources and supports | I can create a realistic, flexible career action plan
+v: career action plan :: A written plan of steps toward a career goal.
+v: short-term goal :: A goal for the next few months to a year.
+v: long-term goal :: A goal several years away.
+v: milestone :: An important checkpoint on the way to a goal.
+v: network :: People who can help with your career.
+v: contingency plan :: A backup plan if the main plan changes.
+ts: My Career Plan || Career planning || How do I write a career action plan?
+tx: Plan structure: ¶ 1) Career goal: specific job or field ("Red Seal electrician", "pastry chef", "UX designer"). ¶ 2) Why: your interests, strengths and values (from your portfolio and reflection). ¶ 3) Pathway: education/training, credentials, approximate timeline. ¶ 4) Short-term goals (this year): courses to take, grades needed, certifications, part-time jobs or volunteering. ¶ 5) Long-term goals (2–6 years): program completion, certification, first job. ¶ 6) Milestones and dates. ¶ 7) Resources: counsellors, teachers, alis.alberta.ca, institution advisors, mentors, family. ¶ 8) Barriers and supports: cost (scholarships, student aid), transportation, time. ¶ 9) Contingency plan. ¶ Example timeline: Grade 12 — RAP electrician, Math 30-2; after graduation — continue apprenticeship (4 periods, about 1,500 hours each in Alberta); year 4–5 — Red Seal exam. (Check current hour requirements.) ¶ Activity: write your plan; share it with a counsellor or mentor; set your first milestone date.
+src: Original activity written for this lesson; confirm apprenticeship requirements with Alberta Apprenticeship and Industry Training.
+st: State a specific career goal | Explain your reasons | Map the pathway and timeline | Set short- and long-term goals with milestones | Identify resources, barriers and a contingency
+org: Step | Goal | Date | Resources | Barrier and support
+an: Why does this career fit you? | What is your next milestone and date? | What barriers might you face, and what supports exist? | What is your contingency plan?
+pr: Submit a career action plan with goal, reasons, pathway, short- and long-term goals, milestones, resources, barriers and a contingency, reviewed by a counsellor or mentor.
+ex: Timeline || Apprenticeship: 4 periods of about 1,500 hours. Total hours? || × 4 || About 6,000 hours || At 40 hours a week, how many weeks?
+ex: Weeks || 6,000 hours at 40 hours/week? || ÷ || 150 weeks (about 3 years) || What adds time?
+ex: Short-term || Write a short-term goal. || This year || "Complete First Aid certification by March." || How is it measurable?
+ex: Contingency || Your top program rejects you. Contingency? || Backup || Apply to a second program, upgrade a course or work in the field and reapply || Why plan this now?
+p: B || What is a career action plan? || A written plan toward a career goal.
+p: B || What is a short-term goal? || A goal within about a year.
+p: B || What is a long-term goal? || A goal several years away.
+p: B || What is a milestone? || An important checkpoint.
+p: B || What is a network? || People who can help your career.
+p: I || Name three career resources. || Counsellors, alis.alberta.ca and mentors.
+p: I || 4 periods × 1,500 hours. Total? || 6,000 hours.
+p: I || Name a cost barrier support. || Scholarships (also student aid).
+p: I || Why set dates for milestones? || To stay accountable.
+p: I || What is a contingency plan? || A backup if plans change.
+p: I || Why explain why a career fits you? || It connects the goal to your strengths and values.
+p: C || 6,000 hours at 40 hours a week? || 150 weeks.
+p: C || 1,800 hours at 30 hours/week? || 60 weeks.
+p: C || Why is flexibility important in a plan? || Interests and opportunities change.
+p: C || Write your first milestone and date. || Answers vary.
+mis: Setting a vague career goal | Planning with no dates | Ignoring barriers or backup plans
+et: State your career goal and next milestone. | Name one resource you'll use.
+mc: B || A career action plan is || a plan toward a career | a résumé | a test | a portfolio only
+mc: B || A short-term goal is within || about a year | 20 years | one day only | never
+mc: B || A long-term goal is || several years away | tomorrow | in an hour | today
+mc: B || A milestone is || a checkpoint | the final goal only | a barrier | a tool
+mc: B || A network is || people who help your career | the internet only | a fishing net | a school
+mc: B || A contingency plan is || a backup | the main plan | a goal | a barrier
+mc: I || 4 × 1,500 hours is || 6,000 | 1,504 | 600 | 4,000
+mc: I || A cost support is || scholarships | tuition | rent | fees
+mc: I || Dates on milestones help || accountability | confusion | nothing | delays
+mc: I || A career resource is || alis.alberta.ca | rumours | random videos | guesses
+mc: C || 6,000 hours at 40 h/week is || 150 weeks | 240 weeks | 60 weeks | 1,500 weeks
+mc: C || Flexibility matters because || interests change | plans never change | it's required | it's faster
+sa: B || What is a career action plan? || A written plan of steps toward a career goal.
+sa: B || What is a milestone? || An important checkpoint on the way to a goal.
+sa: B || What is a contingency plan? || A backup plan if the main plan changes.
+sa: I || Name three resources for career planning. || School counsellors, alis.alberta.ca and mentors.
+sa: I || Write a measurable short-term goal. || "Earn my Food Safety certificate by April."
+sa: I || Why identify barriers in your plan? || So you can find supports before problems arise.
+sa: C || An apprenticeship needs 4,800 hours. At 32 hours a week, how many weeks? || 150 weeks.
+sa: C || Why should a career plan be flexible? || Interests, opportunities and circumstances can change.
