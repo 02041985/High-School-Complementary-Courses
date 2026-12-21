@@ -242,7 +242,7 @@ st: Agree on standards | Inspect the project | Record evidence | Classify defect
 org: Standard | Evidence | Meets / minor / major | Suggestion
 an: Which standards were easiest and hardest to measure? | What major defects did you find? | How did evidence make feedback more convincing? | How does this compare to real industry inspections?
 pr: Complete an inspection report for a peer's project with standards, evidence, defect classifications and suggestions.
-ex: Measure || Seam spec 1.5 cm ± 2 mm; measured 1.8 cm. Meets? || Range 1.3–1.7 || No; minor defect (3 mm over the limit of 1.7) || Suggestion?
+ex: Measure || Seam spec 1.5 cm ± 2 mm; measured 1.8 cm. Meets? || Range 1.3–1.7 || No; minor defect (1 mm over the upper limit of 1.7 cm) || Suggestion?
 ex: Food || Chicken measures 68°C. Meets? || Standard 74°C || No; major safety defect || What must happen?
 ex: Square || Joint is 92°. Spec 90° ± 1°. Meets? || Range 89–91 || No; 1° over the limit || How to fix?
 ex: Evidence || Why include a photo? || Proof || It shows the defect clearly to the maker || What else counts as evidence?
