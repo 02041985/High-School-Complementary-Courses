@@ -1,0 +1,456 @@
+=== FSL30.A1 1
+hook: « Si je parlais couramment français, je pourrais travailler à Montréal. » The conditionnel expresses possibilities, wishes, polite requests and hypothetical situations.
+sc: I can form the conditionnel présent | I can use si + imparfait, conditionnel for hypothetical situations | I can express wishes and polite requests
+v: le conditionnel :: the conditional mood ("would")
+v: si + imparfait :: if + imperfect (hypothetical condition)
+v: une hypothèse :: a hypothesis, an imagined situation
+v: j'aimerais :: I would like
+v: je pourrais :: I could
+v: à ta place :: if I were you
+ts: Et si... ? || Grammar workshop || How do I use the conditionnel for possibilities?
+tx: Formation: future stem + imparfait endings (-ais, -ais, -ait, -ions, -iez, -aient). ¶ • parler → je parlerais, tu parlerais, il parlerait, nous parlerions, vous parleriez, ils parleraient. ¶ • Irregular stems as in the future: être → ser- (je serais); avoir → aur- (j'aurais); aller → ir- (j'irais); faire → fer- (je ferais); pouvoir → pourr- (je pourrais); vouloir → voudr- (je voudrais); devoir → devr- (je devrais); venir → viendr- (je viendrais). ¶ Uses: ¶ • Hypothetical: Si + imparfait, conditionnel: « Si j'avais un million de dollars, je voyagerais partout. » ¶ • Politeness: Je voudrais..., Pourriez-vous... ? ¶ • Advice: À ta place, je parlerais au prof. Tu devrais... ¶ • Wishes: J'aimerais apprendre l'espagnol. ¶ Don't confuse: je parlerai (future) vs je parlerais (conditional). ¶ Activity: conjugation practice; "Et si...?" chain game (Si j'étais premier ministre, je...); write a paragraph about what you would do if you lived in a francophone city.
+src: Original activity written for this lesson.
+st: Learn conditionnel formation | Review irregular stems | Use si + imparfait, conditionnel | Use the conditional for politeness and advice | Write a hypothetical paragraph
+org: Si (imparfait) | Conditionnel | Phrase complète
+an: How is the conditionnel related to the future and the imparfait? | How do you tell je parlerai from je parlerais? | What would you do if you lived in a francophone city? | When is the conditional polite?
+pr: Write a 150-word paragraph « Si j'habitais à Montréal (ou Québec, Paris, Dakar...) » using at least eight conditional verbs and three si + imparfait sentences.
+ex: Form || Conjugate parler for nous. || stem + ions || nous parlerions || For ils?
+ex: Irregular || Conjugate être for je. || ser- + ais || je serais || Conjugate avoir for tu.
+ex: Si clause || "If I had time, I would read more." || si + imparfait, conditionnel || Si j'avais le temps, je lirais plus. || Swap the order.
+ex: Advice || "If I were you, I would study." || à ta place || À ta place, j'étudierais. || Use tu devrais.
+p: B || What are the conditionnel endings? || -ais, -ais, -ait, -ions, -iez, -aient.
+p: B || What stem does the conditionnel use? || The future stem.
+p: B || Conjugate vouloir for je. || Je voudrais.
+p: B || What does j'aimerais mean? || I would like.
+p: B || What does à ta place mean? || If I were you.
+p: I || Conjugate pouvoir for nous. || Nous pourrions.
+p: I || Conjugate faire for vous. || Vous feriez.
+p: I || Conjugate aller for ils. || Ils iraient.
+p: I || What tense follows si in a hypothetical? || Imparfait.
+p: I || Translate: "If I were rich, I would travel." || Si j'étais riche, je voyagerais.
+p: I || What is the difference between je finirai and je finirais? || Future vs conditional.
+p: C || Translate: "If we lived in Québec, we would speak French every day." || Si nous habitions au Québec, nous parlerions français tous les jours.
+p: C || Translate: "Could you repeat, please?" (formal) || Pourriez-vous répéter, s'il vous plaît ?
+p: C || Conjugate venir for elle. || Elle viendrait.
+p: C || Write a si + imparfait, conditionnel sentence. || Answers vary.
+mis: Using the conditionnel after si | Using the infinitive stem for irregular verbs | Confusing -rai (future) and -rais (conditional)
+et: Conjugate one verb in the conditionnel. | Make one hypothetical sentence.
+mc: B || Conditionnel endings are || -ais, -ais, -ait, -ions, -iez, -aient | -ai, -as, -a, -ons, -ez, -ont | -e, -es, -e | -s, -s, -t
+mc: B || The conditionnel uses || the future stem | the nous stem | the participle | the infinitive minus r
+mc: B || Vouloir for je is || je voudrais | je voulais | je voudrai | je veux
+mc: B || J'aimerais means || I would like | I liked | I will like | I like
+mc: B || À ta place means || if I were you | in your place only | at your house | your turn
+mc: B || Être for je is || je serais | je serai | j'étais | je suis
+mc: I || Pouvoir for nous is || nous pourrions | nous pouvions | nous pourrons | nous pouvons
+mc: I || Faire for vous is || vous feriez | vous ferez | vous faisiez | vous faites
+mc: I || After si (hypothetical), use || imparfait | conditionnel | future | subjonctif
+mc: I || "If I were rich, I would travel" is || Si j'étais riche, je voyagerais | Si je serais riche, je voyagerais | Si j'étais riche, je voyagerai | Si je suis riche, je voyagerais
+mc: C || Venir for elle is || elle viendrait | elle venirait | elle viendra | elle venait
+mc: C || Formal "Could you repeat?" is || Pourriez-vous répéter ? | Pouvez-tu répéter ? | Pourras-vous répéter ? | Pouvais-vous répéter ?
+sa: B || How is the conditionnel formed? || Future stem plus imparfait endings.
+sa: B || Conjugate avoir for je in the conditionnel. || J'aurais.
+sa: B || What does je pourrais mean? || I could.
+sa: I || Translate: "If I had a car, I would go to the mountains." || Si j'avais une voiture, j'irais à la montagne.
+sa: I || What tense follows si in a hypothetical sentence? || The imparfait.
+sa: I || Translate: "You should rest." || Tu devrais te reposer.
+sa: C || Correct: « Si je serais bilingue, je travaillerais au gouvernement. » || Si j'étais bilingue, je travaillerais au gouvernement.
+sa: C || Translate: "If we spoke French, we could understand the film." || Si nous parlions français, nous pourrions comprendre le film.
+=== FSL30.A1 2
+hook: French is one of Canada's two official languages, spoken by millions of Canadians. Being bilingual opens doors in careers, travel and culture, here and around the world.
+sc: I can explain the status of French in Canada | I can describe personal and career benefits of learning French | I can express my views using the conditionnel and connectors
+v: les langues officielles :: official languages
+v: le bilinguisme :: bilingualism
+v: la Loi sur les langues officielles :: the Official Languages Act
+v: une communauté francophone :: a French-speaking community
+v: un avantage :: an advantage
+v: un débouché :: a career opportunity
+ts: Le français au Canada || Research and reflection || Why is French valuable in Canada?
+tx: Facts: ¶ • The Official Languages Act (1969) made English and French Canada's official languages at the federal level; the Canadian Charter of Rights and Freedoms (1982) protects official-language rights, including minority-language education (section 23). ¶ • French is the first official language spoken by about one in five Canadians; according to the 2021 Census, about 18% of Canadians can speak both English and French (check Statistics Canada for current figures). ¶ • New Brunswick is Canada's only officially bilingual province. ¶ • Francophone communities exist across Canada, including in Alberta (e.g. Saint-Albert, Bonnyville, Falher, Calgary's and Edmonton's francophone communities). ¶ • French is spoken in many countries; the Organisation internationale de la Francophonie has dozens of members. ¶ Benefits: careers (federal government, translation, tourism, education, international business, diplomacy, health care); travel; access to francophone culture; cognitive benefits of bilingualism (research suggests advantages in some tasks, though findings vary). ¶ Activity: research one career that values French; interview a bilingual person (or read a profile); write a reflection « Si j'étais bilingue, je pourrais... » using connectors and the conditionnel.
+src: Original activity written for this lesson; check Statistics Canada and the Office of the Commissioner of Official Languages for current data.
+st: Learn the history of official bilingualism | Learn current facts about French in Canada | Explore career opportunities | Interview or read about a bilingual person | Write a reflection
+org: Fait | Source | Avantage personnel | Débouché
+an: Why did Canada adopt official bilingualism? | Where are francophone communities in Alberta? | Which career interests you, and how would French help? | How would being bilingual change your life?
+pr: Write a 250-word reflection in French on the value of French in Canada, including two facts with sources, a career link and at least five conditionnel verbs.
+ex: Act || When was the Official Languages Act passed? || History || 1969 || What did it do?
+ex: Province || Which province is officially bilingual? || Fact || New Brunswick || What about Québec?
+ex: Percentage || If 18% of 37 million Canadians are bilingual, about how many? || 0.18 × 37 || About 6.7 million || What does this suggest?
+ex: Conditional || "If I were bilingual, I could work for the federal government." || si + imparfait, conditionnel || Si j'étais bilingue, je pourrais travailler pour le gouvernement fédéral. || Add another benefit.
+p: B || What are Canada's official languages? || English and French.
+p: B || What does le bilinguisme mean? || Bilingualism.
+p: B || When was the Official Languages Act passed? || 1969.
+p: B || Which province is officially bilingual? || New Brunswick.
+p: B || What does un avantage mean? || An advantage.
+p: I || Name an Alberta francophone community. || Saint-Albert (also Bonnyville or Falher).
+p: I || What section of the Charter protects minority-language education? || Section 23.
+p: I || About what percentage of Canadians are English–French bilingual (2021)? || About 18%.
+p: I || Name two careers that value French. || Translation and diplomacy.
+p: I || Translate: "French opens doors." || Le français ouvre des portes.
+p: I || When was the Charter adopted? || 1982.
+p: C || 20% of 40 million? || 8 million.
+p: C || Translate: "If I spoke French, I could travel to Senegal." || Si je parlais français, je pourrais voyager au Sénégal.
+p: C || Why is official bilingualism important to national identity? || It recognizes both linguistic communities' rights.
+p: C || Write a sentence about your future with French. || Answers vary.
+mis: Thinking French is spoken only in Québec | Thinking official bilingualism means every Canadian must be bilingual | Using outdated statistics without sources
+et: State two facts about French in Canada. | Name a career that values French.
+mc: B || Canada's official languages are || English and French | English only | French only | English, French and Spanish
+mc: B || Le bilinguisme is || bilingualism | biology | biography | a bicycle
+mc: B || The Official Languages Act was passed in || 1969 | 1867 | 1982 | 2001
+mc: B || The officially bilingual province is || New Brunswick | Québec | Alberta | Ontario
+mc: B || Un avantage is || an advantage | an adventure | a disadvantage | a lawyer
+mc: B || Un débouché is || a career opportunity | a dead end | a meal | a test
+mc: I || An Alberta francophone community is || Saint-Albert | Moncton | Trois-Rivières | Lafayette
+mc: I || Minority-language education is protected by Charter section || 23 | 1 | 2 | 15
+mc: I || About this share of Canadians are bilingual (2021) || 18% | 50% | 2% | 90%
+mc: I || The Charter was adopted in || 1982 | 1969 | 1867 | 1999
+mc: C || 20% of 40 million is || 8 million | 4 million | 20 million | 2 million
+mc: C || "If I spoke French, I could travel" is || Si je parlais français, je pourrais voyager | Si je parlerais français, je pourrais voyager | Si je parle français, je pourrais voyager | Si je parlais français, je pourrai voyager
+sa: B || When was the Official Languages Act passed? || 1969.
+sa: B || Which Canadian province is officially bilingual? || New Brunswick.
+sa: B || What does le bilinguisme mean? || Bilingualism.
+sa: I || Name a francophone community in Alberta. || Saint-Albert (also Bonnyville or Falher).
+sa: I || Name two careers where French is valuable. || Federal public service and translation.
+sa: I || Which section of the Charter protects minority-language education rights? || Section 23.
+sa: C || Translate: "If I were bilingual, I would have more career opportunities." || Si j'étais bilingue, j'aurais plus de débouchés professionnels.
+sa: C || Why is French valuable beyond Canada? || It's spoken in many countries across several continents.
+=== FSL30.B1 1
+hook: A strong argument doesn't just give opinions; it states a clear thesis, supports it with evidence, considers counterarguments and concludes convincingly.
+sc: I can write a thesis statement in French | I can organize an argumentative essay | I can include counterarguments and rebuttals
+v: une thèse :: a thesis (main argument)
+v: une dissertation :: an essay
+v: un contre-argument :: a counterargument
+v: une preuve :: evidence
+v: l'introduction / le développement / la conclusion :: introduction / body / conclusion
+v: il est vrai que... mais :: it's true that... but
+ts: Une argumentation solide || Essay writing || How do I build a structured argument in French?
+tx: Essay structure (5 paragraphs): ¶ 1) Introduction: hook (question, fact or quote); context; thesis: « Je pense que les écoles devraient commencer plus tard parce que... » ¶ 2) Argument 1 + evidence + explanation. ¶ 3) Argument 2 + evidence + explanation. ¶ 4) Counterargument + rebuttal: « Il est vrai que... Cependant... » / « Certains pensent que... ; pourtant... » ¶ 5) Conclusion: restate thesis in new words; summarize; final thought or call to action. ¶ Evidence phrases: selon (according to), d'après, une étude montre que, les statistiques indiquent que, par exemple. ¶ Formal register: avoid slang; use nous or on; varied connectors (premièrement, en outre, néanmoins, par conséquent, en somme). ¶ Example evidence: "Selon des recherches sur le sommeil des adolescents, les jeunes ont besoin de 8 à 10 heures de sommeil." ¶ Activity: choose a topic; write a thesis; outline five paragraphs; draft the introduction and one body paragraph; peer-review for structure.
+src: Original activity written for this lesson.
+st: Choose a topic and write a thesis | Outline five paragraphs | Find evidence | Write a counterargument and rebuttal | Draft and peer-review
+org: Paragraphe | Idée principale | Preuve | Connecteurs
+an: Is your thesis clear and arguable? | What evidence supports each argument? | How did you rebut the counterargument? | Which formal connectors did you use?
+pr: Write an outline and the first two paragraphs of a five-paragraph argumentative essay in French, with a clear thesis, evidence and formal connectors.
+ex: Thesis || Write a thesis on school uniforms. || Position + reasons || Je pense que l'uniforme scolaire devrait être obligatoire parce qu'il réduit la pression sociale et favorise l'égalité. || Is it arguable?
+ex: Counter || Introduce a counterargument. || Concede || Il est vrai que l'uniforme limite l'expression personnelle. || Now rebut it.
+ex: Rebut || Rebut the counterargument. || Cependant || Cependant, les élèves peuvent s'exprimer par leurs accessoires et leurs activités. || Add evidence.
+ex: Evidence || Introduce a statistic. || Formal phrase || Selon une étude de Statistique Canada, ... || Another phrase?
+p: B || What is une thèse? || The main argument.
+p: B || What is une dissertation? || An essay.
+p: B || What is un contre-argument? || A counterargument.
+p: B || What is une preuve? || Evidence.
+p: B || How many paragraphs in a basic essay? || Five.
+p: I || What goes in the introduction? || Hook, context and thesis.
+p: I || What does il est vrai que... mais introduce? || A concession and rebuttal.
+p: I || Translate: "According to a study..." || Selon une étude...
+p: I || Name two formal connectors. || Néanmoins and par conséquent.
+p: I || What goes in the conclusion? || Restated thesis, summary and final thought.
+p: I || Why avoid slang in an essay? || It's formal writing.
+p: C || Why include a counterargument? || It shows balance and strengthens the argument.
+p: C || Translate: "Some think that phones are useful; however, they distract students." || Certains pensent que les téléphones sont utiles ; cependant, ils distraient les élèves.
+p: C || Write a thesis statement. || Answers vary.
+p: C || Translate: "In sum, we must act now." || En somme, nous devons agir maintenant.
+mis: Writing a thesis that's just a fact | Ignoring counterarguments | Repeating the introduction word for word in the conclusion
+et: State your thesis. | Write one counterargument and rebuttal.
+mc: B || Une thèse is || the main argument | a conclusion only | evidence | a title
+mc: B || Une dissertation is || an essay | a dissertation only | a test | a story
+mc: B || Un contre-argument is || an opposing argument | evidence | a thesis | a hook
+mc: B || Une preuve is || evidence | a proof only in math | a test | a draft
+mc: B || The introduction includes || the thesis | the rebuttal | only evidence | the summary
+mc: B || A basic essay has || five paragraphs | one paragraph | ten paragraphs | two paragraphs
+mc: I || Il est vrai que... mais introduces || a concession and rebuttal | the thesis | a hook | a summary
+mc: I || "According to" is || selon | pendant | depuis | malgré
+mc: I || A formal connector is || néanmoins | genre | ben | ouais
+mc: I || The conclusion should || restate the thesis in new words | copy the introduction | add new arguments | be blank
+mc: C || Including counterarguments || strengthens your argument | weakens it always | is forbidden | is optional slang
+mc: C || "In sum" is || en somme | en plus | en fait | en face
+sa: B || What is une thèse? || The main argument of an essay.
+sa: B || What are the three parts of an essay? || L'introduction, le développement et la conclusion.
+sa: B || What does selon mean? || According to.
+sa: I || What should an introduction include? || A hook, context and a thesis.
+sa: I || Translate: "It's true that homework takes time, but it helps us learn." || Il est vrai que les devoirs prennent du temps, mais ils nous aident à apprendre.
+sa: I || Name two formal connectors. || Néanmoins and par conséquent.
+sa: C || Why include a counterargument in an essay? || It shows balance and makes your argument more convincing.
+sa: C || Write a thesis on starting school later. || Je pense que l'école devrait commencer plus tard parce que les adolescents ont besoin de plus de sommeil.
+=== FSL30.B1 2
+hook: « Il faut que nous agissions maintenant. » Advanced arguments use il faut que + subjonctif to express necessity strongly and formally.
+sc: I can form the subjonctif présent of regular verbs | I can use common irregular subjunctive forms | I can use il faut que + subjonctif in arguments
+v: le subjonctif :: the subjunctive mood
+v: il faut que :: it is necessary that
+v: il est important que :: it is important that
+v: je veux que :: I want (someone) to
+v: bien que :: although (+ subjunctive)
+v: pour que :: so that (+ subjunctive)
+ts: Il faut que... || Grammar for argument || How do I use il faut que + subjonctif?
+tx: Formation (regular): take the ils form of the present, remove -ent, add -e, -es, -e, -ions, -iez, -ent. ¶ • parler: ils parlent → parl- → que je parle, que tu parles, qu'il parle, que nous parlions, que vous parliez, qu'ils parlent. ¶ • finir: ils finissent → finiss- → que je finisse. ¶ • vendre: ils vendent → vend- → que je vende. ¶ Irregular: ¶ • être: que je sois, tu sois, il soit, nous soyons, vous soyez, ils soient. ¶ • avoir: que j'aie, tu aies, il ait, nous ayons, vous ayez, ils aient. ¶ • aller: que j'aille, nous allions. ¶ • faire: que je fasse. ¶ • pouvoir: que je puisse. ¶ • savoir: que je sache. ¶ • vouloir: que je veuille. ¶ Triggers: il faut que, il est important/nécessaire que, je veux que, je souhaite que, bien que, pour que, avant que. ¶ Compare: Il faut recycler (general, infinitive) vs Il faut que nous recyclions (specific subject, subjunctive). ¶ Activity: conjugation practice; transform il faut + infinitive into il faut que + subjonctif; write five recommendations for a school issue using different triggers.
+src: Original activity written for this lesson.
+st: Learn regular subjunctive formation | Learn irregular forms | Learn subjunctive triggers | Transform infinitive sentences | Write recommendations
+org: Déclencheur | Sujet | Verbe au subjonctif | Phrase
+an: How is the subjunctive formed from the ils form? | Which irregular forms are most common? | When do you use il faut + infinitive vs il faut que? | How does the subjunctive make recommendations stronger?
+pr: Write five recommendations for a school or community issue using at least four different subjunctive triggers and two irregular verbs.
+ex: Regular || Conjugate parler for nous in the subjunctive. || nous form like imparfait || que nous parlions || For ils?
+ex: Être || Conjugate être for vous. || Irregular || que vous soyez || For ils?
+ex: Transform || Il faut recycler. → with nous. || il faut que + subjonctif || Il faut que nous recyclions. || With tu?
+ex: Trigger || "Although it's difficult, we must try." || bien que || Bien que ce soit difficile, il faut essayer. || Use pour que.
+p: B || How is the regular subjunctive formed? || Ils form minus -ent plus endings.
+p: B || What are the subjunctive endings? || -e, -es, -e, -ions, -iez, -ent.
+p: B || Conjugate parler for je. || Que je parle.
+p: B || What does il faut que mean? || It is necessary that.
+p: B || Conjugate être for je. || Que je sois.
+p: I || Conjugate finir for il. || Qu'il finisse.
+p: I || Conjugate avoir for nous. || Que nous ayons.
+p: I || Conjugate faire for tu. || Que tu fasses.
+p: I || Conjugate aller for je. || Que j'aille.
+p: I || Translate: "It is important that you (tu) sleep." || Il est important que tu dormes.
+p: I || Name three subjunctive triggers. || Il faut que, je veux que and bien que.
+p: C || Conjugate pouvoir for vous. || Que vous puissiez.
+p: C || Translate: "I want the school to start later." || Je veux que l'école commence plus tard.
+p: C || Translate: "So that students learn better." || Pour que les élèves apprennent mieux.
+p: C || When do you use il faut + infinitive instead? || For general statements without a specific subject.
+mis: Using the indicative after il faut que | Forgetting irregular forms like soit and fasse | Using the subjunctive after je pense que (affirmative)
+et: Conjugate one regular and one irregular verb in the subjunctive. | Write one il faut que sentence.
+mc: B || The regular subjunctive comes from || the ils form | the infinitive | the participle | the future
+mc: B || Subjunctive je ending is || -e | -ais | -ai | -s
+mc: B || Il faut que means || it is necessary that | it seems that | I think that | it's true that
+mc: B || Être for je is || que je sois | que je suis | que je serai | que j'étais
+mc: B || Parler for je is || que je parle | que je parlais | que je parlerai | que je parles
+mc: B || Avoir for il is || qu'il ait | qu'il a | qu'il aura | qu'il avait
+mc: I || Finir for il is || qu'il finisse | qu'il finit | qu'il finira | qu'il finisait
+mc: I || Faire for tu is || que tu fasses | que tu fais | que tu feras | que tu faisais
+mc: I || Aller for je is || que j'aille | que je vais | que j'irai | que j'allais
+mc: I || A subjunctive trigger is || bien que | parce que | je pense que | quand
+mc: C || Pouvoir for vous is || que vous puissiez | que vous pouvez | que vous pourriez | que vous pouviez
+mc: C || "I want the school to start later" is || Je veux que l'école commence plus tard | Je veux que l'école commencera plus tard | Je veux l'école commencer | Je veux que l'école commençait
+sa: B || How is the regular subjunctive formed? || Take the ils present form, remove -ent and add -e, -es, -e, -ions, -iez, -ent.
+sa: B || Conjugate être in the subjunctive for nous. || Que nous soyons.
+sa: B || What does pour que mean? || So that.
+sa: I || Transform: « Il faut manger sainement. » with vous. || Il faut que vous mangiez sainement.
+sa: I || Conjugate faire for nous in the subjunctive. || Que nous fassions.
+sa: I || Translate: "Although it's raining, we're going out." || Bien qu'il pleuve, nous sortons.
+sa: C || Translate: "It is necessary that the government invest in public transit." || Il faut que le gouvernement investisse dans les transports en commun.
+sa: C || Why don't we use the subjunctive after « je pense que »? || In the affirmative it expresses belief, which takes the indicative.
+=== FSL30.C1 1
+hook: A film or song from the francophone world carries language, culture and ideas. Analyzing it in French develops both your language skills and your critical thinking.
+sc: I can identify themes and techniques in a francophone film or song | I can use analytical vocabulary in French | I can support my analysis with examples
+v: le thème :: the theme
+v: le message :: the message
+v: les paroles :: the lyrics
+v: le refrain :: the chorus
+v: la mise en scène :: the staging, direction (in film)
+v: un procédé :: a technique, device
+ts: Analyser une œuvre || Media analysis || How do I analyze a francophone film or song?
+tx: Choose a work (teacher-approved examples): songs: Stromae « Papaoutai » (2013; absence of a father), Angèle « Balance ton quoi » (2019; sexism), Les Cowboys Fringants « Les étoiles filantes » (2004); Coeur de pirate « Comme des enfants » (2008); films suitable for school such as « La guerre des tuques » (1984, Québec), « Monsieur Lazhar » (2011, Québec), or an animated short from the ONF/NFB. ¶ Analysis questions: ¶ • Contexte: Qui ? Quand ? D'où ? ¶ • Thèmes: De quoi parle l'œuvre ? (l'amour, l'identité, la famille, la société) ¶ • Procédés (song): la répétition, le refrain, la métaphore, le contraste, le rythme, la musique. ¶ • Procédés (film): la musique, l'éclairage, les plans (gros plan, plan large), le dialogue, les couleurs. ¶ • Message: Que veut dire l'artiste ? ¶ • Réaction personnelle. ¶ Useful phrases: L'œuvre traite de... ; L'artiste utilise... pour montrer que... ; Par exemple, dans le refrain... ; Cela crée un effet de... ¶ Activity: listen/watch twice; take notes in a chart; discuss in small groups; share one analytical sentence with evidence.
+src: Original activity written for this lesson; teachers should preview works for suitability.
+st: Learn analytical vocabulary | Research context | Watch or listen twice | Identify themes and techniques | Share analysis with evidence
+org: Élément | Exemple de l'œuvre | Effet | Message
+an: What is the main theme? | Which technique was most effective? | How does context shape the meaning? | How did the work make you feel?
+pr: Complete an analysis chart for a francophone song or film with context, themes, three techniques with examples and the message.
+ex: Theme || What theme does « Papaoutai » explore? || Theme || The absence of a father || How does the music contrast with the lyrics?
+ex: Technique || A word repeats in the chorus. Effect? || Repetition || It emphasizes the idea and makes it memorable || Give the phrase.
+ex: Film || A close-up of a character's face. Effect? || gros plan || It shows emotion and creates intimacy || What does a wide shot do?
+ex: Phrase || "The artist uses repetition to show..." || Analytical phrase || L'artiste utilise la répétition pour montrer que... || Finish the sentence.
+p: B || What is le thème? || The theme.
+p: B || What are les paroles? || The lyrics.
+p: B || What is le refrain? || The chorus.
+p: B || What is un procédé? || A technique.
+p: B || What is un gros plan? || A close-up.
+p: I || What is la mise en scène? || The staging or direction.
+p: I || Translate: "The work deals with identity." || L'œuvre traite de l'identité.
+p: I || Name two song techniques. || Repetition and metaphor.
+p: I || Name two film techniques. || Lighting and close-ups.
+p: I || What year was « Papaoutai » released? || 2013.
+p: I || Translate: "This creates an effect of sadness." || Cela crée un effet de tristesse.
+p: C || How can music contrast with lyrics? || Upbeat music with sad lyrics creates tension.
+p: C || Translate: "For example, in the chorus, the singer repeats..." || Par exemple, dans le refrain, le chanteur répète...
+p: C || Why research context? || It helps explain the meaning.
+p: C || Write an analytical sentence about your work. || Answers vary.
+mis: Retelling the plot without analysis | Naming techniques without explaining effects | Giving opinions without examples
+et: Name one theme and one technique. | Explain the effect of one technique.
+mc: B || Le thème is || the theme | the team | the topic only | the title
+mc: B || Les paroles are || the lyrics | the words in a film only | the speakers | the notes
+mc: B || Le refrain is || the chorus | the verse | the bridge | the intro
+mc: B || Un procédé is || a technique | a process only | a product | a procedure
+mc: B || Un gros plan is || a close-up | a wide shot | a big plan | a scene
+mc: B || La mise en scène is || staging/direction | the set only | the script | the actor
+mc: I || "The work deals with" is || L'œuvre traite de | L'œuvre parle à | L'œuvre fait | L'œuvre est
+mc: I || A song technique is || repetition | lighting | close-up | editing
+mc: I || A film technique is || lighting | rhyme | chorus | verse
+mc: I || « Papaoutai » was released in || 2013 | 2003 | 1993 | 2023
+mc: C || Upbeat music with sad lyrics creates || tension or contrast | harmony | silence | nothing
+mc: C || Context helps || explain meaning | replace analysis | avoid examples | shorten work
+sa: B || What does le refrain mean? || The chorus.
+sa: B || What is un procédé? || A technique or device.
+sa: B || What does les paroles mean? || The lyrics.
+sa: I || Translate: "The artist uses metaphors to show love." || L'artiste utilise des métaphores pour montrer l'amour.
+sa: I || What is the effect of a close-up in film? || It shows emotion and creates intimacy.
+sa: I || Name two techniques you might find in a song. || Repetition and contrast.
+sa: C || Translate: "The contrast between the music and the lyrics creates tension." || Le contraste entre la musique et les paroles crée une tension.
+sa: C || Why research the context of a work? || It helps explain the artist's message and choices.
+=== FSL30.C1 2
+hook: Now turn your analysis into a written response: a formal piece that explains, analyzes and evaluates a francophone work with evidence.
+sc: I can write a structured critical response in French | I can integrate quotations and examples | I can evaluate a work using the conditionnel and subjunctive
+v: une critique :: a critique, review
+v: une citation :: a quotation
+v: évaluer :: to evaluate
+v: je recommanderais :: I would recommend
+v: émouvant(e) / touchant(e) :: moving / touching
+v: réussi(e) :: successful, well done
+ts: Ma critique || Writing project || How do I write a response to a francophone film or song?
+tx: Structure (300–400 words): ¶ 1) Introduction: title, artist/director, year, genre, brief context, thesis (your overall evaluation). ¶ 2) Summary (2–3 sentences, no spoilers for films). ¶ 3) Analysis: two themes or techniques with quotations or scene examples, explaining effects. ¶ 4) Evaluation: strengths and weaknesses; who would enjoy it. ¶ 5) Conclusion: final judgment and recommendation. ¶ Integrating quotations: « Dans le refrain, Stromae chante "..." , ce qui montre que... » Use short quotations (a few words); explain them. ¶ Advanced structures: ¶ • Conditionnel: Je recommanderais ce film à ceux qui... ¶ • Subjonctif: Bien que la fin soit triste, ... ; Il faut que tout le monde écoute cette chanson. ¶ • Si + imparfait: Si j'étais le réalisateur, je changerais... ¶ Evaluative vocabulary: émouvant, touchant, original, réussi, captivant, décevant, prévisible, profond. ¶ Activity: draft your critique; peer-edit with a checklist (structure, evidence, advanced grammar, accuracy); revise and publish to a class blog.
+src: Original activity written for this lesson.
+st: Plan the five sections | Draft with quotations and examples | Use advanced structures | Peer-edit with a checklist | Revise and publish
+org: Section | Contenu | Structures avancées
+an: What is your overall evaluation? | Which quotation best supports your analysis? | Which advanced structures did you use? | Who would you recommend the work to?
+pr: Write a 300–400 word critique in French of a francophone film or song with analysis, quotations, evaluation and at least one conditionnel, one subjonctif and one si clause.
+ex: Quotation || Integrate a short quotation. || Quote + explain || Dans le refrain, la chanteuse répète « ... », ce qui souligne sa solitude. || Why keep it short?
+ex: Subjunctive || "Although the film is long, it's captivating." || bien que || Bien que le film soit long, il est captivant. || Use pour que.
+ex: Conditional || "I would recommend this song to teenagers." || recommanderais || Je recommanderais cette chanson aux adolescents. || Add a reason.
+ex: Si || "If I were the director, I would change the ending." || si + imparfait || Si j'étais le réalisateur, je changerais la fin. || Why?
+p: B || What is une critique? || A review or critique.
+p: B || What is une citation? || A quotation.
+p: B || What does émouvant mean? || Moving.
+p: B || What does réussi mean? || Successful, well done.
+p: B || What does décevant mean? || Disappointing.
+p: I || Translate: "I would recommend this film." || Je recommanderais ce film.
+p: I || Translate: "Although the ending is sad..." || Bien que la fin soit triste...
+p: I || What goes in the introduction? || Title, artist, year, context and thesis.
+p: I || Why avoid spoilers? || So readers can enjoy the work.
+p: I || What does prévisible mean? || Predictable.
+p: I || How long should quotations be? || Short, a few words.
+p: C || Translate: "If I were the singer, I would add a verse." || Si j'étais le chanteur, j'ajouterais un couplet.
+p: C || Translate: "It is necessary that everyone see this film." || Il faut que tout le monde voie ce film.
+p: C || Why explain quotations after using them? || To connect evidence to your analysis.
+p: C || Write a concluding recommendation. || Answers vary.
+mis: Long quotations with no explanation | Summary without evaluation | Using the indicative after bien que
+et: Integrate one quotation with explanation. | Write one sentence with a subjunctive.
+mc: B || Une critique is || a review | a criticism only | a quotation | a summary
+mc: B || Une citation is || a quotation | a summary | a city | a citation ticket
+mc: B || Émouvant means || moving | boring | funny | long
+mc: B || Réussi means || well done | failed | finished | repeated
+mc: B || Décevant means || disappointing | deceiving only | delightful | decent
+mc: B || Prévisible means || predictable | preview | previous | surprising
+mc: I || "I would recommend" is || je recommanderais | je recommanderai | je recommandais | je recommande
+mc: I || "Although the ending is sad" is || Bien que la fin soit triste | Bien que la fin est triste | Bien que la fin sera triste | Bien que la fin était triste
+mc: I || Quotations should be || short and explained | long and unexplained | avoided | in English
+mc: I || The introduction includes || the thesis | only the ending | all quotations | the conclusion
+mc: C || "If I were the singer, I would add" is || Si j'étais le chanteur, j'ajouterais | Si je serais le chanteur, j'ajouterais | Si j'étais le chanteur, j'ajouterai | Si je suis le chanteur, j'ajouterais
+mc: C || "Everyone must see this film" is || Il faut que tout le monde voie ce film | Il faut que tout le monde voit ce film | Il faut tout le monde voir | Il faut que tout le monde verra
+sa: B || What is une critique? || A review or critique of a work.
+sa: B || What does touchant mean? || Touching.
+sa: B || What does captivant mean? || Captivating.
+sa: I || Translate: "I would recommend this song to my friends." || Je recommanderais cette chanson à mes amis.
+sa: I || What should follow a quotation in your critique? || An explanation of how it supports your analysis.
+sa: I || Translate: "Although the film is long, it is captivating." || Bien que le film soit long, il est captivant.
+sa: C || Translate: "If I were the director, I would show more of the city." || Si j'étais le réalisateur, je montrerais plus la ville.
+sa: C || Translate: "It is important that young people listen to this message." || Il est important que les jeunes écoutent ce message.
+=== FSL30.D1 1
+hook: Presenting formally in French means planning your structure, choosing a formal register and preparing visuals that support, not replace, your speech.
+sc: I can plan a formal presentation in French | I can use formal register and transition phrases | I can create effective visual supports
+v: un exposé :: a presentation (school)
+v: le registre soutenu :: formal register
+v: une diapositive :: a slide
+v: le plan :: the outline
+v: passons maintenant à... :: let's now move on to...
+v: pour conclure :: to conclude
+ts: Préparer un exposé || Presentation planning || How do I prepare a formal presentation in French?
+tx: Choose a topic connected to the course (e.g. l'environnement, le bilinguisme, la technologie, une région francophone, un enjeu social). ¶ Structure (5 minutes): ¶ 1) Introduction: greeting, topic, why it matters, plan (« D'abord, je parlerai de... ensuite... enfin... »). ¶ 2) Body: 2–3 sections with facts, examples and sources. ¶ 3) Conclusion: summary, opinion, call to action or question. ¶ 4) Questions. ¶ Formal register: vous, no slang, complete sentences, varied vocabulary; avoid « genre », « ben », « tsé ». ¶ Transitions: Tout d'abord... ; Passons maintenant à... ; En ce qui concerne... ; D'autre part... ; Pour conclure... ; Je vous remercie de votre attention. ¶ Visuals: one idea per slide; keywords, images, charts; maximum about 6 lines; cite sources; large font. ¶ Notes: cue cards with keywords; practise aloud and time yourself. ¶ Pronunciation: practise difficult words; record yourself. ¶ Activity: choose a topic, write a plan, create 6–8 slides, write cue cards and do a timed rehearsal with a partner.
+src: Original activity written for this lesson.
+st: Choose a topic | Write a plan with transitions | Research facts and sources | Create slides and cue cards | Rehearse and time yourself
+org: Partie | Contenu | Transition | Diapositive
+an: Why does your topic matter? | Which transitions will guide your audience? | How do your slides support your speech? | What did your rehearsal reveal?
+pr: Submit your presentation plan, 6–8 slides with sources and your cue cards, plus notes from a timed rehearsal.
+ex: Plan || Announce your plan. || futur simple || D'abord, je parlerai des causes ; ensuite, des conséquences ; enfin, des solutions. || Why announce it?
+ex: Transition || Move to section two. || Formal transition || Passons maintenant à la deuxième partie : les conséquences. || Another phrase?
+ex: Register || Fix: « Genre, c'est vraiment important, tsé. » || Formal || C'est un sujet très important. || Why avoid slang?
+ex: Slide || A slide has 15 lines of text. Fix? || Keywords || Reduce to about 6 keywords and add an image || Why?
+p: B || What is un exposé? || A presentation.
+p: B || What is une diapositive? || A slide.
+p: B || What is le registre soutenu? || Formal register.
+p: B || What is le plan? || The outline.
+p: B || Translate: "To conclude..." || Pour conclure...
+p: I || Translate: "Let's now move on to..." || Passons maintenant à...
+p: I || Translate: "Thank you for your attention." || Je vous remercie de votre attention.
+p: I || How many lines per slide, roughly? || About six.
+p: I || What should cue cards have? || Keywords.
+p: I || Name a slang word to avoid. || Genre (also ben or tsé).
+p: I || Translate: "Regarding the environment..." || En ce qui concerne l'environnement...
+p: C || Why announce the plan in the introduction? || It helps the audience follow.
+p: C || Translate: "First, I will talk about the causes." || Tout d'abord, je parlerai des causes.
+p: C || Why record a rehearsal? || To check pronunciation and timing.
+p: C || Write your introduction's first two sentences. || Answers vary.
+mis: Reading slides word for word | Using informal language | Overloading slides with text
+et: Announce your plan in French. | Give one formal transition.
+mc: B || Un exposé is || a presentation | an exhibit | an exposure | a test
+mc: B || Une diapositive is || a slide | a diagram | a speech | a poster
+mc: B || Registre soutenu is || formal register | slang | casual speech | a song
+mc: B || Le plan is || the outline | the plane | the map | the slide
+mc: B || "To conclude" is || pour conclure | pour commencer | pour exemple | pour moi
+mc: B || "Thank you for your attention" is || Je vous remercie de votre attention | Merci pour écouter | Je te remercie | Merci attention
+mc: I || "Let's now move on to" is || Passons maintenant à | Allons maintenant | Partons à | Passer à
+mc: I || Slides should have about || 6 lines | 20 lines | 0 lines | 50 lines
+mc: I || Cue cards should have || keywords | full scripts | nothing | drawings only
+mc: I || A slang word to avoid is || genre | cependant | néanmoins | ensuite
+mc: C || Announcing the plan helps || the audience follow | fill time | confuse | avoid questions
+mc: C || "First, I will talk about" is || Tout d'abord, je parlerai de | Tout d'abord, je parlais de | D'abord, j'ai parlé | Premièrement, je parle de hier
+sa: B || What is un exposé? || A (school) presentation.
+sa: B || What is le registre soutenu? || Formal register.
+sa: B || How do you say "to conclude"? || Pour conclure.
+sa: I || Translate: "Let's now move on to the solutions." || Passons maintenant aux solutions.
+sa: I || What should your cue cards contain? || Keywords, not full sentences.
+sa: I || Why avoid slang in a formal presentation? || It isn't appropriate for formal register.
+sa: C || Write an introduction that announces a three-part plan. || D'abord, je présenterai le problème ; ensuite, ses causes ; enfin, des solutions.
+sa: C || Why should slides have only keywords and images? || So the audience listens to you rather than reading.
+=== FSL30.D1 2
+hook: « Merci pour votre question. C'est une excellente question... » Presenting is half the work; answering questions confidently in French shows real fluency.
+sc: I can deliver a formal presentation in French | I can understand and answer audience questions | I can use strategies when I don't know an answer
+v: une question :: a question
+v: répondre :: to answer
+v: reformuler :: to rephrase
+v: Pourriez-vous répéter ? :: Could you repeat?
+v: Si je comprends bien... :: If I understand correctly...
+v: Je n'en suis pas certain(e) :: I'm not certain about that
+ts: Présenter et répondre || Formal presentation || How do I present and answer questions in French?
+tx: Delivery: ¶ • Eye contact; steady pace; pause after key points. ¶ • Voice: clear pronunciation; vary tone. ¶ • Body: stand straight; natural gestures; don't read slides. ¶ • Time: 5 minutes; watch the clock. ¶ Answering questions: ¶ 1) Listen to the whole question. ¶ 2) Thank the person: « Merci pour votre question. » ¶ 3) Rephrase to check: « Si je comprends bien, vous demandez si... » ¶ 4) Answer briefly with a reason or example. ¶ 5) Check: « Est-ce que cela répond à votre question ? » ¶ When you don't understand: « Pourriez-vous répéter, s'il vous plaît ? » / « Pourriez-vous reformuler ? » ¶ When you don't know: « C'est une bonne question. Je n'en suis pas certain(e), mais je pense que... » / « Je vais vérifier et je vous répondrai. » ¶ Audience: ask at least one question per presentation using formal register: « Pourriez-vous expliquer... ? », « Selon vous, ... ? » ¶ Evaluation rubric: content, organization, language accuracy, register, delivery, answering questions. ¶ Activity: deliver your presentation; answer at least two questions; complete self- and peer-evaluations.
+src: Original activity written for this lesson.
+st: Review delivery strategies | Practise answering questions | Learn phrases for clarifying | Deliver the presentation | Answer questions and evaluate
+org: Critère | Auto-évaluation | Évaluation des pairs | Objectif
+an: How confident did you feel delivering? | Which question was hardest, and how did you respond? | Which strategy helped when you didn't understand? | What will you improve next time?
+pr: Deliver a 5-minute formal presentation in French, answer at least two audience questions, and submit a self-evaluation with the rubric.
+ex: Rephrase || Rephrase a question about costs. || Si je comprends bien || Si je comprends bien, vous demandez combien cela coûterait ? || Then answer.
+ex: Unknown || You don't know the answer. Respond. || Honest + attempt || C'est une bonne question. Je n'en suis pas certain(e), mais je pense que... || Offer to check.
+ex: Clarify || You didn't hear the question. || Polite request || Pourriez-vous répéter, s'il vous plaît ? || Ask to rephrase.
+ex: Ask || Ask the presenter a formal question. || Formal || Pourriez-vous expliquer pourquoi cette solution est la meilleure ? || Use selon vous.
+p: B || What does répondre mean? || To answer.
+p: B || What does reformuler mean? || To rephrase.
+p: B || Translate: "Could you repeat?" || Pourriez-vous répéter ?
+p: B || Translate: "Thank you for your question." || Merci pour votre question.
+p: B || What does Si je comprends bien mean? || If I understand correctly.
+p: I || Translate: "I'm not certain about that." || Je n'en suis pas certain(e).
+p: I || Translate: "Does that answer your question?" || Est-ce que cela répond à votre question ?
+p: I || Translate: "I will check and get back to you." || Je vais vérifier et je vous répondrai.
+p: I || Name two delivery tips. || Eye contact and steady pace.
+p: I || Translate: "In your opinion...?" (formal) || Selon vous... ?
+p: I || Why rephrase a question? || To check understanding.
+p: C || Translate: "Could you explain why...?" || Pourriez-vous expliquer pourquoi... ?
+p: C || Why is honesty better than guessing when you don't know? || It maintains credibility.
+p: C || Translate: "That's an excellent question; in my opinion..." || C'est une excellente question ; à mon avis...
+p: C || Write an answer to a likely question about your topic. || Answers vary.
+mis: Answering before the question is finished | Pretending to know an answer | Switching to English when stuck
+et: Use one clarifying phrase. | Answer one question with a reason.
+mc: B || Répondre means || to answer | to ask | to repeat | to rephrase
+mc: B || Reformuler means || to rephrase | to reform | to repeat | to respond
+mc: B || "Could you repeat?" is || Pourriez-vous répéter ? | Pouvez-tu répéter ? | Répète-vous ? | Pourrais-tu répéter vous ?
+mc: B || "Thank you for your question" is || Merci pour votre question | Merci à question | Merci de ta question vous | Question merci
+mc: B || Si je comprends bien means || if I understand correctly | if I'm right | if I agree | if I know
+mc: B || Before answering, || listen to the whole question | interrupt | look away | switch to English
+mc: I || "I'm not certain about that" is || Je n'en suis pas certain | Je ne suis pas certain de ça en | Je suis pas certain en | Je ne certain pas
+mc: I || "Does that answer your question?" is || Est-ce que cela répond à votre question ? | Ça répond à toi ? | Répondez-vous ? | Est-ce que question répond ?
+mc: I || "I will check" is || Je vais vérifier | Je vérifiais | J'ai vérifié | Je vérifie hier
+mc: I || "In your opinion" (formal) is || Selon vous | Selon toi vous | À ton avis vous | Pour toi
+mc: C || "Could you explain why?" is || Pourriez-vous expliquer pourquoi ? | Pouvez-tu expliquer pourquoi ? | Pourrais-vous expliquer ? | Expliquez pourquoi tu ?
+mc: C || When you don't know, || be honest and offer to check | guess confidently | ignore the question | leave
+sa: B || What does reformuler mean? || To rephrase.
+sa: B || How do you thank someone for a question? || Merci pour votre question.
+sa: B || How do you politely ask someone to repeat? || Pourriez-vous répéter, s'il vous plaît ?
+sa: I || Translate: "If I understand correctly, you are asking whether..." || Si je comprends bien, vous demandez si...
+sa: I || What should you say if you don't know an answer? || C'est une bonne question ; je n'en suis pas certain(e), mais je vais vérifier.
+sa: I || Name two delivery strategies. || Eye contact and pausing after key points.
+sa: C || Ask a presenter a formal question about their solution. || Pourriez-vous expliquer comment cette solution fonctionnerait dans notre école ?
+sa: C || Why should you rephrase a question before answering? || To check that you understood it correctly.
