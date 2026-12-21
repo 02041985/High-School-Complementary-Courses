@@ -1,0 +1,456 @@
+=== SOC20.A1 1
+hook: Why do schools exist? Who benefits from them? What do grades mean to students? Three sociological perspectives give three different answers.
+sc: I can describe functionalism, conflict theory and symbolic interactionism | I can compare the questions each perspective asks | I can apply the perspectives to everyday institutions
+v: sociology :: The study of society, social relationships and institutions.
+v: functionalism :: A perspective viewing society as parts working together for stability.
+v: conflict theory :: A perspective viewing society as shaped by inequality and competition for resources and power.
+v: symbolic interactionism :: A perspective focusing on how people create meaning through everyday interactions and symbols.
+v: macro level :: Looking at large-scale social structures.
+v: micro level :: Looking at small-scale, face-to-face interactions.
+ts: Three Lenses || Sociological theory || How do the three major perspectives compare?
+tx: Functionalism (Émile Durkheim, Talcott Parsons): society is like a body; each part (family, education, religion, economy) has functions that keep society stable. Manifest functions are intended; latent functions are unintended (school teaches math — manifest; school provides childcare and friendships — latent). Macro level. ¶ Conflict theory (Karl Marx; later feminist and critical race theorists): society is shaped by groups competing for power and resources; institutions often benefit those in power. Asks: who benefits? who is disadvantaged? Macro level. ¶ Symbolic interactionism (George Herbert Mead, Herbert Blumer, Erving Goffman): people create meaning through symbols (words, gestures, clothing) and interactions; our sense of self forms through others' reactions. Micro level. ¶ Example — school: functionalist: teaches skills and norms; conflict: unequal funding and streaming reproduce inequality; interactionist: labels like "gifted" or "troublemaker" shape students' self-image (labelling theory). ¶ Activity: apply all three perspectives to three institutions (family, sport, social media) in a comparison chart.
+src: Original activity written for this lesson; theory from introductory sociology sources.
+st: Learn functionalism | Learn conflict theory | Learn symbolic interactionism | Compare macro and micro levels | Apply all three to three institutions
+org: Institution | Functionalist view | Conflict view | Interactionist view
+an: Which perspective best explains school, in your opinion? | What does each perspective miss? | How do macro and micro views differ? | Why do sociologists use more than one perspective?
+pr: Complete a comparison chart applying all three perspectives to three institutions and write a paragraph on which perspective you find most useful and why.
+ex: Manifest vs latent || What's a latent function of sports teams? || Unintended || Building friendships and community identity || What's the manifest function?
+ex: Conflict || Apply conflict theory to professional sports. || Who benefits? || Owners profit; ticket prices exclude lower-income fans || What would functionalism say?
+ex: Interactionism || What does a team jersey symbolize? || Meaning || Belonging and group identity || How do fans interact through it?
+ex: Level || Is studying a conversation between friends macro or micro? || Scale || Micro || Which perspective fits?
+p: B || What is sociology? || The study of society and social relationships.
+p: B || What is functionalism? || Society as parts working together for stability.
+p: B || What is conflict theory? || Society shaped by inequality and power struggles.
+p: B || What is symbolic interactionism? || Meaning created through everyday interactions.
+p: B || What is the micro level? || Small-scale interactions.
+p: I || Who is associated with functionalism? || Émile Durkheim.
+p: I || Who is associated with conflict theory? || Karl Marx.
+p: I || Who is associated with symbolic interactionism? || George Herbert Mead.
+p: I || What is a manifest function? || An intended function.
+p: I || What is a latent function? || An unintended function.
+p: I || What question does conflict theory ask? || Who benefits?
+p: C || How would each perspective view social media? || Functionalist: connects people; conflict: platforms profit from users' data; interactionist: likes and profiles shape identity.
+p: C || What is labelling theory? || Labels given by others shape self-image and behaviour.
+p: C || What does functionalism tend to overlook? || Inequality and conflict.
+p: C || Why use multiple perspectives? || Each reveals different parts of society.
+mis: Thinking one perspective is completely right | Confusing macro and micro levels | Thinking conflict theory is only about violence
+et: Describe each perspective in one sentence. | Apply one perspective to school.
+mc: B || Sociology studies || society and social relationships | rocks | the mind only | plants
+mc: B || Functionalism sees society as || parts working together | constant conflict | individual meanings only | random
+mc: B || Conflict theory focuses on || inequality and power | stability | symbols | harmony
+mc: B || Symbolic interactionism focuses on || meaning in interactions | large structures | economics only | biology
+mc: B || Micro level is || small-scale interaction | large structures | global trade | government
+mc: B || Durkheim is linked to || functionalism | conflict theory | interactionism | psychology
+mc: I || Marx is linked to || conflict theory | functionalism | interactionism | behaviourism
+mc: I || Mead is linked to || symbolic interactionism | conflict theory | functionalism | economics
+mc: I || A latent function is || unintended | intended | harmful always | illegal
+mc: I || Conflict theory asks || who benefits? | how is it stable? | what does it mean? | when did it start?
+mc: C || Labelling theory says labels || shape self-image | have no effect | are always positive | are only legal
+mc: C || Functionalism tends to overlook || inequality | stability | institutions | functions
+sa: B || What is functionalism? || A perspective viewing society as parts working together for stability.
+sa: B || What is conflict theory? || A perspective viewing society as shaped by inequality and power struggles.
+sa: B || What is symbolic interactionism? || A perspective focusing on meaning created through everyday interactions.
+sa: I || What is the difference between manifest and latent functions? || Manifest functions are intended; latent functions are unintended.
+sa: I || Which perspective works at the micro level? || Symbolic interactionism.
+sa: I || Who is associated with conflict theory? || Karl Marx.
+sa: C || How might a conflict theorist view school streaming? || It can reproduce inequality by giving some students fewer opportunities.
+sa: C || Why do sociologists use more than one perspective? || Each perspective reveals different parts of social life.
+=== SOC20.A1 2
+hook: Youth vaping, homelessness, cyberbullying: social issues look different depending on the lens. Applying a theory helps you explain causes and imagine solutions.
+sc: I can define a social issue | I can analyze a social issue using a sociological theory | I can propose solutions based on that analysis
+v: social issue :: A problem affecting many people that has social causes.
+v: sociological imagination :: C. Wright Mills's idea of connecting personal troubles to public issues.
+v: personal trouble :: A problem experienced by an individual.
+v: public issue :: A problem rooted in society's structure.
+v: evidence :: Data, research or examples supporting an argument.
+v: social policy :: Government or organizational actions to address social issues.
+ts: Analyze an Issue || Applied sociology || How do I analyze a social issue with a theory?
+tx: Sociological imagination (C. Wright Mills, 1959): one person losing a job is a personal trouble; when thousands lose jobs, it's a public issue with structural causes. ¶ Analysis steps: ¶ 1) Define the issue precisely (e.g. youth vaping in Canada). ¶ 2) Gather evidence: statistics from reliable sources (Statistics Canada, Health Canada, academic research). ¶ 3) Choose a perspective: ¶ • Functionalist: what dysfunction exists? what functions might the behaviour serve (belonging)? ¶ • Conflict: who profits? who is harmed? (e.g. companies marketing flavours to youth). ¶ • Interactionist: what meanings and labels? (e.g. vaping as "cool" on social media). ¶ 4) Explain causes using the perspective. ¶ 5) Propose solutions linked to the analysis (e.g. conflict view → regulate marketing; interactionist view → peer-led campaigns changing meanings). ¶ 6) Consider limitations. ¶ Activity: choose an issue, analyze it with one perspective (and briefly with a second), and present a 3-minute analysis with evidence and solutions.
+src: Original activity written for this lesson; students should use current data from Statistics Canada, Health Canada or similar reliable sources.
+st: Define a social issue | Gather reliable evidence | Apply a sociological perspective | Explain causes | Propose and evaluate solutions
+org: Issue | Evidence | Perspective | Causes | Solutions
+an: How does the sociological imagination change how you see your issue? | How did your chosen perspective shape your solutions? | What would a second perspective add? | What are the limitations of your analysis?
+pr: Present a 3-minute analysis of a social issue using one sociological perspective, with evidence, causes, solutions and limitations.
+ex: Troubles vs issues || One student can't afford textbooks vs 30% of students can't. || Mills || The first is a personal trouble; the second is a public issue || What structural causes might exist?
+ex: Conflict || Apply conflict theory to fast fashion. || Who benefits? || Companies profit; low-paid workers and the environment bear costs || What solution follows?
+ex: Interactionist || Apply interactionism to cyberbullying. || Meanings || Anonymous online settings change norms and labels || What solution follows?
+ex: Statistic || If 15% of 2,000 students vape, how many? || 0.15 × 2,000 || 300 students || What does the number suggest?
+p: B || What is a social issue? || A widespread problem with social causes.
+p: B || Who described the sociological imagination? || C. Wright Mills.
+p: B || What is a personal trouble? || An individual's problem.
+p: B || What is a public issue? || A problem rooted in society's structure.
+p: B || What is social policy? || Actions to address social issues.
+p: I || Name a reliable Canadian data source. || Statistics Canada.
+p: I || What does a conflict analysis ask? || Who benefits and who is harmed?
+p: I || What does an interactionist analysis examine? || Meanings and labels.
+p: I || What does a functionalist analysis examine? || Functions and dysfunctions.
+p: I || 20% of 1,500 people? || 300.
+p: I || Why gather evidence? || To support the analysis.
+p: C || How do perspectives shape solutions? || Different causes suggest different solutions.
+p: C || Why consider limitations? || No single analysis explains everything.
+p: C || Apply functionalism to youth gangs. || They may provide belonging and status when other institutions fail.
+p: C || Turn a personal trouble into a public issue. || Answers vary.
+mis: Blaming only individuals for social issues | Using unreliable data | Proposing solutions unrelated to the analysis
+et: Explain the sociological imagination. | Apply one perspective to an issue.
+mc: B || A social issue has || social causes | only personal causes | no causes | natural causes only
+mc: B || The sociological imagination was described by || C. Wright Mills | Durkheim | Mead | Marx
+mc: B || A personal trouble is || an individual's problem | a public issue | a law | a policy
+mc: B || A public issue is || rooted in social structure | individual only | imaginary | private
+mc: B || Social policy is || action on social issues | a personal choice | a theory | a perspective
+mc: B || A reliable data source is || Statistics Canada | a random post | a rumour | an ad
+mc: I || Conflict analysis asks || who benefits | what it means | how it functions | when it started
+mc: I || Interactionism examines || meanings and labels | economics | structures | functions
+mc: I || Functionalism examines || functions and dysfunctions | only meanings | only power | only labels
+mc: I || 20% of 1,500 is || 300 | 200 | 150 | 30
+mc: C || Perspectives shape solutions because || they identify different causes | they're identical | they're random | they're laws
+mc: C || Functionalism might say gangs || provide belonging | have no function | are only about money | are always harmless
+sa: B || What is the sociological imagination? || Connecting personal troubles to larger public issues.
+sa: B || What is a social issue? || A problem affecting many people that has social causes.
+sa: B || What is a public issue? || A problem rooted in society's structure.
+sa: I || Name a reliable source for Canadian social data. || Statistics Canada.
+sa: I || What question does conflict theory ask about an issue? || Who benefits and who is harmed?
+sa: I || If 12% of 2,500 teens report cyberbullying, how many is that? || 300.
+sa: C || How might different perspectives lead to different solutions? || Each identifies different causes, so solutions target different things.
+sa: C || Why should an analysis include limitations? || No single perspective explains everything about an issue.
+=== SOC20.B1 1
+hook: You learned your language, manners and values from somewhere. Socialization is the lifelong process of learning to be a member of society.
+sc: I can define socialization | I can identify the main agents of socialization | I can explain how agents influence identity and behaviour
+v: socialization :: The lifelong process of learning the norms, values and roles of society.
+v: agent of socialization :: A person, group or institution that teaches social norms.
+v: norm :: An expected behaviour in a group.
+v: value :: A shared belief about what is important.
+v: primary socialization :: Early learning in childhood, mainly from family.
+v: secondary socialization :: Later learning from school, peers, work and media.
+ts: Learning Society || Socialization study || What are the agents of socialization?
+tx: Main agents: ¶ • Family: language, values, religion, gender roles; primary socialization. ¶ • School: knowledge, schedules, rules, competition and cooperation; the "hidden curriculum" (unwritten lessons like punctuality and obedience). ¶ • Peers: belonging, fashion, slang; especially strong in adolescence. ¶ • Media: images of success, beauty and relationships; increasingly social media. ¶ • Religion and community: values, rituals. ¶ • Workplace: job norms and professional identity. ¶ Resocialization: learning new norms in a new setting (moving countries, joining the military). ¶ Charles Horton Cooley's "looking-glass self": we see ourselves through how we think others see us. ¶ Mead: the "I" (spontaneous self) and the "me" (social self). ¶ Cases of extreme isolation (e.g. children raised with little human contact) show how essential socialization is to language and social development. ¶ Activity: create a personal "socialization map" showing what you learned from each agent; compare with a partner; discuss which agent is most powerful at your age.
+src: Original activity written for this lesson; theory from introductory sociology sources.
+st: Define socialization | Learn the main agents | Learn the looking-glass self | Create a personal socialization map | Compare and discuss
+org: Agent | Norms or values learned | Example | Influence today (1–5)
+an: Which agent shaped you most as a child? Now? | What is the hidden curriculum at your school? | How does the looking-glass self work in your life? | When might resocialization happen?
+pr: Create a personal socialization map with examples from at least five agents and write a reflection on which agent is most influential now and why.
+ex: Hidden curriculum || What does lining up for assemblies teach? || Unwritten lesson || Order, patience and following rules || Name another.
+ex: Looking-glass || A teacher praises your art; you start seeing yourself as an artist. Concept? || Cooley || The looking-glass self || How could it work negatively?
+ex: Resocialization || A family moves to a new country. Example? || New norms || Learning new customs, language and school routines || What makes it hard?
+ex: Primary || Which agent provides primary socialization? || Early childhood || The family || Which agents are secondary?
+p: B || What is socialization? || Learning society's norms, values and roles.
+p: B || What is an agent of socialization? || A person or group that teaches social norms.
+p: B || What is a norm? || An expected behaviour.
+p: B || What is a value? || A shared belief about what's important.
+p: B || What is primary socialization? || Early learning mainly from family.
+p: I || Name four agents of socialization. || Family, school, peers and media.
+p: I || What is the hidden curriculum? || Unwritten lessons taught by school.
+p: I || What is the looking-glass self? || Seeing ourselves through others' views.
+p: I || Who proposed the looking-glass self? || Charles Horton Cooley.
+p: I || What is resocialization? || Learning new norms in a new setting.
+p: I || Which agent is especially strong in adolescence? || Peers.
+p: C || What do isolation cases show? || Socialization is essential for development.
+p: C || What are Mead's "I" and "me"? || The spontaneous self and the social self.
+p: C || How has social media changed socialization? || It spreads norms quickly and widely.
+p: C || Which agent influences you most now? || Answers vary.
+mis: Thinking socialization ends in childhood | Thinking we choose all our values freely | Ignoring the hidden curriculum
+et: Name three agents and one lesson from each. | Explain the looking-glass self.
+mc: B || Socialization is || learning society's norms | a party | a law | a genetic trait
+mc: B || An agent of socialization || teaches norms | is a spy | is a law | is a gene
+mc: B || A norm is || an expected behaviour | a law always | a gene | a value only
+mc: B || A value is || a shared belief about importance | a price | a law | a norm only
+mc: B || Primary socialization comes mainly from || family | work | media | government
+mc: B || Peers are especially strong in || adolescence | infancy | old age | never
+mc: I || The hidden curriculum is || unwritten school lessons | secret tests | homework | textbooks
+mc: I || The looking-glass self was proposed by || Cooley | Marx | Durkheim | Mills
+mc: I || Resocialization happens when || entering a new setting | sleeping | eating | studying
+mc: I || Secondary socialization includes || school and peers | only family | genes | instincts
+mc: C || Isolation cases show socialization is || essential | unnecessary | harmful | optional
+mc: C || Mead's "me" is || the social self | the spontaneous self | the body | a gene
+sa: B || What is socialization? || The lifelong process of learning the norms, values and roles of society.
+sa: B || What is primary socialization? || Early learning in childhood, mainly from family.
+sa: B || Name four agents of socialization. || Family, school, peers and media.
+sa: I || What is the hidden curriculum? || Unwritten lessons school teaches, such as punctuality and obedience.
+sa: I || What is the looking-glass self? || Seeing ourselves through how we think others see us.
+sa: I || What is resocialization? || Learning new norms when entering a new setting.
+sa: C || What do cases of extreme isolation show? || Socialization is essential for language and social development.
+sa: C || How has social media changed socialization for teens? || It spreads norms and images widely and quickly, increasing media influence.
+=== SOC20.B1 2
+hook: You scroll past hundreds of images a day. Each one carries messages about what's normal, attractive, successful or cool. Media is one of the most powerful agents of socialization today.
+sc: I can analyze how media teaches norms and values | I can identify representation and stereotypes in media | I can evaluate media's influence using evidence
+v: media literacy :: The ability to access, analyze, evaluate and create media.
+v: representation :: How groups are portrayed in media.
+v: stereotype :: A simplified, generalized image of a group.
+v: algorithm :: A set of rules a platform uses to decide what content you see.
+v: gatekeeping :: Deciding what information reaches the public.
+v: cultivation theory :: The idea that heavy media exposure shapes people's view of reality.
+ts: Media Messages || Media analysis || How does media act as an agent of socialization?
+tx: Key questions for media analysis: ¶ 1) Who created this message, and why? ¶ 2) What techniques attract attention (music, editing, celebrities)? ¶ 3) What values and norms are shown? ¶ 4) Who is represented, and how? Who is missing? ¶ 5) How might different people interpret it? ¶ Theories: ¶ • Cultivation theory (George Gerbner): heavy TV viewers may see the world as more dangerous ("mean world syndrome"). ¶ • Social learning (Albert Bandura): we imitate behaviours we see rewarded. ¶ • Algorithms create "filter bubbles" and "echo chambers" by showing content similar to what we already engage with. ¶ Representation: underrepresentation or stereotyped portrayals of groups (gender, ethnicity, disability, age) can shape how people see themselves and others. ¶ Activity: analyze three media texts (an ad, a music video or show clip, and your own social media feed for one day) using the five questions; count representation (e.g. who speaks, who is the hero); present findings.
+src: Original activity written for this lesson; questions adapted from common media literacy frameworks.
+st: Learn the five media literacy questions | Learn cultivation and social learning theories | Understand algorithms and filter bubbles | Analyze three media texts | Present findings
+org: Media text | Creator and purpose | Values shown | Representation | Missing voices
+an: What norms did your media texts teach? | Who was represented, and who was missing? | How might your feed create a filter bubble? | How can media literacy protect you?
+pr: Analyze three media texts using the five questions, include representation counts and write a 400-word report on media as an agent of socialization.
+ex: Purpose || A sports drink ad shows athletes winning. Purpose and value? || Persuade || Sell drinks; values success and fitness || What's missing?
+ex: Count || In 20 ads, 16 show thin models. Percentage? || 16 ÷ 20 || 80% || What norm might this teach?
+ex: Algorithm || You watch one fitness video and see many more. Why? || Algorithm || The platform recommends similar content to keep you engaged || What's the risk?
+ex: Cultivation || A heavy news viewer overestimates crime. Theory? || Gerbner || Cultivation theory (mean world syndrome) || What data could correct it?
+p: B || What is media literacy? || Ability to access, analyze, evaluate and create media.
+p: B || What is representation? || How groups are portrayed in media.
+p: B || What is a stereotype? || A simplified image of a group.
+p: B || What is an algorithm? || Rules deciding what content you see.
+p: B || What is gatekeeping? || Deciding what information reaches the public.
+p: I || What is cultivation theory? || Heavy media exposure shapes views of reality.
+p: I || Who developed cultivation theory? || George Gerbner.
+p: I || What is social learning? || Imitating behaviours we see rewarded.
+p: I || What is a filter bubble? || Seeing mostly content that matches your views.
+p: I || 12 of 30 characters are women. Percentage? || 40%.
+p: I || Name one media literacy question. || Who created this message, and why?
+p: C || How can underrepresentation affect viewers? || It can shape self-image and views of others.
+p: C || How do algorithms differ from traditional gatekeepers? || They personalize content automatically.
+p: C || How can you burst a filter bubble? || Seek diverse sources deliberately.
+p: C || Analyze one ad's values. || Answers vary.
+mis: Thinking media has no effect on you | Thinking all media is equally reliable | Ignoring who is missing from media
+et: Ask two media literacy questions about an ad. | Explain a filter bubble.
+mc: B || Media literacy is || analyzing and evaluating media | watching TV | posting often | avoiding media
+mc: B || Representation is || how groups are portrayed | a vote | a contract | a law
+mc: B || A stereotype is || a simplified image | an accurate portrait | a statistic | a law
+mc: B || An algorithm || decides what content you see | is a person | is an ad | is a law
+mc: B || Gatekeeping || decides what reaches the public | opens gates | is a sport | is a law
+mc: B || Social learning involves || imitating rewarded behaviour | genetics | dreams | isolation
+mc: I || Cultivation theory was developed by || Gerbner | Bandura | Cooley | Marx
+mc: I || Mean world syndrome is linked to || cultivation theory | social learning | functionalism | labelling
+mc: I || A filter bubble shows || similar content | diverse content | no content | only ads
+mc: I || 12 of 30 is || 40% | 12% | 30% | 25%
+mc: C || Underrepresentation can affect || self-image | nothing | weather | genes
+mc: C || To burst a filter bubble, || seek diverse sources | watch more of the same | log off forever | trust one source
+sa: B || What is media literacy? || The ability to access, analyze, evaluate and create media.
+sa: B || What is representation in media? || How groups are portrayed in media.
+sa: B || What is an algorithm on social media? || Rules a platform uses to decide what content you see.
+sa: I || What is cultivation theory? || The idea that heavy media exposure shapes people's view of reality.
+sa: I || What is a filter bubble? || Seeing mostly content that matches what you already engage with.
+sa: I || In 25 ads, 15 show a certain stereotype. What percentage is that? || 60%.
+sa: C || How can underrepresentation in media affect people? || It can shape how people see themselves and others.
+sa: C || How can you avoid a filter bubble? || Deliberately seek out diverse sources and viewpoints.
+=== SOC20.C1 1
+hook: Family, education, the economy, government, religion, health care: these institutions organize much of your life, often without you noticing.
+sc: I can define social institutions | I can analyze how institutions meet social needs | I can analyze institutions using sociological perspectives
+v: social institution :: An established pattern of beliefs and behaviours that meets basic social needs.
+v: family :: An institution for raising children and providing support.
+v: education :: An institution for passing on knowledge and skills.
+v: economy :: An institution for producing and distributing goods and services.
+v: government :: An institution that makes and enforces rules.
+v: social change :: Changes in institutions, norms and structures over time.
+ts: Pillars of Society || Institutional analysis || How do social institutions work?
+tx: Major institutions and their needs: ¶ • Family: reproduction, care, socialization, emotional support. ¶ • Education: knowledge, skills, credentials, citizenship. ¶ • Economy: production, jobs, distribution of goods. ¶ • Government (polity): order, laws, defence, public services. ¶ • Religion: meaning, community, moral guidance. ¶ • Health care: physical and mental wellbeing. ¶ • Media: information, entertainment. ¶ Institutions change: Canadian families have become more diverse (e.g. common-law, single-parent, blended, same-sex families); education moved toward inclusion and online learning. ¶ Analyzing with perspectives: ¶ • Functionalist: what needs does it meet? ¶ • Conflict: whose interests does it serve? (e.g. health-care access, school funding). ¶ • Interactionist: how do people experience it day to day? ¶ Activity: groups each take one institution, analyze its functions, how it has changed in Canada over 50 years (using Statistics Canada data), and one perspective's critique; present a poster.
+src: Original activity written for this lesson; use Statistics Canada for current family and education data.
+st: Define social institutions | Identify needs each institution meets | Research change over time | Apply a perspective | Present an institution poster
+org: Institution | Needs met | Change over 50 years | Perspective critique
+an: Which institution affects your daily life most? | How have Canadian families changed? | Whose interests do some institutions serve? | How do institutions influence each other?
+pr: Create a poster analyzing one social institution: functions, change over time with data, and a perspective-based critique.
+ex: Functions || What needs does education meet? || Needs || Knowledge, skills, credentials and citizenship || What latent functions?
+ex: Change || Name a change in Canadian families. || Diversity || More common-law and blended families || What might cause it?
+ex: Conflict || Apply conflict theory to health care. || Access || Some groups face barriers like distance or cost of services not covered || Example?
+ex: Interconnect || How does the economy affect families? || Links || Job loss or cost of living can change family structure and stress || Another link?
+p: B || What is a social institution? || An established pattern that meets social needs.
+p: B || Name three institutions. || Family, education and economy.
+p: B || What does government do? || Makes and enforces rules.
+p: B || What does the economy do? || Produces and distributes goods and services.
+p: B || What is social change? || Changes in institutions and norms over time.
+p: I || What needs does the family meet? || Care, socialization and support.
+p: I || What needs does religion meet? || Meaning, community and moral guidance.
+p: I || Name a change in Canadian education. || Inclusion (also online learning).
+p: I || What would a functionalist ask about an institution? || What needs does it meet?
+p: I || What would a conflict theorist ask? || Whose interests does it serve?
+p: I || Name a reliable source for family data. || Statistics Canada.
+p: C || How do institutions influence each other? || Changes in one, like the economy, affect others, like families.
+p: C || Why do institutions change? || Technology, economy, values and laws change.
+p: C || Apply interactionism to school. || How students experience daily routines and labels.
+p: C || Which institution is most important? Defend it. || Answers vary.
+mis: Thinking institutions are buildings | Thinking institutions never change | Analyzing institutions in isolation
+et: Name an institution and the needs it meets. | Describe one change over time.
+mc: B || A social institution || meets social needs | is a building | is a person | is a law only
+mc: B || The family provides || care and socialization | laws | goods | defence
+mc: B || Education provides || knowledge and skills | food | laws | religion only
+mc: B || The economy || produces and distributes goods | teaches | worships | raises children
+mc: B || Government || makes and enforces rules | sells goods | raises children | entertains
+mc: B || Social change is || change over time | no change | a law | a building
+mc: I || Religion provides || meaning and community | goods | laws | defence
+mc: I || A change in education is || inclusion | no change | ending schools | less learning
+mc: I || A functionalist asks || what needs it meets | who benefits | what it means | who funds it
+mc: I || A conflict theorist asks || whose interests it serves | what needs it meets | what symbols exist | how old it is
+mc: C || Institutions influence each other, e.g. || economy affects families | nothing connects | only laws matter | schools affect weather
+mc: C || Institutions change due to || technology and values | nothing | only weather | chance only
+sa: B || What is a social institution? || An established pattern of beliefs and behaviours that meets basic social needs.
+sa: B || Name four social institutions. || Family, education, economy and government.
+sa: B || What needs does education meet? || Knowledge, skills, credentials and citizenship.
+sa: I || Name one way Canadian families have changed. || More common-law, single-parent and blended families.
+sa: I || What question would a conflict theorist ask about health care? || Whose interests does it serve, and who faces barriers?
+sa: I || What is a reliable source for Canadian family data? || Statistics Canada.
+sa: C || How do institutions influence each other? Give an example. || Economic changes, like job loss, can change family structure and stress.
+sa: C || Why do institutions change over time? || Changes in technology, the economy, values and laws.
+=== SOC20.C1 2
+hook: Why do people act differently in a group? Why does a team perform better (or worse) than individuals? Group dynamics explains how groups shape behaviour.
+sc: I can describe types of groups | I can explain group processes like conformity, groupthink and social loafing | I can apply strategies to improve group work
+v: primary group :: A small, close, long-lasting group, such as family or close friends.
+v: secondary group :: A larger, goal-oriented, less personal group, such as a class or workplace.
+v: conformity :: Changing behaviour to match a group.
+v: groupthink :: Poor decisions made when a group values agreement over critical thinking.
+v: social loafing :: Putting in less effort in a group than alone.
+v: leadership style :: How a leader guides a group, such as authoritarian, democratic or laissez-faire.
+ts: Group Dynamics || Group behaviour lab || How do groups influence behaviour?
+tx: Groups: primary (family, best friends) vs secondary (class, team, workplace); in-groups and out-groups; reference groups (groups we compare ourselves to). ¶ Group processes: ¶ • Conformity: Asch's line studies (1950s) found participants went along with a clearly wrong majority on about a third of critical trials. ¶ • Groupthink (Irving Janis): symptoms include illusion of invulnerability, pressure on dissenters, self-censorship. Example often cited: the 1961 Bay of Pigs invasion. ¶ • Social loafing: Ringelmann found people pulled less hard on a rope in groups. ¶ • Group polarization: discussion pushes groups to more extreme positions. ¶ Leadership styles (Lewin): authoritarian (leader decides), democratic (group participates), laissez-faire (hands-off). ¶ Improving groups: assign roles, make individual contributions visible, appoint a "devil's advocate", encourage dissent, set clear goals. ¶ Activity: group challenge (e.g. build the tallest paper tower) under three leadership styles; observers record conformity, loafing and communication; debrief with strategies.
+src: Original activity written for this lesson; research from social psychology and sociology sources.
+st: Learn types of groups | Learn conformity, groupthink and loafing | Learn leadership styles | Complete a group challenge with observers | Debrief and plan improvements
+org: Process | Evidence observed | Effect | Strategy
+an: Which leadership style worked best for your task? | Did you see social loafing? How could it be reduced? | How can groups avoid groupthink? | Which groups are your primary groups?
+pr: Write an observation report on a group challenge identifying group processes, leadership style effects and three evidence-based strategies to improve group work.
+ex: Loafing || Why might people pull less hard in a tug-of-war team? || Diffused effort || Social loafing: individual effort is less visible || How can you fix it?
+ex: Groupthink || A club never questions its leader's plans. Risk? || Janis || Groupthink leading to poor decisions || What strategy helps?
+ex: Style || Leader asks everyone to vote on ideas. Style? || Lewin || Democratic || When is authoritarian better?
+ex: Asch || Participants conformed on about one third of critical trials. Out of 12 trials, about how many? || 12 ÷ 3 || About 4 || Why did they conform?
+p: B || What is a primary group? || A small, close, long-lasting group.
+p: B || What is a secondary group? || A larger, goal-oriented group.
+p: B || What is conformity? || Matching a group's behaviour.
+p: B || What is groupthink? || Poor decisions from valuing agreement.
+p: B || What is social loafing? || Less effort in a group.
+p: I || Who studied groupthink? || Irving Janis.
+p: I || Name three leadership styles. || Authoritarian, democratic and laissez-faire.
+p: I || What is a devil's advocate? || Someone who argues the other side to test ideas.
+p: I || What is group polarization? || Discussion pushing groups to extremes.
+p: I || What is a reference group? || A group we compare ourselves to.
+p: I || Name a symptom of groupthink. || Pressure on dissenters.
+p: C || How can social loafing be reduced? || Make individual contributions visible.
+p: C || When might an authoritarian style be useful? || In emergencies needing quick decisions.
+p: C || Why does conformity happen? || Desire to fit in or belief the group is right.
+p: C || Plan roles for a five-person group. || Answers vary.
+mis: Thinking groups always make better decisions | Thinking conformity is always bad | Ignoring social loafing in group projects
+et: Name two group processes with examples. | Suggest one way to improve group work.
+mc: B || A primary group is || small and close | large and formal | temporary | online only
+mc: B || A secondary group is || goal-oriented | always family | very close | permanent
+mc: B || Conformity means || matching the group | leading | rebelling | loafing
+mc: B || Groupthink leads to || poor decisions | better decisions always | no decisions | creativity
+mc: B || Social loafing is || less effort in groups | more effort | leadership | conformity
+mc: B || Groupthink was studied by || Janis | Asch | Marx | Mead
+mc: I || A democratic leader || involves the group | decides alone | does nothing | punishes
+mc: I || A devil's advocate || argues the other side | agrees always | leaves | leads
+mc: I || Group polarization makes views || more extreme | moderate | disappear | random
+mc: I || A reference group is || compared against | always family | a club only | a team only
+mc: C || Reduce loafing by || making contributions visible | hiding contributions | adding more people | removing goals
+mc: C || Authoritarian style helps in || emergencies | brainstorming | creative play | all situations
+sa: B || What is the difference between primary and secondary groups? || Primary groups are small and close; secondary groups are larger and goal-oriented.
+sa: B || What is groupthink? || Poor decision-making when a group values agreement over critical thinking.
+sa: B || What is social loafing? || Putting in less effort in a group than alone.
+sa: I || Name the three leadership styles Lewin described. || Authoritarian, democratic and laissez-faire.
+sa: I || What is a devil's advocate? || Someone who argues the opposite to test the group's ideas.
+sa: I || Name one symptom of groupthink. || Pressure on members who disagree (also self-censorship).
+sa: C || How can social loafing be reduced in group projects? || Assign roles and make individual contributions visible.
+sa: C || When might an authoritarian leadership style be useful? || In emergencies requiring quick decisions.
+=== SOC20.D1 1
+hook: The right to vote for women, the end of segregation laws, environmental protections: many changes began with ordinary people organizing a social movement.
+sc: I can define social movements and their types | I can describe the stages of a social movement | I can analyze a Canadian or global social movement
+v: social movement :: An organized effort by people to bring about or resist social change.
+v: reform movement :: A movement seeking specific changes within the existing system.
+v: revolutionary movement :: A movement seeking to change the whole system.
+v: resource mobilization :: The theory that movements succeed when they gather resources like money, people and media.
+v: grassroots :: Organized by ordinary people at a local level.
+v: civil disobedience :: Peacefully breaking unjust laws to protest.
+ts: Movements for Change || Case study || How do social movements bring change?
+tx: Types (David Aberle): alternative (change some individuals), redemptive (change individuals completely), reform (change part of society), revolutionary (change all of society). ¶ Stages (Blumer, later expanded): 1) emergence (discontent); 2) coalescence (organizing, leaders, goals); 3) bureaucratization (formal organizations); 4) decline (success, failure, co-optation, repression or becoming mainstream). ¶ Theories: ¶ • Resource mobilization: success depends on resources. ¶ • Relative deprivation: people organize when they feel worse off than they expect or than others. ¶ Canadian examples: ¶ • Women's suffrage: Manitoba was first to give many women the provincial vote in 1916; the federal vote expanded in 1918, though many women (including Indigenous women and some racialized women) were excluded until later decades. ¶ • The "Famous Five" Persons Case (1929): women recognized as "persons" eligible for the Senate. ¶ • Idle No More (2012–): Indigenous-led movement for sovereignty and environmental protection. ¶ • Global examples: civil rights movement in the US; climate movements (Fridays for Future, 2018–). ¶ Activity: research one movement; map its type, stages, strategies, resources and outcomes; present a timeline.
+src: Original activity written for this lesson; historical facts from Canadian history and sociology sources.
+st: Learn types of movements | Learn stages of movements | Learn theories of success | Research a movement | Present a timeline analysis
+org: Movement | Type | Stage evidence | Strategies | Resources | Outcomes
+an: What type of movement did you research? | Which stage was it in at key moments? | Which strategies worked best, and why? | What resources helped it succeed?
+pr: Create a timeline analysis of one social movement showing its type, stages, strategies, resources and outcomes, with sources.
+ex: Type || A movement seeks to change voting laws. Type? || Part of society || Reform movement || What would revolutionary look like?
+ex: Stage || A movement has formal organizations, budgets and staff. Stage? || Blumer || Bureaucratization || What comes next?
+ex: Persons Case || What did the 1929 Persons Case decide? || History || Women were "persons" eligible to sit in the Senate || Who were the Famous Five?
+ex: Years || Manitoba 1916 to the Persons Case 1929. Years apart? || Subtract || 13 years || What changed in between?
+p: B || What is a social movement? || An organized effort to bring or resist change.
+p: B || What is a reform movement? || One seeking specific changes within the system.
+p: B || What is a revolutionary movement? || One seeking to change the whole system.
+p: B || What is grassroots? || Organized by ordinary people locally.
+p: B || What is civil disobedience? || Peacefully breaking unjust laws.
+p: I || Name the four stages. || Emergence, coalescence, bureaucratization and decline.
+p: I || What is resource mobilization theory? || Success depends on gathering resources.
+p: I || What is relative deprivation? || Feeling worse off than expected or than others.
+p: I || Which province first gave many women the provincial vote? || Manitoba, 1916.
+p: I || What year was the Persons Case decided? || 1929.
+p: I || What is Idle No More? || An Indigenous-led movement for sovereignty and the environment.
+p: C || Why can "decline" mean success? || Goals may be achieved and adopted into the mainstream.
+p: C || Why were some women excluded from voting after 1918? || Discriminatory laws excluded Indigenous and some racialized women.
+p: C || How do social media change movements? || They spread messages and mobilize people quickly.
+p: C || Analyze a movement's strategies. || Answers vary.
+mis: Thinking movements succeed quickly | Thinking all women got the vote in 1918 | Thinking decline always means failure
+et: Name the four stages of a social movement. | Give a Canadian example and its type.
+mc: B || A social movement is || organized effort for change | a dance | a law | a party only
+mc: B || A reform movement seeks || specific changes | total change | no change | individual change only
+mc: B || A revolutionary movement seeks || total system change | small changes | no change | personal change
+mc: B || Grassroots means || organized locally by ordinary people | by governments | by corporations | online only
+mc: B || Civil disobedience is || peacefully breaking unjust laws | violence | voting | lobbying
+mc: B || The first stage is || emergence | decline | bureaucratization | coalescence
+mc: I || Resource mobilization says success depends on || resources | luck | weather | genes
+mc: I || Relative deprivation is || feeling worse off than expected | wealth | poverty only | equality
+mc: I || The Persons Case was in || 1929 | 1916 | 1867 | 1982
+mc: I || Manitoba gave many women the vote in || 1916 | 1929 | 1960 | 1867
+mc: C || Decline can mean success when || goals become mainstream | the movement is banned | no one cares | leaders quit
+mc: C || 1916 to 1929 is || 13 years | 9 years | 31 years | 3 years
+sa: B || What is a social movement? || An organized effort by people to bring about or resist social change.
+sa: B || What is civil disobedience? || Peacefully breaking unjust laws to protest.
+sa: B || What are the four stages of a social movement? || Emergence, coalescence, bureaucratization and decline.
+sa: I || What is resource mobilization theory? || Movements succeed when they gather resources like money, people and media.
+sa: I || What did the 1929 Persons Case decide? || Women were "persons" eligible to sit in the Senate.
+sa: I || What is Idle No More? || An Indigenous-led movement for sovereignty and environmental protection.
+sa: C || Why might the decline stage indicate success? || The movement's goals may have been achieved or adopted into the mainstream.
+sa: C || Why didn't all Canadian women gain the vote in 1918? || Discriminatory laws excluded Indigenous and some racialized women until later decades.
+=== SOC20.D1 2
+hook: Artificial intelligence, climate change, aging populations, remote work: sociologists study trends to predict how society might change, and how we might shape it.
+sc: I can identify forces that drive social change | I can analyze current trends using evidence | I can make and justify predictions about future social change
+v: trend :: A general direction of change over time.
+v: technological change :: Social change driven by new technology.
+v: demographic change :: Changes in population size, age or composition.
+v: globalization :: Increasing connections among societies worldwide.
+v: modernization :: The shift from traditional to industrial and post-industrial societies.
+v: forecast :: A prediction based on evidence.
+ts: Future Society || Futures thinking || How might society change in the future?
+tx: Drivers of change: ¶ • Technology: internet, AI, automation (William Ogburn's "cultural lag": norms and laws lag behind new technology). ¶ • Demographics: Canada's population is aging; immigration drives much of population growth (check Statistics Canada for current figures). ¶ • Environment: climate change affects where people live and work. ¶ • Economy: gig work, remote work, cost of living. ¶ • Values and social movements: equity, Indigenous reconciliation, environmental concern. ¶ • Globalization: trade, migration, global culture. ¶ Futures methods: trend analysis (extend data forward cautiously), scenarios (best case, worst case, most likely), expert opinion. ¶ Example trend calculation: if a group grows from 20% to 26% of the population over 10 years, the change is 6 percentage points (0.6 per year); extending linearly suggests about 29% in 5 more years (a simplification). ¶ Limits: unexpected events (pandemics), human choices and policy can change trends. ¶ Activity: choose one trend; gather data; create three scenarios for 2050; recommend one action to shape a positive future.
+src: Original activity written for this lesson; use Statistics Canada and other reliable sources for current data.
+st: Learn drivers of social change | Choose a trend and gather data | Analyze the trend | Write three 2050 scenarios | Recommend an action
+org: Trend | Evidence | Driver | Best case | Worst case | Most likely
+an: What evidence supports your trend? | What is cultural lag, and where do you see it? | Which scenario is most likely, and why? | How can people shape the future?
+pr: Present a futures analysis of one social trend with data, three 2050 scenarios and a justified recommendation for action.
+ex: Trend || From 20% to 26% over 10 years. Rate per year? || 6 ÷ 10 || 0.6 percentage points per year || Projected in 5 more years?
+ex: Projection || Continue the trend 5 years. || 26 + 0.6 × 5 || About 29% || Why might it not continue?
+ex: Cultural lag || Laws about AI-generated images lag behind the technology. Concept? || Ogburn || Cultural lag || Another example?
+ex: Scenario || Write a best-case 2050 scenario for remote work. || Optimistic but plausible || Flexible work reduces commuting emissions and improves work–life balance || What's the worst case?
+p: B || What is a trend? || A general direction of change.
+p: B || What is technological change? || Change driven by new technology.
+p: B || What is demographic change? || Changes in population size, age or makeup.
+p: B || What is globalization? || Increasing worldwide connections.
+p: B || What is a forecast? || A prediction based on evidence.
+p: I || What is cultural lag? || Norms and laws lag behind technology.
+p: I || Who proposed cultural lag? || William Ogburn.
+p: I || Name two drivers of social change. || Technology and demographics.
+p: I || What are the three scenarios? || Best case, worst case and most likely.
+p: I || 30% to 36% over 12 years. Rate per year? || 0.5 points per year.
+p: I || Is Canada's population getting older? || Yes.
+p: C || Project 36% forward 6 years at 0.5/year. || 39%.
+p: C || Why are linear projections limited? || Unexpected events and choices change trends.
+p: C || How can social movements shape the future? || By changing values and policies.
+p: C || Write a most-likely 2050 scenario. || Answers vary.
+mis: Assuming trends always continue | Using opinions instead of data | Thinking the future is fixed
+et: Explain cultural lag with an example. | Describe one trend with evidence.
+mc: B || A trend is || a direction of change | a single event | a law | a group
+mc: B || Technological change is driven by || new technology | weather only | genes | chance only
+mc: B || Demographic change concerns || population | technology | music | weather
+mc: B || Globalization means || increasing worldwide connections | isolation | local only | no trade
+mc: B || A forecast is || an evidence-based prediction | a guess | a fact | a law
+mc: B || Canada's population is || aging | getting younger only | shrinking fast | unchanged
+mc: I || Cultural lag means || norms lag behind technology | technology lags norms | no change | fast laws
+mc: I || Cultural lag was proposed by || Ogburn | Marx | Mead | Asch
+mc: I || The three scenarios are || best, worst, most likely | past, present, future | A, B, C | good, bad, neutral
+mc: I || 30% to 36% over 12 years is || 0.5 points per year | 6 per year | 3 per year | 1 per year
+mc: C || Linear projections are limited because || unexpected events happen | data are perfect | trends never change | they're too simple to use
+mc: C || Social movements shape the future by || changing values and policies | stopping time | ignoring trends | predicting weather
+sa: B || What is a trend? || A general direction of change over time.
+sa: B || What is globalization? || Increasing connections among societies worldwide.
+sa: B || What is demographic change? || Changes in population size, age or composition.
+sa: I || What is cultural lag? || When norms and laws lag behind new technology.
+sa: I || A group rises from 15% to 21% of the population over 12 years. What is the yearly rate? || 0.5 percentage points per year.
+sa: I || Name three drivers of social change. || Technology, demographics and the environment.
+sa: C || Using 0.5 points per year, project 21% forward 8 years. || About 25%.
+sa: C || Why should projections be treated cautiously? || Unexpected events, choices and policies can change trends.
