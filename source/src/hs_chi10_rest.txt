@@ -1,0 +1,456 @@
+=== CHI10.A1 1
+hook: 我先起床，然后吃早饭，最后去上学。(Wǒ xiān qǐchuáng, ránhòu chī zǎofàn, zuìhòu qù shàngxué.) Describing a sequence of actions in Mandarin uses 先…然后… and time words placed before the verb.
+sc: I can use 先…然后…再…最后 to sequence actions | I can tell time in Mandarin | I can place time words before the verb
+v: 先 (xiān) :: first
+v: 然后 (ránhòu) :: then, afterwards
+v: 再 (zài) :: then, next (for a following action)
+v: 最后 (zuìhòu) :: finally
+v: 起床 (qǐchuáng) :: to get up
+v: 点 (diǎn) :: o'clock
+ts: 我的一天 || Speaking and writing || How do I describe a sequence of actions in Mandarin?
+tx: Sequence pattern: 先 + action 1，然后 + action 2，再 + action 3，最后 + action 4. ¶ • 我先刷牙，然后洗脸，再吃早饭，最后去学校。(Wǒ xiān shuā yá, ránhòu xǐ liǎn, zài chī zǎofàn, zuìhòu qù xuéxiào.) ¶ Daily routine verbs: 起床 qǐchuáng (get up), 刷牙 shuā yá (brush teeth), 洗澡 xǐzǎo (shower), 吃早饭 chī zǎofàn (eat breakfast), 上学 shàngxué (go to school), 上课 shàngkè (attend class), 回家 huí jiā (go home), 做作业 zuò zuòyè (do homework), 睡觉 shuìjiào (sleep). ¶ Time: 七点 qī diǎn (7:00); 七点半 qī diǎn bàn (7:30); 七点一刻 qī diǎn yí kè (7:15); 七点三刻 qī diǎn sān kè (7:45); 差五分八点 chà wǔ fēn bā diǎn (7:55); 早上 zǎoshang (morning), 下午 xiàwǔ (afternoon), 晚上 wǎnshang (evening). ¶ Word order: Subject + time + verb: 我早上七点起床。(Wǒ zǎoshang qī diǎn qǐchuáng.) Not 我起床七点. ¶ Activity: match times to clocks; order picture cards of a routine using 先…然后…; write and present your routine.
+src: Original activity written for this lesson; pinyin shows common tone-sandhi conventions (e.g. yí kè).
+st: Learn routine verbs | Learn to tell time | Place time before the verb | Use 先…然后…再…最后 | Write and present your routine
+org: 时间 (shíjiān) | 活动 (huódòng) | 顺序词 (shùnxù cí)
+an: Where does the time word go in a Mandarin sentence? | How do 先, 然后 and 最后 organize your routine? | How do you say 7:30 and 7:45? | How is your routine similar to a classmate's?
+pr: Write and present a description of your weekday routine with at least six actions, times and the sequence words 先, 然后, 再 and 最后.
+ex: Word order || "I get up at 7." || Subject + time + verb || 我七点起床。(Wǒ qī diǎn qǐchuáng.) || "I sleep at 10"?
+ex: Time || Say 6:30. || 半 = half || 六点半 (liù diǎn bàn) || Say 6:15.
+ex: Sequence || "First I eat breakfast, then I go to school." || 先…然后… || 我先吃早饭，然后去上学。 || Add 最后.
+ex: Quarter || Say 8:45. || 三刻 = three quarters || 八点三刻 (bā diǎn sān kè) || Another way?
+p: B || What does 先 mean? || First.
+p: B || What does 然后 mean? || Then.
+p: B || What does 最后 mean? || Finally.
+p: B || How do you say "get up"? || 起床 (qǐchuáng).
+p: B || How do you say 8:00? || 八点 (bā diǎn).
+p: I || How do you say 7:30? || 七点半 (qī diǎn bàn).
+p: I || How do you say 9:15? || 九点一刻 (jiǔ diǎn yí kè).
+p: I || Where does the time word go? || Before the verb.
+p: I || Translate: "I go home at 4 p.m." || 我下午四点回家。(Wǒ xiàwǔ sì diǎn huí jiā.)
+p: I || What does 做作业 mean? || Do homework.
+p: I || What does 睡觉 mean? || Sleep.
+p: C || Translate: "First I shower, then I brush my teeth, finally I sleep." || 我先洗澡，然后刷牙，最后睡觉。
+p: C || How do you say 7:55? || 差五分八点 (chà wǔ fēn bā diǎn).
+p: C || Translate: "In the evening at 8:30 I do homework." || 我晚上八点半做作业。
+p: C || Write two sentences about your routine. || Answers vary.
+mis: Placing the time after the verb | Forgetting 点 when telling time | Using 然后 without a first action
+et: Say what time you get up. | Describe three actions in order.
+mc: B || 先 means || first | then | finally | later
+mc: B || 然后 means || then | first | finally | never
+mc: B || 最后 means || finally | first | again | then
+mc: B || 起床 means || get up | go to bed | shower | eat
+mc: B || 八点 means || 8:00 | 8:30 | 18:00 only | 80
+mc: B || 睡觉 means || sleep | wake up | study | eat
+mc: I || 七点半 is || 7:30 | 7:15 | 7:45 | 7:50
+mc: I || 九点一刻 is || 9:15 | 9:45 | 9:30 | 9:01
+mc: I || The time word goes || before the verb | after the verb | at the end | nowhere
+mc: I || "I go home at 4 p.m." is || 我下午四点回家。 | 我回家下午四点。 | 下午我回家四点。 | 我四点下午回家。
+mc: C || 差五分八点 is || 7:55 | 8:05 | 8:55 | 5:08
+mc: C || 八点三刻 is || 8:45 | 8:30 | 8:15 | 8:03
+sa: B || What does 然后 mean? || Then, afterwards.
+sa: B || How do you say "eat breakfast"? || 吃早饭 (chī zǎofàn).
+sa: B || How do you say 10:00? || 十点 (shí diǎn).
+sa: I || Translate: "I get up at 6:30 in the morning." || 我早上六点半起床。(Wǒ zǎoshang liù diǎn bàn qǐchuáng.)
+sa: I || Where does the time phrase go in a Mandarin sentence? || After the subject and before the verb.
+sa: I || How do you say 3:15? || 三点一刻 (sān diǎn yí kè).
+sa: C || Translate: "First I do homework, then I eat dinner, finally I sleep." || 我先做作业，然后吃晚饭，最后睡觉。
+sa: C || How do you say 6:45 in two ways? || 六点三刻 or 差一刻七点.
+=== CHI10.A1 2
+hook: 我们都七点起床，但是他睡觉睡得很晚。(Wǒmen dōu qī diǎn qǐchuáng, dànshì tā shuìjiào shuì de hěn wǎn.) Comparing routines uses 也 (also), 都 (all), 一样 (the same) and 早/晚 (early/late).
+sc: I can ask and answer questions about routines | I can compare using 也, 都 and 跟…一样 | I can describe differences using 但是 and 早/晚
+v: 也 (yě) :: also, too
+v: 都 (dōu) :: all, both
+v: 跟…一样 (gēn… yíyàng) :: the same as
+v: 但是 (dànshì) :: but
+v: 早 (zǎo) :: early
+v: 晚 (wǎn) :: late
+ts: 我们的日常 || Interview and comparison || How do I compare daily routines in Mandarin?
+tx: Questions: ¶ • 你几点起床？(Nǐ jǐ diǎn qǐchuáng?) What time do you get up? ¶ • 你每天几点睡觉？(Nǐ měi tiān jǐ diǎn shuìjiào?) ¶ • 你吃早饭吗？(Nǐ chī zǎofàn ma?) ¶ • 你放学以后做什么？(Nǐ fàngxué yǐhòu zuò shénme?) What do you do after school? ¶ Comparing: ¶ • 也: 我七点起床，他也七点起床。(He also...) 也 goes before the verb. ¶ • 都: 我们都七点起床。(We both/all...) 都 goes before the verb, after the subject. ¶ • 跟…一样: 我的作息跟你的一样。(My schedule is the same as yours.) ¶ • 但是: 我六点起床，但是他八点起床。¶ • 早/晚: 他起得很早。(He gets up early.) 我睡得很晚。(I go to bed late.) The 得 (de) complement describes how an action is done. ¶ Frequency: 每天 měi tiān (every day), 常常 chángcháng (often), 有时候 yǒu shíhou (sometimes), 从来不 cónglái bù (never). ¶ Activity: interview two classmates with five questions; record answers in a chart; write six comparison sentences using 也, 都, 跟…一样 and 但是.
+src: Original activity written for this lesson.
+st: Learn question forms with 几点 | Interview two classmates | Record answers | Compare with 也, 都 and 一样 | Use 但是 and 早/晚
+org: 问题 | 我 | 同学一 | 同学二
+an: Where do 也 and 都 go in a sentence? | What similarities did you find? | What differences surprised you? | How does 得 describe how an action is done?
+pr: Interview two classmates and write a comparison paragraph of at least eight sentences using 也, 都, 跟…一样, 但是 and 早/晚.
+ex: Ask || "What time do you sleep?" || 几点 || 你几点睡觉？(Nǐ jǐ diǎn shuìjiào?) || Ask about breakfast.
+ex: Also || "He also gets up at 7." || 也 before verb || 他也七点起床。 || Why not 也他?
+ex: Both || "We both go to school at 8." || 都 || 我们都八点上学。 || Add 也 with another person.
+ex: Same || "My schedule is the same as yours." || 跟…一样 || 我的作息跟你的一样。 || Make it negative.
+p: B || What does 也 mean? || Also.
+p: B || What does 都 mean? || All, both.
+p: B || What does 但是 mean? || But.
+p: B || What does 早 mean? || Early.
+p: B || What does 晚 mean? || Late.
+p: I || Ask: "What time do you get up?" || 你几点起床？
+p: I || Translate: "We all eat breakfast." || 我们都吃早饭。
+p: I || Translate: "I also do homework." || 我也做作业。
+p: I || Where does 都 go? || After the subject, before the verb.
+p: I || Translate: "He gets up early." || 他起得很早。
+p: I || What does 每天 mean? || Every day.
+p: C || Translate: "I go to bed at 10, but my sister goes to bed at 9." || 我十点睡觉，但是我妹妹九点睡觉。
+p: C || Translate: "My routine is not the same as yours." || 我的作息跟你的不一样。
+p: C || Translate: "We both sometimes play basketball after school." || 我们放学以后有时候都打篮球。
+p: C || Write two comparison sentences. || Answers vary.
+mis: Putting 也 or 都 before the subject | Forgetting 得 when describing how an action is done | Saying 一样跟 instead of 跟…一样
+et: Make one sentence with 也 and one with 都. | Compare your routine with 但是.
+mc: B || 也 means || also | all | but | early
+mc: B || 都 means || all/both | also | but | late
+mc: B || 但是 means || but | and | so | because
+mc: B || 早 means || early | late | morning only | sleep
+mc: B || 晚 means || late | early | evening only | tired
+mc: B || 每天 means || every day | every week | today | tomorrow
+mc: I || "What time do you get up?" is || 你几点起床？ | 你起床几点？ | 几点你起床吗？ | 你几起床点？
+mc: I || "We all eat breakfast" is || 我们都吃早饭。 | 都我们吃早饭。 | 我们吃都早饭。 | 我们吃早饭都。
+mc: I || "I also do homework" is || 我也做作业。 | 也我做作业。 | 我做也作业。 | 我做作业也。
+mc: I || "He gets up early" is || 他起得很早。 | 他起很早得。 | 他很早起得。 | 他得起很早。
+mc: C || "Not the same as yours" is || 跟你的不一样 | 不跟你的一样 | 一样不跟你 | 跟你不的一样
+mc: C || 从来不 means || never | always | sometimes | often
+sa: B || What does 都 mean? || All or both.
+sa: B || How do you ask "What time do you go to bed?" || 你几点睡觉？
+sa: B || What does 有时候 mean? || Sometimes.
+sa: I || Translate: "My friend also gets up at 6:30." || 我的朋友也六点半起床。
+sa: I || Where do 也 and 都 go in a sentence? || After the subject and before the verb.
+sa: I || Translate: "We both go home at 4." || 我们都四点回家。
+sa: C || Translate: "I get up early, but my brother gets up late." || 我起得很早，但是我哥哥起得很晚。
+sa: C || Translate: "My schedule is the same as my sister's." || 我的作息跟我姐姐的一样。
+=== CHI10.B1 1
+hook: 我比我哥哥高。(Wǒ bǐ wǒ gēge gāo.) "I am taller than my older brother." The 比 structure is the key to making comparisons in Mandarin.
+sc: I can use A 比 B + adjective | I can add degree with 一点儿 and 多了 | I can make negative comparisons with 没有
+v: 比 (bǐ) :: compared to, than
+v: 高 (gāo) :: tall
+v: 大 (dà) :: big, old (age)
+v: 一点儿 (yìdiǎnr) :: a little
+v: 多了 (duō le) :: much more
+v: 没有 (méiyǒu) :: not as... as
+ts: 比一比 || Grammar practice || How do I compare with 比?
+tx: Basic pattern: A + 比 + B + adjective. ¶ • 我比我哥哥高。I am taller than my older brother. ¶ • 今天比昨天冷。(Jīntiān bǐ zuótiān lěng.) Today is colder than yesterday. ¶ • Do NOT use 很 before the adjective: ✗ 我比他很高. ¶ Adding degree (after the adjective): ¶ • 一点儿: 我比他高一点儿。(a little taller) ¶ • 多了 / 得多: 北京比卡尔加里大多了。(much bigger) ¶ • Numbers: 我比他大两岁。(Wǒ bǐ tā dà liǎng suì.) I'm two years older than him. ¶ Negative: A + 没有 + B + (那么) + adjective: 我没有他高。(I'm not as tall as him.) ¶ Equal: A 跟 B 一样 + adjective: 我跟他一样高。¶ Useful adjectives: 高 gāo (tall), 矮 ǎi (short), 大 dà (big/older), 小 xiǎo (small/younger), 冷 lěng (cold), 热 rè (hot), 贵 guì (expensive), 便宜 piányi (cheap), 难 nán (difficult), 容易 róngyì (easy), 好吃 hǎochī (tasty). ¶ Activity: compare classmates' heights and ages; compare prices from a menu; compare two cities' temperatures.
+src: Original activity written for this lesson.
+st: Learn A 比 B + adjective | Avoid 很 in 比 sentences | Add degree with 一点儿, 多了 and numbers | Make negatives with 没有 | Compare people, prices and places
+org: A | 比 | B | 形容词 | 程度
+an: Why can't you use 很 in a 比 sentence? | Where do 一点儿 and 多了 go? | How do you say "not as... as"? | What comparisons did you make?
+pr: Write ten comparison sentences: five with 比 (including degree words or numbers), three with 没有 and two with 跟…一样.
+ex: Basic || "Today is hotter than yesterday." || A 比 B adj || 今天比昨天热。 || "colder"?
+ex: Degree || "I'm a little taller than her." || 一点儿 after adj || 我比她高一点儿。 || "much taller"?
+ex: Number || "My brother is three years older than me." || 大 + number + 岁 || 我哥哥比我大三岁。 || "two years younger"?
+ex: Negative || "Math isn't as hard as Chinese." || 没有 || 数学没有中文难。 || Make it equal.
+p: B || What does 比 mean? || Compared to, than.
+p: B || What does 高 mean? || Tall.
+p: B || What does 冷 mean? || Cold.
+p: B || What does 贵 mean? || Expensive.
+p: B || Translate: "I am taller than him." || 我比他高。
+p: I || Translate: "Today is colder than yesterday." || 今天比昨天冷。
+p: I || Translate: "I'm a little older than you." || 我比你大一点儿。
+p: I || Translate: "Beijing is much bigger than Calgary." || 北京比卡尔加里大多了。
+p: I || Can you use 很 in a 比 sentence? || No.
+p: I || Translate: "I am not as tall as him." || 我没有他高。
+p: I || Translate: "She is as tall as me." || 她跟我一样高。
+p: C || Translate: "My sister is two years younger than me." || 我妹妹比我小两岁。
+p: C || Translate: "This shirt is much cheaper than that one." || 这件衬衫比那件便宜多了。
+p: C || Translate: "Chinese isn't as difficult as I thought." || 中文没有我想的那么难。
+p: C || Write a comparison of two cities. || Answers vary.
+mis: Adding 很 in 比 sentences | Putting 一点儿 before the adjective | Using 不比 for "not as... as" instead of 没有
+et: Make one 比 sentence with a degree word. | Make one 没有 sentence.
+mc: B || 比 means || than | big | not | same
+mc: B || 高 means || tall | short | big | old
+mc: B || 冷 means || cold | hot | cool | warm
+mc: B || 贵 means || expensive | cheap | big | good
+mc: B || "I am taller than him" is || 我比他高。 | 我比他很高。 | 他比我高。 | 我高比他。
+mc: B || 便宜 means || cheap | expensive | easy | delicious
+mc: I || "A little taller" is || 高一点儿 | 一点儿高 | 很高 | 高很多点
+mc: I || "Much bigger" is || 大多了 | 多大了 | 很大多 | 大很了
+mc: I || "Not as tall as him" is || 没有他高 | 不比他高 | 比他不高 | 没他很高
+mc: I || "As tall as me" is || 跟我一样高 | 一样跟我高 | 比我一样高 | 跟我高一样
+mc: C || "Two years younger than me" is || 比我小两岁 | 比我两岁小 | 小比我两岁 | 比我小二岁
+mc: C || "Much cheaper" is || 便宜多了 | 多便宜了 | 很便宜多 | 便宜很多了
+sa: B || What does 比 mean in a comparison? || Than.
+sa: B || How do you say "cheap" in Mandarin? || 便宜 (piányi).
+sa: B || Translate: "I am older than you." || 我比你大。
+sa: I || Why can't you say 我比他很高? || 很 isn't used before the adjective in 比 sentences.
+sa: I || Translate: "Today is a little hotter than yesterday." || 今天比昨天热一点儿。
+sa: I || Translate: "Science is not as hard as math." || 科学没有数学难。
+sa: C || Translate: "My father is thirty years older than me." || 我爸爸比我大三十岁。
+sa: C || Translate: "Toronto is much bigger than Red Deer." || 多伦多比红鹿大多了。
+=== CHI10.B1 2
+hook: 中国的学生上课时间比加拿大的学生长吗？(Zhōngguó de xuésheng shàngkè shíjiān bǐ Jiānádà de xuésheng cháng ma?) Comparing schools in China and Canada uses 比 and school vocabulary.
+sc: I can describe school life in Mandarin | I can compare schools in China and Canada using 比 and 没有 | I can discuss cultural differences respectfully
+v: 学校 (xuéxiào) :: school
+v: 校服 (xiàofú) :: school uniform
+v: 课 (kè) :: class, lesson
+v: 午休 (wǔxiū) :: midday break, nap time
+v: 高考 (gāokǎo) :: China's national university entrance exam
+v: 作业 (zuòyè) :: homework
+ts: 中国和加拿大的学校 || Cultural comparison || How do schools in China and Canada compare?
+tx: Features of many Chinese schools (they vary by region and school): ¶ • 校服: most students wear tracksuit-style uniforms. ¶ • Long days: classes may run from about 7:30 a.m. to 5 p.m. or later, with evening self-study (晚自习 wǎn zìxí) in many high schools. ¶ • 午休: a long lunch break, sometimes with a nap. ¶ • 眼保健操 (yǎn bǎojiàn cāo): eye exercises during the day. ¶ • 课间操 (kèjiān cāo): morning exercises. ¶ • 高考: a national exam, usually in early June, that strongly influences university admission. ¶ • Classes often have 40–50 students. ¶ Many Alberta schools: classes about 8:30 a.m. to 3:30 p.m.; fewer uniforms (some schools have them); diploma exams in Grade 12 courses; classes often 25–35 students; more elective choices. ¶ Comparisons: 中国的学校比加拿大的学校大。中国学生的作业比我们的多。我们的上课时间没有他们的长。¶ Subjects: 数学 shùxué, 科学 kēxué, 英语 Yīngyǔ, 中文 Zhōngwén, 历史 lìshǐ, 体育 tǐyù, 音乐 yīnyuè, 美术 měishù. ¶ Activity: read two short student profiles (Beijing and Edmonton); complete a Venn diagram; write six comparisons; discuss which features you'd like to try.
+src: Original activity written for this lesson; school schedules vary by region and school.
+st: Learn school vocabulary | Read student profiles | Complete a Venn diagram | Write comparisons with 比 and 没有 | Discuss respectfully
+org: 方面 (fāngmiàn) | 中国 | 加拿大 | 比较
+an: What similarities did you find? | Which difference surprised you most? | Why might Chinese school days be longer? | Which feature would you like to try?
+pr: Write a 10-sentence comparison of schools in China and Canada using at least five 比 sentences, two 没有 sentences and school vocabulary.
+ex: Compare || "Chinese students have more homework than us." || 比…多 || 中国学生的作业比我们的多。 || Use 没有.
+ex: Hours || Classes 7:30–17:00 vs 8:30–15:30. Difference? || Subtract || 9.5 hours vs 7 hours; 2.5 hours longer || Write the comparison.
+ex: Uniform || "Chinese students wear school uniforms." || 穿 || 中国学生穿校服。 || What about your school?
+ex: Exam || What is 高考? || Exam || China's national university entrance exam || When is it held?
+p: B || What does 学校 mean? || School.
+p: B || What does 校服 mean? || School uniform.
+p: B || What does 作业 mean? || Homework.
+p: B || What does 数学 mean? || Math.
+p: B || What does 体育 mean? || Physical education.
+p: I || What is 高考? || China's university entrance exam.
+p: I || What is 午休? || A midday break.
+p: I || What are 眼保健操? || Eye exercises.
+p: I || Translate: "Chinese schools are bigger than Canadian schools." || 中国的学校比加拿大的学校大。
+p: I || Translate: "Our school day is not as long as theirs." || 我们的上课时间没有他们的长。
+p: I || When is 高考 usually held? || Early June.
+p: C || 7:30 to 17:00 is how many hours? || 9.5 hours.
+p: C || Translate: "Chinese students have much more homework than us." || 中国学生的作业比我们的多多了。
+p: C || Why should you avoid saying "all Chinese schools"? || Schools vary by region and school.
+p: C || Write a comparison about class size. || Answers vary.
+mis: Generalizing about all schools in China | Using 很 in 比 sentences | Forgetting 的 in possessive phrases like 中国学生的作业
+et: Name two features of Chinese schools. | Make one comparison with 比.
+mc: B || 学校 means || school | student | teacher | class
+mc: B || 校服 means || school uniform | school bus | school bag | schoolwork
+mc: B || 作业 means || homework | job | lunch | test
+mc: B || 数学 means || math | science | history | music
+mc: B || 体育 means || PE | art | music | history
+mc: B || 中文 means || Chinese language | Chinese food | China | central
+mc: I || 高考 is || a university entrance exam | a high school dance | a holiday | a uniform
+mc: I || 午休 is || a midday break | breakfast | after school | a class
+mc: I || 眼保健操 are || eye exercises | morning runs | music classes | lunch
+mc: I || 高考 is usually in || June | December | March | September
+mc: C || 7:30 to 17:00 is || 9.5 hours | 8.5 hours | 10.5 hours | 7 hours
+mc: C || "Our school day isn't as long" is || 我们的上课时间没有他们的长 | 我们的上课时间不比他们长 | 我们比他们的上课时间不长 | 我们没他们上课长时间
+sa: B || What does 校服 mean? || School uniform.
+sa: B || How do you say "math" in Mandarin? || 数学 (shùxué).
+sa: B || What is 高考? || China's national university entrance exam.
+sa: I || Translate: "Chinese classes are bigger than our classes." || 中国的班比我们的班大。
+sa: I || What is 晚自习? || Evening self-study at school.
+sa: I || Translate: "Canadian students don't have as much homework as Chinese students." || 加拿大学生的作业没有中国学生的多。
+sa: C || If a school day is 7:30 to 17:30, how many hours is that? || 10 hours.
+sa: C || Why is it important to say "many schools" rather than "all schools"? || School life varies by region and school, so generalizing creates stereotypes.
+=== CHI10.C1 1
+hook: 我吃了早饭。(Wǒ chī le zǎofàn.) "I ate breakfast." The particle 了 after a verb shows that an action is completed.
+sc: I can use verb + 了 for completed actions | I can negate completed actions with 没(有) | I can ask questions about completed actions
+v: 了 (le) :: particle showing completion
+v: 没(有) (méi yǒu) :: did not (for past actions)
+v: 昨天 (zuótiān) :: yesterday
+v: 已经 (yǐjīng) :: already
+v: 还没 (hái méi) :: not yet
+v: 买 (mǎi) :: to buy
+ts: 做了什么？ || Grammar workshop || How do I use 了 for completed actions?
+tx: Verb + 了 shows completion: ¶ • 我吃了早饭。I ate breakfast. ¶ • 他买了一本书。(Tā mǎi le yì běn shū.) He bought a book. ¶ • With a quantified object, 了 is usually needed: 我喝了两杯水。(I drank two glasses of water.) ¶ • Sentence-final 了 can show a change or completion: 我吃饭了。¶ Negation: 没(有) + verb, NO 了: ¶ • 我没吃早饭。I didn't eat breakfast. ✗ 我没吃了早饭. ¶ Questions: ¶ • 你吃饭了吗？(Did you eat?) ¶ • 你吃饭了没有？¶ • Answer: 吃了。/ 还没吃。(Not yet.) ¶ 已经…了: 我已经做完作业了。(I've already finished my homework.) ¶ 还没…呢: 我还没做作业呢。(I haven't done my homework yet.) ¶ Note: 了 is not a "past tense" marker; habitual past actions don't use 了 (我以前常常打篮球). ¶ Measure words with quantities: 一本书 (book), 一杯水 (glass of water), 一个苹果 (apple), 一件衣服 (piece of clothing). ¶ Activity: describe what you did yesterday with 了; interview a partner (你昨天做了什么？); "already/not yet" checklist.
+src: Original activity written for this lesson.
+st: Learn verb + 了 | Learn negation with 没 | Ask and answer with 了吗 and 了没有 | Use 已经…了 and 还没…呢 | Describe yesterday
+org: 动作 | 做了 (yes) | 没做 (no)
+an: Why don't you use 了 with 没? | How is 了 different from an English past tense? | What did you do yesterday? | How do you say "not yet"?
+pr: Write eight sentences about what you did and didn't do yesterday, using verb + 了, 没, 已经…了 and 还没…呢.
+ex: Completed || "I bought two books." || 了 + quantity || 我买了两本书。 || "I drank a glass of water"?
+ex: Negative || "I didn't eat lunch." || 没 + verb, no 了 || 我没吃午饭。 || Why no 了?
+ex: Question || "Did you do your homework?" || 了吗 || 你做作业了吗？ || Answer "not yet."
+ex: Already || "I've already eaten." || 已经…了 || 我已经吃了。 || "He's already gone home"?
+p: B || What does 了 show after a verb? || A completed action.
+p: B || How do you negate a completed action? || 没(有) + verb.
+p: B || What does 昨天 mean? || Yesterday.
+p: B || What does 已经 mean? || Already.
+p: B || What does 买 mean? || To buy.
+p: I || Translate: "I ate breakfast." || 我吃了早饭。
+p: I || Translate: "I didn't eat breakfast." || 我没吃早饭。
+p: I || Ask: "Did you eat?" || 你吃饭了吗？
+p: I || Translate: "Not yet." || 还没。
+p: I || Translate: "He bought a book." || 他买了一本书。
+p: I || Is 了 used in a 没 sentence? || No.
+p: C || Translate: "I've already finished my homework." || 我已经做完作业了。
+p: C || Translate: "I haven't watched that movie yet." || 我还没看那部电影呢。
+p: C || Why isn't 了 used for "I often played basketball before"? || It's a habitual past action.
+p: C || Translate: "Yesterday I bought three apples." || 昨天我买了三个苹果。
+mis: Using 没 with 了 | Treating 了 as a past-tense marker for all past actions | Forgetting measure words with numbers
+et: Say one thing you did yesterday with 了. | Say one thing you didn't do with 没.
+mc: B || 了 after a verb shows || completion | the future | a question | a command
+mc: B || To negate a completed action use || 没 | 不 | 了 | 吗
+mc: B || 昨天 means || yesterday | today | tomorrow | last year
+mc: B || 已经 means || already | not yet | still | never
+mc: B || 买 means || to buy | to sell | to eat | to drink
+mc: B || 还没 means || not yet | already | still have | no more
+mc: I || "I ate breakfast" is || 我吃了早饭。 | 我吃早饭了没。 | 我了吃早饭。 | 我没吃了早饭。
+mc: I || "I didn't eat breakfast" is || 我没吃早饭。 | 我没吃了早饭。 | 我不吃了早饭。 | 我吃没早饭。
+mc: I || "Did you eat?" is || 你吃饭了吗？ | 你了吃饭吗？ | 你吃了饭吗没？ | 你没吃饭了？
+mc: I || "He bought a book" is || 他买了一本书。 | 他买一本书了了。 | 他了买一本书。 | 他买了一书。
+mc: C || "I've already finished my homework" is || 我已经做完作业了。 | 我做完已经作业了。 | 我已经了做完作业。 | 我没已经做完作业。
+mc: C || Habitual past actions || don't use 了 | always use 了 | use 没 | use 吗
+sa: B || What does 了 show when placed after a verb? || That the action is completed.
+sa: B || How do you say "I didn't drink water"? || 我没喝水。
+sa: B || What does 已经 mean? || Already.
+sa: I || Translate: "Did you do your homework?" || 你做作业了吗？(or 你做作业了没有？)
+sa: I || Translate: "I bought two pieces of clothing." || 我买了两件衣服。
+sa: I || Why is 我没吃了 incorrect? || 了 is not used with 没 in negative completed actions.
+sa: C || Translate: "He hasn't gone home yet." || 他还没回家呢。
+sa: C || Translate: "Yesterday I watched a movie and ate dinner with my family." || 昨天我跟我家人看了一部电影，吃了晚饭。
+=== CHI10.C1 2
+hook: Dumplings at Spring Festival, spicy hotpot in Sichuan, dim sum in Guangdong: Chinese food culture is as diverse as China itself.
+sc: I can describe Chinese food culture and regional cuisines | I can use food vocabulary and ordering phrases | I can follow chopstick and dining etiquette
+v: 菜 (cài) :: dish, cuisine
+v: 饺子 (jiǎozi) :: dumplings
+v: 米饭 (mǐfàn) :: cooked rice
+v: 面条 (miàntiáo) :: noodles
+v: 筷子 (kuàizi) :: chopsticks
+v: 点菜 (diǎn cài) :: to order dishes
+ts: 中国饮食文化 || Cultural exploration || What is Chinese food culture like?
+tx: Regional cuisines: Chinese cooking is often described with "eight great cuisines" (八大菜系): 鲁 Lǔ (Shandong), 川 Chuān (Sichuan: spicy, numbing 麻辣 málà), 粤 Yuè (Cantonese: dim sum 点心 diǎnxin), 苏 Sū (Jiangsu), 闽 Mǐn (Fujian), 浙 Zhè (Zhejiang), 湘 Xiāng (Hunan: spicy), 徽 Huī (Anhui). ¶ North vs south (a broad generalization): wheat foods like 面条 and 饺子 are common in the north; 米饭 is common in the south. ¶ Festival foods: 饺子 at Spring Festival (春节 Chūnjié), especially in the north; 月饼 (yuèbing, mooncakes) at Mid-Autumn Festival; 粽子 (zòngzi) at the Dragon Boat Festival. ¶ Etiquette: ¶ • Dishes are often shared in the middle of the table. ¶ • Don't stick chopsticks upright in rice (it resembles incense at funerals). ¶ • Pour tea for others before yourself; tap two fingers to say thank you (a Cantonese custom). ¶ • The host often orders and may insist on paying. ¶ Ordering: 我要一碗面条。(Wǒ yào yì wǎn miàntiáo.) 请给我们菜单。(Qǐng gěi wǒmen càidān.) 买单！(Mǎidān! The bill!) 好吃！¶ Taste words: 甜 tián (sweet), 酸 suān (sour), 辣 là (spicy), 咸 xián (salty), 苦 kǔ (bitter). ¶ Activity: match dishes to regions on a map; practise ordering in a mock restaurant; create a menu with prices in 元/块.
+src: Original activity written for this lesson; regional generalizations vary.
+st: Learn regional cuisines | Learn festival foods | Learn dining etiquette | Practise ordering | Create a menu
+org: 菜 | 地区 (dìqū) | 味道 (wèidao) | 节日
+an: Why is Chinese food so diverse? | Which festival food would you like to try? | Why shouldn't chopsticks stand upright in rice? | How does shared dining reflect values?
+pr: Create a bilingual menu for a Chinese restaurant with at least six dishes from different regions, prices, and role-play ordering a meal in Mandarin.
+ex: Order || "I want a bowl of noodles." || 要 + measure word || 我要一碗面条。 || Order a plate of dumplings.
+ex: Taste || "This dish is very spicy." || 辣 || 这个菜很辣。 || "very sweet"?
+ex: Festival || Which food is eaten at Mid-Autumn Festival? || Festival food || 月饼 (mooncakes) || Which at Spring Festival?
+ex: Prices || 3 dishes at 28 元 each? || Multiply || 84 元 || Add 2 drinks at 5 元.
+p: B || What are 饺子? || Dumplings.
+p: B || What is 米饭? || Cooked rice.
+p: B || What are 面条? || Noodles.
+p: B || What are 筷子? || Chopsticks.
+p: B || What does 好吃 mean? || Tasty, delicious.
+p: I || What flavour is Sichuan food known for? || Spicy and numbing (麻辣).
+p: I || What is 点心? || Dim sum.
+p: I || What is eaten at Mid-Autumn Festival? || Mooncakes (月饼).
+p: I || Translate: "Please give us the menu." || 请给我们菜单。
+p: I || How do you ask for the bill? || 买单！
+p: I || What does 辣 mean? || Spicy.
+p: C || Why shouldn't you stick chopsticks upright in rice? || It resembles incense at funerals.
+p: C || 4 dishes at 32 元 each? || 128 元.
+p: C || Translate: "I want a plate of dumplings and a bowl of rice." || 我要一盘饺子和一碗米饭。
+p: C || Name four of the eight great cuisines. || 鲁, 川, 粤 and 湘 (also 苏, 闽, 浙, 徽).
+mis: Thinking all Chinese food is the same | Sticking chopsticks upright in rice | Forgetting measure words when ordering
+et: Name two regional cuisines. | Order one dish in Mandarin.
+mc: B || 饺子 are || dumplings | noodles | rice | mooncakes
+mc: B || 米饭 is || cooked rice | noodles | bread | soup
+mc: B || 面条 are || noodles | dumplings | rice | buns
+mc: B || 筷子 are || chopsticks | spoons | bowls | plates
+mc: B || 好吃 means || delicious | expensive | spicy | full
+mc: B || 辣 means || spicy | sweet | sour | salty
+mc: I || Sichuan food is known for || 麻辣 | 甜 | 酸 | 苦
+mc: I || Mid-Autumn Festival food is || 月饼 | 饺子 | 粽子 | 面条
+mc: I || "The bill!" is || 买单！ | 菜单！ | 点菜！ | 好吃！
+mc: I || 点心 is || dim sum | hotpot | noodles | rice
+mc: C || Chopsticks upright in rice resemble || funeral incense | good luck | a greeting | a toast
+mc: C || 4 × 32 元 is || 128 元 | 36 元 | 96 元 | 132 元
+sa: B || What does 点菜 mean? || To order dishes.
+sa: B || How do you say "chopsticks"? || 筷子 (kuàizi).
+sa: B || What does 甜 mean? || Sweet.
+sa: I || Which food is often eaten at Spring Festival? || 饺子 (dumplings).
+sa: I || Translate: "I want a bowl of noodles." || 我要一碗面条。
+sa: I || Which cuisine is known for dim sum? || Cantonese (粤菜).
+sa: C || Why are dishes usually shared in Chinese dining? || Sharing reflects togetherness and hospitality.
+sa: C || You order 2 dishes at 35 元 and 3 drinks at 6 元. What is the total? || 88 元.
+=== CHI10.D1 1
+hook: Reading Mandarin can feel like decoding a puzzle. Strategies like recognizing radicals, finding key words and using context make short texts manageable.
+sc: I can use radicals to guess character meanings | I can use reading strategies to understand a short text | I can answer comprehension questions in Mandarin and English
+v: 汉字 (Hànzì) :: Chinese characters
+v: 部首 (bùshǒu) :: radical
+v: 文章 (wénzhāng) :: article, text
+v: 生词 (shēngcí) :: new word
+v: 意思 (yìsi) :: meaning
+v: 拼音 (pīnyīn) :: romanization system
+ts: 读一读 || Reading skills || How do I read a short text in Mandarin?
+tx: Common radicals and meanings: ¶ • 氵 (water): 河 hé (river), 洗 xǐ (wash), 海 hǎi (sea). ¶ • 口 (mouth): 吃 chī (eat), 喝 hē (drink), 叫 jiào (call). ¶ • 亻 (person): 你 nǐ (you), 他 tā (he), 住 zhù (live). ¶ • 木 (tree, wood): 树 shù (tree), 林 lín (woods), 桌 zhuō (table). ¶ • 讠 (speech): 说 shuō (speak), 语 yǔ (language), 话 huà (words). ¶ • 扌 (hand): 打 dǎ (hit, play), 找 zhǎo (look for). ¶ • 艹 (grass): 草 cǎo (grass), 茶 chá (tea), 菜 cài (vegetable). ¶ • 女 (woman): 妈 mā (mom), 姐 jiě (older sister), 好 hǎo (good). ¶ Reading strategies: ¶ 1) Look at the title and pictures. ¶ 2) Skim for words you know. ¶ 3) Find time words (昨天, 周末) and question words. ¶ 4) Use radicals and context to guess new words. ¶ 5) Read again for details. ¶ 6) Check with pinyin or a dictionary only for key words. ¶ Sample text: 我叫李明。我今年十六岁。我家有四口人：爸爸、妈妈、姐姐和我。我喜欢打篮球和喝茶。周末我常常跟朋友去公园。¶ Activity: radical scavenger hunt; read the sample text and answer questions; read a second text with less pinyin.
+src: Original activity written for this lesson.
+st: Learn eight common radicals | Guess meanings from radicals | Preview, skim and scan a text | Use context for new words | Answer comprehension questions
+org: 生词 | 部首 | 猜的意思 | 真的意思
+an: Which radical helped you most? | How did context help with new words? | What did you understand on the first read vs the second? | Which strategy will you use next time?
+pr: Read two short Mandarin texts, answer ten comprehension questions, and list five new words with their radicals and guessed meanings.
+ex: Radical || What might 河 relate to? || 氵 = water || Water; it means river || What about 海?
+ex: Radical || 说 has 讠. Meaning area? || Speech || Speaking; it means "speak" || What is 语?
+ex: Comprehension || 李明家有几口人？ || Find the number || 四口人 (four people) || Who are they?
+ex: Context || 周末 appears with 公园. What is 公园? || Context || Park || What does 周末 mean?
+p: B || What is a radical? || A component of a character that hints at meaning.
+p: B || What does 氵 relate to? || Water.
+p: B || What does 口 relate to? || Mouth.
+p: B || What does 亻 relate to? || Person.
+p: B || What does 木 relate to? || Tree, wood.
+p: I || What does 讠 relate to? || Speech.
+p: I || What does 艹 relate to? || Grass, plants.
+p: I || Which radical is in 茶? || 艹.
+p: I || Which radical is in 喝? || 口.
+p: I || How old is 李明? || 16.
+p: I || What does 李明 like to do? || Play basketball and drink tea.
+p: C || Guess the radical meaning of 林. || Trees (woods).
+p: C || Where does 李明 go on weekends? || To the park with friends.
+p: C || Why read a text twice? || First for the main idea, then for details.
+p: C || Find two characters with 女. || 妈 and 姐 (also 好).
+mis: Looking up every word | Assuming radicals always give the exact meaning | Ignoring context clues
+et: Name three radicals and their meanings. | Answer one question about the text.
+mc: B || A radical is || a meaning component | a whole word | a tone | pinyin
+mc: B || 氵 relates to || water | fire | mouth | person
+mc: B || 口 relates to || mouth | water | tree | hand
+mc: B || 亻 relates to || person | water | speech | grass
+mc: B || 木 relates to || tree | water | mouth | woman
+mc: B || 拼音 is || romanization | a radical | a tone | a character
+mc: I || 讠 relates to || speech | hand | grass | water
+mc: I || 艹 relates to || grass/plants | fire | metal | speech
+mc: I || 茶 contains || 艹 | 氵 | 口 | 亻
+mc: I || 喝 contains || 口 | 氵 | 木 | 女
+mc: C || 林 means || woods | river | mouth | person
+mc: C || Read a text twice to || get main idea then details | waste time | memorize | skip words
+sa: B || What is a radical? || A part of a character that often hints at its meaning.
+sa: B || What does the radical 氵 relate to? || Water.
+sa: B || What does 生词 mean? || New word.
+sa: I || Name two characters with the 口 radical. || 吃 and 喝.
+sa: I || Name two characters with the 亻 radical. || 你 and 他.
+sa: I || Name one reading strategy. || Skim for known words first (also use radicals or context).
+sa: C || How many people are in 李明's family, and who are they? || Four: dad, mom, older sister and him.
+sa: C || Why shouldn't you look up every new word while reading? || Context and radicals often help, and stopping too often breaks understanding.
+=== CHI10.D1 2
+hook: 这篇文章是关于…的。(Zhè piān wénzhāng shì guānyú… de.) Summarizing in Mandarin means finding the main ideas and retelling them simply in your own words.
+sc: I can identify main ideas and key details in a text | I can summarize a text in Mandarin using simple sentences | I can use summary phrases like 主要讲 and 总之
+v: 总结 (zǒngjié) :: to summarize
+v: 主要 (zhǔyào) :: main, mainly
+v: 关于 (guānyú) :: about
+v: 首先 (shǒuxiān) :: first of all
+v: 其次 (qícì) :: secondly
+v: 总之 (zǒngzhī) :: in short
+ts: 总结一下 || Summary writing || How do I summarize a text in Mandarin?
+tx: Summary steps: ¶ 1) Read the text twice. ¶ 2) Find the topic: 谁？什么？什么时候？在哪儿？为什么？(Who? What? When? Where? Why?) ¶ 3) Underline 2–3 main ideas. ¶ 4) Leave out small details and examples. ¶ 5) Retell in simple sentences using words you know. ¶ Summary frame: ¶ • 这篇文章是关于___的。(This text is about ___.) ¶ • 文章主要讲___。(The text mainly talks about ___.) ¶ • 首先，___。其次，___。最后，___。¶ • 总之，___。(In short, ___.) ¶ Sample text (about 80 characters): 王小红是北京的一个中学生。她每天早上六点半起床，七点半到学校。她最喜欢的课是英语，因为她想以后去加拿大上大学。周末她常常去图书馆看书，有时候跟朋友去看电影。¶ Sample summary: 这篇文章是关于王小红的。她是北京的中学生。首先，她每天很早起床上学。其次，她喜欢英语，想去加拿大上大学。总之，她是一个很努力的学生。¶ Activity: read two texts; complete a "5 W" chart; write a 4–5 sentence summary for each using the frame; compare summaries with a partner.
+src: Original activity written for this lesson.
+st: Read the text twice | Answer the 5 W questions | Find 2–3 main ideas | Leave out details | Write a summary with the frame
+org: 谁 | 什么 | 什么时候 | 在哪儿 | 为什么
+an: What are the main ideas of the text? | Which details did you leave out, and why? | How did the summary frame help? | How did your summary compare with your partner's?
+pr: Write 4–5 sentence summaries in Mandarin of two short texts using 这篇文章是关于…的, 首先, 其次 and 总之.
+ex: Topic || 这篇文章是关于谁的？ || Main person || 这篇文章是关于王小红的。 || What does she study?
+ex: Main idea || Why does 王小红 like English? || 因为 || 因为她想以后去加拿大上大学。 || Summarize in one sentence.
+ex: Leave out || Is "seven-thirty" essential for the summary? || Details || No; "she goes to school early" is enough || Why?
+ex: Conclude || Write a 总之 sentence. || In short || 总之，她是一个很努力的学生。 || Another conclusion?
+p: B || What does 总结 mean? || To summarize.
+p: B || What does 关于 mean? || About.
+p: B || What does 首先 mean? || First of all.
+p: B || What does 其次 mean? || Secondly.
+p: B || What does 总之 mean? || In short.
+p: I || Translate: "This text is about a student." || 这篇文章是关于一个学生的。
+p: I || Translate: "The text mainly talks about school life." || 文章主要讲学校生活。
+p: I || Where does 王小红 live? || Beijing.
+p: I || What is her favourite class? || English.
+p: I || What does she do on weekends? || Reads at the library and sometimes watches movies.
+p: I || Should a summary include small details? || No.
+p: C || Why does she like English? || She wants to go to university in Canada.
+p: C || Translate: "In short, she is a hardworking student." || 总之，她是一个很努力的学生。
+p: C || How long should a summary be compared with the text? || Much shorter, focusing on main ideas.
+p: C || Write a summary sentence of the sample text. || Answers vary.
+mis: Copying whole sentences from the text | Including every detail | Adding your own opinions to a summary
+et: State the topic of a text with 关于. | Give one main idea with 首先.
+mc: B || 总结 means || summarize | conclude only | begin | translate
+mc: B || 关于 means || about | close | because | after
+mc: B || 首先 means || first of all | secondly | finally | in short
+mc: B || 其次 means || secondly | first | finally | then only
+mc: B || 总之 means || in short | always | therefore | also
+mc: B || 主要 means || main | minor | major only | master
+mc: I || "This text is about a student" is || 这篇文章是关于一个学生的。 | 这篇文章关于是一个学生。 | 关于这篇文章一个学生。 | 这篇文章是一个学生关于。
+mc: I || 王小红 lives in || Beijing | Shanghai | Calgary | Toronto
+mc: I || Her favourite class is || English | math | Chinese | music
+mc: I || A summary should || leave out small details | include every detail | add opinions | copy the text
+mc: C || She likes English because she || wants to study in Canada | has an English teacher | lives in England | watches movies
+mc: C || A summary compared with the text is || much shorter | longer | the same | a translation
+sa: B || What does 总之 mean? || In short.
+sa: B || What does 关于 mean? || About.
+sa: B || Name the 5 W question words in Mandarin. || 谁, 什么, 什么时候, 在哪儿, 为什么.
+sa: I || Translate: "The text mainly talks about a girl's day." || 文章主要讲一个女孩的一天。
+sa: I || Why should a summary leave out small details? || To focus on the main ideas.
+sa: I || What does 王小红 do on weekends? || She often goes to the library and sometimes watches movies with friends.
+sa: C || Write a one-sentence summary of the sample text. || 王小红是北京的中学生，她很努力，想去加拿大上大学。
+sa: C || Why shouldn't you add opinions to a summary? || A summary retells the text's ideas, not your own.
