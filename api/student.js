@@ -4,6 +4,29 @@
 const { sb, userOf, tokenOf, lessonByKey, readBody } = require("./_auth");
 const { markItem, rule, levelFor } = require("./_grade");
 
+// Each student sees a test's answer choices in their own order (the same order every time they open it), so
+// neighbours can't copy by letter. Before marking, each answer is matched back to the original choice by its text.
+// Questions whose choices point at other choices ("Both A and B") keep their order.
+const CHOICE_LABEL = /^([A-H])\)\s*/;
+const CHOICE_REF = /(all|none|both|neither) of (the )?(above|these|them)|\b[A-H] (and|or|&) [A-H]\b|^[A-H]$/i;
+function choicesFor(uid, key, ix, options) {
+  if (!Array.isArray(options) || options.length < 2) return options;
+  const labelled = options.every(o => CHOICE_LABEL.test(String(o)));
+  const raw = options.map(o => (labelled ? String(o).replace(CHOICE_LABEL, "") : String(o)));
+  if (raw.some(o => CHOICE_REF.test(o.trim())) || new Set(raw).size < raw.length) return options;
+  let x = 2166136261;
+  for (const ch of uid + "|" + key + "|" + ix) { x ^= ch.codePointAt(0); x = Math.imul(x, 16777619) >>> 0; }
+  const order = raw.map((_, i) => i);
+  for (let i = order.length - 1; i > 0; i--) { x ^= x << 13; x >>>= 0; x ^= x >>> 17; x ^= x << 5; x >>>= 0; const j = x % (i + 1); [order[i], order[j]] = [order[j], order[i]]; }
+  return order.map((o, n) => (labelled ? String.fromCharCode(65 + n) + ") " : "") + raw[o]);
+}
+function originalChoice(item, given) {
+  if (item.type !== "mc" || !Array.isArray(item.options) || given == null || given === "") return given;
+  const strip = s => String(s).replace(CHOICE_LABEL, "").trim();
+  const hit = item.options.find(o => strip(o) === strip(given));
+  return hit != null ? hit : given;
+}
+
 const isOpen = it => it.type !== "mc" && rule(it.q, it.answer != null ? it.answer : it.a).t === "open";
 
 async function assignmentFor(token, key) {
@@ -31,7 +54,7 @@ module.exports = async function handler(req, res) {
       objective: b.objective, iCan: b.iCan, successCriteria: b.successCriteria, hook: b.hook,
       vocabulary: b.vocabulary, examples: b.examples, study: b.study || null,
       practice: b.practice.map(p => ({ q: p.q, level: p.level, open: isOpen(p) })),
-      test: { title: L.test.title, items: L.test.items.map(t => ({ type: t.type, q: t.q, options: t.options, level: t.level, open: isOpen(t) })) }
+      test: { title: L.test.title, items: L.test.items.map((t, ix) => ({ type: t.type, q: t.q, options: t.type === "mc" ? choicesFor(user.id, key, ix, t.options) : t.options, level: t.level, open: isOpen(t) })) }
     });
   }
   if (req.method !== "POST") return res.status(405).json({ error: "Use GET or POST." });
@@ -40,7 +63,7 @@ module.exports = async function handler(req, res) {
   if (kind === "test" && !asg.test_open) return res.status(403).json({ error: "Your teacher has closed this test." });
   const items = kind === "test" ? L.test.items : b.practice.map(p => ({ type: "short", q: p.q, answer: p.a }));
   const answers = Array.isArray(body.answers) ? body.answers.map(a => (a == null ? "" : String(a).slice(0, 300))) : [];
-  const marks = items.map((it, ix) => markItem(it, answers[ix]));
+  const marks = items.map((it, ix) => markItem(it, answers[ix] = originalChoice(it, answers[ix])));
   const counted = marks.filter(m => m !== null);
   const score = counted.filter(Boolean).length, total = counted.length;
   const pct = total ? Math.round((100 * score) / total) : 0;
